@@ -78,7 +78,8 @@ def verorten(kommune: Annotated[list[str] | None, typer.Option(help="nur diese (
 def _mitten(k: Kommune, gemeinden: list) -> dict[str, tuple[float, float]] | None:
     """In Kreisen und Verbänden: Name -> Mitte der Gemeinden im Kreis, sonst None."""
     return None if len(k.ags) == 8 else {
-        z.name: (z.lon, z.lat) for z in gemeinden if len(z.ags) == 8 and z.ags[:5] == k.ags[:5]}
+        z.name: z.lage for z in gemeinden
+        if len(z.ags) == 8 and z.ags[:5] == k.ags[:5] and z.lage}
 
 
 @app.command()

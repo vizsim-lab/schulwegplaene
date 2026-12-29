@@ -413,9 +413,8 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
             b.ergaenzt.append(f"{ort}: {kurz}")
             continue
         punkte = [f for t in je_url.values() for f, _ in t]
-        lage = ((liste[ags].lon, liste[ags].lat) if ags in liste else
-                (sum(f["lon"] for f in punkte) / len(punkte),
-                 sum(f["lat"] for f in punkte) / len(punkte)))
+        lage = (liste[ags].lage if ags in liste else None) or tuple(
+            sum(f[x] for f in punkte) / len(punkte) for x in ("lon", "lat"))
         von_der_stadt = all(_pfad(z["datei"])[0] in kommunal for z in zeilen)
         mehrere = len({f["osm"] for f in punkte}) > 1
         hinweis = (("Die Schulen verlinken" if mehrere else "Die Schule verlinkt")
@@ -513,6 +512,9 @@ def uebernimm_kommunen(pfade: Pfade, heute: date | None = None) -> Bericht:
         if k:
             _ergaenze(pfade, b, k, f, gefunden, heute)
             continue
+        if not liste[ags].lage:
+            b.ausgelassen["ohne Lage, von Hand eintragen"].append(f["name"])
+            continue
         code, ort = _code_und_name(ags, f["name"], codes, namen, liste)
         links |= {gleich(p.url) for p in gefunden}
         zeilen = _zeilen(gefunden, f["name"], heute)
@@ -526,7 +528,7 @@ def uebernimm_kommunen(pfade: Pfade, heute: date | None = None) -> Bericht:
                    "Bisher nur ein Plan gefunden." if n == 1 else
                    f"{n} Pläne auf der Webseite der Gemeinde.")
         texte[land] = texte.get(land, "") + "\n" + _eintrag(
-            code, ags, ort, (liste[ags].lon, liste[ags].lat), heute, hinweis, "plaene_online", n,
+            code, ags, ort, liste[ags].lage, heute, hinweis, "plaene_online", n,
             _planliste(f))
         codes.add(code)
         namen.add(ort)

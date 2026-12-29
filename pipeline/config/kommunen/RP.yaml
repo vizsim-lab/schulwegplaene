@@ -3,7 +3,7 @@
 - code: mainz
   ags: "07315000"
   name: Mainz
-  lage: [8.2801, 49.9819]
+  lage: [8.2736, 49.9994]
   zugang: karte
   recherche: 2026-12-29
   robots: erlaubt
@@ -15,7 +15,7 @@
 - code: koblenz
   ags: "07111000"
   name: Koblenz
-  lage: [7.5788, 50.3536]
+  lage: [7.5978, 50.3597]
   zugang: plaene_online
   umfang: 7
   stand_aus: dateiname
@@ -30,7 +30,7 @@
 - code: ludwigshafen
   ags: "07314000"
   name: Ludwigshafen am Rhein
-  lage: [8.4464, 49.4812]
+  lage: [8.4353, 49.4811]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: nicht_erreichbar
@@ -116,7 +116,7 @@
 - code: vg_offenbach_queich
   ags: "073375007"
   name: Verbandsgemeinde Offenbach an der Queich
-  lage: [8.1901, 49.1940]
+  lage: [8.2000, 49.2000]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29
@@ -128,7 +128,7 @@
 - code: speyer
   ags: "07318000"
   name: Speyer
-  lage: [8.4366, 49.3162]
+  lage: [8.4336, 49.3166]
   zugang: plaene_online
   umfang: 4
   recherche: 2026-12-29

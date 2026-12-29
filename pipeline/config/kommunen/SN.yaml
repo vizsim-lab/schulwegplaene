@@ -3,7 +3,7 @@
 - code: leipzig
   ags: "14713000"
   name: Leipzig
-  lage: [12.3713, 51.3396]
+  lage: [12.3747, 51.3406]
   zugang: plaene_online
   umfang: 37
   stand: "2025-06"
@@ -19,7 +19,7 @@
 - code: dresden
   ags: "14612000"
   name: Dresden
-  lage: [13.7383, 51.0509]
+  lage: [13.7381, 51.0493]
   zugang: plaene_online
   umfang: 72
   recherche: 2026-12-29
@@ -32,7 +32,7 @@
 - code: chemnitz
   ags: "14511000"
   name: Chemnitz
-  lage: [12.9292, 50.8357]
+  lage: [12.9189, 50.8323]
   zugang: karte
   pflege: laufend
   recherche: 2026-12-29

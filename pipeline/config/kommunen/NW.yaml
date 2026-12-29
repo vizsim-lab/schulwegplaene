@@ -3,7 +3,7 @@
 - code: aachen
   ags: "05334002"
   name: Aachen
-  lage: [6.0834, 50.7766]
+  lage: [6.0838, 50.7762]
   zugang: plaene_online
   pflege: bei Bedarf
   recherche: 2026-12-29
@@ -17,7 +17,7 @@
 - code: bielefeld
   ags: "05711000"
   name: Bielefeld
-  lage: [8.5333, 52.0333]
+  lage: [8.5333, 52.0167]
   zugang: geodaten
   recherche: 2026-12-29
   robots: ungeprueft
@@ -29,7 +29,7 @@
 - code: bochum
   ags: "05911000"
   name: Bochum
-  lage: [7.2165, 51.4817]
+  lage: [7.2167, 51.4833]
   zugang: einzeln
   stand_aus: seite
   recherche: 2026-12-29
@@ -41,7 +41,7 @@
 - code: bonn
   ags: "05314000"
   name: Bonn
-  lage: [7.0955, 50.7344]
+  lage: [7.1022, 50.7353]
   zugang: einzeln
   recherche: 2026-12-29
   robots: bot_pruefung
@@ -52,7 +52,7 @@
 - code: dortmund
   ags: "05913000"
   name: Dortmund
-  lage: [7.466, 51.5149]
+  lage: [7.4653, 51.5139]
   zugang: einzeln
   recherche: 2026-12-29
   robots: ungeprueft
@@ -64,7 +64,7 @@
 - code: duesseldorf
   ags: "05111000"
   name: Düsseldorf
-  lage: [6.7793, 51.2232]
+  lage: [6.7767, 51.2256]
   zugang: karte
   recherche: 2026-12-29
   robots: erlaubt
@@ -76,7 +76,7 @@
 - code: wuppertal
   ags: "05124000"
   name: Wuppertal
-  lage: [7.1482, 51.2563]
+  lage: [7.1833, 51.2667]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: bot_pruefung
@@ -88,7 +88,7 @@
 - code: selm
   ags: "05978032"
   name: Selm
-  lage: [7.4681, 51.6969]
+  lage: [7.4833, 51.6833]
   zugang: plaene_online
   umfang: 4
   stand: "2024-07"
@@ -103,7 +103,7 @@
 - code: kreis_lippe
   ags: "05766"
   name: Kreis Lippe
-  lage: [8.9758, 51.9923]
+  lage: [8.8975, 51.9857]
   zugang: plaene_online
   umfang: 52
   recherche: 2026-12-29
@@ -117,7 +117,7 @@
 - code: bad_salzuflen
   ags: "05766008"
   name: Bad Salzuflen
-  lage: [8.7443, 52.0862]
+  lage: [8.7467, 52.0833]
   zugang: plaene_online
   umfang: 11
   recherche: 2026-12-29
@@ -1144,7 +1144,7 @@
 - code: havixbeck
   ags: "05558020"
   name: Havixbeck
-  lage: [7.4144, 51.9759]
+  lage: [7.4167, 51.9778]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29

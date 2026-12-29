@@ -28,32 +28,27 @@ def punkt(x, y):
 
 @pytest.fixture
 def gpkg(tmp_path):
-    """GeoPackage mit drei Ebenen und den Orten, Namen wie in VG250."""
+    """GeoPackage mit drei Ebenen, Namen wie in VG250."""
     pfad = tmp_path / "vg250.gpkg"
     db = sqlite3.connect(pfad)
     for ebene, zeilen in {
-        "gem": [("081170001001", "Nord", "Gemeinde", 900, "081170001001", 4, quadrat(0)),
-                ("081175002002", "Süd", "Stadt", 6000, "081175002002", 4, quadrat(1)),
-                ("081175002002", "Süd", "Stadt", 6000, "081175002002", 2, quadrat(5)),  # Gewässer
-                ("081179999999", "Wald", "Gemeindefreies Gebiet", 0, "--", 4, quadrat(6))],
-        "vwg": [("081170001", "Nord", "Gemeinde", 900, "081170001001", 4, quadrat(0)),
-                ("081175002", "Süd", "Verbandsgemeinde", 6000, "081175002002", 4, quadrat(1)),
-                ("081175003", "Ohne", "Verbandsgemeinde", 10, "081175002002", 4, quadrat(2))],
-        "krs": [("08117", "Musterkreis", "Landkreis", 6900, "081175002002", 4, quadrat(0)),
-                ("08111", "Großstadt", "Stadtkreis", 9, "081110000000", 4, quadrat(3))],
+        "gem": [("081170001001", "Nord", "Gemeinde", 900, 4, quadrat(0)),
+                ("081175002002", "Süd", "Stadt", 6000, 4, quadrat(1)),
+                ("081175002002", "Süd", "Stadt", 6000, 2, quadrat(5)),  # Gewässer
+                ("081179999999", "Wald", "Gemeindefreies Gebiet", 0, 4, quadrat(6))],
+        "vwg": [("081170001", "Nord", "Gemeinde", 900, 4, quadrat(0)),
+                ("081175002", "Süd", "Verbandsgemeinde", 6000, 4, quadrat(1)),
+                ("081175003", "Ohne", "Verbandsgemeinde", 10, 4, quadrat(2))],
+        "krs": [("08117", "Musterkreis", "Landkreis", 6900, 4, quadrat(0)),
+                ("08111", "Großstadt", "Stadtkreis", 9, 4, quadrat(3))],
     }.items():
         db.execute(f'CREATE TABLE v_vg250_{ebene} ("Regionalschlüssel_ARS", '
-                   '"GeografischerName_GEN", "Bezeichnung", "Einwohnerzahl_EWZ", '
-                   '"Verwaltungssitz_SDV_ARS", GF, geom BLOB)')
+                   '"GeografischerName_GEN", "Bezeichnung", "Einwohnerzahl_EWZ", GF, geom BLOB)')
         for *felder, form in zeilen:
             # Kopf mit Umriss (32 Byte), wie ihn GIS-Programme schreiben
             kopf = b"GP\x00" + bytes([0b011]) + (25832).to_bytes(4, "little") + bytes(32)
-            db.execute(f"INSERT INTO v_vg250_{ebene} VALUES (?, ?, ?, ?, ?, ?, ?)",
+            db.execute(f"INSERT INTO v_vg250_{ebene} VALUES (?, ?, ?, ?, ?, ?)",
                        (*felder, kopf + shapely.to_wkb(form)))
-    db.execute('CREATE TABLE v_vg250_pk ("Regionalschlüssel_ARS", "Länge_dezimal", '
-               '"Breite_dezimal")')
-    db.executemany("INSERT INTO v_vg250_pk VALUES (?, ?, ?)", [
-        ("081170001001", 9.7, 48.7), ("081175002002", 9.8, 48.8)])
     db.commit()
     db.close()
     return pfad
@@ -61,11 +56,9 @@ def gpkg(tmp_path):
 
 def test_grenzen_ohne_gewaesser(gpkg):
     gem = s.lies_ebene(gpkg, "gem")
-    assert [(g.schluessel, g.name, g.einwohner, g.sitz) for g in gem[:2]] == [
-        ("08117001", "Nord", 900, (9.7, 48.7)), ("08117002", "Süd", 6000, (9.8, 48.8))]
+    assert [(g.schluessel, g.name, g.einwohner) for g in gem] == [
+        ("08117001", "Nord", 900), ("08117002", "Süd", 6000), ("08117999", "Wald", 0)]
     assert gem[1].flaeche.equals(quadrat(1))
-    assert len(gem) == 3 and 9 < gem[2].sitz[0] < 11  # ohne Ort: irgendwo darin
-    assert s.lies_ebene(gpkg, "krs")[0].sitz == (9.8, 48.8)  # die Verwaltung sitzt in Süd
 
 
 def test_gebietsstand_vom_januar_einwohner_vom_dezember(gpkg, monkeypatch):
@@ -150,20 +143,21 @@ def test_alles_holen(gpkg, tmp_path, monkeypatch):
     monkeypatch.setattr(s, "hole_schulen", lambda: [
         s.lies_schule(f"node/{i}", {"name": f"Schule {i}"}, *ort) for i, ort in enumerate(orte)])
     monkeypatch.setattr(suche, "aus_wikidata", lambda: {
-        "08117001": suche.Angaben("Nord am Wald", 5, "https://nord.example"),
-        "08117002": suche.Angaben("", 5, "https://dorf.example"),
+        "08117001": suche.Angaben("Nord am Wald", 5, "https://nord.example", (9.7, 48.7)),
+        "08117002": suche.Angaben("", 5, "https://dorf.example", (11.0, 48.7)),  # weit weg
         "081175002": suche.Angaben("Verbandsgemeinde Süd", 0, "https://sued.example"),
         "081175003": suche.Angaben("Verbandsgemeinde Ohne", 0, "")})
     pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
     s.hole(pfade, melde=lambda t: None)
     schulen = [("node/1", "081170001001"), ("node/0", "081175002002")]
     assert [(k.osm, k.ars) for k in alle_schulen(pfade)] == schulen
-    # Namen und Webseiten aus Wikidata, Einwohner vom Amt; Verbände nur mit eigener Webseite
-    assert [(z.ags, z.name, z.einwohner, z.webseite) for z in suche.lies_liste(pfade)] == [
-        ("08117", "Landkreis Musterkreis", 6900, ""),
-        ("08117002", "Süd", 6000, "https://dorf.example"),
-        ("081175002", "Verbandsgemeinde Süd", 6000, "https://sued.example"),
-        ("08117001", "Nord am Wald", 900, "https://nord.example")]
+    # Namen, Webseiten und Lage aus Wikidata, Einwohner vom Amt; Verbände nur mit eigener Webseite.
+    # Eine Lage weit außerhalb der Grenzen gilt nicht
+    assert suche.lies_liste(pfade) == [suche.Ziel(*z) for z in (
+        ("08117", "Landkreis Musterkreis", 6900, None, ""),
+        ("08117002", "Süd", 6000, None, "https://dorf.example"),
+        ("081175002", "Verbandsgemeinde Süd", 6000, None, "https://sued.example"),
+        ("08117001", "Nord am Wald", 900, (9.7, 48.7), "https://nord.example"))]
 
     # nur neue Grenzen: Die Schulen bleiben, auch wenn eine bisher in einem anderen Land lag
     (pfade.osm / "BW.csv").rename(pfade.osm / "HE.csv")

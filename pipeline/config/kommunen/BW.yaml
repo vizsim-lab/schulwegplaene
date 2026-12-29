@@ -3,7 +3,7 @@
 - code: stuttgart
   ags: "08111000"
   name: Stuttgart
-  lage: [9.177, 48.7823]
+  lage: [9.1800, 48.7775]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: claude_gesperrt
@@ -16,7 +16,7 @@
 - code: karlsruhe
   ags: "08212000"
   name: Karlsruhe
-  lage: [8.4044, 49.0094]
+  lage: [8.4000, 49.0167]
   zugang: plaene_online
   umfang: 50
   recherche: 2026-12-29
@@ -29,7 +29,7 @@
 - code: mannheim
   ags: "08222000"
   name: Mannheim
-  lage: [8.4669, 49.4891]
+  lage: [8.4661, 49.4878]
   zugang: plaene_online
   umfang: 50
   stand_aus: upload
@@ -44,7 +44,7 @@
 - code: heilbronn
   ags: "08121000"
   name: Heilbronn
-  lage: [9.2205, 49.1399]
+  lage: [9.2180, 49.1404]
   zugang: plaene_online
   umfang: 24
   recherche: 2026-12-29
@@ -58,7 +58,7 @@
 - code: pforzheim
   ags: "08231000"
   name: Pforzheim
-  lage: [8.6989, 48.8844]
+  lage: [8.7029, 48.8909]
   zugang: plaene_online
   umfang: 9
   stand_aus: dateiname
@@ -72,7 +72,7 @@
 - code: sindelfingen
   ags: "08115045"
   name: Sindelfingen
-  lage: [9.0167, 48.7]
+  lage: [9.0028, 48.7133]
   zugang: plaene_online
   umfang: 10
   recherche: 2026-12-29
@@ -85,7 +85,7 @@
 - code: freiburg
   ags: "08311000"
   name: Freiburg im Breisgau
-  lage: [7.8522, 47.9959]
+  lage: [7.8500, 47.9950]
   zugang: einzeln
   recherche: 2026-12-29
   robots: ungeprueft
@@ -4944,7 +4944,7 @@
 - code: pfronstetten
   ags: "08415058"
   name: Pfronstetten
-  lage: [9.3621, 48.2750]
+  lage: [9.3614, 48.2764]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29
@@ -4956,7 +4956,7 @@
 - code: steinmauern
   ags: "08216052"
   name: Steinmauern
-  lage: [8.1988, 48.9004]
+  lage: [8.1986, 48.9003]
   zugang: pruefen
   recherche: 2026-12-29
   robots: erlaubt
@@ -4968,7 +4968,7 @@
 - code: march
   ags: "08315132"
   name: March
-  lage: [7.7805, 48.0531]
+  lage: [7.7819, 48.0561]
   zugang: einzeln
   recherche: 2026-12-29
   robots: erlaubt
@@ -4979,7 +4979,7 @@
 - code: mosbach
   ags: "08225058"
   name: Mosbach
-  lage: [9.1466, 49.3520]
+  lage: [9.1333, 49.3500]
   zugang: plaene_online
   umfang: 10
   recherche: 2026-12-29

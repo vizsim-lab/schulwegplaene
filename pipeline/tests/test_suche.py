@@ -13,7 +13,7 @@ STADT = "https://www.stadt.example"
 
 
 def ziel(webseite=STADT + "/"):
-    return suche.Ziel("03101000", "Musterstadt", 30000, 10.5, 52.3, webseite)
+    return suche.Ziel("03101000", "Musterstadt", 30000, (10.5, 52.3), webseite)
 
 
 PLANSEITE = """<html><head><title>Schulwegpläne | Musterstadt</title></head><body>
@@ -210,15 +210,17 @@ def test_sitemap_lesen(netz):
 
 def test_wikidata():
     """Mehrere Zeilen je Schlüssel; der Name steht unter „de“ oder nur noch unter „mul“."""
-    def z(schluessel, einwohner=None, web=None, **namen):
-        return {"schluessel": schluessel, "einwohner": einwohner, "web": web, **namen}
+    def z(schluessel, einwohner=None, web=None, **mehr):
+        return {"schluessel": schluessel, "einwohner": einwohner, "web": web, **mehr}
 
     assert suche.lies_wikidata([
         z("03101000", "30000", "https://www.stadt.example/de/start", de="Musterstadt", mul="M"),
-        z("03101000", "31000.0", "https://www.stadt.example", de="Musterstadt", mul="M"),
-        z("09184", "350000", mul="Südkreis"), z("071315001", web="ftp://alt.example"),
-    ]) == {"03101000": ("Musterstadt", 31000, "https://www.stadt.example"),
-           "09184": ("Südkreis", 350000, ""), "071315001": ("", 0, "")}
+        z("03101000", "31000.0", "https://www.stadt.example", de="Musterstadt", mul="M",
+          lage="Point(10.5 52.3)"),
+        z("09184", "350000", mul="Südkreis", lage="POINT(11.7 48.1)"),
+        z("071315001", web="ftp://alt.example"),
+    ]) == {"03101000": ("Musterstadt", 31000, "https://www.stadt.example", (10.5, 52.3)),
+           "09184": ("Südkreis", 350000, "", (11.7, 48.1)), "071315001": ("", 0, "", None)}
 
 
 def test_aus_wikidata_nach_schluessel(monkeypatch):
@@ -235,7 +237,7 @@ def test_aus_wikidata_nach_schluessel(monkeypatch):
 
 def test_jede_webseite_nur_einmal():
     def z(ags, webseite):
-        return suche.Ziel(ags, ags, 100, 10.5, 52.3, webseite)
+        return suche.Ziel(ags, ags, 100, None, webseite)
 
     verband = z("071315001", "https://www.verband.example/")
     dran, mit = suche.je_webseite(
@@ -299,7 +301,7 @@ def test_klickzaehler_verraet_sein_ziel():
 def zwei_staedte(tmp_path):
     """Pfade mit einer Liste aus zwei Kommunen."""
     pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
-    suche.schreibe_liste(pfade, [suche.Ziel(ags, ags, 30000, 10.5, 52.3, STADT)
+    suche.schreibe_liste(pfade, [suche.Ziel(ags, ags, 30000, None, STADT)
                                  for ags in ("03101000", "03102000")])
     return pfade
 

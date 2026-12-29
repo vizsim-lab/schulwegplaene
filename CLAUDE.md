@@ -19,6 +19,9 @@ Diese Datei = die Regeln, die in jeder Session gelten.
   steht, bleibt „ohne Datum“.
 - **Pläne verlinken, nie spiegeln.** Keine PDFs, Bilder oder Ausschnitte im Repo: Die Rechte liegen bei den
   Kommunen. Auf Bitte der Zuständigen fliegt ein Link sofort raus (Formular „Link entfernen lassen“).
+- **Die Sammlung steht unter der ODbL.** Nach `pipeline/config/` kommt nur, was dazu passt: selbst
+  Nachgesehenes, OpenStreetMap (ODbL) und Gemeinfreies (CC0, etwa Wikidata). CC BY (GeoNames) und dl-de/by
+  (BKG) passen nicht, „nur nichtkommerziell“ und Daten ohne Lizenz auch nicht.
 - **Codes, Schulnamen und Zusätze sind Kennungen** in geteilten Links: `code` nie umbenennen, `schule` und
   `zusatz` nur, wenn sie falsch sind. Permalink-Kürzel (`js/utils/permalinkFormat.js`) nie umdeuten, nur
   ergänzen.
@@ -41,8 +44,8 @@ Diese Datei = die Regeln, die in jeder Session gelten.
 - **Keine Namen einzelner Beschäftigter** in Daten, Doku oder Issues.
 - **OpenStreetMap nur als Auszug** vom Spiegel der GWDG, gefiltert mit osmium. Overpass nicht belasten.
 - **Ohne API-Schlüssel:** Hintergrund OpenFreeMap (lokale `public/style.json`), Relief Mapterhorn, Suche Photon,
-  Gemeinden BKG (Quellenangabe in Karte und README). Die Karte wartet auf `style.load`, nicht auf `load`, und
-  muss ohne Hintergrundkarte laufen.
+  Grenzen und Einwohner BKG (Quellenangabe in Karte und README). Die Karte wartet auf `style.load`, nicht auf
+  `load`, und muss ohne Hintergrundkarte laufen.
 - **MapLibre** nur über `js/lib/maplibre.js`, wird nicht gebündelt (`vite.config.js`); `appType: "mpa"` bleibt.
 - **`data-tip` nur an ⓘ,** nie an Knöpfen oder Links: Der Tooltip fängt Klicks ab. Bedienelemente bekommen
   `title` und `aria-label`.

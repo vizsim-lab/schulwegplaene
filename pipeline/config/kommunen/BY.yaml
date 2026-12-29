@@ -3,7 +3,7 @@
 - code: muenchen
   ags: "09162000"
   name: München
-  lage: [11.5755, 48.1374]
+  lage: [11.5750, 48.1375]
   zugang: karte
   pflege: laufend
   recherche: 2026-12-29
@@ -32,7 +32,7 @@
 - code: nuernberg
   ags: "09564000"
   name: Nürnberg
-  lage: [11.0775, 49.4542]
+  lage: [11.0775, 49.4539]
   zugang: plaene_online
   umfang: 53
   stand: "2025-09"
@@ -48,7 +48,7 @@
 - code: ingolstadt
   ags: "09161000"
   name: Ingolstadt
-  lage: [11.4237, 48.7651]
+  lage: [11.4250, 48.7631]
   zugang: plaene_online
   umfang: 21
   pflege: jährlich
@@ -63,7 +63,7 @@
 - code: landshut
   ags: "09261000"
   name: Landshut
-  lage: [12.1618, 48.5296]
+  lage: [12.1508, 48.5397]
   zugang: plaene_online
   umfang: 9
   stand: "2026"
@@ -78,7 +78,7 @@
 - code: erlangen
   ags: "09562000"
   name: Erlangen
-  lage: [11.0078, 49.591]
+  lage: [11.0050, 49.5925]
   zugang: karte
   recherche: 2026-12-29
   robots: erlaubt
@@ -90,7 +90,7 @@
 - code: fuerth
   ags: "09563000"
   name: Fürth
-  lage: [10.9886, 49.4759]
+  lage: [10.9903, 49.4783]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: erlaubt
@@ -103,7 +103,7 @@
 - code: wuerzburg
   ags: "09663000"
   name: Würzburg
-  lage: [9.9512, 49.7939]
+  lage: [9.9294, 49.7944]
   zugang: einzeln
   recherche: 2026-12-29
   robots: ungeprueft
@@ -115,7 +115,7 @@
 - code: lindau
   ags: "09776116"
   name: Lindau (Bodensee)
-  lage: [9.6843, 47.5461]
+  lage: [9.6839, 47.5458]
   zugang: plaene_online
   umfang: 6
   pflege: Prüfung meist zum Schuljahresbeginn
@@ -128,7 +128,7 @@
 - code: vaterstetten
   ags: "09175132"
   name: Vaterstetten
-  lage: [11.7683, 48.1054]
+  lage: [11.7706, 48.1050]
   zugang: plaene_online
   umfang: 4
   recherche: 2026-12-29
@@ -629,7 +629,7 @@
 - code: uttenreuth
   ags: "09572158"
   name: Uttenreuth
-  lage: [11.0742, 49.5969]
+  lage: [11.0667, 49.6000]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29
@@ -641,7 +641,7 @@
 - code: reichenschwand
   ags: "09574150"
   name: Reichenschwand
-  lage: [11.3720, 49.5132]
+  lage: [11.3719, 49.5150]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29
@@ -653,7 +653,7 @@
 - code: bad_weissenstadt
   ags: "09479166"
   name: Bad Weißenstadt
-  lage: [11.8851, 50.1012]
+  lage: [11.8847, 50.1008]
   zugang: plaene_online
   umfang: 1
   recherche: 2026-12-29

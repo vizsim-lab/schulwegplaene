@@ -8,7 +8,7 @@
 import { ALTER, ZEICHEN, ZUGANG, jeJahr, klassenJahre, standardZustand } from "../data/modell.js";
 import { datum, t, zahl } from "../sprache/texte.js";
 import { jahresSaeulen } from "./diagramme.js";
-import { BKG, ENTFERNEN, esc, punktHtml } from "./html.js";
+import { BKG, ENTFERNEN, esc, ODBL, punktHtml } from "./html.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -118,6 +118,7 @@ export function erstelleLegende({ daten, zustand, jetzt, geaendert }) {
   function uebersetze() {
     $("quellen-text").innerHTML = `
       <p>${esc(t("quellen.plaene"))} <a href="${ENTFERNEN}" target="_blank" rel="noopener">${esc(t("quellen.entfernen"))}</a></p>
+      <p>${esc(t("quellen.sammlung"))} <a href="${ODBL}" target="_blank" rel="noopener">${esc(t("quellen.lizenz"))}</a></p>
       <p>${esc(t("quellen.lagen"))}</p>
       <p>${esc(t("quellen.bkg"))} <a href="${BKG}" target="_blank" rel="noopener">${esc(t("quellen.bkg_liste"))}</a></p>
       <p>${esc(t("quellen.karte"))}</p>

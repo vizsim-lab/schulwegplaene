@@ -3,7 +3,7 @@
 - code: hannover
   ags: "03241001"
   name: Hannover
-  lage: [9.7332, 52.3705]
+  lage: [9.7386, 52.3744]
   zugang: plaene_online
   umfang: 70
   stand: "2026"
@@ -19,7 +19,7 @@
 - code: braunschweig
   ags: "03101000"
   name: Braunschweig
-  lage: [10.5267, 52.2659]
+  lage: [10.5211, 52.2692]
   zugang: plaene_online
   umfang: 51
   recherche: 2026-12-29
@@ -33,7 +33,7 @@
 - code: wolfsburg
   ags: "03103000"
   name: Wolfsburg
-  lage: [10.7815, 52.4245]
+  lage: [10.7872, 52.4231]
   zugang: plaene_online
   umfang: 31
   recherche: 2026-12-29
@@ -47,7 +47,7 @@
 - code: goettingen
   ags: "03159016"
   name: Göttingen
-  lage: [9.9323, 51.5344]
+  lage: [9.9356, 51.5339]
   zugang: plaene_online
   umfang: 18
   recherche: 2026-12-29
@@ -60,7 +60,7 @@
 - code: oldenburg
   ags: "03403000"
   name: Oldenburg
-  lage: [8.2148, 53.1404]
+  lage: [8.2139, 53.1439]
   zugang: einzeln
   recherche: 2026-12-29
   robots: erlaubt
@@ -73,7 +73,7 @@
 - code: osnabrueck
   ags: "03404000"
   name: Osnabrück
-  lage: [8.0498, 52.2726]
+  lage: [8.0431, 52.2789]
   zugang: pruefen
   recherche: 2026-12-29
   robots: ungeprueft

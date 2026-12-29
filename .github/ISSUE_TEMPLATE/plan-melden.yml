@@ -8,6 +8,7 @@ body:
       value: |
         Danke! Ort und Link genügen, den Rest schauen wir uns an.
         Gemeint sind Pläne, die Kindern den sicheren Weg zu einer bestimmten Schule zeigen, zu Fuß oder mit dem Rad, von der Kommune, der Schule, der Polizei oder der Verkehrswacht.
+        Was du meldest, kommt in die Sammlung und steht dann unter der [ODbL](https://opendatacommons.org/licenses/odbl/1-0/): Alle dürfen es nutzen.
   - type: input
     id: ort
     attributes:

@@ -16,7 +16,7 @@ Zeile.
 - code: hannover               # unveränderlich: Er steckt in geteilten Links und Dateinamen
   ags: "03241001"              # amtlicher Gemeindeschlüssel; Kreise 5 Ziffern, Gemeindeverbände 9
   name: Hannover
-  lage: [9.7332, 52.3705]      # [Länge, Breite] des Punkts
+  lage: [9.7386, 52.3744]      # [Länge, Breite] des Punkts, siehe „Lizenz“
   zugang: plaene_online
   umfang: 70                   # Zahl der Pläne laut Kommune
   mindestens: true             # … und die Liste ist nicht vollständig gesehen
@@ -80,3 +80,22 @@ erlaubt), `pdf_gesperrt`, `ganz_gesperrt`, `bot_pruefung`, `nicht_erreichbar`, `
 1. Eintrag in `kommunen/<LAND>.yaml`, Planliste in `plaene/<code>.csv`.
 2. `uv run schulwegplaene verorten` schreibt `lagen/<code>.csv`. Zeilen mit `guete` unter 1 ansehen.
 3. `uv run schulwegplaene site`, dann `uv run pytest`.
+
+## Lizenz
+
+Die Sammlung steht unter der [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+(ODbL), die einzelnen Angaben darin unter der
+[Database Contents License 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). Zu nennen ist
+„Schulwegpläne, vizsim-lab“ mit einem Link auf <https://github.com/vizsim-lab/schulwegplaene>. Die
+verlinkten Pläne gehören nicht dazu, ihre Rechte liegen bei den Kommunen und Schulen.
+
+Neues muss dazu passen:
+
+| Passt | Passt nicht |
+|---|---|
+| selbst Nachgesehenes: Links, Namen, Jahre, eigene Hinweise | CC BY, etwa GeoNames |
+| OpenStreetMap (ODbL) | Datenlizenz Deutschland mit Namensnennung (dl-de/by), etwa das BKG |
+| Wikidata und anderes unter CC0 | alles „nur nichtkommerziell“, ohne Bearbeitung oder ohne Lizenz |
+
+`lage` steht bei Wikidata (`suche/kommunen.csv`). Fehlt sie dort, geht die Mitte der Schulen aus
+`osm/<LAND>.csv`, so auch bei Kreisen, deren Mittelpunkt in einer kreisfreien Stadt liegt.

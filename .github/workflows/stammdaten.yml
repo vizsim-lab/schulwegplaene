@@ -1,5 +1,5 @@
 # Stammdaten holen: alle Gemeinden, Gemeindeverbände und Kreise (Grenzen und Schlüssel vom BKG,
-# Webseiten aus Wikidata) und alle Schulen aus OpenStreetMap, jede mit der Gemeinde, in der sie liegt
+# Webseiten und Lage aus Wikidata) und alle Schulen aus OpenStreetMap, jede mit der Gemeinde, in der sie liegt
 # (pipeline/src/schulwegplaene/stammdaten.py). Danach ordnet der Lauf die Schulen der Planlisten neu zu.
 # Das Ergebnis liegt auf dem Branch daten/stamm: pipeline/osm/, pipeline/lagen/, die Kartendaten und
 # pipeline/suche/kommunen.csv. Der Abgleich läuft über Namen, darum sieht ihn jemand durch, bevor er in

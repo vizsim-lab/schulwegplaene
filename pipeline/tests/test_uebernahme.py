@@ -183,6 +183,18 @@ def test_kommunen_uebernehmen(pfade):
         (("Ostschule",), "2025"), (("Westschule",), "2021")]
 
 
+def test_kommune_ohne_lage_traegt_jemand_von_hand_ein(pfade):
+    stadt = "https://www.neustadt.example"
+    f = {"ags": "08117003", "name": "Neustadt", "webseite": stadt + "/", "seiten": [
+        seite(stadt + "/schule", "Schule", ("Schulwegplan", stadt + "/dok/schulwegplan.pdf"))]}
+    (pfade.suche / "funde").mkdir()
+    (pfade.suche / "funde/08117003.json").write_text(json.dumps(f), encoding="utf-8")
+    with (pfade.suche / "kommunen.csv").open("a", encoding="utf-8") as liste:
+        liste.write("08117003;Neustadt;8000;;;" + stadt + "/\n")
+    b = uebernahme.uebernimm_kommunen(pfade, HEUTE)
+    assert (b.neu, dict(b.ausgelassen)) == ([], {"ohne Lage, von Hand eintragen": ["Neustadt"]})
+
+
 def test_kommune_hat_bisher_nur_plaene_der_schulen(pfade):
     """Neue Pläne der Kommune kommen dazu, die Schule mit Plan behält ihren."""
     stadt = "https://www.neustadt.example"

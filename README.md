@@ -44,12 +44,20 @@ genügen.
   [Tempokarte](https://github.com/vizsim-lab/tempokarte).
 - **Pläne:** Die Karte verlinkt sie nur, die Rechte liegen bei den Kommunen und Schulen. Zuständige können
   einen Link [entfernen lassen](https://github.com/vizsim-lab/schulwegplaene/issues/new?template=link-entfernen.yml).
-- **Sammlung** (Links, Namen, Jahre in `pipeline/config/`): Eine Lizenz ist noch nicht festgelegt.
+- **Sammlung** (Links, Namen, Jahre in `pipeline/config/`):
+  [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (ODbL), die einzelnen Angaben
+  darin [Database Contents License 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). Alle dürfen sie
+  nutzen und ändern, mit der Nennung „Schulwegpläne, vizsim-lab“ und einem Link hierher. Wer eine geänderte
+  Fassung veröffentlicht, stellt sie wieder unter die ODbL. Nicht dazu gehören die Rohfunde auf den Branches
+  `daten/…`: Titel und Linktexte darin stammen von den Webseiten der Kommunen und Schulen.
+- **Kartendaten** (`public/data/index.json`, CSV aus der Karte): Sammlung und Lage der Schulen zusammen,
+  ebenfalls ODbL. Zu nennen sind beide Quellen, für die Einwohnerzahlen auch das BKG.
 - **Lage der Schulen** (`pipeline/osm/`, `pipeline/lagen/`): © OpenStreetMap-Mitwirkende,
-  [ODbL](https://opendatacommons.org/licenses/odbl/), zum Teil gefunden mit dem
-  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org).
-- **Kommunen** (`pipeline/suche/kommunen.csv`): Schlüssel, Einwohnerzahl und Sitz der Verwaltung © BKG (2026)
+  [ODbL](https://opendatacommons.org/licenses/odbl/1-0/), zum Teil gefunden mit dem
+  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). Zu welcher Gemeinde eine Schule gehört, sagen
+  die Grenzen des BKG.
+- **Kommunen** (`pipeline/suche/kommunen.csv`): Schlüssel und Einwohnerzahl © BKG (2026)
   [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), Daten verändert,
-  [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf); Namen
-  und Webseiten aus Wikidata (CC0). Ihre Lage in der Karte kommt zum Teil von GeoNames (CC BY 4.0).
+  [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf); Namen,
+  Webseiten und Lage aus Wikidata (CC0).
 - Hintergrundkarte © OpenStreetMap-Mitwirkende, OpenFreeMap; Relief: Mapterhorn.

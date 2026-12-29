@@ -3,7 +3,7 @@
 - code: berlin
   ags: "11000000"
   name: Berlin
-  lage: [13.4105, 52.5244]
+  lage: [13.3833, 52.5167]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: erlaubt

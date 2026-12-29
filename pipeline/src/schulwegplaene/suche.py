@@ -106,8 +106,7 @@ class Ziel:
     ags: str
     name: str
     einwohner: int
-    lon: float
-    lat: float
+    lage: tuple[float, float] | None  # Länge, Breite aus Wikidata
     webseite: str
 
 
@@ -142,14 +141,16 @@ class Fund:
 # „de“. Mehrere Zeilen je Schlüssel sind normal.
 ABFRAGE = """PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-SELECT ?schluessel ?de ?mul ?einwohner ?web WHERE {{
+SELECT ?schluessel ?de ?mul ?einwohner ?web ?lage WHERE {{
   ?k wdt:{eigenschaft} ?schluessel .
   OPTIONAL {{ ?k rdfs:label ?de . FILTER(LANG(?de) = "de") }}
   OPTIONAL {{ ?k rdfs:label ?mul . FILTER(LANG(?mul) = "mul") }}
   OPTIONAL {{ ?k wdt:P1082 ?einwohner }}
   OPTIONAL {{ ?k wdt:P856 ?web }}
+  OPTIONAL {{ ?k wdt:P625 ?lage }}
   MINUS {{ ?k wdt:P576 ?aufgeloest }}
 }}"""
+PUNKT = re.compile(r"Point\(([-\d.]+) ([-\d.]+)\)", re.I)
 
 
 def _sparql(abfrage: str) -> list[dict]:
@@ -170,25 +171,29 @@ class Angaben(NamedTuple):
     name: str
     einwohner: int
     webseite: str
+    lage: tuple[float, float] | None = None  # Länge, Breite
 
 
 def lies_wikidata(zeilen: Iterable[dict]) -> dict[str, Angaben]:
-    """Je Schlüssel: größte Einwohnerzahl, kürzeste Adresse der Webseite."""
+    """Je Schlüssel: größte Einwohnerzahl, kürzeste Adresse der Webseite, erste Lage."""
     je: dict[str, dict] = {}
     for z in zeilen:
-        e = je.setdefault(z["schluessel"].strip(), {"name": "", "einwohner": 0, "webs": set()})
+        e = je.setdefault(z["schluessel"].strip(),
+                          {"name": "", "einwohner": 0, "webs": set(), "lage": None})
         e["name"] = e["name"] or z.get("de") or z.get("mul") or ""
         e["einwohner"] = max(e["einwohner"], int(float(z.get("einwohner") or 0)))
         if (web := z.get("web") or "").startswith("http"):
             e["webs"].add(web)
-    return {s: Angaben(e["name"], e["einwohner"], min(e["webs"], key=lambda w: (len(w), w),
-                                                      default=""))
+        if not e["lage"] and (m := PUNKT.match(z.get("lage") or "")):
+            e["lage"] = (float(m[1]), float(m[2]))
+    return {s: Angaben(e["name"], e["einwohner"],
+                       min(e["webs"], key=lambda w: (len(w), w), default=""), e["lage"])
             for s, e in je.items()}
 
 
 def aus_wikidata() -> dict[str, Angaben]:
-    """Schlüssel wie in der Sammlung -> Name, Einwohner und Webseite aller Gemeinden, Kreise und
-    Gemeindeverbände. Manchen Gemeinden fehlt dort der Gemeindeschlüssel, er steckt dann im
+    """Schlüssel wie in der Sammlung -> Name, Einwohner, Webseite und Lage aller Gemeinden, Kreise
+    und Gemeindeverbände. Manchen Gemeinden fehlt dort der Gemeindeschlüssel, er steckt dann im
     Regionalschlüssel."""
     raus = {}
     for ars, a in lies_wikidata(_sparql(ABFRAGE.format(eigenschaft="P1388"))).items():
@@ -712,8 +717,9 @@ def durchsuche_alle(ziele: list[Ziel], gleichzeitig: int = 40, melde=print,
 
 def lies_liste(pfade: Pfade) -> list[Ziel]:
     with (pfade.suche / "kommunen.csv").open(encoding="utf-8", newline="") as f:
-        return [Ziel(z["ags"], z["name"], int(z["einwohner"]), float(z["lon"]), float(z["lat"]),
-                     z["webseite"]) for z in csv.DictReader(f, delimiter=";")]
+        return [Ziel(z["ags"], z["name"], int(z["einwohner"]),
+                     (float(z["lon"]), float(z["lat"])) if z["lon"] else None, z["webseite"])
+                for z in csv.DictReader(f, delimiter=";")]
 
 
 def schreibe_liste(pfade: Pfade, ziele: list[Ziel]) -> None:
@@ -721,7 +727,8 @@ def schreibe_liste(pfade: Pfade, ziele: list[Ziel]) -> None:
     with (pfade.suche / "kommunen.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter=";", lineterminator="\n")
         w.writerow(SPALTEN_LISTE)
-        w.writerows([z.ags, z.name, z.einwohner, f"{z.lon:.5f}", f"{z.lat:.5f}", z.webseite]
+        w.writerows([z.ags, z.name, z.einwohner,
+                     *([f"{x:.5f}" for x in z.lage] if z.lage else ["", ""]), z.webseite]
                     for z in ziele)
 
 

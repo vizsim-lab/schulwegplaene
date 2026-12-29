@@ -54,7 +54,7 @@ uv run pytest && uv run ruff check
 | Workflow | Was er tut | Ergebnis |
 |---|---|---|
 | CI | Pipeline und Karte prüfen, auf `main` ausliefern | GitHub Pages, nur im öffentlichen Repo |
-| Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` |
+| Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten und Lage aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` |
 | Kommunen durchsuchen | die Webseiten auf dieser Liste der Größe nach auf Schulwegpläne absuchen | Branch `daten/suche` |
 | Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich | Branch `daten/schulen` |
 | Seiten lesen | bekannte Seiten mit Planlisten (auch in Rahmen) oder Sitemaps öffnen und ihre Links festhalten | Branch `daten/seiten` |

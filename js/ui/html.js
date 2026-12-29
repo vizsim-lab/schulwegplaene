@@ -2,6 +2,8 @@
 const REPO = "https://github.com/vizsim-lab/schulwegplaene/issues/new?template=";
 export const MELDEN = `${REPO}plan-melden.yml`;
 export const ENTFERNEN = `${REPO}link-entfernen.yml`;
+/** Lizenz der Sammlung */
+export const ODBL = "https://opendatacommons.org/licenses/odbl/1-0/";
 /** Quellennachweis, den das BKG für seine Verwaltungsgebiete verlangt */
 export const BKG = "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf";
 

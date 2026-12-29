@@ -140,5 +140,5 @@ Als Nächstes lohnen sich:
   gemischte Datei hat laut dem Projekt keine klare Lizenz.
 - **Gemeinden, Kreise und Verbände:** Grenzen, Schlüssel und Einwohnerzahlen aus den Verwaltungsgebieten
   1:250 000 des Bundesamts für Kartographie und Geodäsie (Gebietsstand 1. Januar 2026, Einwohner
-  31. Dezember 2025; © BKG, dl-de/by-2-0), Webseiten und Namen aus Wikidata (CC0). 28 Gemeinden haben dort
+  31. Dezember 2025; © BKG, dl-de/by-2-0), Webseiten, Namen und Lage aus Wikidata (CC0). 28 Gemeinden haben dort
   keine Webseite, die meisten im Norden und Osten.

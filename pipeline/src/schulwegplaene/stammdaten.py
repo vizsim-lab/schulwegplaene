@@ -1,9 +1,10 @@
 """Stammdaten: alle Gemeinden, Gemeindeverbände, Kreise und Schulen in Deutschland.
 
-- Grenzen, amtliche Schlüssel und Sitz der Verwaltung: VG250 mit dem Gebietsstand vom 1. Januar,
-  Einwohnerzahlen: VG250-EW vom 31. Dezember davor (© GeoBasis-DE / BKG, dl-de/by-2-0)
+- Grenzen und amtliche Schlüssel: VG250 mit dem Gebietsstand vom 1. Januar, Einwohnerzahlen:
+  VG250-EW vom 31. Dezember davor (© GeoBasis-DE / BKG, dl-de/by-2-0)
 - Schulen: OpenStreetMap, der Auszug für Deutschland vom Spiegel der GWDG (ODbL)
-- Webseiten und gebräuchliche Namen: Wikidata (CC0)
+- Webseiten, gebräuchliche Namen und Lage der Kommunen: Wikidata (CC0). Die Lage geht in die
+  Sammlung über, und in deren Lizenz, die ODbL, passt der Sitz der Verwaltung vom BKG nicht
 
 `hole` legt jede Schule mit dem Schlüssel der Gemeinde ab, in der sie liegt -> osm/<LAND>.csv, und
 schreibt die Liste der Kommunen, die `suchen` abarbeitet -> suche/kommunen.csv. Verorten und Suchen
@@ -50,6 +51,7 @@ OSM = ("https://ftp5.gwdg.de/pub/misc/openstreetmap/download.geofabrik.de/"
 VERSUCHE = 4  # mit 30, 60, 90 Sekunden Pause
 UTM32 = Transformer.from_crs("EPSG:4326", "EPSG:25832", always_xy=True)
 RAND = 150.0  # Meter: Schulen so knapp jenseits der Grenze nennt der Bericht
+ABWEG = 2_000.0  # Meter: Weiter außerhalb ihrer Grenzen liegt keine Kommune, Wikidata irrt manchmal
 
 
 @dataclass(frozen=True)
@@ -58,7 +60,6 @@ class Gebiet:
     name: str
     art: str  # „Stadt“, „Verbandsgemeinde“, „Landkreis“ …
     einwohner: int  # 0: nicht bekannt
-    sitz: tuple[float, float]  # Länge, Breite des Orts, in dem die Verwaltung sitzt
     flaeche: shapely.Geometry  # UTM 32
 
     @property
@@ -79,24 +80,15 @@ def lies_ebene(gpkg: Path, ebene: str) -> list[Gebiet]:
     """Eine Ebene von VG250: „gem“ (Gemeinden), „vwg“ (Verbände) oder „krs“ (Kreise)."""
     db = sqlite3.connect(gpkg)
     try:
-        orte = {ars: (lon, lat) for ars, lon, lat in db.execute(
-            'SELECT "Regionalschlüssel_ARS", "Länge_dezimal", "Breite_dezimal" FROM v_vg250_pk')}
         spalten = {z[1] for z in db.execute(f"PRAGMA table_info(v_vg250_{ebene})")}
         leute = '"Einwohnerzahl_EWZ"' if "Einwohnerzahl_EWZ" in spalten else "0"  # nur VG250-EW
         zeilen = db.execute(  # GF 4: Landfläche; Gewässer haben eigene Zeilen
             'SELECT "Regionalschlüssel_ARS", "GeografischerName_GEN", "Bezeichnung", '
-            f'{leute}, "Verwaltungssitz_SDV_ARS", geom FROM v_vg250_{ebene} '
-            "WHERE GF = 4").fetchall()
+            f"{leute}, geom FROM v_vg250_{ebene} WHERE GF = 4").fetchall()
     finally:
         db.close()
-    raus = []
-    for ars, name, art, leute, sitz, form in zeilen:
-        flaeche = _geometrie(form)
-        if not (ort := orte.get(sitz)):  # gemeindefreie Gebiete
-            mitte = flaeche.representative_point()
-            ort = UTM32.transform(mitte.x, mitte.y, direction="INVERSE")
-        raus.append(Gebiet(ars, name, art, int(leute or 0), ort, flaeche))
-    return raus
+    return [Gebiet(ars, name, art, int(leute or 0), _geometrie(form))
+            for ars, name, art, leute, form in zeilen]
 
 
 def _lade(url: str, ziel: Path) -> Path:
@@ -232,6 +224,14 @@ def schreibe_schulen(pfade: Pfade, land: str, schulen: Iterable[Kandidat]) -> Pa
 
 # ---- Alles zusammen ----
 
+def _lage(g: Gebiet, w: suche.Angaben | None) -> tuple[float, float] | None:
+    """Die Lage aus Wikidata, wenn sie zu den Grenzen passt."""
+    if not (w and w.lage):
+        return None
+    abstand = g.flaeche.distance(shapely.Point(UTM32.transform(*w.lage)))
+    return w.lage if abstand <= ABWEG else None
+
+
 def kommunen_mit_webseite(grenzen: dict[str, list[Gebiet]]) -> list[suche.Ziel]:
     """Die Liste für die Suche: alle Gemeinden und Landkreise, Verbände nur mit eigener Webseite."""
     wiki = suche.aus_wikidata()
@@ -243,7 +243,7 @@ def kommunen_mit_webseite(grenzen: dict[str, list[Gebiet]]) -> list[suche.Ziel]:
             continue
         name = (w and w.name) or (g.name if len(g.ars) == 12 else f"{g.art} {g.name}")
         raus[g.schluessel] = suche.Ziel(
-            g.schluessel, name, g.einwohner or (w.einwohner if w else 0), *g.sitz,
+            g.schluessel, name, g.einwohner or (w.einwohner if w else 0), _lage(g, w),
             w.webseite if w else "")
     return sorted(raus.values(), key=lambda z: (-z.einwohner, z.ags))
 
@@ -256,8 +256,10 @@ def hole(pfade: Pfade, melde=print, nur_grenzen: bool = False) -> None:
         ("gem", "Gemeinden"), ("vwg", "Verwaltungsgemeinschaften"), ("krs", "Kreise"))))
     liste = kommunen_mit_webseite(grenzen)
     suche.schreibe_liste(pfade, liste)
-    ohne = sum(not z.webseite for z in liste)
-    melde(f"{len(liste)} Kommunen für die Suche, {ohne} ohne Webseite")
+    ohne_seite = sum(not z.webseite for z in liste)
+    ohne_lage = [z.name for z in liste if not z.lage]
+    melde(f"{len(liste)} Kommunen für die Suche, {ohne_seite} ohne Webseite, {len(ohne_lage)} ohne "
+          f"Lage{': ' if ohne_lage else ''}{', '.join(ohne_lage)}")
     schulen = list(alle_schulen(pfade)) if nur_grenzen else hole_schulen()
     schluessel, knapp = gemeinde_je_punkt([(s.lon, s.lat) for s in schulen], grenzen["gem"])
     je_land: dict[str, list[Kandidat]] = defaultdict(list)

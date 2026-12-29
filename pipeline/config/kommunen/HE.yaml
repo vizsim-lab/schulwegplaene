@@ -3,7 +3,7 @@
 - code: frankfurt
   ags: "06412000"
   name: Frankfurt am Main
-  lage: [8.6842, 50.1155]
+  lage: [8.6822, 50.1106]
   zugang: karte
   recherche: 2026-12-29
   robots: ungeprueft
@@ -15,7 +15,7 @@
 - code: darmstadt
   ags: "06411000"
   name: Darmstadt
-  lage: [8.6503, 49.8717]
+  lage: [8.6500, 49.8667]
   zugang: plaene_online
   umfang: 21
   recherche: 2026-12-29
@@ -28,7 +28,7 @@
 - code: lk_darmstadt_dieburg
   ags: "06432"
   name: Landkreis Darmstadt-Dieburg
-  lage: [8.7854, 49.8605]
+  lage: [8.7529, 49.8614]
   zugang: plaene_online
   umfang: 27
   recherche: 2026-12-29
@@ -41,7 +41,7 @@
 - code: kassel
   ags: "06611000"
   name: Kassel
-  lage: [9.5, 51.3167]
+  lage: [9.4979, 51.3158]
   zugang: plaene_online
   umfang: 29
   pflege: jährlich geprüft
@@ -55,7 +55,7 @@
 - code: wiesbaden
   ags: "06414000"
   name: Wiesbaden
-  lage: [8.2444, 50.086]
+  lage: [8.2400, 50.0825]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: ungeprueft
@@ -68,7 +68,7 @@
 - code: offenbach
   ags: "06413000"
   name: Offenbach am Main
-  lage: [8.7665, 50.1006]
+  lage: [8.7667, 50.1000]
   zugang: plaene_online
   recherche: 2026-12-29
   robots: claude_gesperrt
@@ -1255,7 +1255,7 @@
 - code: hochtaunuskreis
   ags: "06434"
   name: Hochtaunuskreis
-  lage: [8.6130, 50.2284]
+  lage: [8.5502, 50.2310]
   zugang: pruefen
   recherche: 2026-12-29
   robots: ganz_gesperrt

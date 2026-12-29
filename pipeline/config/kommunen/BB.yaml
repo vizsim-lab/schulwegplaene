@@ -3,7 +3,7 @@
 - code: brandenburg_havel
   ags: "12051000"
   name: Brandenburg an der Havel
-  lage: [12.55, 52.4167]
+  lage: [12.5541, 52.4141]
   zugang: einzeln
   recherche: 2026-12-29
   robots: erlaubt
@@ -16,7 +16,7 @@
 - code: potsdam
   ags: "12054000"
   name: Potsdam
-  lage: [13.0657, 52.3989]
+  lage: [13.0591, 52.4009]
   zugang: pruefen
   recherche: 2026-12-29
   robots: ungeprueft
@@ -27,7 +27,7 @@
 - code: schoeneiche
   ags: "12067440"
   name: Schöneiche bei Berlin
-  lage: [13.6923, 52.4729]
+  lage: [13.6972, 52.4783]
   zugang: geodaten
   recherche: 2026-12-29
   robots: ungeprueft
