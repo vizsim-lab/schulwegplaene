@@ -1,0 +1,86 @@
+osm;namen;lon;lat;strasse;nummer;grundschule
+way/359443332;A;8.642232;49.818228;;;0
+way/265071827;Abendgymnasium für Berufstätige;8.664187;49.871437;Martin-Buber-Straße;32;0
+node/257103767;Akademie für Tonkunst;8.654579;49.850434;Ludwigshöhstraße;120;0
+way/280773863;Alice-Eleonoren-Schule;8.659944;49.867603;Heinrichstraße;78;1
+way/54484456;Alice-Eleonoren-Schule;8.657497;49.870446;Kapellplatz;2;0
+way/33741265;Alte Turnhalle/Mensa;8.652189;49.850073;;;0
+way/24678514;Andersenschule;8.636946;49.822184;Brandenburgerstraße;74;1
+way/121102402;Astrid-Lindgren-Schule;8.660054;49.909951;Stadtweg;1;1
+relation/121597;Atrium;8.651683;49.850569;;;0
+way/133052266;Außenstelle Erasmus-Kittler-Schule;8.619070;49.874263;;;0
+way/359443333;B;8.642881;49.818408;;;0
+way/1144355320;Bernhard-Adelung-Schule Darmstadt;8.663264;49.883381;Vogelsbergstraße;50;0
+way/161534331;Bernhard-Knell-Haus;8.663313;49.873664;Stiftstraße;41;0
+node/13330264745;Bertolt-Brecht-Schule;8.663499;49.884704;Kranichsteiner Straße;84;0
+way/1453894526;Bertolt-Brecht-Schule;8.663926;49.884639;Kranichsteiner Straße;84;0
+way/444934926;Berufsschulzentrum Mitte;8.637986;49.872455;Mornewegstraße;20;0
+way/1534384063;Berufsschulzentrum Nord;8.659988;49.885533;;;0
+way/1553057377;Bessunger Schule;8.651953;49.857135;Ludwigshöhstraße;10;1
+way/1424481424;Bildungscampus Luise Büchner;8.645370;49.847643;Einsteinstraße;3;0
+node/9540375881;Bildungszentrum für Gesundheit Darmstadt (BZG Darmstadt);8.631266;49.815373;Pfungstädter Straße;102;0
+node/13333777613;Christian-Morgenstern-Schule;8.664628;49.883615;Vogelsbergstraße;50;1
+way/1453890301;Christoph-Graupner-Schule;8.659161;49.884111;Vogelsbergstraße;38;0
+way/51739338;Christophorus-Schule;8.674089;49.815110;Rheinstraße;46;0
+node/5949720826;Dekra Akademie;8.647317;49.871843;Saalbaustraße;4;0
+way/26734270;Diesterwegschule;8.644126;49.876981;Julius-Reiber-Straße;9;0
+node/2896317682;Duden Institut für Lerntherapie;8.652534;49.873557;Schleiermacherstraße;2;0
+way/37656616;Edith-Stein-Schule;8.655671;49.858131;Seekatzstraße;18-22;0
+way/40614670;Edith-Stein-Schule;8.657904;49.858976;Seekatzstraße;18-22;0
+way/274494336;Eleonorenschule;8.646523;49.877081;Julius-Reiber-Straße;1;0
+way/30813439;Elly-Heuss-Knapp-Schule;8.672128;49.864752;Kohlbergweg;1;1
+node/13075932714;Erasmus-Kittler-Schule;8.623432;49.862505;Hilpertstraße;31;0
+node/253196379;Erich Kästner Gesamtschule;8.683673;49.900858;Bartningstraße;33;0
+way/167661975;Erich Kästner-Schule Grundschule;8.686216;49.897949;Wickopweg;2;1
+way/358375305;Erich Kästner-Schule IGS;8.683634;49.900651;Bartningstraße;33;0
+way/1144943945;Ernst-Elias-Niebergall-Schule;8.661602;49.883790;Vogelsbergstraße;46;0
+way/359443334;F;8.642311;49.817841;;;0
+way/27297056;Fachschule für Sozialpädagogik;8.660627;49.856397;Martinstraße;140;0
+way/24636372;Frankensteinschule;8.650236;49.830741;Heinrich-Delp-Straße;187;1
+way/380782079;Freie Comenius Schule Darmstadt;8.677274;49.903185;Jägertorstraße;179b;0
+way/755054500;Freie Montessori-Schule Darmstadt;8.632913;49.868608;;;0
+way/24976426;Freie Waldorfschule Darmstadt;8.640020;49.814826;Arndtstraße;6;0
+way/277928830;Friedrich-Ebert-Schule;8.627073;49.851242;Pulverhäuserweg;31;1
+node/85727397;Friedrich-List-Schule;8.660101;49.885498;Alsfelder Straße;23;0
+way/1424386509;Georg Müller Christliche Bekenntnisschule e.V.;8.638260;49.885668;Benzweg;3;0
+way/161382585;Georg-August-Zinn-Schule;8.652813;49.932705;Bert-Brecht-Straße;2-4;1
+way/30813148;Georg-Büchner-Schule | GBS;8.669780;49.862388;Nieder-Ramstädter Straße;120;0
+way/26734398;Goetheschule;8.649183;49.877867;Viktoriastraße;31;1
+way/25491799;Gutenbergschule | Gut;8.642725;49.818027;Gabelsbergerstraße;4-8;0
+node/11002184905;Hauptgebäude LiO;8.645668;49.877468;Landwehrstraße;28;0
+node/660521571;Haus Eleonore;8.665749;49.878010;;;0
+node/85727395;Heinrich-Emanuel-Merck-Schule;8.660112;49.885098;Alsfelder Straße;23;0
+way/25529955;Heinrich-Heine-Schule;8.641190;49.856420;Moltkestraße;18a;1
+way/31720116;Heinrich-Hoffmann-Schule;8.659953;49.871851;;;0
+way/36938995;Herderschule;8.649664;49.858416;Am Kapellberg;1;0
+way/257090173;Interimsgebäude Christoph-Graupner-Schule;8.643487;49.855884;Donnersbergring;69;0
+way/274494353;Justus-Liebig-Schule;8.645174;49.877249;Julius-Reiber-Straße;3;0
+way/32886254;Kyritzschule;8.651955;49.881771;Emilstraße;10;0
+way/29176421;Käthe-Kollwitz-Schule;8.615860;49.878927;Koblenzer Straße;8;1
+node/8847543108;LeSchuNa (Lebensschule Natur );8.681647;49.879708;;;0
+way/25424372;Lichtenbergschule | LuO;8.651718;49.850414;Ludwigshöhstraße;105;0
+way/54484455;Ludwig-Georgs-Gymnasium | LGG;8.657738;49.869788;Nieder-Ramstädter Straße;2;0
+way/24636290;Ludwig-Schwamb-Schule;8.642587;49.810470;Nußbaumallee;6;1
+node/12889082284;Luise-Büchner-Grundschule;8.645255;49.848139;;;1
+node/85727396;Martin-Behaim-Schule;8.660182;49.885950;Alsfelder Straße;23;0
+node/12236429727;Mornewegschule;8.651716;49.862139;Hermannstraße;21;0
+way/105672074;Mornewegschule, Nebengebäude;8.648034;49.861955;Hermannstraße;47;0
+way/33741266;Motorradhalle;8.652798;49.850225;Ludwigshöhstraße;105a;0
+node/1736039942;Mühltalschule;8.642250;49.810030;Nußbaumallee;6;0
+way/33741260;Neubau;8.650502;49.850983;Paul-Wagner-Straße;44a;0
+way/33741264;Neue Turnhalle;8.651112;49.850043;;;0
+way/1101318851;ProGenius Private Berufliche Schule;8.632218;49.866685;Haardtring;96;0
+way/699756803;Pädagogische Akademie Elisabethenstift;8.663725;49.873574;Stiftstraße;41;0
+node/349265404;Sabine-Ball-Schule | Freie christliche Schule Darmstadt;8.620183;49.860184;Hilpertstraße;26;0
+way/1125056717;Sabine-Ball-Schule | Freie christliche Schule Darmstadt;8.619976;49.860818;Hilpertstraße;26;0
+way/31720732;Schillerschule;8.659672;49.878943;Müllerstraße;11-13;1
+way/24636382;Schulzentrum Marienhöhe;8.655482;49.839366;;;0
+way/121104916;Stadtteilschule Arheilgen | STS Arheilgen;8.663070;49.902386;Grillparzerstraße;33;0
+node/12236429728;Ursula-Fuchs-Schule;8.652215;49.862076;Hermannstraße;21;1
+node/2527353191;VHS;8.657556;49.871859;Große Bachgasse;2;0
+way/33741261;Verwaltungsgebäude;8.652228;49.850845;;;0
+way/106933065;Viktoriaschule | Viko;8.660187;49.866510;Hochstraße;44;0
+node/13075932713;Volkshochschule;8.621927;49.862074;Hilpertstraße;31;0
+way/213869004;Wilhelm-Busch-Schule;8.651348;49.915861;Wilhelm-Busch-Weg;6;0
+way/24999297;Wilhelm-Hauff-Schule;8.643638;49.805296;Stresemannstraße;5;1
+way/49401113;Wilhelm-Leuschner-Schule;8.637195;49.859347;Bessunger Straße;195;0

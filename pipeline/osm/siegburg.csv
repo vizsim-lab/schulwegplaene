@@ -1,0 +1,19 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/163253914;Alexander von Humboldt Realschule;7.216321;50.798680;;;0;
+node/270534271;Anno-Gymnasium | Annogymnasium;7.221044;50.803535;Zeithstraße;186-188;0;Siegburg
+way/190982120;Berufskolleg Siegburg;7.201791;50.793040;Hochstraße;1-7;0;Siegburg
+node/6789896132;DEKRA Akademie;7.196143;50.801728;Wilhelmstraße;156;0;Siegburg
+way/844045172;Freie Christliche Grund- und Gesamtschule Rhein-Sieg;7.215177;50.789701;;;0;
+way/43571898;GGS Kaldauen;7.264160;50.803120;;;0;
+way/1268260419;GGS Siegburg Deichhaus-Zange | Hans-Alfred-Keller-Schule Haus 2;7.201708;50.790915;Bonner Straße;;1;Siegburg
+way/843960689;GGS Siegburg Deichhaus-Zange | Hans-Alfred-Keller-Schule Haus 1;7.216878;50.790763;Chemie-Faser-Allee;;1;Siegburg
+way/150823506;Gemeinschaftsgrundschule Nord;7.206223;50.804974;Bambergstraße;23;1;Siegburg
+way/1435288655;Gemeinschaftsgrundschule Wolsdorf;7.224490;50.799754;Jakobstraße;10-12;1;Siegburg
+node/4377006022;Grundschule Stallberg;7.232009;50.809176;Deutzer-Hof-Straße;22;1;Siegburg
+way/1507868487;Gymnasium Siegburg Alleestraße;7.203580;50.797383;Alleestraße;2;0;Siegburg
+way/285149255;Gymnasium Siegburg Alleestraße;7.203061;50.796815;;;0;
+way/148448294;Humperdinckschule;7.204721;50.801471;Humperdinckstraße;54;1;Siegburg
+node/856455532;Richard-Schirrmann-Schule, Zweigstelle Siegburg-Zange;7.203054;50.792161;;;0;
+way/1453512448;Städtischen Gesamtschule am Michaelsberg;7.217638;50.799599;;;0;
+way/148448286;VHS Studienhaus;7.205443;50.800122;Humperdinckstraße;27;0;Siegburg
+node/845131793;vhs;7.205413;50.797732;Ringstraße;24;0;Siegburg

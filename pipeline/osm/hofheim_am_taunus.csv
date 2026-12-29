@@ -1,0 +1,18 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/1055379433;Brühlwiesenschule;8.452199;50.085234;;;0;
+way/176499226;Elisabethenschule | Eli;8.442781;50.088250;;;0;
+relation/17646326;Friedrich-von-Bodelschwingh-Schule;8.445130;50.076320;Königsberger Weg;31;0;Hofheim am Taunus
+way/51446587;Gesamtschule Am Rosenberg | GSAR;8.431032;50.078645;Stormstraße;54;0;Hofheim am Taunus
+way/1556463070;Heiligenstockschule;8.443523;50.077257;;;1;
+way/69677048;Johann-Hinrich-Wichern-Schule;8.445502;50.076834;Erfurter Straße;6;0;Hofheim am Taunus
+way/838922830;Lorsbacher Schule;8.422484;50.114822;;;1;
+way/1055379432;Main-Taunus-Schule;8.450542;50.085253;Rudolf-Mohr-Straße;4;0;Hofheim am Taunus
+way/51445708;Marxheimer Schule;8.432807;50.071495;Schulstraße;31;1;Hofheim am Taunus
+way/154907985;Montessori-Schule;8.427838;50.076464;Schloßstraße;119;0;Hofheim am Taunus
+way/1055379434;Pestalozzi-Schule;8.452233;50.086078;;;1;
+way/182180441;Philipp-Keim-Schule;8.417825;50.062129;Oberer Haingraben;1;1;Hofheim am Taunus
+way/82766031;Steinbergschule;8.452044;50.094737;Altenhainer Straße;34;1;Hofheim am Taunus
+way/1050033622;Taunusblickschule | Taunusblick-Schule | TBS;8.365007;50.064039;Am Rheingauer Weg;16;0;Hofheim am Taunus
+way/230643402;Vincenzhaus Heilpädagogisches Kinderheim und Heimschule;8.437000;50.085435;Vincenzstraße;29;0;Hofheim am Taunus
+way/1059958659;Wilhelm-Busch-Schule;8.401358;50.103903;;;1;
+node/373430046;englicon;8.443855;50.086377;;;0;

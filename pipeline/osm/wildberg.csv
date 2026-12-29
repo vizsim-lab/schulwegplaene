@@ -1,0 +1,7 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/73046470;Bildungszentrum Wildberg | BZW;8.739755;48.623634;Schafscheuernberg;5;0;Wildberg
+way/91765827;Eschbachhof;8.698005;48.634802;Eschbachstraße;11;0;Wildberg
+way/27339644;Grundschule;8.778177;48.617228;Kirchstraße;34;1;Wildberg
+way/24881453;Grundschule Effringen;8.711800;48.624416;;;1;
+way/35106791;Grundschule Gültlingen;8.774101;48.648647;Steingasse;11;1;Wildberg
+node/8762263913;Grundschule Wildberg;8.745172;48.624928;;;1;

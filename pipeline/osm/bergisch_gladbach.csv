@@ -1,0 +1,37 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/123520736;Albertus-Magnus-Gymnasium;7.156475;50.960887;Kaule;15;0;Bergisch Gladbach
+way/27045362;Concordiaschule Schildgen;7.083687;51.017455;;;0;
+way/98323870;Dietrich-Bonhoeffer-Gymnasium | DBG;7.143745;50.977918;;;0;
+way/444478457;Evangelische Grundschule Bensberg;7.160637;50.963466;Gartenstraße;15;1;Bergisch Gladbach
+way/440656375;GGS Refrath;7.111363;50.955430;;;0;Bergisch Gladbach
+way/129558455;Gemeinschafts Grundschule Heidkamp;7.146003;50.982924;;;1;
+way/96249484;Gemeinschaftsgrundschule Gronau;7.115530;50.983518;;;1;
+node/270362971;Gemeinschaftsgrundschule Hand;7.094207;50.990292;;;1;
+way/425606727;Gemeinschaftsgrundschule Hebborn;7.131004;50.999573;;;1;
+way/665147219;Gemeinschaftsgrundschule Herkenrath;7.190211;50.988746;;;1;
+way/27347731;Gemeinschaftsgrundschule Katterbach;7.083433;51.008469;;;1;
+way/445368065;Gemeinschaftsgrundschule Moitzfeld;7.183417;50.967973;;;1;
+way/304517227;Gemeinschaftsgrundschule Paffrath;7.103050;50.998463;Flachsberg;17;1;Bergisch Gladbach
+way/124469421;Gemeinschaftsgrundschule an der Strunde;7.134211;50.993358;Am Broich;8;1;Bergisch Gladbach
+way/442403507;Grundschule GGS Kippekausen;7.125962;50.959109;;;1;
+way/127649435;Grundschule KGS In der Auen;7.101307;50.953858;;;1;
+relation/2507622;Haupt- Realschule Im Kleefeld;7.122838;51.001608;Im Kleefeld;19;0;Bergisch Gladbach
+way/102136063;Integrierte Gesamtschule Paffrath;7.096400;50.997751;Borngasse;86;0;Bergisch Gladbach
+node/2826544884;KGS Bensberg;7.160004;50.964709;Eichelstraße;9-11;0;Bergisch Gladbach
+way/294707179;KGS Hand & GGS Hand & OGS;7.093631;50.990195;;;0;
+way/129558801;KGS Sand;7.156481;50.989148;;;0;
+way/244061056;KGS Sand;7.156541;50.988992;Schulstraße;87;0;Bergisch Gladbach
+way/249992835;KREATIVITÄTSSCHULE BERGISCH GLADBACH E.V.;7.115199;50.961210;An der Wolfsmaar;11;0;Bergisch Gladbach
+way/443387248;Kath. Grundschule Frankenforst (ehem. Belg. Schule);7.129823;50.953895;;;1;
+node/2706753477;Kath. Grundschule Hand;7.093115;50.990057;;;1;
+way/152680644;Margot-Friedländer-Schule;7.109566;50.960837;Ginsterweg;9;0;Bergisch Gladbach
+way/36805429;Marie-Curie Schule (Haupt- und Real-);7.127345;50.979081;Ahornweg;72;0;Bergisch Gladbach
+node/281519791;Marie-Curie-Realschule;7.127566;50.978821;;;0;
+node/2983146252;Nelson-Mandela-Gesamtschule;7.127206;50.979241;;;0;
+way/151298112;Nelson-Mandela-Gesamtschule;7.126119;50.979095;;;0;
+way/259258655;Neues Schulgebäude der Gemeinschaftsgrundschule;7.131020;50.999391;;;1;
+way/303160080;Nicolaus-Cusanus-Gymnasium | NCG;7.121435;50.996735;Reuterstraße;51;0;
+way/151884270;Otto-Hahn-Schulzentrum;7.136951;50.962576;Saaler Mühle;8;0;Bergisch Gladbach
+way/665147223;Realschule / Gymnasium Herkenrath;7.190448;50.987754;;;0;
+way/430631471;Schulhofgelände GGS Katterbach;7.083262;51.008126;;;0;
+way/152680553;Waldorfschule;7.111012;50.959877;;;0;

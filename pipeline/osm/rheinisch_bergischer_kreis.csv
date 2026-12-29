@@ -1,0 +1,93 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/178702288;Aggerpavillon;7.278807;50.920562;;;0;
+way/32941288;Albert-Einstein-Schule;7.189325;50.904677;Walter-Gropius-Straße;11-13;0;Rösrath
+way/123520736;Albertus-Magnus-Gymnasium;7.156475;50.960887;Kaule;15;0;Bergisch Gladbach
+way/27045362;Concordiaschule Schildgen;7.083687;51.017455;;;0;
+way/261924216;Dhünntalschule | GGS Dabringhausen-Dhünn | Grundschule Dabringhausen;7.198658;51.092872;Höferhof;52-56;0;Wermelskirchen
+way/292049685;Dhünntalschule | GGS Dabringhausen-Dhünn | Grundschule Dhünn;7.255865;51.109196;Hauptstraße;25;0;Wermelskirchen
+way/98323870;Dietrich-Bonhoeffer-Gymnasium | DBG;7.143745;50.977918;;;0;
+way/338181246;Ernst-Moritz-Arndt Schule;7.149351;51.103717;;;0;
+way/444478457;Evangelische Grundschule Bensberg;7.160637;50.963466;Gartenstraße;15;1;Bergisch Gladbach
+way/178702289;Feldpavillon;7.279192;50.920002;;;0;
+way/32922627;Freiherr-vom-Stein Schulzentrum;7.178004;50.903487;Freiherr-vom-Stein-Straße;15;0;Rösrath
+node/5125470922;Förderschule Die Gute Hand;7.238946;51.021670;;;0;
+way/185179920;GGS Am Haiderbach;7.180884;51.137337;Hünger;77;1;Wermelskirchen
+way/911893053;GGS Heiligenhaus;7.253396;50.940916;;;0;
+way/440656375;GGS Refrath;7.111363;50.955430;;;0;Bergisch Gladbach
+way/109588151;GGS Rösrath | Gemeinschaftsgrundschule Rösrath;7.178673;50.893008;Sandweg;13;1;Rösrath
+node/12952391202;Ganztagsrealschule Odenthal;7.114679;51.030703;Bergisch Gladbacher Straße;10;0;
+way/129558455;Gemeinschafts Grundschule Heidkamp;7.146003;50.982924;;;1;
+way/712660096;Gemeinschaftsgrundschule Dierath;7.079472;51.084916;;;1;
+way/732349603;Gemeinschaftsgrundschule Forsbach;7.177426;50.922724;;;1;
+way/96249484;Gemeinschaftsgrundschule Gronau;7.115530;50.983518;;;1;
+node/270362971;Gemeinschaftsgrundschule Hand;7.094207;50.990292;;;1;
+way/425606727;Gemeinschaftsgrundschule Hebborn;7.131004;50.999573;;;1;
+way/665147219;Gemeinschaftsgrundschule Herkenrath;7.190211;50.988746;;;1;
+way/814910873;Gemeinschaftsgrundschule Hoffnungsthal;7.198788;50.915236;Hauptstraße;262;1;Rösrath
+way/981163985;Gemeinschaftsgrundschule Immekeppel;7.237478;50.960680;Kielsberg;3;1;Overath
+way/27347731;Gemeinschaftsgrundschule Katterbach;7.083433;51.008469;;;1;
+way/375479065;Gemeinschaftsgrundschule Kürten;7.264540;51.047424;;;1;
+way/445368065;Gemeinschaftsgrundschule Moitzfeld;7.183417;50.967973;;;1;
+way/59181616;Gemeinschaftsgrundschule Overath;7.278194;50.933968;Burgholzweg;20;1;Overath
+way/304517227;Gemeinschaftsgrundschule Paffrath;7.103050;50.998463;Flachsberg;17;1;Bergisch Gladbach
+way/850371769;Gemeinschaftsgrundschule Steinenbrück;7.227498;50.940842;;;1;
+node/295074623;Gemeinschaftsgrundschule Vilkerath;7.314875;50.961557;;;1;
+way/124469421;Gemeinschaftsgrundschule an der Strunde;7.134211;50.993358;Am Broich;8;1;Bergisch Gladbach
+way/9861852;Gemeinschaftsgrundschulen Witzhelden;7.112834;51.119707;;;1;
+relation/1859480;Gemeinschaftshauptschule Wermelskirchen;7.226853;51.142776;;;0;
+way/109915736;Gesamtschule Rösrath;7.177535;50.903428;Freiherr-vom-Stein-Straße;25;0;Rösrath
+way/1041996361;Grundschule Burg Berge;7.120458;51.058156;;;1;
+way/442403507;Grundschule GGS Kippekausen;7.125962;50.959109;;;1;
+way/127649435;Grundschule KGS In der Auen;7.101307;50.953858;;;1;
+way/489899899;Grundschule Kürten-Biesfeld;7.244802;51.020325;;;1;
+way/292910469;Grundschule Neschen;7.175466;51.050181;;;1;
+way/247877677;Grundschule Uferstraße;7.008365;51.106431;;;1;
+node/12952379301;Gymnasium Odenthal;7.114466;51.030662;Bergisch Glatbacher Straße;10;0;
+relation/2507622;Haupt- Realschule Im Kleefeld;7.122838;51.001608;Im Kleefeld;19;0;Bergisch Gladbach
+way/375479068;Integrierte Gesamtschule Kürten;7.264223;51.048755;;;0;
+way/102136063;Integrierte Gesamtschule Paffrath;7.096400;50.997751;Borngasse;86;0;Bergisch Gladbach
+node/2826544884;KGS Bensberg;7.160004;50.964709;Eichelstraße;9-11;0;Bergisch Gladbach
+way/294707179;KGS Hand & GGS Hand & OGS;7.093631;50.990195;;;0;
+way/109588153;KGS Rösrath | Katholische Grundschule Rösrath;7.177510;50.892331;Sandweg;18;1;Rösrath
+way/129558801;KGS Sand;7.156481;50.989148;;;0;
+way/244061056;KGS Sand;7.156541;50.988992;Schulstraße;87;0;Bergisch Gladbach
+way/249992835;KREATIVITÄTSSCHULE BERGISCH GLADBACH E.V.;7.115199;50.961210;An der Wolfsmaar;11;0;Bergisch Gladbach
+way/443387248;Kath. Grundschule Frankenforst (ehem. Belg. Schule);7.129823;50.953895;;;1;
+node/2706753477;Kath. Grundschule Hand;7.093115;50.990057;;;1;
+way/302872619;Kath. Grundschule Voiswinkel;7.117882;51.015070;Sankt-Engelbert-Straße;44;1;Odenthal
+way/374347423;Katholische Grundschule Bechen;7.212168;51.041432;St.-Antonius-Weg;5;1;Kürten
+way/882546515;Katholische Grundschule Eikamp;7.182933;51.020694;Schallemicher Straße;13;1;Odenthal
+way/742859875;Katholische Grundschule St. Michael | KGS Wermelskirchen;7.214797;51.136278;Jörgensgasse;10;1;Wermelskirchen
+node/3441079555;Leonardo da Vinci Sekundarschule Overath;7.278002;50.925921;Pérenchiesstraße;3;0;Overath
+way/152680644;Margot-Friedländer-Schule;7.109566;50.960837;Ginsterweg;9;0;Bergisch Gladbach
+way/36805429;Marie-Curie Schule (Haupt- und Real-);7.127345;50.979081;Ahornweg;72;0;Bergisch Gladbach
+node/281519791;Marie-Curie-Realschule;7.127566;50.978821;;;0;
+way/700715117;Martin-Buber-Schule;7.132502;51.113248;Kuhlenweg;29;0;Leichlingen
+node/1708941032;Montanusschule Burscheid;7.128224;51.083513;;;0;
+node/2983146252;Nelson-Mandela-Gesamtschule;7.127206;50.979241;;;0;
+way/151298112;Nelson-Mandela-Gesamtschule;7.126119;50.979095;;;0;
+way/259258655;Neues Schulgebäude der Gemeinschaftsgrundschule;7.131020;50.999391;;;1;
+way/303160080;Nicolaus-Cusanus-Gymnasium | NCG;7.121435;50.996735;Reuterstraße;51;0;
+way/174625330;OGGS Marialinden;7.325618;50.932458;Pilgerstraße;48;1;Overath
+way/151884270;Otto-Hahn-Schulzentrum;7.136951;50.962576;Saaler Mühle;8;0;Bergisch Gladbach
+node/6184517096;Paul-Klee-Gymnasium | PKG;7.278891;50.925950;Pérenchiesstraße;3;0;Overath
+way/690720773;Pestalozzischule Wermelskirchen | Kompetenzzentrum Pestalozzischule Städtische Verbundschule Wermelskirchen;7.230511;51.140482;Robert-Stolz-Straße;19;0;Wermelskirchen
+way/665147223;Realschule / Gymnasium Herkenrath;7.190448;50.987754;;;0;
+way/109915733;Realschule Rösrath;7.177359;50.902987;Freiherr-vom-Stein-Straße;31;0;Rösrath
+way/108513392;Schule am Königsforst | Rheinische Landesschule für Körperbehinderte;7.176038;50.905532;Paffrather Weg;11;0;Rösrath
+way/430631471;Schulhofgelände GGS Katterbach;7.083262;51.008126;;;0;
+way/301618824;Schulzentrum Odenthal;7.115074;51.029902;Bergisch Gladbacher Straße;10;0;Odenthal
+way/742856598;Schwanenschule | GGS-Schwanenschule;7.210622;51.134932;Jahnstraße;13;0;Wermelskirchen
+way/813438524;Sekundarschule Leichlingen;7.011893;51.107906;Am Hammer;1;0;Leichlingen (Rheinland)
+way/690714330;Sekundarschule Wermelskirchen;7.226462;51.142290;Wirtsmühler Straße;12;0;Wermelskirchen
+way/793184549;Städtische Gemeinschaftsgrundschule Am Haiderbach Standort Tente;7.192389;51.122172;Tente;79;1;Wermelskirchen
+way/290604904;Städtische Gemeinschaftsgrundschule Bennert;7.032648;51.119949;;;1;
+way/813444348;Städtische Gemeinschaftsgrundschule Büscherhof;7.020023;51.103145;Am Büscherhof;15b;1;Leichlingen
+way/813438522;Städtisches Gymnasium Leichlingen | SGL;7.011514;51.108846;Am Hammer;2;0;Leichlingen (Rheinland)
+way/331964854;Städtisches Gymnasium Wermelskirchen | SGW;7.218627;51.139365;Stockhauser Straße;13;0;Wermelskirchen
+way/690531118;Städtisches Gymnasium Wermelskirchen Nebengebäude | Dörpfeldschule;7.216364;51.139088;Schillerstraße;9;0;Wermelskirchen
+way/111245487;VHS Overath/Rösrath | Volkshochschule;7.218009;50.949883;Schulstraße;15;0;Overath
+way/152680553;Waldorfschule;7.111012;50.959877;;;0;
+way/178702296;Waldpavillon;7.278371;50.920836;;;0;
+way/690711335;Waldschule;7.225811;51.136375;Am Vogelsang;20;0;Wermelskirchen
+way/291376240;kath. Grundschule Kirchstraße;7.018317;51.108338;;;1;

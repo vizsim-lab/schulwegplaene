@@ -1,0 +1,125 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1746135737;Abendgymnasium Bielefeld;8.522765;52.032714;Gutenbergstraße;19;0;Bielefeld
+way/31359457;Abendgymnasium Bielefeld;8.522237;52.032737;;;0;
+node/2749829942;Albatros-Schule;8.547992;51.956859;Westkampweg;81;1;Bielefeld
+way/161115496;Astrid-Lindgren-Schule;8.589468;51.952879;Werraweg;54;1;Bielefeld
+way/269858586;Bahnhofschule | Bahnhofschule Städt. Gem. Grundschule;8.533259;51.956868;Buschkampstraße;134;1;Bielefeld
+node/2459895595;Berufskolleg;8.526526;52.009411;Bethelweg;10;0;Bielefeld
+node/2497230536;Bibelschule Mennoniten-Gemeinde Bielefeld;8.575959;52.006559;Brokstraße;61;0;Bielefeld
+node/704015582;Bildungszentrum Franziskus Hospital;8.523423;52.023961;Stapenhorststraße;25;0;Bielefeld
+way/162060345;Bosse Schule;8.518062;52.029336;;;0;
+way/33514407;Brackweder Realschule;8.501599;51.984551;Kölner Straße;40;0;Bielefeld
+node/5829360221;Brackweder Realschule 2;8.514032;51.984010;Stadtring;39;0;Bielefeld
+way/410877975;Brüder-Grimm-Schule;8.601897;51.953157;;;1;
+way/281327248;Buschkampschule;8.550632;51.968039;;;0;
+way/45073179;Bückardtschule;8.545493;52.020846;;;0;
+way/164245595;Bültmannshofschule;8.511781;52.030812;Kurt-Schumacher-Straße;45;1;Bielefeld
+way/776551075;Carl-Severing-Berufskolleg für Wirtschaft und Verwaltung – Standort Grasmückenweg;8.570628;52.023097;Grasmückenweg;11;0;Bielefeld
+way/163005597;Ceciliengymnasium | Ceci;8.548080;52.015642;Niedermühlenkamp;5;0;Bielefeld
+way/176682512;Diesterwegschule;8.541895;52.015042;Rohrteichstraße;73;1;Bielefeld
+way/111548979;Eichendorffschule;8.520390;52.045937;;;1;
+way/29461230;Ernst-Hansen-Schule;8.607567;52.011040;Krähenwinkel;6;1;Bielefeld
+way/176398370;Falkschule;8.545845;52.026613;;;0;
+way/32978047;Friedrich Wilhelm Murnau-Gesamtschule;8.583134;52.000639;Am Wortkamp;3;0;Bielefeld
+way/163005598;Fröbelschule;8.549637;52.013780;;;1;
+way/164769494;Frölenbergschule;8.509458;51.993106;Schulstraße;29;1;Bielefeld
+way/164768821;Ganztagsschule am Lönkert;8.506208;51.997231;;;0;
+way/23816215;Georg-Müller-Schule Bielefeld;8.567156;52.001345;Detmolder Straße;284;0;Bielefeld
+way/786181322;Georg-Müller-Schule Bielefeld;8.582158;51.992024;Lipper Hellweg;230;0;Bielefeld
+way/639159628;Georg-Müller-Schule Senne;8.511595;51.940428;Buschkampstraße;273-275;0;Bielefeld
+way/162804046;Gertrud-Bäumer-Schule;8.513754;52.031049;;;0;
+way/181353344;Gesamtschule Quelle;8.480469;51.991605;Marienfelder Straße;81;0;Bielefeld
+node/2605579479;Gesamtschule Rosenhöhe;8.528094;51.985490;An der Rosenhöhe;15;0;Bielefeld
+way/420307288;Griechische Ergänzungsschule;8.525857;52.006594;;;0;
+node/12656035314;Grundschule;8.525916;52.006798;;;1;
+way/161180963;Grundschule Altenhagen;8.640721;52.046287;;;1;
+way/977813677;Grundschule Am Homersen;8.610619;52.030776;;;1;
+way/25281277;Grundschule Am Waldschlösschen;8.532931;52.092673;;;1;
+way/161181467;Grundschule Brake;8.602229;52.074355;Am Bohnenkamp;15;1;Bielefeld
+way/162589906;Grundschule Dornberg - Schröttinghausen, Standort Dornberg;8.451074;52.045568;;;1;
+way/220277969;Grundschule Dornberg-Schröttinghausen - Standort Schröttinghausen;8.469384;52.075460;;;1;
+way/383898685;Grundschule Dreekerheide;8.501175;52.098780;;;1;
+node/11993531382;Grundschule Gellershagen;8.522630;52.032818;Gutenbergstraße;19;1;Bielefeld
+way/162532971;Grundschule Heeperholz;8.605977;52.023092;;;1;
+way/39607270;Grundschule Hillegossen;8.611452;51.993091;Detmolder Straße;613;1;Bielefeld
+way/106401280;Grundschule Hoberge-Uerentrup;8.466060;52.026746;Dornberger Straße;331;1;Bielefeld
+way/29461228;Grundschule Oldentrup;8.606169;52.011102;Krähenwinkel;2;1;Bielefeld
+way/220277871;Grundschule Schröttinghausen;8.469530;52.075445;Horstkotterheide;22;1;Bielefeld
+relation/17764103;Grundschule Sieker;8.567693;52.020663;Otto-Brenner-Straße;45;1;Bielefeld
+way/223950156;Grundschule Theesen;8.522388;52.067987;;;1;
+way/307851779;Grundschule Ubbedissen;8.633546;51.986214;;;1;
+way/161121149;Grundschule Ummeln;8.458209;51.971737;;;1;
+way/31902072;Grundschule Vilsendorf;8.549843;52.071998;;;1;
+way/342287687;Grundschule Wellensiek | Wellensiekschule;8.487087;52.038732;;;1;
+way/268361083;Grundschule Windflöte;8.500557;51.950261;;;1;
+node/2688164634;Gymnasium Bethel | Öffentlich-Stiftisches Gymnasium der v. Bodelschwinghschen Stiftungen;8.522135;52.004884;An der Rehwiese;65;0;Bielefeld
+way/263192667;Gymnasium Bethel;8.521966;52.004826;;;0;
+node/1387996651;Gymnasium Heepen;8.602122;52.029240;Alter Postweg;37;0;Bielefeld
+way/162532370;Gymnasium Heepen Nebenstandort;8.596679;52.027059;;;0;
+node/14133087663;Gymnasium am Seidensticker-Campus;8.556644;52.035437;;;0;
+node/1878281948;Gymnasium am Waldhof;8.528995;52.018660;Waldhof;8;0;Bielefeld
+node/12656035313;Gymnasium und Lyzeum;8.526154;52.006698;;;0;
+way/161179986;Hans-Christian-Andersen-Schule - Hauptstandort;8.578471;51.948728;;;1;
+way/1295718525;Hans-Christian-Andersen-Schule - Teilstandort | Comeniusschule;8.591911;51.947571;Elbeallee;130a;0;Bielefeld
+way/273999665;Hans-Ehrenberg-Schule;8.587126;51.948390;;;0;
+node/2605632262;Haus Burgblick;8.529789;52.011215;Bethesdaweg;10;0;Bielefeld
+way/54395147;Hedwig Dornbusch-Schule;8.549989;52.056258;An der Stiftskirche;13;0;Bielefeld
+way/160999827;Hellingskampschule;8.565675;52.039104;Herforder Straße;263;0;Bielefeld
+way/134678980;Hellingskampschule - Standort Josefstraße;8.540575;52.031215;Josefstraße;9;1;Bielefeld
+way/32790680;Helmholtz-Gymnasium;8.547368;52.018438;Ravensberger Straße;131;0;Bielefeld
+way/236769914;Kerschensteiner Berufskolleg | Kerschensteiner Berufskolleg Priv.Ersatzschule im Berufsbild;8.521250;52.003909;;;0;
+node/300016551;Kinderverkehrsschule;8.534128;52.044167;;;0;
+way/396454271;Klosterschule Bielefeld | Städt. Kath. Grundschule - Klosterschule;8.529391;52.020735;Klosterplatz;3a;1;Bielefeld
+way/27843798;Laborschule Haus 1;8.498200;52.035984;;;0;
+node/1608781816;Laborschule Haus II;8.499078;52.036384;Universitätsstraße;21;0;Bielefeld
+way/134678981;Luisenschule - Hauptstandort;8.537974;52.027233;;;0;
+way/134678982;Luisenschule - Teilstandort;8.542450;52.031607;Josefstraße;;0;Bielefeld
+way/236580265;Mamre-Patmos-Schule;8.526231;52.005059;Maraweg;29;0;Bielefeld
+node/1773219870;Maria-Stemme-Berufskolleg der Stadt Bielefeld;8.553698;52.023484;Huberstraße;40;0;Bielefeld
+node/2749829943;Maria-Stemme-Berufskolleg, Sozial- und Gesundheitswesen | Maria-Stemme-Berufskolleg der Stadt Bielefeld, Schule in öffentlicher Trägerschaft | Berufskolleg der AWO Fachschule für Sozialpädagogik;8.565325;52.002445;Detmolder Straße;280;0;Bielefeld
+way/155094512;Marienschule Bielefeld;8.546826;52.046901;Sieboldstraße;4a;0;Bielefeld
+way/161137236;Martin-Niemöller-Gesamtschule | Städt. Martin-Niemöller-Gesamtschule;8.544723;52.054378;Apfelstraße;210;0;Bielefeld
+way/145458873;Martinschule;8.520254;52.010675;;;1;
+way/162804045;Max-Planck-Gymnasium;8.515259;52.029491;;;0;
+way/163033343;Montessori Schule Bielefeld;8.487359;51.986178;;;1;
+node/12633150222;Musicus e.V.;8.487568;51.985640;;;0;
+way/27739109;Musik- und Kunstschule;8.524777;52.014650;Burgwiese;9;0;Bielefeld
+way/321991909;Musik- und Kunstschule – Außenstelle;8.572305;52.016047;Meisenstraße;65;0;Bielefeld
+node/7690492186;Offene Ganztagsschule der Volkeningschule;8.564656;52.032008;;;0;
+way/342525575;Opticus Schule;8.527212;52.033983;;;0;
+way/24046995;Osningschule;8.561166;52.000867;Neue Straße;13-15;1;Bielefeld
+node/4711545162;Pflegeschulen;8.523871;52.011162;Sareptaweg;12;0;Bielefeld
+way/162586580;Plaßschule;8.558685;52.050081;Meyer-zu-Eissen-Weg;4;1;Bielefeld
+way/269858588;Queller Schule;8.471626;51.996094;;;1;
+node/1878272040;Ratsgymnasium zu Bielefeld;8.527525;52.018588;Nebelswall;1;0;Bielefeld
+node/5829454355;Realschule Am Schlehenweg;8.589711;52.047566;Schlehenweg;24;0;Bielefeld
+node/1387996659;Realschule Heepen;8.600995;52.029223;Alter Postweg;33;0;Bielefeld
+way/25672551;Realschule Jöllenbeck;8.518171;52.098144;;;0;
+way/371736939;Realschule Jöllenbeck Nebenstandort;8.519316;52.094612;;;0;
+way/497923204;Realschule Senne;8.528011;51.960422;;;0;
+way/163003571;Rudolf-Steiner-Schule;8.551614;52.058609;;;0;
+way/160503416;Rußheideschule;8.565631;52.018666;Spindelstraße;119;1;Bielefeld
+way/165304341;Schule Am Niedermühlenhof;8.549984;52.017615;Am Niedermühlenhof;1;0;Bielefeld
+way/334199494;Schule am Schlepperweg;8.552896;51.928576;Schlepperweg;17;0;Bielefeld
+node/2424761655;Schule für Diätassistenz;8.543249;52.043470;Schildescher Straße;99;0;Bielefeld
+node/2957281476;Schule für Ergotherapie Eckardtsheim;8.565439;51.933369;Fliednerweg;15;0;Bielefeld
+way/1029572113;Sekundarschule Bethel;8.522407;52.005887;;;0;
+way/1087296595;Sekundarschule Gellershagen;8.516298;52.042139;Am Brodhagen;50;0;Bielefeld
+way/165790403;Sekundarschule Königsbrügge;8.553941;52.011480;;;0;
+way/136666588;Sonnenhellwegschule;8.525345;52.052652;;;0;
+way/645632484;Sportzentrum Süd;8.578765;51.940664;;;0;
+way/117531774;Stapenhorstschule;8.524114;52.026169;;;1;
+way/161180902;Stieghorstschule;8.584534;51.999083;;;0;
+way/163007651;Stiftsschule;8.537413;52.055828;;;1;
+way/979747633;Studieninstitut für kommunale Verwaltung Westfalen - Lippe;8.541229;52.015003;;;0;
+way/162794820;Sudbrackschule;8.530769;52.042158;Klarhorststraße;8;1;Bielefeld
+way/255252155;Südschule;8.507033;51.978941;Wilhelm-Thielke-Straße;33;1;Bielefeld
+node/5829360220;Teutoburger Wald Schule;8.514495;51.984293;Stadtring;39;0;Bielefeld
+node/3864942960;Teutolab Chemie;8.492339;52.038305;Universitätsstraße;25;0;Bielefeld
+way/645632485;Theodor-Heuss-Schule;8.580073;51.942100;;;0;
+way/217376790;Verbundschule Hamfeld/Kupferhammer;8.542567;52.045973;;;0;
+way/269858589;Vogelruthschule;8.510680;51.988432;;;1;
+way/161000546;Volkeningschule;8.565705;52.031760;Petristraße;48;1;Bielefeld
+node/5829454353;Wellbachschule;8.588687;52.046976;Am Wellbach;21;1;Bielefeld
+way/263192668;Westfalen-Kolleg Bielefeld;8.577385;52.019116;Brückenstraße;72;0;Bielefeld
+node/2749830006;Westkampschule;8.546542;51.956873;Westkampweg;79;1;Bielefeld

@@ -1,0 +1,627 @@
+# Schulwegpläne in Bayern – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: muenchen
+  ags: "09162000"
+  name: München
+  lage: [11.5755, 48.1374]
+  zugang: karte
+  pflege: laufend
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://muenchenunterwegs.de/angebote/das-digitale-schulwegportal
+  hinweis: >-
+    Seit 2022 digitales Schulwegportal statt Plänen. Auf den Webseiten einzelner Schulen liegen noch
+    alte PDFs.
+
+- code: lk_muenchen
+  ags: "09184"
+  name: Landkreis München
+  lage: [11.7, 48.06]
+  zugang: plaene_online
+  umfang: 36
+  stand: "2026"
+  stand_aus: schuljahr
+  pflege: jährlich
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.landkreis-muenchen.de/themen/schule-bildung-beruf/schulwegplaene-der-grundschulen/
+  basis: https://formulare.landkreis-muenchen.de/cdm/cfs/eject/gen?MANDANTID=72&FORMID=
+  hinweis: >-
+    Schuljahr 2026/27. Das Landratsamt gibt die Pläne für die Gemeinden heraus.
+
+- code: nuernberg
+  ags: "09564000"
+  name: Nürnberg
+  lage: [11.0775, 49.4542]
+  zugang: plaene_online
+  umfang: 53
+  stand: "2025-09"
+  stand_aus: plan
+  pflege: alle zwei Jahre
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.nuernberg.de/internet/verkehrsplanung/schulwegkarten.html
+  basis: https://www.nuernberg.de/imperia/md/verkehrsplanung/dokumente/schulwegkarten/
+  hinweis: >-
+    Impressum im Faltblatt: Erscheinungsdatum September 2025, 53 Karten. Fassung davor: 2023.
+
+- code: ingolstadt
+  ags: "09161000"
+  name: Ingolstadt
+  lage: [11.4237, 48.7651]
+  zugang: plaene_online
+  umfang: 21
+  pflege: jährlich
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ingolstadt.de/Rathaus/Verkehr/Verkehrsmanagement/Schulwegpl%C3%A4ne/
+  basis: https://www.ingolstadt.de/
+  hinweis: >-
+    Für jeden Schulsprengel, mit Tempolimits, Ampeln, Zebrastreifen und Schülerlotsen, auch im
+    Geoportal der Stadt. Frühere Fassungen vom Februar 2024 und März 2025.
+
+- code: landshut
+  ags: "09261000"
+  name: Landshut
+  lage: [12.1618, 48.5296]
+  zugang: plaene_online
+  umfang: 9
+  stand: "2026"
+  stand_aus: dateiname
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://landshut.de/leben/bildung/grundschulen
+  basis: https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpl%C3%A4ne/_LA_e_Schulwegpl%C3%A4ne%202026_
+  hinweis: >-
+    Im September 2026 erneuert. Zehn Grundschulen, für Seligenthal steht kein Plan auf der Seite.
+
+- code: erlangen
+  ags: "09562000"
+  name: Erlangen
+  lage: [11.0078, 49.591]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://geodaten.erlangen.de/schulwege/
+  hinweis: >-
+    Karte im Netz mit den empfohlenen Wegen zu jeder Grundschule. Einen gedruckten Plan gibt es bei
+    der Schule, drei Schulen stellen ihn ins Netz. robots.txt: 60 Sekunden Abstand.
+
+- code: fuerth
+  ags: "09563000"
+  name: Fürth
+  lage: [10.9886, 49.4759]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.fuerth.de/bildung-soziales/schulen/adalbert-stifter-grundschule/
+  mindestens: true
+  hinweis: >-
+    Keine Sammelseite, der Plan steht auf der Seite jeder Schule. Bisher stehen hier nur Pläne, die
+    Schulen selbst verlinken.
+
+- code: wuerzburg
+  ags: "09663000"
+  name: Würzburg
+  lage: [9.9512, 49.7939]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.wuerzburg.de/themen/kultur-bildung-kulturangebot/schulverwaltung/schulentwicklung/neuer-ordner/angebote-fr-grundschulen/407423.Schulwegsicherheit.html
+  hinweis: >-
+    Die Stadt bietet Grundschulen an, einen Plan zu erarbeiten. Bisher stehen hier nur Pläne, die
+    Schulen selbst verlinken.
+
+- code: lindau
+  ags: "09776116"
+  name: Lindau (Bodensee)
+  lage: [9.6843, 47.5461]
+  zugang: plaene_online
+  umfang: 6
+  pflege: Prüfung meist zum Schuljahresbeginn
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadtlindau.de/Mobilit%C3%A4t-Wirtschaft/Parken-Verkehr/Schulwegsicherheit/
+  hinweis: >-
+    Alle Grundschulen. Links klappen erst per Klick auf.
+
+- code: vaterstetten
+  ags: "09175132"
+  name: Vaterstetten
+  lage: [11.7683, 48.1054]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.vaterstetten.de/generationen-bildung/schulen/schulwegplaene/
+  basis: https://www.vaterstetten.de/generationen-bildung/schulen/schulwegplaene/
+  hinweis: >-
+    Neue Pläne im Sommer 2026, laut Ortsnachrichten.
+
+- code: bayreuth
+  ags: "09462000"
+  name: Bayreuth
+  lage: [11.5783, 49.9481]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bayreuth.de/rathaus-buergerservice/bildung-wissen/schulen/sicher-zur-schule/
+  basis: https://www.bayreuth.de/wp-content/uploads/
+  hinweis: >-
+    Von Stadt und Polizei für jede Grundschule, mit Ampeln, Gefahrenstellen und „Notinseln“. Der
+    Plan für St. Georgen ist als Entwurf bezeichnet.
+
+- code: regensburg
+  ags: "09362000"
+  name: Regensburg
+  lage: [12.0833, 49.0167]
+  zugang: plaene_online
+  umfang: 10
+  mindestens: true
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/
+  hinweis: >-
+    Über die Suche der Stadt gefunden, alle für das Schuljahr 2022/23. Es kann weitere geben.
+
+- code: freising
+  ags: "09178124"
+  name: Freising
+  lage: [11.7489, 48.4028]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.freising.de/leben-wohnen/schulen-weiterbildung/schulwegsicherheit
+  basis: https://www.freising.de/media/user_upload/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: geretsried
+  ags: "09173126"
+  name: Geretsried
+  lage: [11.4667, 47.8667]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.geretsried.de/schulwegesicherheit
+  basis: https://www.geretsried.de/user_uploads/de/bauen-verkehr-umwelt/verkehr/schulwegesicherheit/
+  hinweis: >-
+    Für beide Grundschulen, von 2025 und 2026. Nach den Schulwegrouten richtet die Stadt auch den
+    Straßenbau.
+
+- code: puchheim
+  ags: "09179145"
+  name: Puchheim
+  lage: [11.35, 48.15]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.puchheim.de/schulwegplan
+  basis: https://www.puchheim.de/puchheim/web.nsf/gfx/
+  hinweis: >-
+    Beide Grundschulen, dazu Fassungen auf Englisch, Arabisch und Ukrainisch.
+
+- code: germering
+  ags: "09179123"
+  name: Germering
+  lage: [11.3667, 48.1333]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.germering.de/germering/site.nsf/gfx/
+  hinweis: >-
+    Faltblätter von 2024 für alle vier Grundschulen.
+
+- code: schweinfurt
+  ags: "09662000"
+  name: Schweinfurt
+  lage: [10.2333, 50.05]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schweinfurt.de/bildung-soziales/bildung/schulen/14844.Schuelerbefoerderung.html
+  basis: https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_6474/
+  hinweis: >-
+    Vier Grundschulen, von 2014 bis 2020.
+
+- code: landsberg_lech
+  ags: "09181130"
+  name: Landsberg am Lech
+  lage: [10.8689, 48.0528]
+  zugang: plaene_online
+  umfang: 1
+  pflege: jedes Schuljahr
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Aktuelles/
+  hinweis: >-
+    Ein Plan für die ganze Stadt, jedes Schuljahr neu.
+
+- code: herzogenaurach
+  ags: "09572132"
+  name: Herzogenaurach
+  lage: [10.8819, 49.57]
+  zugang: plaene_online
+  umfang: 1
+  pflege: jedes Jahr
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.herzogenaurach.de/leben/schulen
+  basis: https://www.herzogenaurach.de/fileadmin/user_upload/Content/Hauptamt/
+  hinweis: >-
+    Ein Plan für die ganze Stadt.
+
+- code: waldkraiburg
+  ags: "09183148"
+  name: Waldkraiburg
+  lage: [12.4, 48.2167]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/waldkraiburg/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor und
+    zeigt gemeldete Gefahrenstellen. Dazu gibt es ältere Faltblätter von vier Schulen, die Stadt
+    will sie in die Karte übernehmen.
+
+- code: moosburg
+  ags: "09178143"
+  name: Moosburg an der Isar
+  lage: [11.9333, 48.4667]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/moosburg-a-d-isar
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor und
+    zeigt Ampeln, Querungen und gemeldete Gefahrenstellen.
+
+- code: unterhaching
+  ags: "09184148"
+  name: Unterhaching
+  lage: [11.61, 48.0658]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/unterhaching/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor und
+    zeigt Ampeln, Querungen und gemeldete Gefahrenstellen.
+
+- code: garching
+  ags: "09184119"
+  name: Garching bei München
+  lage: [11.65, 48.25]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.garching.de/wirtschaft-mobilit%C3%A4t/mobilit%C3%A4t/schulwegsicherheit
+  basis: https://www.garching.de/wirtschaft-mobilit%C3%A4t/mobilit%C3%A4t/schulwegsicherheit/_/
+  hinweis: >-
+    Für alle drei Grundschulen, seit vielen Jahren zusammen mit der Polizei.
+
+- code: langenzenn
+  ags: "09573120"
+  name: Langenzenn
+  lage: [10.7947, 49.4944]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.langenzenn.de/fileadmin/Dateien/Dateien/3_Leben_Wohnen/Bildung_Betreuung/Schulen/
+  hinweis: >-
+    Ein Plan für die Stadt von 2025, davor wurden die Eltern nach Gefahrenstellen gefragt.
+
+- code: poing
+  ags: "09175135"
+  name: Poing
+  lage: [11.8167, 48.1667]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.poing.de/fileadmin/eigene_dateien/03_Generationen_Bildung/Schuelerbefoerderung/Schulwegsbrosch%C3%BCren_26/
+  hinweis: >-
+    Ein Heft je Grundschule, Fassung 2026.
+
+- code: maisach
+  ags: "09179134"
+  name: Maisach
+  lage: [11.2667, 48.2167]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.maisach.de/leben-in-maisach/familie-soziales/schulen/schulwegkarten-and-tipps-fuer-schulanfaenger
+  basis: https://www.maisach.de/_Resources/Persistent/
+  hinweis: >-
+    Ein Faltblatt je Grundschule.
+
+- code: tutzing
+  ags: "09188141"
+  name: Tutzing
+  lage: [11.2814, 47.9089]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.tutzing.de/wp-content/uploads/2025/04/
+  hinweis: >-
+    Ein Plan je Grundschule, für das Schuljahr 2024/25.
+
+- code: hoehenkirchen_siegertsbrunn
+  ags: "09184127"
+  name: Höhenkirchen-Siegertsbrunn
+  lage: [11.7333, 48.0167]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hoehenkirchen-siegertsbrunn.de/Gemeindeleben/Kinder-Jugend-Familie/Schulweg
+  basis: https://www.hoehenkirchen-siegertsbrunn.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: grafing
+  ags: "09175122"
+  name: Grafing bei München
+  lage: [11.9667, 48.05]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.grundschule-grafing.de/info-abc/schulweg
+  basis: https://www.grundschule-grafing.de/_Resources/Persistent/4/f/9/3/4f93f26a88759cad9bb4d1e711f0231794c43086/
+  hinweis: >-
+    Steht auf der Seite der Grundschule.
+
+- code: oberhaching
+  ags: "09184134"
+  name: Oberhaching
+  lage: [11.5833, 48.0167]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.oberhaching.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: ismaning
+  ags: "09184130"
+  name: Ismaning
+  lage: [11.6725, 48.2264]
+  zugang: plaene_online
+  umfang: 1
+  pflege: einmal jährlich
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://ismaning.de/wohnen-leben/standortvorteil-bildungseinrichtungen/schulweg/
+  basis: https://ismaning.de/download/schulwegplan-der-gemeinde-ismaning/
+  hinweis: >-
+    Ein Plan für die Gemeinde, jedes Jahr neu.
+
+- code: unterfoehring
+  ags: "09184147"
+  name: Unterföhring
+  lage: [11.6528, 48.1917]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.unterfoehring.de/aktuelles/schulwegplan-2026-2027.html
+  basis: https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: oberschleissheim
+  ags: "09184135"
+  name: Oberschleißheim
+  lage: [11.5667, 48.25]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.oberschleissheim.de/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: brannenburg
+  ags: "09187120"
+  name: Brannenburg
+  lage: [12.1, 47.7333]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gemeinde-brannenburg.de/schulwegplaene-fuer-brannenburg-veroeffentlicht/
+  basis: https://www.gemeinde-brannenburg.de/download/
+  hinweis: >-
+    Drei Teilpläne.
+
+- code: wessling
+  ags: "09188144"
+  name: Weßling
+  lage: [11.2525, 48.0781]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gemeinde-wessling.de/bildung-und-soziales/kinderbetreuung-und-schulen/grundschulen
+  basis: https://www.gemeinde-wessling.de/fileadmin/Gemeinde_Wessling/Dateien/Weitere/
+  hinweis: >-
+    Mit Elternbeirat und Grundschule erarbeitet.
+
+- code: zwiesel
+  ags: "09276148"
+  name: Zwiesel
+  lage: [13.2333, 49.0167]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.zwiesel.de/stadt-und-buerger/leben-arbeiten-wohnen/schulen-schulweg-bildung.html
+  basis: https://www.zwiesel.de/media/user_upload/
+  hinweis: >-
+    Ein Plan für die Stadt von 2005, noch immer verlinkt.
+
+- code: mainaschaff
+  ags: "09671140"
+  name: Mainaschaff
+  lage: [9.0833, 49.9833]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.mainaschaff.de/bildung-betreuung/schulen/sichere-schulwege-in-mainaschaff
+  basis: https://www.mainaschaff.de/fileadmin/Dateien/Website/Dateien/03_Bildung-Betreuung/
+  hinweis: >-
+    Ein Faltblatt der Gemeinde.
+
+- code: pfaffenhofen_roth
+  ags: "09775143"
+  name: Pfaffenhofen an der Roth
+  lage: [10.1607, 48.3546]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.markt-pfaffenhofen.de/fileadmin/Pfaffenhofen/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: tuerkheim
+  ags: "09778203"
+  name: Türkheim
+  lage: [10.6395, 48.0597]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.tuerkheim.de/wp-content/uploads/2024/09/
+  hinweis: >-
+    Ein Plan für die Grundschule, gültig ab September 2024.
+
+- code: traunstein
+  ags: "09189155"
+  name: Traunstein
+  lage: [12.6433, 47.8683]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.traunstein.de/Stadt-B%C3%BCrger/B%C3%BCrgerservice/Schulwegportal/Schulwegpl%C3%A4ne/
+  hinweis: >-
+    Ein Plan je Schulstandort im Schulwegportal der Stadt, als Bild auf der Seite.
+
+- code: dachau
+  ags: "09174115"
+  name: Dachau
+  lage: [11.4342, 48.2603]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: fuerstenfeldbruck
+  ags: "09179121"
+  name: Fürstenfeldbruck
+  lage: [11.2556, 48.1778]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/fuerstenfeldbruck/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor. Dazu gibt es Pläne auf den Webseiten der Schulen.
+
+- code: vilsbiburg
+  ags: "09274184"
+  name: Vilsbiburg
+  lage: [12.3475, 48.4475]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: igensdorf
+  ags: "09474140"
+  name: Igensdorf
+  lage: [11.2319, 49.6217]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: marktredwitz
+  ags: "09479136"
+  name: Marktredwitz
+  lage: [12.0667, 50.0000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: zirndorf
+  ags: "09573134"
+  name: Zirndorf
+  lage: [10.9500, 49.4500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hassfurt
+  ags: "09674147"
+  name: Haßfurt
+  lage: [10.5123, 50.0353]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schwabmuenchen
+  ags: "09772200"
+  name: Schwabmünchen
+  lage: [10.7550, 48.1789]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: coburg
+  ags: "09463000"
+  name: Coburg
+  lage: [10.9579, 50.2585]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/coburg/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: koenigsbrunn
+  ags: "09772163"
+  name: Königsbrunn
+  lage: [10.8908, 48.2689]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan mit empfohlenen Übergängen für die drei Grundschulen.

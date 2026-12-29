@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Schulwegpläne in Deutschland – wo es sie gibt und wie alt sie sind</title>
+  <meta name="description" content="Schulwegpläne deutscher Städte und Gemeinden auf einer Karte: wo es sie gibt, von wann sie sind und wo man sie findet. Im Aufbau, noch unvollständig.">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <!-- Texte: Deutsch steht hier als Standard; data-i18n / data-i18n-attr nennen die Schlüssel in
+       js/sprache/texte.js, die der Sprachumschalter (DE/EN) einsetzt. -->
+  <div id="map" aria-label="Karte" data-i18n-attr="aria-label:karte"></div>
+
+  <div class="legend" id="legend">
+    <!-- Handy-Layout: Legende startet als Streifen (Grenze wie MOBIL_BIS in js/utils/platzRechnung.js) -->
+    <script>if (matchMedia("(max-width: 760px)").matches) document.currentScript.parentElement.classList.add("collapsed");</script>
+    <div class="legend-header legend-title" data-toggle="legend-root">
+      <div class="legend-kopf">
+        <div class="legend-kopfzeile">
+          <div class="legend-heading">
+            <!-- Zeichen wie das Favicon: eine Schule und der gepunktete Weg dorthin -->
+            <svg class="legend-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M20.5 1.6 31 10.2V20.5a1.5 1.5 0 0 1-1.5 1.5H24v-5.5h-7V22h-5.5a1.5 1.5 0 0 1-1.5-1.5V10.2ZM20.5 7.4a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 1 0 0-5.8Z"/><g class="legend-logo-weg"><circle cx="20.5" cy="25.4" r="1.9"/><circle cx="15.6" cy="28.9" r="1.9"/><circle cx="9.7" cy="28.6" r="1.9"/><circle cx="4.6" cy="24.4" r="3"/></g></svg>
+            Schulwegpläne
+          </div>
+          <div id="sprachwahl" class="sprachwahl" role="group" aria-label="Sprache wählen" data-i18n-attr="aria-label:sprache.wahl">
+            <button type="button" class="is-active" data-sprache="de" lang="de" title="Deutsch" aria-pressed="true">DE</button>
+            <button type="button" data-sprache="en" lang="en" title="English" aria-pressed="false">EN</button>
+          </div>
+        </div>
+        <div class="legend-subtext"><span data-i18n="legende.untertitel">Wo es sie gibt und wie alt sie sind</span>
+          <span class="info-icon" data-tip="Gesammelt aus den Webseiten von Städten, Gemeinden, Kreisen und Schulen. Vollständig ist das nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt. Viele werden nur auf Papier verteilt." data-i18n-attr="data-tip:legende.info">i</span>
+        </div>
+      </div>
+      <button class="toggle-arrow toggle-root open" type="button" aria-expanded="true" aria-label="Legende ein-/ausklappen" data-i18n-attr="aria-label:legende.klappen"></button>
+    </div>
+
+    <div class="legend-body">
+      <div class="legend-section-divider"></div>
+      <div class="legend-section" data-section="farbe">
+        <div class="legend-section-title"><span data-i18n="farbe.titel">Was die Farbe zeigt</span></div>
+        <div class="legend-chips" id="farbe-chips" role="radiogroup" aria-label="Farbe nach" data-i18n-attr="aria-label:farbe.gruppe">
+          <button type="button" class="legend-chip is-active" data-farbe="alter" role="radio" aria-checked="true" data-i18n="farbe.alter">Alter der Pläne</button>
+          <button type="button" class="legend-chip" data-farbe="zugang" role="radio" aria-checked="false" data-i18n="farbe.zugang">Zugang</button>
+        </div>
+        <div class="legend-hint" id="farbe-hinweis"></div>
+        <div class="legend-items" id="klassen-legende"></div>
+      </div>
+
+      <div class="legend-section-divider"></div>
+      <div class="legend-section" data-section="filter">
+        <div class="filter-jahre">
+          <div class="row row--between"><span class="legend-section-title" data-i18n="filter.zeitraum">Erstellt</span><strong id="jahre-wert"></strong></div>
+          <div class="saeulen" id="jahres-saeulen"></div>
+          <div class="doppelregler">
+            <input type="range" id="jahr-von" aria-label="Jahr von" data-i18n-attr="aria-label:filter.jahr_von">
+            <input type="range" id="jahr-bis" aria-label="Jahr bis" data-i18n-attr="aria-label:filter.jahr_bis">
+          </div>
+          <div class="row row--between">
+            <label class="legend-check"><input type="checkbox" id="ohne-datum"> <span data-i18n="filter.ohne_datum">auch ohne Datum zeigen</span></label>
+            <button type="button" class="link-knopf" id="filter-zurueck" hidden data-i18n="filter.zurueck">Alle zeigen</button>
+          </div>
+          <div class="legend-hint" id="datei-hinweis" hidden></div>
+        </div>
+      </div>
+
+      <div class="legend-section-divider"></div>
+      <div class="legend-section collapsed" data-section="quellen">
+        <div class="legend-section-title" data-toggle="quellen"><span data-i18n="quellen.titel">Quellen &amp; Hinweise</span>
+          <button class="toggle-arrow section-arrow" type="button" aria-expanded="false" aria-label="Quellen ein-/ausklappen" data-i18n-attr="aria-label:quellen.klappen"></button>
+        </div>
+        <div class="legend-section-content" id="quellen-text"></div>
+      </div>
+
+      <div id="feature-count-wrapper">
+        <div class="fc-stats">
+          <span class="fc-stat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9"/></svg>
+            <span id="fc-kommunen">–</span> <span data-i18n="zaehler.kommunen">Kommunen</span></span>
+          <span class="fc-stat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v14L9 18l6 2.5 6-2.5V4l-6 2.5Z"/><path d="M9 4v14M15 6.5v14"/></svg>
+            <span id="fc-plaene">–</span> <span data-i18n="zaehler.plaene">Pläne</span></span>
+        </div>
+        <div class="fc-links">
+          <span class="fc-badge" data-tip="Im Aufbau: Weitere Kommunen kommen dazu, Angaben ohne Gewähr." data-i18n-attr="data-tip:beta.tip">Beta</span>
+          <button id="export-csv" class="fc-icon-btn" type="button" aria-label="Pläne als CSV laden" title="Gezeigte Pläne als CSV laden" data-i18n-attr="aria-label:export.label;title:export.titel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          </button>
+          <a href="https://github.com/vizsim-lab/schulwegplaene" target="_blank" rel="noopener" aria-label="Code auf GitHub" title="Code und Daten auf GitHub" data-i18n-attr="aria-label:github.label;title:github.titel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+          <a href="https://github.com/vizsim-lab/schulwegplaene/issues/new?template=plan-melden.yml" target="_blank" rel="noopener" aria-label="Schulwegplan melden" title="Fehlenden Schulwegplan melden" data-i18n-attr="aria-label:melden.label;title:melden.titel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v4M12 14h.01"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside id="kommune-detail" class="detail-panel" hidden aria-label="Schulwegpläne einer Kommune" data-i18n-attr="aria-label:panel.kommune"></aside>
+  <aside id="schule-detail" class="detail-panel" hidden aria-label="Schulwegplan einer Schule" data-i18n-attr="aria-label:panel.schule"></aside>
+
+  <button id="map-settings-toggle" class="map-settings-toggle" type="button" aria-expanded="false" aria-controls="map-settings-panel" aria-label="Karteneinstellungen" data-i18n-attr="aria-label:einstellungen">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>
+  </button>
+  <section id="map-settings-panel" class="map-settings-panel is-collapsed" aria-label="Karteneinstellungen" data-i18n-attr="aria-label:einstellungen">
+    <div class="map-settings-panel-content">
+      <strong data-i18n="einstellungen.hintergrund">Hintergrundkarte</strong>
+      <div class="basemap-grid">
+        <button class="basemap-btn selected" type="button" data-basemap="positron"><span class="basemap-preview basemap-preview-positron"></span><span class="basemap-label">Positron</span></button>
+        <button class="basemap-btn" type="button" data-basemap="osm"><span class="basemap-preview basemap-preview-osm"></span><span class="basemap-label">OSM</span></button>
+        <button class="basemap-btn" type="button" data-basemap="satellite"><span class="basemap-preview basemap-preview-satellite"></span><span class="basemap-label" data-i18n="einstellungen.luftbild">Luftbild</span></button>
+      </div>
+      <div class="terrain-row">
+        <div><strong data-i18n="einstellungen.relief">Relief</strong><p data-i18n="einstellungen.relief_text">Gelände aus Mapterhorn</p></div>
+        <label class="switch"><input type="checkbox" id="toggle-relief"><span class="switch-slider"></span></label>
+      </div>
+    </div>
+  </section>
+  <div id="bottom-left-ui-container"><div id="custom-nav-control"></div></div>
+  <div id="fehler" class="error-banner" hidden role="alert"></div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/950225057;Campus Region-Hamburg;9.909831;53.732714;;;0;
+way/757054474;Comenius-Schule Quickborn | CSQ;9.899233;53.732665;Am Freibad;3-11;0;Quickborn
+way/286139950;Dietrich-Bonhoeffer-Gymnasium;9.900804;53.737327;Ziegenweg;5;0;Quickborn
+relation/13113793;Elsensee-Gymnasium | ESG;9.905992;53.721594;Heidkampstraße;10;0;Quickborn
+way/326459416;Ernst-Barlach-Förderschule;9.897248;53.732547;Am Freibad;1;0;Quickborn
+node/7080923645;Freie Gesamtschule Quickborn;9.909453;53.732641;Feldbehnstraße;55;0;Quickborn
+node/6416594767;Freie Grundschule Quickborn;9.909505;53.732446;Feldbehnstraße;55;1;Quickborn
+way/263235173;Goethe-Schule;9.914699;53.723951;Goethestraße;52;0;
+way/286139949;Grundschule Mühlenberg;9.899261;53.737018;;;1;
+way/25466530;Waldschule;9.962242;53.754509;Kampmoorstraße;1-7;0;Quickborn

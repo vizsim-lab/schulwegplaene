@@ -1,0 +1,74 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/4832720122;Academy of English;8.211056;53.102631;Alter Postweg;125;0;Oldenburg
+way/23044537;Altes Gymnasium Oldenburg;8.210988;53.137902;Theaterwall;11;0;Oldenburg
+node/9236180963;AußerSchulischer Lernort | VSL;8.175184;53.155340;Pophankenweg;36;0;Oldenburg
+way/24008121;BBS Haarentor;8.188767;53.144388;;;0;
+relation/18717881;BBS III;8.233376;53.144362;;;0;
+way/228376471;BBS III, Standort Milchstraße;8.218032;53.147597;;;0;
+way/226383738;BBS-Wechloy;8.177894;53.163425;;;0;
+way/1526505647;Bildungszentrum für Technik und Gestaltung | BZTG;8.224138;53.147048;Straßburger Straße;2;0;Oldenburg
+node/2098692048;Fachwerk e.V. BaE koop;8.216132;53.144708;Raiffeisenstraße;24;0;Oldenburg
+way/140427716;Freie Schule Oldenburg;8.231218;53.125844;Burmesterstraße;5-7;1;Oldenburg
+relation/4524542;Freie Waldorfschule Oldenburg;8.223520;53.133091;Blumenhof;9;1;Oldenburg
+way/222324630;Förderschule Borchersweg;8.275085;53.099175;;;0;
+way/27195898;Förderschule Kleiststraße;8.202226;53.131445;Kleiststraße;43;0;Oldenburg
+way/442356146;Förderschule Sandkruger Straße;8.208678;53.095890;;;0;
+way/28419374;Graf-Anton-Günther Gymnasium (GAG);8.217887;53.133682;Schleusenstraße;4;0;Oldenburg
+way/236229058;Grundschule Alexandersfeld;8.180926;53.182955;;;1;
+way/221619806;Grundschule Auf der Wunderburg;8.222850;53.128542;;;1;
+way/88631908;Grundschule Babenend;8.196847;53.159100;Babenend;15-17;1;Oldenburg
+way/325262130;Grundschule Bloherfelde;8.156098;53.136967;Schramperweg;57;1;
+way/324315543;Grundschule Bümmerstede;8.224501;53.094035;;;1;
+way/259609258;Grundschule Bürgeresch;8.227550;53.151957;Junkerstraße;17;1;Oldenburg
+way/303224676;Grundschule Dietrichsfeld;8.195020;53.166983;Liegnitzer Straße;37;1;Oldenburg
+way/47851824;Grundschule Donnerschwee;8.242760;53.153118;;;1;
+way/89510437;Grundschule Donnerschwee;8.242689;53.152983;Donnerschweer Straße;262;1;Oldenburg
+way/89510440;Grundschule Donnerschwee;8.242348;53.152704;;;1;
+way/261422990;Grundschule Drielake;8.235170;53.136056;Schulstraße;21;1;Oldenburg
+way/320179012;Grundschule Etzhorn;8.242464;53.187917;Butjadinger Straße;355;1;Oldenburg
+way/88327712;Grundschule Haarentor;8.188574;53.148342;Schützenweg;25;1;Oldenburg
+way/239288492;Grundschule Heiligengeisttor;8.215969;53.151162;Ehnernstraße;8;1;Oldenburg
+way/54624779;Grundschule Hogenkamp;8.188980;53.119416;Hogenkamp;10;1;Oldenburg
+way/65263789;Grundschule Hogenkamp;8.189706;53.119160;;;1;
+way/88922627;Grundschule Hogenkamp;8.188830;53.119518;;;1;
+way/87449580;Grundschule Klingenbergstraße;8.235331;53.109420;Klingenbergstraße;197;1;Oldenburg
+way/24834731;Grundschule Kreyenbrück;8.213740;53.109916;;;1;
+way/25771641;Grundschule Krusenbusch;8.249409;53.097819;Dießelweg;25;1;Oldenburg
+way/31722965;Grundschule Nadorst;8.227887;53.170670;Eßkamp;6;1;Oldenburg
+way/316861671;Grundschule Ofenerdiek;8.208224;53.192351;Lagerstraße;39;1;Oldenburg
+way/146320831;Grundschule Ohmstede;8.248688;53.167130;Rennplatzstraße;182;1;Oldenburg
+way/271711174;Grundschule Paul-Maar;8.253742;53.120339;Bremer Heerstraße;250;1;Oldenburg
+way/89505172;Grundschule Röwekamp;8.209353;53.150690;Gertrudenstraße;25;1;Oldenburg
+way/24015473;Grundschule Staakenweg;8.181843;53.135359;Staakenweg;7;1;Oldenburg
+way/233301035;Grundschule Wechloy;8.168266;53.155865;Küpkersweg;16;1;Oldenburg
+node/5487960862;Grüne Schule;8.195687;53.148165;Philosophenweg;41;0;Oldenburg
+way/26700537;Gymnasium Cäcilienschule | Cäci;8.203403;53.140374;Haarenufer;11;0;Oldenburg
+way/24016441;Gymnasium Eversten Oldenburg | GEO;8.172354;53.139791;;;0;
+way/27194035;Helene-Lange-Schule | IGS Marschweg | HLS;8.202794;53.130709;Marschweg;38;0;Oldenburg
+relation/15045746;Herbartgymnasium Oldenburg;8.196830;53.137180;;;0;
+way/26738153;Herbartgymnasium Oldenburg Außenstelle | HGO;8.187866;53.134938;Hauptstraße;120;0;Oldenburg
+way/26700538;Herbartgymnasium Oldenburg Hauptstelle | HGO;8.206292;53.140092;Herbartstraße;4;0;Oldenburg
+way/22969712;Hermann-Ehlers-Schule (Grundschule);8.197591;53.132014;Feststraße;12;1;
+way/617819192;IGS Flötenteich;8.234985;53.165465;Hochheider Weg;169;0;Oldenburg
+way/24972837;IGS Kreyenbrück;8.219820;53.116502;;;0;
+way/24972841;Integrierte Gesamtschule Kreyenbrück | IGS Kreyenbrück;8.223411;53.111143;;;0;
+way/69589068;Katholische Grundschule Eversten;8.177081;53.131738;Lerigauweg;58;1;Oldenburg
+way/156325052;Katholische Grundschule Harlingerstraße;8.215227;53.160319;Harlingerstraße;14;1;Oldenburg
+way/220047934;LUFA Nord-West Internat;8.173790;53.163429;;;0;
+way/88891407;Landesbildungszentrum für Hörgeschädigte;8.173505;53.129221;Lerigauweg;39;0;Oldenburg
+way/27299162;Liebfrauenschule Oldenburg | LFS;8.203081;53.143835;Auguststraße;31;0;Oldenburg
+node/751272472;Niedersächsisches Studieninstitut | Nds. Studieninstitut für kommunale Verwaltung - Bildungszentrum Oldenburg;8.218099;53.143536;;;0;
+way/238282229;Oberschule Alexanderstraße;8.212081;53.153672;;;0;
+node/87137326;Oberschule Alexanderstraße / Neues Gymnasium;8.211947;53.154126;Alexanderstraße;90;0;Oldenburg
+way/24016360;Oberschule Eversten;8.175033;53.138884;;;0;
+way/42226320;Oberschule Osternburg;8.219339;53.129069;;;0;
+way/24016474;Oldenburg Kolleg/Abendgymnasium;8.168599;53.138560;;;0;
+node/10559895256;Oldenburger Jugendwerkstatt | OJW;8.174848;53.155528;Pophankenweg;36;0;Oldenburg
+node/4711415861;Paracelsus Heilpraktikerschule;8.221852;53.141752;;;0;
+relation/14742435;Paulus-Schule;8.199637;53.146577;Margaretenstraße;46;0;Oldenburg
+way/233301236;Paulus-Schule;8.200873;53.147280;;;0;
+node/4333838803;Pädagogisch Therapeutisches Zentrum;8.275780;53.099640;Borchersweg;80;0;Oldenburg
+way/237448230;Schulzentrum Ofenerdiek;8.208832;53.190182;Lagerstraße;32;0;
+way/233584236;Wallschule;8.209096;53.142775;;;1;
+way/1026904950;Zentrales Aus- und Weiterbildungszentrum EWE | ZAW;8.248119;53.153592;;;0;
+node/1348566795;bba Oldenburg;8.223444;53.141655;Güterstraße;1;0;Oldenburg

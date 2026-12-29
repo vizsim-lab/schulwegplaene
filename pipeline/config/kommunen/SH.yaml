@@ -1,0 +1,396 @@
+# Schulwegpläne in Schleswig-Holstein – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: kiel
+  ags: "01002000"
+  name: Kiel
+  lage: [10.1349, 54.3213]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schul_und_kinderwege.php
+  hinweis: >-
+    Für viele Schulen, PDF je Schule über die Karte. Einzeln erfasst sind die Pläne, die Schulen
+    selbst zeigen.
+
+- code: flensburg
+  ags: "01001000"
+  name: Flensburg
+  lage: [9.4367, 54.7819]
+  zugang: plaene_online
+  umfang: 16
+  pflege: jährlich geprüft
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.flensburg.de/Kultur-Bildung-Sport/Bildungsb%C3%BCro/Schulwege-Schulwegpl%C3%A4ne/
+  basis: https://www.flensburg.de/
+  hinweis: >-
+    Fachleute prüfen die Wege mindestens einmal im Jahr, das Jahr steht bei jedem Plan. Auch für die
+    dänischen Schulen.
+
+- code: norderstedt
+  ags: "01060063"
+  name: Norderstedt
+  lage: [10.0103, 53.7064]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.norderstedt.de/Soziales-und-Familie/Schule-und-Bildung/Sicherer-Schulweg/
+  basis: https://www.norderstedt.de/media/custom/
+  hinweis: >-
+    Für alle Grundschulen, nach und nach erneuert.
+
+- code: bad_oldesloe
+  ags: "01062004"
+  name: Bad Oldesloe
+  lage: [10.3742, 53.8117]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.badoldesloe.de/Kurzmen%C3%BC/Vorschau/Schulwegplanung.php?object=tx,2965.57226
+  basis: https://www.badoldesloe.de/output/
+  hinweis: >-
+    Kartengrundlagen für die Schulwegpläne, an denen auch die Kinder mitgearbeitet haben.
+
+- code: wentorf
+  ags: "01053129"
+  name: Wentorf bei Hamburg
+  lage: [10.2533, 53.4931]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wentorf.de/Themen/Bauen-Planen/Verkehr-und-Mobilit%C3%A4t/Schulwegplan/
+  basis: https://www.wentorf.de/Themen/Bauen-Planen/Verkehr-und-Mobilit%C3%A4t/Schulwegplan/
+  hinweis: >-
+    Pläne von 2024, dazu eine interaktive Karte.
+
+- code: niebuell
+  ags: "01054088"
+  name: Niebüll
+  lage: [8.8297, 54.7881]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.niebuell.de/fileadmin/user_upload/Lebenswert/Schulen/
+  hinweis: >-
+    Eine Stadtkarte mit den Gefahrenpunkten auf dem Weg zur Alwin-Lensch-Schule.
+
+- code: buedelsdorf
+  ags: "01058034"
+  name: Büdelsdorf
+  lage: [9.6833, 54.3167]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.buedelsdorf.de/Bildung-Familie-Soziales/Schulen/Schulwegeplan-Astrid-Lindgren-Schule/
+  basis: https://www.buedelsdorf.de/output/
+  hinweis: >-
+    Ein Plan für die Grundschule, Fassung 2026.
+
+- code: wedel
+  ags: "01056050"
+  name: Wedel
+  lage: [9.7, 53.5833]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.wedel.de/fileadmin/user_upload/media/pdf/Kultur_und-Bildung/Schulen/
+  hinweis: >-
+    Auf den Seiten der Schulen als Schulwegplan verlinkt, in den Dateinamen heißen sie Schulbezirke.
+
+- code: buechen
+  ags: "01053020"
+  name: Büchen
+  lage: [10.6167, 53.4833]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.amt-buechen.de/fileadmin/user_upload/public/downloads/bildung/
+  hinweis: >-
+    Ein Plan beim Amt Büchen.
+
+- code: oststeinbek
+  ags: "01062053"
+  name: Oststeinbek
+  lage: [10.1664, 53.5442]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oststeinbek.de/leben-erleben/kinderbetreuung-bildung/grundschule/der-schulweg
+  basis: https://www.oststeinbek.de/fileadmin/Gemeinde/Dateien/Grundschule/
+  hinweis: >-
+    Heißt hier Schulwegsicherungsplan.
+
+- code: harrislee
+  ags: "01059120"
+  name: Harrislee
+  lage: [9.3915, 54.8047]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de für die Zentralschule. Er schlägt für eine Adresse
+    Wege zur Schule vor.
+
+- code: luebeck
+  ags: "01003000"
+  name: Lübeck
+  lage: [10.6864, 53.8697]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: neumuenster
+  ags: "01004000"
+  name: Neumünster
+  lage: [9.9900, 54.0714]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: albersdorf
+  ags: "01051001"
+  name: Albersdorf
+  lage: [9.2891, 54.1420]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: brunsbuettel
+  ags: "01051011"
+  name: Brunsbüttel
+  lage: [9.1386, 53.8964]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weddingstedt
+  ags: "01051122"
+  name: Weddingstedt
+  lage: [9.0890, 54.2359]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: husum
+  ags: "01054056"
+  name: Husum
+  lage: [9.0511, 54.4769]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: boenningstedt
+  ags: "01056005"
+  name: Bönningstedt
+  lage: [9.9045, 53.6676]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: quickborn
+  ags: "01056041"
+  name: Quickborn
+  lage: [9.8972, 53.7333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: heikendorf
+  ags: "01057025"
+  name: Heikendorf
+  lage: [10.2081, 54.3722]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: preetz
+  ags: "01057062"
+  name: Preetz
+  lage: [10.2822, 54.2367]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: felde
+  ags: "01058050"
+  name: Felde
+  lage: [9.9310, 54.2984]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: molfsee
+  ags: "01058107"
+  name: Molfsee
+  lage: [10.0655, 54.2642]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: juebek
+  ags: "01059044"
+  name: Jübek
+  lage: [9.3927, 54.5573]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: treia
+  ags: "01059092"
+  name: Treia
+  lage: [9.3152, 54.5140]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eggebek
+  ags: "01059107"
+  name: Eggebek
+  lage: [9.3708, 54.6186]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schafflund
+  ags: "01059158"
+  name: Schafflund
+  lage: [9.1961, 54.7580]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wanderup
+  ags: "01059174"
+  name: Wanderup
+  lage: [9.3381, 54.6886]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: alveslohe
+  ags: "01060002"
+  name: Alveslohe
+  lage: [9.9137, 53.7904]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: horst
+  ags: "01061044"
+  name: Horst
+  lage: [9.6183, 53.8111]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: itzehoe
+  ags: "01061046"
+  name: Itzehoe
+  lage: [9.5164, 53.9250]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kellinghusen
+  ags: "01061049"
+  name: Kellinghusen
+  lage: [9.7167, 53.9500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: steinburg
+  ags: "01062091"
+  name: Steinburg
+  lage: [10.3867, 53.7047]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: pinneberg
+  ags: "01056039"
+  name: Pinneberg
+  lage: [9.8009, 53.6591]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.pinneberg.de/stadtleben/kita-schule/schule/schulwegsicherung
+  hinweis: >-
+    Laut Stadt erstellt jede Schule mit Eltern, Polizei und Verwaltung einen Plan. Im Netz sind sie
+    nicht zu finden.
+
+- code: amt_foehr_amrum
+  ags: "010545488"
+  name: Amt Föhr-Amrum
+  lage: [8.5667, 54.7000]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.amtfa.de/seite/740836/schulwegsicherung.html
+  hinweis: >-
+    Bisher nur der Plan der Rüm-Hart-Schule in Wyk auf Föhr. Die Legende liegt als eigene Datei
+    daneben.
+
+- code: amt_bordesholm
+  ags: "010585889"
+  name: Amt Bordesholm
+  lage: [10.0167, 54.1833]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bordesholm.de/leben-erleben/schule-und-schulverband/schuelerbefoerderung-1
+  hinweis: >-
+    Ein Plan für alle Schulen, laut Webseite von 2013.

@@ -1,0 +1,26 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+relation/1616442;Adolf-Kolping-Berufskolleg;6.716545;50.913306;Ina-Seidel-Straße;11;0;Kerpen
+way/160749542;Adolf-Kolping-Berufskolleg | AKBK;6.716545;50.913306;Ina-Seidel-Straße;11;0;Kerpen
+way/46259724;Albert-Schweitzer-Schule;6.764662;50.850976;Waldstraße;26;1;Kerpen
+way/26384880;Albertus-Magnus-Grundschule;6.696483;50.878888;Albertus-Magnus-Straße;5;1;Kerpen
+node/1651426325;Berufkolleg Bauwirtschaft, Ausbildungszentrum Bauindustrie;6.676739;50.878322;Humboldtstraße;30-36;0;Kerpen
+way/1423094100;Caritas Akademie Rhein-Erft;6.714158;50.917824;Im Gleisdreieck;2;0;Kerpen
+way/436378331;Europagymnasium Kerpen | Europaschule Gymnasium der Stadt Kerpen;6.689235;50.879059;Philipp-Schneider-Straße;12-20;0;Kerpen
+way/289165856;Evangelische Grundschule Kerpen;6.697938;50.871248;Kölner Straße;29-35;1;Kerpen
+way/1314770426;Gemeinschaftsgrundschule Clemensschule;6.717537;50.910895;Am Schulberg;1;1;Kerpen
+way/179213395;Gemeinschaftsgrundschule Mühlenfeldschule;6.676673;50.912280;Paul-Klee-Straße;2-8;1;Kerpen
+way/427831941;Gemeinschaftsgrundschule Rathausschule;6.708102;50.914781;Rathausstraße;5;1;Kerpen
+way/46259727;Gemeinschaftsgrundschule Türnich;6.751224;50.859380;Rosentalstraße;14,16;1;Kerpen
+way/557274187;Gemeinschaftsgrundschule Ulrichschule;6.672533;50.903740;Hegelstraße;2-10;1;Kerpen
+way/109109136;Gemeinschaftshauptschule Adolph-Kolping.Schule;6.687749;50.870385;Schulstraße;30-32;0;Kerpen
+way/291584370;Gemeinschaftshauptschule Horrem;6.713322;50.912752;Mühlengraben;5-7;0;Kerpen
+way/1526338843;Grundschule im Park;6.583979;50.857366;Broichstraße;10;1;Kerpen
+node/7580085288;Helen Doron LC Kerpen;6.675434;50.903345;Hüttenstraße;8;0;Kerpen
+way/1111068580;Katholische St.-Elisabeth-Grundschule | Grundschule Blatzheim;6.636079;50.850507;Kunibertusstraße;51-61;1;Kerpen
+way/288962222;Martinusschule;6.701145;50.864763;Pestalozzistraße;42;0;Kerpen
+way/427831939;Praha Gesundheitsschulen Rheinland;6.706304;50.915663;Rathausstraße;20-22;0;Kerpen
+way/1268308259;Realschule Mater Salvatoris;6.720068;50.912527;Theresia-von-Wüllenweber-Straße;28;0;Kerpen
+node/3275181200;Realschule der Stadt Kerpen und Willy-Brandt-Gesamtschule;6.691264;50.910878;Bruchhöhe;27;0;Kerpen
+node/4766841040;Seat-Akademie;6.682681;50.892352;Heinrich-Hertz-Straße;9;0;
+way/288943507;Theodor-Heuss-Schule;6.700373;50.868564;Broichmühlenstraße;41-49;1;Kerpen
+relation/5559609;Willy-Brandt-Gesamtschule;6.691339;50.910839;Bruchhöhe;27;0;Kerpen

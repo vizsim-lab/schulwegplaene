@@ -1,0 +1,20 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/31451854;A-Bau;9.281013;48.383177;;;0;
+way/31451830;B-I-Bau;9.281591;48.383399;;;0;
+way/31451841;B-II-Bau;9.281505;48.383025;;;0;
+way/261689506;E-Bau;9.280720;48.383648;;;0;
+way/31451828;F-Bau;9.282241;48.383657;;;0;
+relation/85085;Freibühlschule;9.280954;48.383539;;;0;
+way/141768337;Freie Waldorfschule;9.280501;48.382007;;;0;
+relation/83159;Freie Waldorfschule auf der Alb;9.280308;48.381976;;;0;
+way/31451899;G-Bau;9.280193;48.383322;;;0;
+way/31470594;Gewächshaus;9.280449;48.381674;;;0;
+way/261689495;Haus 1;9.280541;48.382474;Freibühlstraße;1;0;Engstingen
+way/31409814;Haus 2;9.279699;48.382226;;;0;
+way/31409816;Haus 3;9.279749;48.381906;;;0;
+way/31409821;Haus 4;9.280264;48.382036;;;0;
+way/102322388;Haus 5;9.279987;48.381555;;;0;
+way/261689500;Holzwerkstatt;9.280656;48.382018;;;0;
+way/31409826;Saal;9.280152;48.382567;;;0;
+way/141768342;Schulzentrum Freibühlschule;9.280927;48.383686;;;0;
+relation/3665162;Steinbühlschule;9.300655;48.387082;Sternbergstraße;20;0;Engstingen

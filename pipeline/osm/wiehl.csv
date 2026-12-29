@@ -1,0 +1,7 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/42143145;Dietrich-Bonhoeffer-Gymnasium;7.556803;50.949203;Hauptstraße;81;0;Wiehl
+node/4007971926;Gemeinschaftsgrundschule;7.454784;50.941973;;;1;
+way/402338412;Gemeinschaftsgrundschule Wiehl;7.550903;50.950320;Warthstraße;1;1;Wiehl
+node/4680581801;Grundschule Marienhagen;7.579536;50.983630;;;1;
+way/335754466;Grundschule Oberwiehl;7.586808;50.945848;Eckenhagener Straße;6;1;Wiehl
+relation/5812479;Hugo Kükelhaus Schule;7.508688;50.973143;Fritz-Rau-Straße;1;0;Wiehl

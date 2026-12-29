@@ -1,0 +1,231 @@
+osm;namen;lon;lat;strasse;nummer;grundschule
+way/172516143;Albert-Schweitzer-Schule;9.168295;48.831779;Lothringer Straße;13A;0
+way/23034591;Albert-Schweitzer-Schule und Paulinenpflege;9.095963;48.721210;Thingstraße;50;0
+way/24375826;Albertus-Magnus-Gymnasium;9.246695;48.815717;In den Ringelgärten;90;0
+way/95739911;Albschule Degerloch;9.163615;48.742885;Wurmlinger Straße;61;0
+way/241847003;Alexander-Fleming-Schule;9.184189;48.798972;Hedwig-Dohm-Straße;1;0
+way/333901627;Altenburgschule;9.207827;48.811024;Auf der Altenburg;10;0
+way/333901628;Altenburgschule;9.209101;48.811283;Auf der Altenburg;8;0
+way/383719793;Altenburgschule Standort Reiterkaserne;9.210619;48.812661;;;0
+way/1138980636;Ameisenbergschule;9.194782;48.784017;Ameisenbergstraße;2;0
+way/282513161;Auschule;9.263186;48.771644;Augsburger Straße;541-543;0
+way/1080378221;Außenstelle Hattenbühlschule;9.157495;48.806822;Sartoriusstraße;3;0
+node/617017812;Bachschule;9.158123;48.806112;;;0
+way/310630614;Berger Schule;9.201898;48.788459;Schwarenbergstraße;34;0
+node/571183958;Bertha-von-Suttner-Gemeinschaftsschule;9.211363;48.840095;Adalbert-Stifter-Straße;40;0
+way/147639664;Bertha-von-Suttner-Gemeinschaftsschule;9.209585;48.838938;Adalbert-Stifter-Straße;40;0
+way/1139019134;Berufliches Schulzentrum Nord / Werner-Siemens-Schule;9.179099;48.797854;Heilbronner Straße;153-155;0
+way/34112294;Berufsfachschule für Altenpflege;9.163717;48.778296;Silberburgstraße;93;0
+node/12346356736;Berufskolleg für Design;9.173459;48.774962;;;0
+node/11178445337;Betty-Hirsch-Schulzentrum;9.138000;48.778513;Am Kräherwald;271;0
+way/1194770624;Bildungszentrum Klinikum Stuttgart;9.169056;48.782948;;;0
+way/1145613774;Bine;9.225587;48.796635;;;0
+way/94397797;Birken-Realschule;9.232446;48.748290;Bruno-Frank-Straße;14;0
+way/24604839;Bismarckschule;9.157151;48.811578;Wiener Straße;76;0
+relation/23771;Bodelschwinghschule;9.128485;48.731726;Hengstäcker;3;0
+node/326256298;Brunnen-Realschule;9.216692;48.806694;Wilhelmstraße;32;0
+way/194888858;Carl-Benz-Schule;9.215299;48.816556;Weckherlinstraße;8;0
+node/10814309407;ComputerSpielSchule;9.209646;48.787805;;;0
+node/6447173238;DAA Berufliche Schulen Stuttgart (Deutsche Angestellten Akademie);9.189403;48.801701;Nordbahnhofstraße;147;0
+way/93792275;Deutsch-Französische Grundschule;9.211967;48.746914;Silberwaldstraße;22;1
+node/259606086;Dietrich Bonhoeffer Schule;9.222406;48.812250;;;0
+relation/1550186;Dillmann-Gymnasium;9.163335;48.779512;Forststraße;43;0
+way/285301413;Diätschule;9.163618;48.759677;Eierstraße;53;0
+node/14233834601;Eberhard-Ludwigs-Gymnasium;9.161378;48.787459;Herdweg;72;0
+way/150792563;Eberhard-Ludwigs-Gymnasium;9.161297;48.787477;Herdweg;72;0
+way/339786446;Eberhard-Ludwigs-Gymnasium Außenstelle;9.163968;48.785980;Herdweg;49A;0
+way/123201421;Eichendorffschule;9.237048;48.804663;Ebitzweg;57;0
+way/144318527;Elektro Technologie Zentrum | etz;9.214387;48.810189;Krefelder Straße;12;0
+way/143096949;Elise von König-Schule | Elise von König‐Gemeinschaftsschule;9.221481;48.819515;Nagoldstraße;7;0
+way/228830407;Elly-Heuss-Knapp Gymnasium;9.242355;48.802732;Remstalstraße;35;0
+way/29103574;Ernst-Abbe-Schule;9.191328;48.835251;Rotweg;127;0
+node/313063427;Eschbach Gymnasium;9.211218;48.839654;Adalbert-Stifter-Straße;40;0
+way/43694648;Ev. Ferienwaldheim Altenberg;9.179064;48.759840;Altenbergstraße;62;0
+way/25862723;Ev. Heidehof-Gymnasium;9.200342;48.775311;;;0
+way/32482860;Ev. Heidehof-Gymnasium;9.201239;48.776084;;;0
+way/25862918;Evangelisches Heidehof-Gymnasium;9.200139;48.775691;Heidehofstraße;49;0
+way/42626311;Evangelisches Mörike-Gymnasium Evangelische Mörike-Realschule;9.165521;48.764865;Arminstraße;30;0
+way/1139027365;Falkertschule;9.164681;48.778614;Falkertstraße;27;0
+way/1530694813;Fanny-Leicht-Gymnasium;9.117266;48.731184;Fanny-Leicht-Straße;13;0
+way/91615115;Fasanenhofschule;9.156223;48.711596;Markus-Schleicher-Straße;15;0
+way/153190595;Ferdinand-Porsche-Gymnasium;9.193432;48.831662;Haldenrainstraße;136;0
+way/46657538;Filderschule;9.170328;48.745270;Leinfeldener Straße;61;0
+way/24019679;Franz-Schubert-Schule;9.129626;48.778847;Schumannstraße;8/10;0
+way/273253721;Freie Aktive Schule Stuttgart | FAS;9.169348;48.734389;Bopseräcker;30-33;0
+way/42739779;Freie Evangelische Schule Stuttgart;9.129129;48.730006;;;0
+way/515825410;Freie Waldorfschule Uhlandshöhe;9.194268;48.782269;;;0
+way/26368131;Freie Waldorfschule am Kräherwald;9.153178;48.790478;Rudolf-Steiner-Weg;10;0
+way/285399165;Friedrich-Eugens-Gymnasium;9.161971;48.778700;Silberburgstraße;86;0
+way/95740051;Fritz-Leonhardt-Realschule;9.163993;48.742587;Wurmlinger Straße;63;0
+node/12273183670;Fritz-Nuss-Schule | Olgäle;9.171792;48.784318;Kriegsbergstraße;62;0
+way/32906270;Fuchsrainschule;9.202780;48.769914;Gablenberger Weg;25;0
+node/2607786538;Galileo Grundschule;9.188675;48.774841;Alexanderstraße;22;1
+way/120860999;Gemeinschaftsschule Weilimdorf;9.094464;48.802144;Engelbergstraße;81;0
+way/1341318287;Geschwister-Scholl-Gymnasium | GSG;9.221967;48.737474;Richard-Schmid-Straße;25;0
+way/34112963;Gewerbliche Schule im Hoppenlau;9.164427;48.780862;Rosenbergstraße;17;0
+way/425391781;Gottlieb-Daimler-Gymnasium;9.234831;48.801068;Kattowitzer Straße;8;0
+way/111282389;Griechisches Lyzeum Stuttgart;9.167556;48.826781;Schwieberdinger Straße;9;0
+way/78355745;Grund- und Werkrealschule Gablenberg;9.208362;48.780039;Pflasteräckerstraße;25;0
+way/31465043;Grund- und Werkrealschule Ostheim;9.202421;48.787853;Landhausstraße;115;0
+way/144667328;Grundschule Birkach;9.206170;48.722693;;;1
+way/51858047;Grundschule Birkach;9.206315;48.722881;Moosheimer Straße;11;1
+way/414028191;Grundschule Burgholzhof;9.188969;48.816929;James-F.-Byrnes-Straße;3;1
+node/477816018;Grundschule Gaisburg;9.217612;48.783522;;;1
+way/67342143;Grundschule Heumaden;9.232344;48.741554;Lange Morgen;19;1
+way/1283353714;Grundschule Hofen;9.225868;48.833979;;;1
+way/26154049;Grundschule Kaltental;9.131675;48.743495;Fuchswaldstraße;43;1
+way/148115151;Grundschule Mühlhausen;9.233826;48.843662;Aldinger Straße;131;1
+way/125821464;Grundschule Obertürkheim;9.270234;48.763497;Uhlbacher Straße;18;1
+way/597870606;Grundschule Riedenberg;9.221606;48.738344;Klara-Neuburger-Straße;2;1
+way/93889378;Grundschule Uhlbach;9.281481;48.775111;Luise-Benger-Straße;10;1
+way/146862803;Grundschule Zazenhausen;9.192883;48.841963;;;1
+way/437970037;Grundschule am Stadtpark;9.153982;48.829070;Marconistraße;65;1
+way/905793115;Grund‐ und Werkrealschule Gablenberg – Außenstelle;9.210662;48.781928;;;0
+way/24832305;Gustav-Werner-Schule;9.189817;48.829258;Fürfelder Straße;22;0
+node/6447173239;HFH Fernstudium (Hamburger Fern Hochschule);9.189393;48.801815;Nordbahnhofstraße;147;0
+way/357238786;Haldenrainschule;9.181577;48.831532;Schwabbacher Straße;25E;0
+way/30054852;Hasenbergschule;9.153691;48.775343;Bebelstraße;28;0
+way/24605116;Hattenbühlschule;9.153109;48.816971;Linzer Straße;90;0
+relation/2237821;Hedwig-Dohm-Schule;9.184899;48.798926;Hedwig-Dohm-Straße;3;0
+way/23034551;Hegel-Gymnasium;9.102877;48.723436;Krehlstraße;65;0
+node/1608510035;Helene-Fernau-Horn-Schule;9.206712;48.837493;Adalbert-Stifter-Straße;52a;0
+way/504543305;Helene-Fernau-Horn-Schule;9.109582;48.746864;;;0
+way/72401392;Helene-Schoettle-Schule;9.229651;48.827673;Kolpingstraße;88;0
+way/100464356;Herbert-Hoover-Schule;9.226492;48.843087;Aalstraße;43;0
+way/1077115894;Herbert-Hoover-Schule (Außenstelle);9.207831;48.838359;Adalbert-Stifter-Straße;50;0
+way/25845936;Heusteigschule;9.172766;48.766188;;;0
+way/360759480;Hohensteinschule;9.172024;48.827126;;;0
+way/673668075;Hölderlin-Gymnasium | HöGy;9.161646;48.785388;Hölderlinstraße;28;0
+way/135706141;Hölderlin-Gymnasium Außenstelle;9.163702;48.785737;Herdweg;49;0
+way/554864989;Hölderlin-Gymnasium Außenstelle Herdweg;9.163886;48.785801;;;0
+relation/3950806;Immenhoferschule. Schule für Schwerhörige;9.176484;48.761412;Immenhofer Straße;70;0
+way/109330177;Institut français Stuttgart;9.168311;48.778070;Schloßstraße;51;0
+way/26665445;Internationale Schule Stuttgart;9.163809;48.739359;;;0
+way/341628056;Jahn-Realschule;9.217219;48.808200;Überkinger Straße;48;0
+way/1138974908;Jakobschule;9.181543;48.771875;Jakobstraße;11;0
+way/122586051;Johann-Friedrich-von-Cotta-Schule;9.212766;48.792265;Sickstraße;165;0
+way/109483961;Johannes-Brenz-Schule;9.169614;48.776928;Hohe Straße;11;0
+node/1485659894;Johannes-Gutenberg-Schule;9.205747;48.817867;Rostocker Straße;25;0
+way/122387060;Johannes-Kepler-Gymnasium;9.217874;48.807322;Daimlerstraße;8;0
+relation/1918093;Jörg-Ratgeb-Schule;9.231489;48.832562;Seeadlerstraße;3;0
+way/95415899;Karl-Schubert-Schule;9.172956;48.753395;;;0
+way/30114218;Karls-Gymnasium;9.171297;48.769137;Tübinger Straße;38;0
+way/266706878;Kaufmännische Schule 1 | Wirtschaftsoberschule;9.162388;48.770468;Hasenbergstraße;22;0
+way/266706884;Kaufmännische Schule 1 | Wirtschaftsoberschule;9.162046;48.770617;Hasenbergstraße;26;0
+node/10616676106;Kaufmännische Schule Stuttgart Nord;9.179026;48.797516;Heilbronner Straße;155;0
+way/84594906;Kaufmännische Schule Stuttgart-Süd;9.174710;48.761235;Zellerstraße;37;0
+way/24604883;Kerschensteinerschule;9.156128;48.813821;Steiermärker Straße;72;0
+way/24019720;Kirchhaldenschule;9.125902;48.781866;Corelliweg;7;0
+node/1608509842;Kreuzsteinschule;9.212278;48.839690;;;0
+way/364933762;Königin-Charlotte-Gymnasium | KCG;9.153217;48.731005;Sigmaringer Straße;85;0
+way/452118436;Königin-Katharina-Stift-Gymnasium;9.185274;48.781255;;;0
+way/24703759;Königin-Olga-Stift Gymnasium;9.163677;48.775243;Johannesstraße;18;0
+way/326914476;Körschtalschule Stuttgart-Plieningen;9.210489;48.706839;Paracelsusstraße;44;0
+node/7790812625;Landwirtschaftliche Schule Hohenheim;9.118355;48.724186;;;0
+way/84595096;Lehenschule;9.176398;48.761680;Römerstraße;91;0
+way/24604865;Leibniz-Gymnasium;9.155739;48.812244;Klagenfurter Straße;75;0
+way/409989974;Lerchenrainschule;9.157352;48.757067;;;1
+node/269571290;Linden Realschule;9.248354;48.777157;Lindenschulstraße;20;0
+way/30138046;Louis-Leitz-Schule;9.163170;48.812254;Wiener Straße;51;0
+node/10951331300;Louis-Leitz-Schule Außenstelle;9.175780;48.811632;;;0
+node/6139290218;Louis-Leitz-Schule Außenstelle Burgenlandstraße;9.164585;48.812435;Burgenlandstraße;44c;0
+way/24789408;Luginslandschule;9.251843;48.790501;Margaretenstraße;71;0
+node/5912489626;Margarete-Steiff-Schule;9.128488;48.732602;Hengstäcker;6;0
+way/124383923;Maria-Montessori-Schule Hausen;9.086099;48.817016;Beim Fasanengarten;9;0
+way/25212951;Marienschule;9.170855;48.765443;Römerstraße;16;0
+way/108046116;Martin-Luther-Schule;9.224906;48.803612;Martin-Luther-Straße;57;0
+way/1287468884;Martin-Luther-Schule;9.224917;48.803976;;;0
+way/136038457;Max-Eyth-Schule;9.168889;48.776140;Fritz-Elsas-Straße;29;0
+way/120141327;Merz Internat;9.199042;48.767089;Gänsheidestraße;125;0
+way/356580522;Merz-Schule;9.202281;48.765311;Albrecht-Leo-Merz-Weg;2;0
+relation/21815340;Michael-Bauer-Schule;9.123177;48.738523;;;0
+node/1367818510;Mönchfeldschule;9.226360;48.843258;;;0
+way/1139021662;Mühlbachhofschule;9.171834;48.795544;Parlerstraße;100;0
+way/1139019133;Neckar-Realschule;9.180571;48.798551;Heilbronner Straße;159;0
+way/24604854;Neues Gymnasium Leibniz;9.156211;48.811304;Klagenfurter Straße;71;0
+node/10951331299;Neues Gymnasium Leibniz Außenstelle;9.175698;48.811536;Siemensstraße;52;0
+way/9728966;Neues Gymnasium Leibniz Interimsgebäude | NGL;9.152925;48.770747;Ludwigstraße;111;0
+way/537168700;Paracelsus-Gymnasium Hohenheim;9.211519;48.705524;Paracelsusstraße;36;0
+way/385232574;Park-Realschule & Grundschule Stammheim;9.153524;48.847636;Fliegenweg;4;1
+way/81113910;Patch Elementary School;9.074815;48.736373;;;0
+way/81113902;Patch Middle School;9.075149;48.735278;;;0
+way/31433453;Pelikanschule;9.232259;48.833360;Pelikanstraße;71;0
+way/40401731;Pestalozzischule;9.099873;48.723417;Krehlstraße;60;0
+way/478820616;Pfaffenwaldschule;9.110417;48.746393;;;0
+way/91677959;Pfaffenwaldschule;9.110511;48.746331;An der Betteleiche;1;0
+way/1062089237;Pragschule;9.181000;48.795080;Friedhofstraße;74;0
+way/25846130;Raichberg-Realschule;9.210268;48.783202;Schönbühlstraße;90;0
+way/28829081;Raichberg-Realschule;9.210851;48.783230;;;0
+way/28829082;Raichberg-Realschule;9.209791;48.783109;Schönbühlstraße;90;0
+node/274993079;Raitelsbergschule;9.214467;48.791819;Röntgenstraße;5;0
+way/1083765044;Rappachschule;9.090928;48.807912;Sandbuckel;45;0
+way/391713188;Realschule Feuerbach;9.147669;48.805103;Hohewartstraße;95;0
+way/1077050498;Realschule Ostheim;9.202855;48.787857;Landhausstraße;117;0
+way/212106903;Reisachschule;9.122085;48.817115;Maierwaldstraße;14;0
+relation/23093649;Riedseeschule | Karlsschule;9.148398;48.728635;Vaihinger Straße;30;0
+way/153191985;Rilke-Realschule;9.195768;48.830190;Tapachstraße;60;0
+relation/5371087;Robert-Bosch-Schule;9.171675;48.826773;Hohensteinstraße;25;0
+way/385374908;Robert-Bosch-Schule;9.172359;48.826759;;;0
+way/40403292;Robert-Koch Realschule;9.104994;48.723313;Vischerstraße;21;0
+relation/3826762;Robert-Mayer-Schule;9.167677;48.775718;;;0
+way/1072665256;Robert-Mayer-Schule;9.167672;48.775700;Weimarstraße;26;0
+way/405780588;Robinson Barracks Elementary Middle School;9.196528;48.822617;;;0
+way/100305713;Rosenschule;9.171273;48.833689;Markgröninger Straße;38;0
+way/395943977;Rosensteinschule;9.191461;48.800578;Nordbahnhofstraße;120;0
+way/432471902;Salzäckerschule;9.156717;48.721658;Rulfinger Straße;35;0
+way/252929625;Schickhardt Gemeinschaftsschule | Schickhardschule;9.160879;48.765531;Schickhardtstraße;30;0
+way/32260011;Schickhardt Gemeinschaftsschule | Schickhardschule;9.161343;48.765630;Schickhardtstraße;30;0
+way/252929627;Schickhardt-Gymnasium;9.160534;48.765314;Schickhardtstraße;26;0
+node/1494535179;Schillerschule;9.224166;48.805945;;;0
+way/224655574;Schloss-Realschule für Mädchen;9.166962;48.777407;Schloßstraße;53c;0
+way/1139027363;Schloß-Realschule | Schloß-Realschule für Jungen;9.165125;48.778349;Breitscheidstraße;28;0
+way/158614015;Schule Im Sonnigen Winkel;9.152079;48.785790;Im Sonnigen Winkel;17;1
+way/1419119972;Schulhof Grundschule Uhlbach;9.281234;48.775202;;;1
+way/42580110;Schulzentrum Hengstäcker;9.128830;48.732348;;;0
+way/1331386080;Schulzentrum Neugereut;9.231215;48.833000;;;0
+way/1140357702;Schwabschule | Grundschule;9.156535;48.774715;Bismarckstraße;30;1
+way/22974214;Schönbuchschule;9.113241;48.716761;;;0
+way/7972013;Schönbuchschule;9.113092;48.716576;Dürrlewangstraße;20;0
+way/129002583;Seelach Schule;9.111995;48.814835;;;0
+way/24834119;Silcherschule;9.181950;48.830968;Schwabbacher Straße;25;0
+way/24264759;Solitude-Gymnasium;9.104844;48.803512;;;0
+way/140187012;Sommerrainschule;9.238266;48.814807;Edelweißweg;11;0
+way/986671365;Sporthalle;9.152375;48.816858;;;0
+way/32482861;Sporthalle Heidehof-Gymnasium;9.201262;48.776017;Planckstraße;26;0
+way/326455181;St. Agnes;9.171081;48.777720;Gymnasiumstraße;45;0
+way/111712493;Steinbachschule;9.080405;48.748936;Büsnauer Platz;2;0
+way/354626403;Steinbeis Center of Management and Technology | SCMT;9.203478;48.711664;Filderhauptstraße;142;0
+way/435351273;Steinbeisschule Stuttgart;9.191333;48.799880;Steinbeisstraße;5;0
+way/145317487;Steinenbergschule;9.252071;48.754200;;;0
+way/28130196;Steinenbergschule;9.252741;48.754322;Am Steinenberg;5;0
+way/77501662;Steinenbergschule;9.252899;48.754635;Am Steinenberg;3;0
+way/31845654;Steinhaldenfeldschule;9.228430;48.827601;Damaschkestraße;31;0
+way/59993417;Stuttgart Business School;9.193691;48.795193;Rosensteinstraße;30;0
+way/355370575;Technische Oberschule Stuttgart;9.186820;48.771740;Hohenheimer Straße;12;0
+way/123769976;Therapeuticum Raphaelhaus;9.200544;48.782974;Heubergstraße;15;0
+way/94162985;Tiefenbachschule;9.221585;48.756241;Tiefenbachstraße;66 A;1
+relation/1403503;Torwiesenschule;9.137415;48.754783;Vogelrainstraße;27;0
+way/25996576;Turnhalle mit Therapie-/Lehrschwimmbad | Schule für Körperbehinderte Stuttgart;9.129745;48.732038;Hengstäcker;6;0
+way/153191979;Uhland-Schule;9.195366;48.831218;;;0
+way/23034560;Verbundschule Stuttgart-Rohr, Förderschule und Schule für Erziehungshilfe;9.101341;48.721173;Krehlstraße;90;0
+way/278820743;Vogelsangschule;9.151133;48.773273;Paulusstraße;30;0
+way/28371429;Vogelsangschule;9.150297;48.773132;Paulusstraße;30;0
+way/13806915;Wagenburg-Gymnasium;9.196078;48.779042;Wagenburgstraße;30;0
+way/515840140;Wagenburg-Gymnasium;9.196042;48.778992;Wagenburgstraße;30;0
+way/28090240;Waldorfschule Silberwald;9.222852;48.738304;Kemnater Straße;21;0
+way/94170442;Waldschule Degerloch | Waldschule;9.185786;48.750794;Georgiiweg;1;0
+node/10616676107;Werner-Siemens-Schule;9.180021;48.798012;Heilbronner Straße;153;0
+way/290057985;Wilhelm-Hauff-Schule;9.156051;48.764036;Hohentwielstraße;23;0
+way/209490668;Wilhelm-Maybach-Schule;9.231281;48.810282;Gnesener Straße;44;0
+way/95739854;Wilhelms-Gymnasium;9.164477;48.741321;Albstraße;80;0
+way/282047774;Wilhelmsschule Außenstelle;9.252934;48.781550;Nebelhornstraße;23;0
+way/279830867;Wilhelmsschule Untertürkheim;9.252865;48.782750;;;0
+way/35433285;Wilhelmsschule Wangen;9.246840;48.770550;Hedelfinger Straße;9;0
+node/288485503;Wirtemberg-Gymnasium;9.249388;48.777567;Lindenschulstraße;20;0
+way/28198302;Wirtschaftsgymnasium West;9.162060;48.771138;Rotebühlstraße;101;0
+way/45837632;Wolfbuschschule | Wolfbusch-Schule;9.114542;48.809116;Köstlinstraße;76;0
+way/438666582;Zeppelin-Gymnasium;9.195383;48.789880;Neckarstraße;149;0
+relation/19665526;it.schule stuttgart;9.126905;48.721560;Breitwiesenstraße;20-22;0
+way/44527042;Österfeldschule;9.111018;48.732548;Katzenbachstraße;27;0
+way/44527627;Österfeldschule;9.109179;48.732992;Pfarrhausstraße;21;0
+way/42498833;Österfeldschule Außenstelle Liasweg;9.122629;48.732647;;;1

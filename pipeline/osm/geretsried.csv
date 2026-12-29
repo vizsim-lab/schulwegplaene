@@ -1,0 +1,10 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/128271980;Franz-Marc-Schule;11.474449;47.856733;Robert-Schumann-Weg;5;1;Geretsried
+way/1227641285;Freie Waldorfschule Isartal;11.463468;47.887764;Malvenweg;2-4;0;Geretsried
+node/1426976162;Gymnasium Geretsried;11.472060;47.868450;Adalbert-Stifter-Straße;14;0;Geretsried
+way/218664626;Isardammschule;11.473907;47.882593;;;0;
+relation/2014408;Karl-Lederer-Grundschule Geretsried;11.480952;47.856605;Johann-Sebastian-Bach-Straße;4;1;Geretsried
+way/127604843;Karl-Lederer-Hauptschule Geretsried;11.480154;47.856555;;;0;
+way/92736527;Mittelschule Geretsried;11.473139;47.867329;Adalbert-Stifter-Straße;18;0;Geretsried
+way/92736528;Schulzentrum Geretsried;11.472126;47.868713;Adalbert-Stifter-Straße;14;0;Geretsried
+node/1426976161;Staatliche Realschule Geretsried;11.472447;47.868263;Adalbert-Stifter-Straße;14;0;Geretsried

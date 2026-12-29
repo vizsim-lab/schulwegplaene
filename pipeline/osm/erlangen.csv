@@ -1,0 +1,45 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/28159513;Adalbert-Stifter-Schule;11.037351;49.597147;Sieglitzhofer Straße;6;1;Erlangen
+way/195658578;Albert-Schweitzer-Gymnasium | ASG;10.976697;49.600360;Dompfaffstraße;111;0;Erlangen
+way/385538825;Berufsfachschule am Waldkrankenhaus St. Marien;11.017438;49.611186;;;0;
+way/1287159375;Berufsfachschule für Hebammen;11.013147;49.598095;Östliche Stadtmauerstraße;10;0;Erlangen
+way/248676135;Berufsschulzentrum Erlangen;11.027727;49.597173;;;0;
+way/246311040;Christian-Ernst-Gymnasium | CEG;11.010450;49.594520;Langemarckplatz;2;0;Erlangen
+way/32611019;Eichendorffschule Erlangen;10.995689;49.575555;;;0;
+way/234893995;Emmy-Noether-Gymnasium | ENG;11.001732;49.560576;;;0;
+way/40822004;Franconian International School;11.034385;49.592536;;;0;
+way/404687087;Freie Waldorfschule Erlangen;11.007195;49.560023;;;1;
+way/229667883;Friedrich-Rückert-Schule | Volksschule am Schlageter-Platz;11.010412;49.584665;Ohmplatz;;1;Erlangen
+way/440038826;Georg-Zahn-Schule und -Tagesstätte;11.025448;49.586743;Schenkstraße;113;0;Erlangen
+way/48827010;Grund- und Hauptschule Büchenbach Nord (Mönauschule);10.965528;49.596521;Steigerwaldallee;19;1;Erlangen
+way/300425935;Grundschule Brucker Lache;11.004826;49.568567;;;1;
+way/699090773;Grundschule Büchenbach;10.964703;49.590702;Dorfstraße;21;1;Erlangen
+way/191270385;Grundschule Dechsendorf;10.943764;49.633394;;;1;
+way/235210574;Grundschule Eltersdorf;10.988082;49.548021;Tucherstraße;16;1;Erlangen
+way/44903265;Grundschule Frauenaurach;10.961569;49.563824;;;1;
+way/96425554;Grundschule Tennenlohe;11.028682;49.553389;Enggleis;6;1;
+way/402152446;Gymnasium Fridericianum | Frici;11.025337;49.582594;Sebaldusstraße;37;0;Erlangen
+way/234589445;Heinrich-Kirchner-Schule;10.952600;49.594435;;;1;
+node/13534908373;Hermann-Hedenus-Grundschule;10.977946;49.597824;;;1;
+node/13534908372;Hermann-Hedenus-Mittelschule;10.977283;49.598066;;;0;
+way/304909046;Hermann-Hedenus-Schule;10.977757;49.597993;Schallershofer Straße;20;0;
+way/375347054;Loschgeschule;11.008043;49.600458;Loschgestraße;10;1;Erlangen
+way/181300709;Marie-Therese-Gymnasium | MTG;11.017228;49.598617;Schillerstraße;12;0;Erlangen
+way/1222445885;Max-und-Justine-Elsner-Schule;10.987899;49.572465;Sandbergstraße;5;1;Erlangen
+way/31325897;Michael-Poeschke-Schule;11.026952;49.576274;;;1;
+way/27098835;Montessorischule Erlangen;11.033328;49.594684;;;0;
+way/48132193;Ohm-Gymnasium | Ohm;11.011843;49.584781;Am Röthelheim;6;0;Erlangen
+way/31425005;Otfried-Preußler-Schule Sonderpädagogisches Förderzentrum | Jean-Paul-Schule;11.006606;49.581466;;;0;
+way/32391905;Pestalozzischule;10.995679;49.583544;;;1;
+node/4035176189;Philanthropos Berufsfachschulen Physiotherapie - Massage;11.001893;49.584015;Rathenaustraße;20;0;Erlangen
+way/304909050;Realschule am Europakanal;10.977839;49.599105;Schallershofer Straße;18;0;Erlangen
+way/207204858;Sonderpädagogisches Förderzentrum;11.027696;49.576670;;;0;
+way/31325762;Sonderpädagogisches Förderzentrum Erlangen | Förderschule;11.027685;49.576853;Liegnitzer Straße;24;0;Erlangen
+node/13473378768;Staatlich anerkannte Berufsfachschule für Kinderpflege;11.000936;49.589267;Michael-Vogel-Straße;1e;0;Erlangen
+relation/11219597;Staatliche Berufsschule Erlangen;11.027754;49.597150;Drausnickstraße;1d;0;Erlangen
+way/817729965;Staatliche Fachoberschule und Berufsoberschule Erlangen / Virtuelle Berufsoberschule Bayern | FOSBOS Erlangen;11.027035;49.597017;Drausnickstraße;1c;0;Erlangen
+way/1287152265;Staatliches Berufliches Schulzentrum für Gesundheitsberufe Erlangen am Universitätsklinikum Erlangen | BSZG;11.014021;49.597836;Universitätsstraße;42-44;0;Erlangen
+node/2146999581;Taktstelle;11.003162;49.598838;;;0;
+way/42812016;Technikerschule Erlangen | Offizierskasino;11.026571;49.596538;Drausnickstraße;1b;0;Erlangen
+way/32435061;Werner-von-Siemens-Realschule;10.994361;49.579028;Elise-Spaeth-Straße;7;0;Erlangen
+way/27098864;Wirtschaftsschule Erlangen;11.034739;49.594241;Artilleriestraße;25;0;Erlangen

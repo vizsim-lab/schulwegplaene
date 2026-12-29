@@ -1,0 +1,113 @@
+# Schulwegpläne in Rheinland-Pfalz – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: mainz
+  ags: "07315000"
+  name: Mainz
+  lage: [8.2801, 49.9819]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.mainz.de/angebote-entdecken/mobilitaet-und-verkehr/schulwegesischerheit
+  hinweis: >-
+    Im Geoinformationssystem der Stadt, dort je Grundschule auch ein PDF. Die Stadt überarbeitet
+    gerade alle Pläne mit Schulen, Eltern und Polizei.
+
+- code: koblenz
+  ags: "07111000"
+  name: Koblenz
+  lage: [7.5788, 50.3536]
+  zugang: plaene_online
+  umfang: 7
+  stand_aus: dateiname
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.koblenz.de/leben-in-koblenz/bildung/schulen/schulwegplaene/
+  basis: https://www.koblenz.de/leben-in-koblenz/bildung/schulen/schulwegplaene/
+  hinweis: >-
+    Sieben Pläne bei 25 Grundschulen, ältester von 2007. Niederberg: 16.08.17 im Dateinamen, als
+    16. August 2017 gelesen. Der Plan für Bubenheim nennt kein Datum.
+
+- code: ludwigshafen
+  ags: "07314000"
+  name: Ludwigshafen am Rhein
+  lage: [8.4464, 49.4812]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  liste: https://ludwigshafen.de/lebenswert/bildung/schulen/grundschulen/grundschulen-mit-schulwegplaenen
+  mindestens: true
+  hinweis: >-
+    PDF je Grundschule, noch nicht einzeln erfasst: Die Seite weist unsere Abrufe ab. Bisher steht
+    hier nur der Plan, den eine Schule selbst verlinkt.
+
+- code: ingelheim
+  ags: "07339030"
+  name: Ingelheim am Rhein
+  lage: [8.0564, 49.9747]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.ingelheim.de/formulare-pdfs/leben-freizeit/grundschulen/
+  hinweis: >-
+    Ein Plan je Grundschule, für die Präsident-Mohr-Schule neu ab dem 18. August 2025.
+
+- code: hassloch
+  ags: "07332025"
+  name: Haßloch
+  lage: [8.2558, 49.3633]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.hassloch.de/gv_hassloch/Bildung%20&%20Kultur/Schulen/
+  hinweis: >-
+    Zwei Grundschulen und ein gemeinsamer Plan für die weiterführenden Schulen, von 2025.
+
+- code: schifferstadt
+  ags: "07338025"
+  name: Schifferstadt
+  lage: [8.3761, 49.3861]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.schifferstadt.de/bilder/pdf/schulen/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: bad_neuenahr_ahrweiler
+  ags: "07131007"
+  name: Bad Neuenahr-Ahrweiler
+  lage: [7.1133, 50.5447]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bad-neuenahr-ahrweiler.de/die-stadt/klimaschutz/mobilitaet/sichere-schulwege/
+  basis: https://www.bad-neuenahr-ahrweiler.de/die-stadt/klimaschutz/mobilitaet/sichere-schulwege/
+  hinweis: >-
+    Der erste Plan einer Reihe, die Stadt arbeitet an weiteren.
+
+- code: frankenthal
+  ags: "07311000"
+  name: Frankenthal (Pfalz)
+  lage: [8.35, 49.5333]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.frankenthal.de/stadt-frankenthal/de/neuigkeiten/bildung-und-betreuung/2025/tipps-fuer-einen-sicheren-schulweg/
+  basis: https://www.frankenthal.de/stadt-frankenthal/de/themen/bildung/schulen/bezirke-wege-der-grundschulen/schulwegplaene/
+  hinweis: >-
+    Für alle Grundschulen, von einer Arbeitsgemeinschaft erarbeitet und 2025 vorgestellt.
+
+- code: boehl_iggelheim
+  ags: "07338005"
+  name: Böhl-Iggelheim
+  lage: [8.3086, 49.3714]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.boehl-iggelheim.de/leben-in-boehl-iggelheim/kinder-jugend/schulen/
+  hinweis: >-
+    Ein Bild je Grundschule.

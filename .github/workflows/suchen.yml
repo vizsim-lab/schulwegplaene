@@ -1,0 +1,98 @@
+# Kommunen durchsuchen: Webseiten von Städten, Gemeinden, Kreisen und Gemeindeverbänden der Größe
+# nach auf Schulwegpläne absuchen (pipeline/src/schulwegplaene/suche.py), nach der Liste in
+# pipeline/suche/kommunen.csv („Liste der Kommunen holen“). Das Ergebnis liegt danach auf dem
+# Branch daten/suche: das Protokoll (wo gesucht wurde, auch ohne Treffer) und die Funde je Kommune,
+# die früherer Läufe eingeschlossen. Der Branch ist öffentlich, darum legt suche.ohne_namen nur Links
+# ab, die zu einem Plan führen können, und keine Namen. In die Karte kommt davon nichts von selbst:
+# Jemand sieht die Funde durch und trägt sie in pipeline/config/ ein. Das Protokoll gehört danach
+# nach main, sonst sucht der nächste Lauf dieselben Kommunen noch einmal ab.
+#
+# Je Webseite höchstens 30 Abrufe mit Pause (im zweiten Versuch 60), nur was robots.txt erlaubt.
+# Läuft nur von Hand.
+name: Kommunen durchsuchen
+
+on:
+  workflow_dispatch:
+    inputs:
+      ab:
+        description: "ab so vielen Einwohnern"
+        default: "20000"
+      bis:
+        description: "unter so vielen Einwohnern"
+        default: "100000000"
+      land:
+        description: "nur diese Länder, Kürzel durch Leerzeichen getrennt (leer: alle)"
+        required: false
+        default: ""
+      neu:
+        description: "auch schon durchsuchte Kommunen"
+        type: boolean
+        default: false
+      nochmal:
+        description: "auch die bisher ohne Treffer oder nicht erreichbar, dann gründlicher"
+        type: boolean
+        default: false
+      unfertig:
+        description: "nur die, deren Webseite nicht antwortete oder zu langsam war"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: suchen
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  suchen:
+    # Was hier entsteht, sieht erst jemand durch, bevor es öffentlich wird
+    if: ${{ endsWith(github.repository, '-intern') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: pipeline/uv.lock
+      - run: uv sync --locked
+        working-directory: pipeline
+      - name: Funde vom letzten Lauf
+        run: |
+          git fetch -q origin daten/suche \
+            && git archive FETCH_HEAD pipeline/suche/funde | tar x || echo "Noch keine."
+      - name: Suchen
+        working-directory: pipeline
+        env:
+          AB: ${{ inputs.ab }}
+          BIS: ${{ inputs.bis }}
+          LAND: ${{ inputs.land }}
+          NEU: ${{ inputs.neu }}
+          NOCHMAL: ${{ inputs.nochmal }}
+          UNFERTIG: ${{ inputs.unfertig }}
+        run: |
+          mehr=()
+          for l in $LAND; do mehr+=(--land "$l"); done
+          if [ "$NEU" = "true" ]; then mehr+=(--neu); fi
+          if [ "$NOCHMAL" = "true" ]; then mehr+=(--nochmal); fi
+          if [ "$UNFERTIG" = "true" ]; then mehr+=(--unfertig); fi
+          uv run schulwegplaene suchen --ab "$AB" --bis "$BIS" "${mehr[@]}" | tee "$RUNNER_TEMP/bericht.txt"
+          { echo '```'; tail -n 1 "$RUNNER_TEMP/bericht.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Auf den Branch legen
+        run: |
+          # Ohne Vorgeschichte und nur mit dem Ergebnis: Zweige mit älteren Workflows darf Actions nicht schieben
+          git checkout -q --orphan ergebnis && git reset -q
+          git add -A pipeline/suche && git add -f pipeline/suche/funde
+          if git diff --cached --quiet; then
+            echo "Nichts Neues." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Suche nach Schulwegplänen: Protokoll und Funde ($(date -u +%F))"
+          git push --force origin HEAD:refs/heads/daten/suche
+          echo "Branch: \`daten/suche\`" >> "$GITHUB_STEP_SUMMARY"

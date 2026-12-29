@@ -1,0 +1,42 @@
+name: "Schulwegplan melden"
+description: "Du kennst einen Schulwegplan, der hier fehlt, oder eine Angabe stimmt nicht? Ort und Link reichen."
+title: "[Plan] <Ort>"
+labels: ["plan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Ort und Link genügen, den Rest schauen wir uns an.
+        Gemeint sind Pläne, die Kindern den sicheren Weg zu einer bestimmten Schule zeigen, zu Fuß oder mit dem Rad, von der Kommune, der Schule, der Polizei oder der Verkehrswacht.
+  - type: input
+    id: ort
+    attributes:
+      label: Ort und Schule
+      placeholder: "z. B. Saarbrücken, Grundschule Ost"
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: Worum geht es?
+      options:
+        - "Plan fehlt"
+        - "Plan ist neuer oder älter als angegeben"
+        - "Link führt ins Leere"
+        - "Schule liegt an der falschen Stelle"
+        - "Pläne gibt es nur auf Papier oder auf Anfrage"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Seite der Kommune oder Schule, oder der Plan selbst.
+      placeholder: "https://…"
+    validations:
+      required: false
+  - type: textarea
+    id: mehr
+    attributes:
+      label: Sonst noch was? (optional)
+      description: Von wann ist der Plan? Oft steht das klein in der Legende.

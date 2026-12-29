@@ -1,0 +1,25 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/611128386;Albert-Schweitzer-Realschule;8.582518;49.124192;Schnabel-Henning-Straße;4;0;
+node/3783365436;Balthasar-Neumann-Schule I | Balthasar-Neumann-Schule 1 | BNS1;8.570320;49.111469;;;0;
+node/3783365437;Balthasar-Neumann-Schule II | Balthasar-Neumann-Schule 2 | BNS2;8.569886;49.111072;;;0;
+way/35579745;Burgschule Obergrombach;8.586545;49.078486;Danzberg;9;0;Bruchsal
+way/35463210;Gewerbliches Bildungszentrum | GBZ;8.570037;49.110890;;;0;
+way/35470109;Grundschule Büchenau;8.529821;49.101878;;;1;
+way/441729483;Grundschule Helmsheim;8.642732;49.083613;Karl-Friedrich-Straße;18;1;Bruchsal
+way/49136582;Gymnasium St. Paulusheim;8.606462;49.125130;;;0;
+way/388308015;Handelslehranstalt;8.594259;49.124095;;;0;
+way/113425419;Heisenberg-Gymnasium | HBG;8.582625;49.133792;Sportzentrum;13c;0;Bruchsal
+way/25115725;Johann-Peter-Hebel-Schule;8.595984;49.128123;Wilderichstraße;14;0;Bruchsal
+way/35468510;Joß-Fritz-Schule;8.547537;49.090869;;;0;
+way/35464030;Justus-Knecht-Gymnasium;8.590645;49.120042;Moltkestraße;33;0;Bruchsal
+way/53549696;Justus-Knecht-Gymnasium - Standort Campus;8.589687;49.117342;Campus;6;0;Bruchsal
+way/28000753;Karl Berberich Schule;8.594736;49.138980;;;0;
+way/157689706;Konrad-Adenauer-Schule;8.572067;49.117385;;;0;
+way/326705700;Käthe-Kollwitz-Schule;8.601346;49.128253;Reserveallee;5;0;Bruchsal
+way/35463901;Sancta Maria;8.599977;49.120225;;;0;
+way/35463872;Schönborn-Gymnasium;8.603097;49.126783;Am Belvedere;6;0;Bruchsal
+node/302318050;St. Paulusheim;8.606470;49.125152;;;0;
+node/5695365467;St. Peter;8.602805;49.121348;;;0;
+way/24844972;Stirumschule;8.593013;49.122501;;;0;
+way/53549673;Turnhalle;8.588877;49.117100;Campus;8;0;
+node/253296266;Wald- und Naturkindergarten Bruchsal;8.578953;49.106955;;;0;

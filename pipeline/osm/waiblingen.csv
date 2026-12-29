@@ -1,0 +1,17 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/112955182;Berufsbildungswerk Waiblingen | BBW Waiblingen;9.298962;48.833598;Steinbeisstraße;16;0;Waiblingen
+node/1624908956;Burgschule;9.299219;48.855129;;;0;
+way/1376509668;Christian-Morgenstern-Schule;9.304810;48.831544;Dammstraße;50;0;Waiblingen
+way/112620935;Comeniusschule;9.309004;48.832030;Christofstraße;21;0;Waiblingen
+node/838110114;DV-Roth Computerschulungen;9.313609;48.886186;;;0;
+way/75121737;Friedensschule;9.327044;48.850525;;;0;
+way/705474106;Grundschule Beinstein;9.349825;48.820263;Bei der Schule;17;1;Waiblingen
+way/377183175;Kreisberufsschulzentrum;9.301568;48.833336;;;0;
+way/299422373;Lindenschule;9.320863;48.867937;Rechbergstraße;27;0;Waiblingen
+way/493206321;Rinnenäckerschule;9.306761;48.817561;Danziger Platz;21;0;Waiblingen
+way/24395769;Salier Realschule;9.330479;48.835653;Im Sämann;30;0;Waiblingen
+node/1407832372;Salier-Gemeinschaftsschule;9.329256;48.836838;;;0;
+way/24261473;Salier-Schulzentrum;9.329262;48.836225;;;0;
+relation/2583359;Schillerschule;9.312251;48.894071;Freibadstraße;41;1;Waiblingen
+way/28785980;Staufer-Schulzentrum;9.312429;48.827039;;;0;
+way/40698848;Wolfgang-Zacher-Schule;9.309048;48.836604;;;0;

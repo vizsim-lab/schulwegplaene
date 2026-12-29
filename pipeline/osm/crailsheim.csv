@@ -1,0 +1,26 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/233577347;Albert-Schweitzer-Gymnasium | ASG;10.071076;49.141072;;;0;
+way/254229887;Albertus-Magnus-Schule;10.082802;49.137506;Zollernweg;10;0;
+way/604305752;Astrid-Lindgren-Schule;10.083498;49.128616;;;0;
+relation/3860743;Eichendorffschule;10.057248;49.139718;Breslauer Straße;25;0;
+way/225358362;Eugen-Grimminger-Schule;10.076519;49.142333;In den Kistenwiesen;6;0;Crailsheim
+way/225870669;Geschwister-Scholl-Schule;10.081215;49.120784;;;0;
+way/225183184;Gewerbliche Schule Crailsheim;10.073903;49.141625;;;0;
+way/225183185;Gewerbliche Schule Crailsheim;10.073130;49.141937;Blaufelder Straße;10;0;Crailsheim
+way/225183186;Gewerbliche Schule Crailsheim;10.074823;49.141844;;;0;
+way/225183187;Gewerbliche Schule Crailsheim;10.074680;49.142414;;;0;
+way/225358384;Gewerbliche Schule Crailsheim;10.073708;49.142109;;;0;
+way/225358385;Gewerbliche Schule Crailsheim;10.074471;49.142023;;;0;
+way/604308297;Grundschule Altenmünster mit Außenstelle Onolzheim;10.059711;49.125903;;;1;
+way/663806106;Grundschule Onolzheim;10.034167;49.116683;;;1;
+way/225358388;Kaufmännische Schule Crailsheim;10.076241;49.142017;In den Kistenwiesen;4;0;Crailsheim
+way/290538084;Käthe-Kollwitz-Schule;10.056819;49.139185;Salzburger Straße;32;0;
+node/372778200;Leonhard-Sachs-Schule;10.078497;49.138662;;;0;
+way/239293070;Leonhard-Sachs-Schule;10.078325;49.138670;;;0;
+way/604299147;Lise-Meitner-Gymnasium;10.038040;49.138218;;;0;
+way/122641706;Realschule am Karlsberg;10.075305;49.143147;In den Kistenwiesen;5;0;Crailsheim
+way/180146506;Realschule zur Flügelau;10.033523;49.137801;;;0;
+way/604302898;Realschule zur Flügelau;10.032944;49.137501;;;0;
+way/604306662;Reussenbergschule;10.040937;49.165606;;;0;
+way/219583169;Sprachheilschule Crailsheim;10.054708;49.135531;Ludwig-Erhard-Straße;30;0;Crailsheim
+node/1369846887;Waldorfschule;10.052250;49.133514;;;0;

@@ -1,0 +1,4 @@
+# Ausnahmen von robots.txt für die Abrufe der Pipeline (schulwegplaene.abruf) – bisher keine.
+# Eine neue Ausnahme beschließt die Projektleitung. Format wie in vizsim-lab/zaehlkarte: urls,
+# quellen, grund, seit, anfrage.
+[]

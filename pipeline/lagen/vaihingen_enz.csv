@@ -1,0 +1,17 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Schulen in der Kernstadt;ohne Stromberg-Gymnasium;;;;0.00;;
+Schulen in der Kernstadt;mit Stromberg-Gymnasium;;;;0.00;;
+Grundschule Aurich;;8.947976;48.913422;name;1.00;relation/1601237;Grundschule Aurich
+Grundschule Ensingen;;8.946983;48.970341;name;1.00;way/53183150;Grundschule Ensingen
+Grundschule Enzweihingen;;8.978306;48.916279;name;0.83;way/37736537;Schule GH-WRS-Enzweihingen
+Grundschule Gündelbach;;8.941715;48.993830;name;1.00;way/1202513563;Grundschule Gündelbach
+Grundschule Horrheim;;;;;0.00;;
+Grundschule Kleinglattbach;;8.971027;48.951612;name;1.00;way/206624109;Bartenbergschule Kleinglattbach
+Ottmar-Mergenthaler-Realschule Kleinglattbach;;8.971829;48.953406;name;0.80;way/206624108;Ottmar-Mergenthaler-Realschule
+Grundschule Riet;;8.972735;48.893755;name;1.00;node/438502547;Grundschule Riet
+Grundschule Roßwag;;8.916073;48.937002;name;1.00;way/909968043;Grundschule Roßwag
+Alle Schulen;Schulradroutenplan;;;;0.00;;
+Freie Waldorfschule Vaihingen;;8.957270;48.944481;name;0.80;way/26168788;Waldorfschule
+Ferdinand-Steinbeis-Realschule - Vaihingen an der Enz;;8.957916;48.935377;fest;1.00;way/1564892506;Ferdinand-Steinbeis-Realschule - Vaihingen an der Enz
+Schlossbergschule;;8.957257;48.934759;fest;1.00;way/44213352;Schlossbergschule Gemeinschaftsschule Vaihingen an der Enz
+Schlossbergschule;Radschulwegplan;8.957257;48.934759;fest;1.00;way/44213352;Schlossbergschule Gemeinschaftsschule Vaihingen an der Enz

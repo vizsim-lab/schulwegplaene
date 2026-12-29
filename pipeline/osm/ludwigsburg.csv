@@ -1,0 +1,32 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/6699175671;BBQ;9.179726;48.890921;;;0;
+node/2509803004;Berufliches Schulzentrum Ludwigsburg;9.173506;48.884171;;;0;
+way/267931067;Bildungszentrum West;9.175867;48.898979;;;0;
+way/205774397;Carl-Schaefer-Schule;9.189975;48.885240;;;0;
+way/27385504;Eberhard-Ludwig-Schule;9.166669;48.909725;Tammer Straße;28;0;Ludwigsburg
+way/545209859;Eichendorffschule Ludwigsburg-Grünbühl;9.216822;48.878003;Neißestraße;22;0;Ludwigsburg
+way/130439670;Elly-Heuss-Knapp-Realschule Ludwigsburg;9.192535;48.892240;Karlstraße;33;0;Ludwigsburg
+node/617008858;Friedrich-Schiller-Gymnasium;9.188961;48.892945;;;0;
+way/674223547;Friedrich-von-Keller-Schule;9.220387;48.917137;Schwarzwaldstraße;2;1;Ludwigsburg
+way/373922483;Fröbelschule;9.185740;48.905312;;;0;
+way/1454873052;Fuchshofschule;9.210180;48.894153;Fuchshofstraße;53;1;Ludwigsburg
+way/255890679;Gemeinschaftsschule;9.189786;48.893450;Alleenstraße;21;0;Ludwigsburg
+node/299812489;Goethe-Gymnasium;9.190804;48.892711;;;0;
+node/914816092;Grundschule Hoheneck;9.204970;48.908798;Ostertagstraße;7;1;Ludwigsburg
+way/121296497;Grundschule Oststadt;9.208443;48.887449;;;1;
+way/546786499;Grundschule Oßweil;9.231641;48.890529;Westfalenstraße;54;1;Ludwigsburg
+way/221914447;Grundschule Pflugfelden;9.154871;48.884613;;;1;
+way/27385505;Hirschbergschule;9.166052;48.910190;;;0;
+way/89302291;Lemberg-Schule;9.266246;48.909551;;;0;
+node/7737434511;MSG - Medical Service Germany;9.163576;48.908195;Hirschbergstraße;50;0;Ludwigsburg
+node/9326709372;Montanaro Akademie;9.167141;48.888393;;;0;
+node/1347362784;Mörike-Gymnasium | MGL;9.188888;48.892098;Karlstraße;19;0;Ludwigsburg
+node/2157302448;Oscar-Walcker-Schule;9.172015;48.883463;Römerhügelweg;53;0;Ludwigsburg
+relation/13680881;Oststadtschule I;9.207228;48.893570;Berliner Platz;2;0;Ludwigsburg
+node/11930883066;SBBZ Ludwigsburg;9.205061;48.898826;Harteneckstraße;32;0;Ludwigsburg
+way/395284498;Schlößlesfeldschule;9.216706;48.899537;Corneliusstraße;36;1;Ludwigsburg
+way/203591360;Schubartschule;9.175185;48.906333;Frankfurter Straße;30;1;Ludwigsburg
+way/88626731;Schule für Pflegeberufe;9.204743;48.897888;Meiereistraße;1;0;Ludwigsburg
+node/5451223725;Sophie-Scholl-Schule;9.186903;48.895097;Schulgasse;6;0;Ludwigsburg
+node/299640490;Uhland-Schule;9.186189;48.895301;Gartenstraße;14;0;Ludwigsburg
+way/145234506;Waldorfschule Ludwigsburg;9.183683;48.904557;;;0;

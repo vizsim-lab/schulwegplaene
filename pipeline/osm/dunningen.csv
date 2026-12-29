@@ -1,0 +1,6 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+relation/2170459;Eschachschule;8.502608;48.211252;Schulstraße;17;0;Dunningen
+way/162127859;Eschachschule;8.503321;48.211439;Schulstraße;9;0;Dunningen
+way/162127893;Eschachschule;8.503555;48.211144;;;0;
+node/1487301060;Grundschule;8.490775;48.247363;;;1;
+way/154932607;Jacob-Mayer-Schule | Eschachschule | Eschachschule Dunningen;8.503998;48.211364;Schulstraße;5;0;Dunningen

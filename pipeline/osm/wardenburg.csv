@@ -1,0 +1,5 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/282371417;Grundschule Achternmeer;8.121751;53.086418;Korsorsstraße;181;1;Wardenburg
+way/29704421;Grundschule Hundsmühlen;8.180724;53.103122;;;1;
+node/3302091761;IGS Am Everkamp | Everkampschule;8.204286;53.064531;Am Everkamp;1;0;Wardenburg
+relation/19937244;Letheschule;8.163456;53.067178;;;0;

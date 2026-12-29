@@ -1,0 +1,110 @@
+osm;namen;lon;lat;strasse;nummer;grundschule
+way/198732056;Alice-Salomon-Berufskolleg;7.209186;51.487297;Fahrendeller Straße;25-27;0
+way/91710300;Alice-Salomon-Berufskolleg;7.233856;51.479013;Akademiestraße;46-48;0
+way/99999597;Alice-Salomon-Berufskolleg (Bereich Erziehung);7.209320;51.486965;;;0
+way/634155183;Alice-Salomon-Berufskolleg Zweigstelle Von-der-Recke-Straße;7.187488;51.490926;Von-der-Recke-Straße;53;0
+way/751604603;Anette-von-Droste-Hülshoff-Realschule;7.237358;51.478813;;;0
+node/5352584434;Anne-Frank-Schule;7.274011;51.515572;Heinrichstraße;2;0
+way/89056930;Annette-von-Droste-Hülshoff-Schule | Annette-Schule;7.236222;51.479187;Lohring;22;0
+way/202710821;Arnoldschule;7.208997;51.476864;Adolfstraße;31;1
+way/127168079;Astrid-Lindgren Gemeinschaftsgrundschule;7.174149;51.432501;Lindener Straße;28;1
+way/28952527;Auf dem Alten Kamp;7.241365;51.457325;Auf dem Alten Kamp;35/37;1
+way/778616467;Auf dem Alten Kamp;7.241667;51.457364;Auf dem Alten Kamp;35-37;1
+node/11191157239;Berufsfortbildungswerk | bfw;7.291696;51.472916;;;0
+node/9514708820;Berufskolleg im Johanneswerk;7.258088;51.469056;;;0
+way/186347273;Borgholzschule;7.227663;51.450695;;;1
+way/42468168;Brenscheder Schule;7.231083;51.448425;Markstraße;290;1
+relation/12262655;Bunte Schule;7.321691;51.462730;;;1
+way/176576362;Cruismannschule;7.213724;51.514278;;;0
+node/568473164;Dietrich-Bonhoeffer-Schule;7.167335;51.445929;Ruhrstraße;150;1
+way/95199263;Don-Bosco-Schule;7.223793;51.469094;Friederikastraße;21;0
+way/173213042;Drusenbergschule;7.214710;51.466044;Drusenbergstraße;33;0
+way/204595599;Else-Hirsch-Schule | Peter-Petersen-Schule;7.276443;51.518863;;;0
+way/122390651;Emil von Behring Schule;7.186995;51.503147;;;0
+way/121080389;Erich-Kästner-Schule;7.245147;51.450835;Markstraße;189;0
+way/119351868;Ev. Schule;7.235051;51.499153;;;0
+way/169492523;Freie Schule Bochum;7.227898;51.458339;Wiemelhauser Straße;270;1
+way/162037728;GGS Frauenlobschule;7.261926;51.514651;;;0
+way/616730582;GGS Von-Waldthausen-Straße | Gemeinschaftsschule Von-Waldthausen-Straße;7.299856;51.484159;;;1
+way/217841944;Gebrüder-Grimm-Schule;7.214286;51.466481;Drusenbergstraße;31;0
+way/95199260;Gemeinschaftsgrundschule Friederika-Schule;7.223358;51.469496;Friederikastraße;19;1
+way/835571107;Gemeinschaftsgrundschule an der Maarbrücke;7.186018;51.482528;An der Maarbrücke;75;1
+way/99597871;Gertrudisschule;7.133216;51.483396;Vorstadtstraße;14;0
+way/123702013;Gesamtschule Bochum-Mitte;7.206966;51.494601;Feldsieper Straße;94;1
+way/203257329;Gesamtschule Bochum-Mitte;7.188021;51.493637;;;0
+way/98623263;Goethe-Schule | Goetheschule;7.219323;51.486249;Goetheplatz;1;0
+way/40640560;Graf-Engelbert-Gymnasium | GEG | Graf-Engelbert-Schule;7.220305;51.466280;Königsallee;77-79;0
+way/1299782545;Grundschule Dahlhausen;7.145628;51.426776;Dr.-C.-Otto-Straße;112/114;1
+node/1951256429;Grundschule Günnigfeld;7.141825;51.495883;;;1
+way/97145301;Grundschule Hordel;7.173818;51.500058;Hordeler Heide;169e;1
+way/192150184;Grundschule Laer | Grundschule Alte Wittener Str. 19;7.270677;51.470939;Alte Wittener Straße;19;1
+way/202612179;Grundschule Leithe;7.126099;51.479721;;;1
+way/517261281;Grundschule Linden;7.166954;51.425106;;;1
+way/118428642;Grundschule Preins Feld;7.143193;51.454377;;;1
+way/291691263;Grundschule Wattenscheider Heide;7.156771;51.479445;;;1
+way/137945595;Grundschule am Volkspark;7.307568;51.475172;Alte Bahnhofstraße;170;1
+way/119366145;Grundschule in der Vöde;7.246557;51.492940;Castroper Straße;235;1
+way/91798481;Gräfin-Imma-Schule;7.231843;51.430453;;;1
+way/40808117;Hans-Böckler-Realschule;7.231103;51.468517;Querenburger Straße;45;0
+relation/12282329;Hans-Christian-Andersen-Schule (Hauptstandort);7.281691;51.520135;;;0
+way/76377914;Hasselbrink-Schule;7.326873;51.475813;Hauptstraße;153;0
+way/98626164;Heinrich-Böll-Gesamtschule Bochum;7.217352;51.496872;;;0
+node/6467994565;Heinrich-von-Kleist-Schule | HvK;7.274801;51.515557;Heinrichstraße;2;0
+node/8488963197;Hellweg-Schule;7.149169;51.471608;Lohackerstraße;13;0
+way/120713912;Hilda-Heinemann-Schule;7.248585;51.512273;;;0
+way/96414858;Hildegardis-Gymnasium Bochum;7.227855;51.486223;Klinikstraße;1;0
+way/234442113;Hufelandschule;7.269046;51.454117;;;0
+way/239508264;Janusz-Korczak-Schule;7.200462;51.477756;;;0
+way/704936598;Katholische Familienbildungsstätte;7.218311;51.489791;Am Bergbaumuseum;37;0
+way/147437474;Kirchschule Höntrop;7.151595;51.463288;Wattenscheider Hellweg;87-89;0
+relation/10265960;Klaus-Steilmann-Berufskolleg (KS2);7.144059;51.476003;Westenfelder Straße;88;0
+way/25209499;Klaus-Steilmann-Haus;7.119249;51.487425;Hollandstraße;91;0
+way/183972519;Kreyenfeldschule;7.310959;51.490582;Kreyenfeldstraße;80;1
+way/151659680;Köllerholzschule;7.163774;51.438712;Köllerholzweg;61;1
+way/91751432;Lessing-Gymnasium | Lessingschule;7.316504;51.471796;Ottilienstraße;12;0
+way/119351881;Liboriusschule;7.233880;51.499192;Josephinenstraße;80;1
+relation/18335957;Lina-Morgenstern-Schule;7.253601;51.485593;;;1
+way/112955157;Liselotte-Rauner-Schule;7.140376;51.481255;;;0
+way/98215743;Louis-Baare-Berufskolleg (KS1);7.142396;51.476026;Bußmanns Weg;8;0
+node/8594697158;Ludwig Fresenius Schulen;7.216169;51.485366;Hans-Böckler-Straße;29;0
+way/169804912;Maischützenschule;7.279330;51.500569;Maischützenstraße;70;0
+way/631826635;Mansfeldschule;7.301072;51.475572;Eislebener Straße;14-16;0
+node/5782934774;Matheschule Mika;7.279300;51.519667;Lothringer Straße;23;0
+way/120275644;Matthias-Claudius-Gesamtschule | MCS;7.187710;51.455720;Weitmarer Straße;115a;0
+way/152131535;Matthias-Claudius-Grundschule;7.190699;51.450609;Nevelstraße;3;1
+relation/12128831;Michael-Ende-Schule;7.329663;51.480443;;;1
+way/98211882;Märkisches Gymnasium Wattenscheid | Märkische Schule Wattenscheid;7.136626;51.477803;Saarlandstraße;42-44;0
+way/60216379;Natorpschule;7.208627;51.442498;Natorpstraße;51;0
+way/798892811;Natorpschule;7.208594;51.442345;;;0
+way/91744856;Nelson-Mandela-Schule | Albert-Schweitzer-Schule;7.318229;51.468077;Stiftstraße;25-29;0
+way/345672759;Neues Gymnasium Bochum;7.231594;51.467684;Querenburger Straße;45;0
+way/200680753;Neulingschule;7.201652;51.439878;;;0
+way/260195003;Neulingschule;7.201528;51.439944;Neulingstraße;15;0
+way/91883354;Ottilie-Schoenewald-Weiterbildungskolleg;7.230022;51.477605;Wittener Straße;61;0
+way/670586882;Paul-Dohrmann-Schule;7.218542;51.505102;Hiltroper Straße;53;0
+way/132697883;Pestalozzi-Realschule;7.150194;51.477362;;;0
+way/116953101;Realschule Höntrop;7.162713;51.461122;Höntroper Straße;101;0
+way/112803392;Rudolf-Steiner-Schule | Rudolf Steiner Schule Ruhrgebiet;7.322073;51.468311;Hauptstraße;238;0
+way/40662393;Schiller-Schule;7.221030;51.463574;Waldring;71;0
+relation/10718667;Schule am Haus Langendreer;7.325325;51.476774;Hauptstraße;157;0
+way/76375384;Schule am Leithenhaus;7.325377;51.475810;;;0
+way/99999598;Schulverbund Feldsieper Schule;7.208750;51.487544;Fahrendeller Straße;27;0
+way/173534708;Schulzentrum Gerthe;7.273085;51.515249;;;0
+way/145511718;Schulzentrum Westenfeld;7.148320;51.470962;;;0
+way/844402587;Sonnenschule;7.198821;51.462110;Lange Malterse;18;1
+relation/12267807;Technische Berufliche Schule 1 | TBS1;7.225687;51.480626;;;0
+way/140614383;Theodor-Körner Schule;7.151178;51.427672;Keilstraße;42-48;0
+way/116951009;Turnhalle;7.139887;51.481110;;;0
+way/99999601;Turnhalle;7.208807;51.487155;;;0
+way/90095757;Vels-Heide-Schule;7.243526;51.470375;Sanderweg;25;1
+node/5348741018;WBS Trainings AG Bochum;7.222247;51.480430;Massenbergstraße;15-17;0
+way/60416688;Waldschule;7.256813;51.449308;Hustadtring;144;1
+relation/12267808;Walter-Gropius-Berufskolleg | WGBK;7.264474;51.469971;;;0
+relation/11063288;Walter-Gropius-Berufskolleg Nebenstelle | WGBK;7.208223;51.443090;Karl-Friedrich-Straße;66a;0
+way/119297146;Weilenbrink Grundschule;7.223084;51.481854;;;1
+way/168213188;Werner-von-Siemens-Schule;7.267276;51.505844;Haydnstraße;3;0
+way/77221163;Widar Schule (Waldorfschule);7.160003;51.460290;Höntroper Straße;95;0
+way/176714574;Wilbergschule;7.208795;51.511766;Wilbergstraße;3;1
+relation/12267851;Willy-Brandt-Gesamtschule | WBG;7.304456;51.488669;;;0
+way/200493235;ehem. Max-Greve-Gemeinschaftsgrundschule;7.230321;51.485702;;;1
+node/8015438986;web-individualschule GmbH;7.200650;51.479469;Gerard-Mortier-Platz;4;0

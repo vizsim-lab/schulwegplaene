@@ -1,0 +1,33 @@
+# Schulwegpläne in Thüringen – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: erfurt
+  ags: "16051000"
+  name: Erfurt
+  lage: [11.0354, 50.9773]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  liste: https://www.erfurt.de/ef/de/leben/bildung/schulen/grundschulen/schulwege.html
+  hinweis: >-
+    PDF je Grundschule, eigene Seite für Gemeinschaftsschulen. Seit 2008 überarbeitet, je Plan
+    kein Datum. Noch nicht einzeln erfasst.
+
+- code: suhl
+  ags: "16054000"
+  name: Suhl
+  lage: [10.6939, 50.6092]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eisenach
+  ags: "16063105"
+  name: Eisenach
+  lage: [10.3244, 50.9747]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  hinweis: >-
+    Bisher nur der Plan einer Schule gefunden.

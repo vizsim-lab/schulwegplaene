@@ -1,0 +1,73 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/8455462628;AGUS Altenpflegeschule;13.247833;52.754042;;;0;
+way/95341284;Adolf Diesterweg-Oberschule;13.211152;52.639384;Schulstraße;9;0;Hennigsdorf
+way/809557600;Ahorn Grundschule Bergfelde;13.317508;52.668640;Schulstraße;2;1;Hohen Neuendorf
+way/500900322;Albert-Schweitzer-Oberschule;13.186620;52.646848;;;0;
+way/170874756;Alexander S. Puschkin Gymnasium;13.203260;52.635498;Rathenaustraße;43;0;Hennigsdorf
+way/494405071;Barbara-Zürner-Oberschule;13.181094;52.687770;Breite Straße;32;0;
+way/502369465;Biber Schule;13.195537;52.611369;;;0;
+way/541696620;Comenius-Grundschule;13.240027;52.735488;Jenaer Straße;5;1;Oranienburg
+way/1026950890;Dr. Hugo Rosenthal Oberschule;13.279867;52.669673;Berliner Straße;41;0;Hohen Neuendorf
+way/205658290;Drei Seen Grundschule;13.142205;53.175427;Berliner Straße;76;1;Fürstenberg/Havel
+way/198115135;Eduard-Maurer-OSZ;13.206584;52.644301;Berliner Straße;78;0;Hennigsdorf
+way/48484441;Europaschule am Fließ;13.373786;52.634863;;;0;
+way/353892913;Fontane-Grundschule;13.197866;52.636032;;;1;
+way/1011322527;Friedrich-Wolf-Grundschule;13.267262;52.744562;Dianastraße;13;1;Oranienburg
+node/8455462627;Georg-Mendheim-Oberstufenzentrum;13.247665;52.754110;;;0;
+way/154514741;Georg-Mendheim-Oberstufenzentrum;13.354395;52.982267;Wesendorfer Weg;39;0;Zehdenick
+way/819817114;Goethe-Oberschule und Goethe-Grundschule;13.032087;52.765751;Straße der Einheit;2;1;Kremmen
+way/554561405;Grund- und Oberschule Grüneberg;13.226228;52.874476;Dorfanger;50;0;Löwenberger Land
+way/201088045;Grundschule;13.173661;52.751900;;;1;
+way/534359532;Grundschule;13.243354;52.781764;;;1;
+way/122284164;"Grundschule ""An der Mühle""";13.245662;53.137429;Templiner Straße;2;1;Fürstenberg/Havel
+way/689877443;Grundschule Am Weinberg;13.395926;52.876134;;;1;
+way/163208361;Grundschule Beetz;13.008384;52.812970;Beetzer Dorfstraße;165;1;Kremmen
+way/97081453;Grundschule Borgsdorf;13.269653;52.715412;Bahnhofstraße;33;1;Hohen Neuendorf
+way/97081454;Grundschule Borgsdorf;13.269863;52.715755;Bahnhofstraße;33a;1;Hohen Neuendorf
+way/201759045;Grundschule Bötzow;13.138626;52.649295;;;1;
+way/1571521484;Grundschule Friedrichsthal;13.272792;52.791455;;;1;
+way/414346815;Grundschule Glienicke / NB.;13.318917;52.631395;;;1;
+way/987242893;Grundschule Niederheide;13.259271;52.677458;Goethestraße;1;1;Hohen Neuendorf
+way/475364877;Grundschule Nord;13.198500;52.650478;Rigaer Straße;1;1;Hennigsdorf
+way/205313455;Grundschule Velten Süd;13.174318;52.677676;Hermann-Aurel-Zieger-Straße;"20;21";1;Velten
+way/203852747;Grundschule „Johann Heinrich Pestalozzi“;13.194741;52.720205;Weidensteg;12a;1;Leegebruch
+relation/13973187;Gymnasium Friedlieb Ferdinand Runge;13.247043;52.753738;Willy-Brandt-Straße;20;0;Oranienburg
+way/1166074458;Gymnasium Friedlieb Ferdinand Runge;13.247156;52.753647;;;0;
+node/1578364347;Havelland-Grundschule;13.330476;52.971475;Marianne-Grunthal-Straße;2;1;Zehdenick
+node/253994653;Havelschule;13.241548;52.748857;Albert-Buchmann-Straße;11;1;Oranienburg
+way/25157502;Hedwig - Bollhagen - Gymnasium;13.178914;52.685305;Emma-Ihrer-Straße;7b;0;Velten
+node/4514472128;Hort;13.377948;52.664368;;;0;
+way/46824240;"Integrativ-kooperative Grundschule ""Pestalozzi""";13.277362;52.689579;Hauptstraße;61;1;Birkenwerder
+node/8168200658;Jagdschule Oberhavel e. V.;13.208033;52.754376;;;0;
+way/175845895;Jean-Clermont-Schule;13.234838;52.774652;;;0;
+way/243742470;KVHS Oberhavel;13.232305;52.751137;;;0;
+way/494405178;Klassenzimmer (Open Air);13.247057;52.661152;;;0;
+way/597136490;Käthe-Kollwitz-Gesamtschule;13.373637;52.665820;;;0;
+node/4514468855;Käthe-Kollwitz-Grundschule;13.377396;52.665016;;;1;
+node/8168173452;Landwirtschaftsschule Luisenhof;13.208216;52.754553;;;0;
+way/654881056;Libertasschule Löwenberg Grund- und Oberschule;13.168044;52.898248;Am Waldstadion;4;0;Löwenberger Land
+way/502169742;Linden-Grundschule;13.177848;52.689211;;;1;
+way/872236525;Linden-Grundschule;13.340414;52.983381;Dammhaststraße;8;1;Zehdenick
+way/167973602;Linden-Schule;13.246072;52.756046;Bernauer Straße;55;0;Oranienburg
+way/168119133;Louise-Henriette-Gymnasium;13.230830;52.748005;;;0;
+way/368042834;Marie-Curie-Gymnasium;13.282749;52.672175;;;0;
+node/598844611;"Mildenberger Grundschule ""Am Ziegeleipark""";13.283466;53.013936;Ribbecker Straße;1;1;Zehdenick
+way/217350630;Mosaik Grundschule;13.283887;52.664323;;;1;
+way/1046123797;Mosaik-Grundschule Oranienburg;13.243905;52.757456;Rungestraße;17;1;Oranienburg
+node/9880715115;Mosaik-Gymnasium Oberhavel;13.245650;52.759135;Liebigstraße;34;0;Oranienburg
+way/1010175371;Nashornschule;13.103304;52.719871;;;0;
+way/76937659;Neddermeyer-Grundschule;13.326044;52.773052;Schmachtenhagener Dorfstraße;33B;1;Oranienburg
+way/928821752;Neues Gymnasium Glienicke;13.314356;52.635215;Schönfließer Straße;"16;17;18;19;20;21;22;23;24";0;Glienicke/Nordbahn
+way/326816676;Oberschule Gransee Werner-von-Siemens-Schule;13.163304;53.003038;Straße des Friedens;5;0;Gransee
+node/8291836181;Oberschule Lehnitz;13.267895;52.738871;Mühlenbecker Weg;9;0;Oranienburg
+way/47329379;Pestalozzi-Grundschule;13.277519;52.689347;Hauptstraße;61;1;Birkenwerder
+way/294262957;Regenbogenschule;13.206602;52.639142;;;0;
+way/47161367;Regine-Hildebrandt-Schule;13.296185;52.692357;Hubertusstraße;30;0;Birkenwerder
+node/6269724646;Schule St. Johannesberg;13.235155;52.740180;Hildburghausener Straße;4;0;Oranienburg
+way/326816647;Stadtschule Gransee;13.164201;53.003727;Koliner Straße;5A;0;Gransee
+way/358715523;Theodor Fontane Schule;13.059473;53.110152;Fürstenberger Straße;3;0;Stechlin
+relation/13399252;Torhorst-Schule;13.244342;52.747879;Walther-Bothe-Straße;30;0;Oranienburg
+node/2122582742;Velten, Grundschule Süd;13.174544;52.677766;;;1;
+way/148351302;Waldgrundschule Hohen Neuendorf;13.284604;52.672216;;;1;
+way/193303536;Waldschule;13.261440;52.757812;Kölner Straße;21;0;Oranienburg
+way/949215200;Werner-von-Siemens-Schule Gransee;13.163456;53.003411;Straße des Friedens;4;0;Gransee

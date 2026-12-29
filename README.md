@@ -1,0 +1,52 @@
+# Schulwegpläne – wo es sie gibt und wie alt sie sind
+
+Schulwegpläne zeigen Kindern den sichersten Weg zur Schule. Viele Städte haben welche, aber es gibt kein
+Verzeichnis, und oft ist unklar, von wann ein Plan ist. Diese Karte sammelt sie: je Schule der Link zum
+Original, das Datum und woher es stammt.
+
+**[Zur Karte](https://vizsim-lab.github.io/schulwegplaene/)**
+
+![Die Karte: Kommunen als Punkte in Deutschland, blau für neue und orange für alte Pläne, rechts die Legende mit den Jahren](docs/bilder/karte.webp)
+
+## Was die Karte zeigt
+
+- **Kommunen** (weit draußen), gefärbt nach dem Alter ihrer Pläne oder danach, wie man an sie kommt. Ein
+  Klick zeigt alle Pläne mit Stand.
+- **Schulen** (nah dran): je Schule der Plan, sein Datum und dessen Herkunft. Steht nur ein Hochladedatum
+  fest, sagt die Karte das dazu.
+- **Zeitraum:** wie viele Pläne aus welchem Jahr stammen, mit Filter.
+- **Suche** nach Schule, Ort oder Adresse, **CSV** der gezeigten Pläne, Oberfläche auf Deutsch und Englisch.
+
+Ende 2026 sind es 2.921 Pläne aus 827 Kommunen und Kreisen. Durchsucht sind die Webseiten von
+4.815 Kommunen und rund 21.000 Schulen, darunter alle Kommunen ab 5.000 Einwohnern. Vollständig ist die
+Sammlung trotzdem nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt.
+
+## Mehr dazu
+
+- [Was die Karte zeigt](docs/KARTE.md): Altersklassen, Herkunft der Daten, Grenzen
+- [Quellen](docs/QUELLEN.md): was gesammelt ist, was als Nächstes kommt, wo es hakt
+- [Entwicklung](docs/ENTWICKLUNG.md): Aufbau, Befehle, Workflows
+- [Die Sammlung ergänzen](pipeline/config/README.md)
+- Alles, was die Suche gefunden hat, auch noch nicht Eingetragenes: Branches
+  [`daten/suche`](https://github.com/vizsim-lab/schulwegplaene/tree/daten/suche) (Kommunen) und
+  [`daten/schulen`](https://github.com/vizsim-lab/schulwegplaene/tree/daten/schulen) (Schulen)
+
+## Mitmachen
+
+Fehlt ein Plan? Ort und Link über das Formular
+[„Schulwegplan melden“](https://github.com/vizsim-lab/schulwegplaene/issues/new?template=plan-melden.yml)
+genügen.
+
+## Lizenz
+
+- **Code:** AGPL-3.0-or-later. Oberfläche und Teile der Pipeline stammen aus der
+  [Zählkarte](https://github.com/vizsim-lab/zaehlkarte) und der
+  [Tempokarte](https://github.com/vizsim-lab/tempokarte).
+- **Pläne:** Die Karte verlinkt sie nur, die Rechte liegen bei den Kommunen und Schulen. Zuständige können
+  einen Link [entfernen lassen](https://github.com/vizsim-lab/schulwegplaene/issues/new?template=link-entfernen.yml).
+- **Sammlung** (Links, Namen, Jahre in `pipeline/config/`): Eine Lizenz ist noch nicht festgelegt.
+- **Lage der Schulen** (`pipeline/osm/`, `pipeline/lagen/`): © OpenStreetMap-Mitwirkende,
+  [ODbL](https://opendatacommons.org/licenses/odbl/), zum Teil gefunden mit dem
+  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). Lage der Kommunen: GeoNames (CC BY 4.0) und
+  Wikidata (CC0).
+- Hintergrundkarte © OpenStreetMap-Mitwirkende, OpenFreeMap; Relief: Mapterhorn.

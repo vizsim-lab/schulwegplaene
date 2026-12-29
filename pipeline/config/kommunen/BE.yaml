@@ -1,0 +1,17 @@
+# Schulwegpläne in Berlin – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: berlin
+  ags: "11000000"
+  name: Berlin
+  lage: [13.4105, 52.5244]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.berlin.de/ba-treptow-koepenick/politik-und-verwaltung/aemter/schul-und-sportamt/schule/artikel.1282173.php
+  basis: https://www.berlin.de/
+  hinweis: >-
+    Jeder Bezirk für sich. Erfasst sind Treptow-Köpenick, Pankow, einige Pläne aus Lichtenberg und
+    was Schulen selbst zeigen. Marzahn-Hellersdorf hat seit 2026 einen digitalen Schulwegplaner.
+    Neukölln verwies auf coega.de, das Büro hat die Arbeit an Schulwegplänen eingestellt. Mitte hat
+    sie nur gedruckt, Friedrichshain-Kreuzberg erstellt keine (Stand Januar 2024). Pflicht nach § 51
+    Abs. 7 MobG für die Klassen 1 bis 6.

@@ -1,0 +1,51 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Adam-Remmele-Schule;;8.340000;48.999243;name;1.00;way/123271222;Adam-Remmele-Schule
+Anne-Frank-Schule;;8.365404;48.987867;name;1.00;way/116001854;Anne-Frank-Schule Karlsruhe
+Augustenburg-Gemeinschaftsschule Grötzingen;;8.499345;49.003671;name;1.00;way/131712834;Augustenburg Gemeinschaftsschule Grötzingen
+Draisschule;;8.366778;49.014716;name;1.00;node/7080703603;Draisschule Karlsruhe
+Eichelgartenschule;;8.413166;48.974736;name;1.00;way/125626167;Eichelgartenschule
+Eichendorffschule;;8.446333;49.037240;name;1.00;way/482287697;Eichendorffschule
+Friedrich-Ebert-Schule;;8.363560;49.008557;name;1.00;node/29847215;Friedrich-Ebert-Schule
+Gartenschule;;8.395159;49.004525;name;1.00;way/91369025;Gartenschule
+Grundschule am Rennbuckel;;8.361604;49.024850;fest;1.00;way/132472258;Grund- und Realschule am Rennbuckel
+Grundschule am Wasserturm;;8.417579;49.003101;name;1.00;way/901598099;Grundschule am Wasserturm
+Grundschule Beiertheim;;8.386633;48.992687;name;1.00;way/159321110;Grundschule Beiertheim
+Grundschule Bergwald;;8.469146;48.970759;name;1.00;way/27267947;Bergwaldschule
+Grundschule Bulach;;8.379702;48.988543;name;1.00;way/1000287731;Grundschule Bulach
+Grundschule Daxlanden;;8.333241;49.004781;name;1.00;way/27077701;Grund- und Hauptschule Daxlanden
+Grundschule Grünwinkel;;8.353561;48.998890;name;1.00;way/1110749962;Grundschule Grünwinkel
+Grundschule Hagsfeld;;8.459138;49.029415;name;1.00;way/219490339;Grundschule Hagsfeld
+Grundschule Rintheim;;8.446366;49.012431;name;1.00;node/4171917602;Grundschule Rintheim
+Grundschule Knielingen;;8.335858;49.032583;name;1.00;way/291507143;Grundschule Knielingen
+Grundschule Stupferich;;8.511719;48.954253;name;1.00;way/50832715;Grundschule Stupferich
+Grundschule Wolfartsweier;;8.451579;48.973187;name;1.00;way/1056454306;Grundschule Wolfartsweier
+Gutenbergschule;;8.376205;49.010019;name;1.00;way/157500118;Gutenberg-Schule
+Hans-Thoma-Schule;;8.406050;49.007591;name;1.00;way/161707904;Hans-Thoma-Schule
+Hardtschule;;8.355490;49.010741;name;1.00;way/119931062;Hardtschule
+Hebelschule;;8.395904;49.015010;fest;1.00;way/159871038;Hebel- Grund- und Realschule
+Heinrich-Köhler-Schule;;;;;0.49;;unsicher: Heinrich-Hertz-Schule (node/10634922870)
+Heinz-Barth-Schule;;8.477370;48.953446;name;0.80;way/1091275075;Heinz-Barth Schule Wettersbach
+Leopoldschule;;8.390327;49.008427;name;1.00;way/160612274;Leopoldschule
+Marylandschule;;8.388801;49.026018;name;1.00;way/1027110481;Marylandschule
+Nebeniusschule;;8.407283;48.997134;name;1.00;node/7192820097;Nebenius Grundschule
+Nordschule Neureut;;8.381291;49.052703;fest;1.00;way/132049336;Nordschule
+Oberwaldschule;;8.454298;48.991959;fest;1.00;way/118469677;Oberwaldschule Aue
+Pestalozzischule;;8.460528;48.999552;name;1.00;way/4404324;Pestalozzischule
+Riedschule;;8.403011;48.968478;name;1.00;way/126129628;Riedschule
+Schillerschule;;8.415824;49.007354;name;1.00;way/163061675;Schillerschule, Grund- und Hauptschule
+Schloss-Schule;;8.473617;48.998221;name;0.80;way/23232312;Schloss-Schule Durlach
+Schule im Lustgarten;;8.478273;48.965432;name;1.00;way/1042986149;Schule im Lustgarten
+Südendschule;;8.388615;48.997968;name;1.00;way/860028045;Südendschule
+Südschule Neureut;;8.371490;49.045198;name;1.00;way/1392446690;Südschule Neureut
+Tullaschule;;8.432635;49.009684;name;1.00;way/93338360;Tullaschule
+Viktor-von-Scheffel-Schule;;8.341031;49.033260;name;1.00;relation/4151078;Viktor-von-Scheffel-Schule
+Waldschule Neureut;;8.400459;49.048118;name;1.00;node/6648291447;Waldschule Neureut
+Weiherwaldschule;;8.392433;48.980234;name;1.00;relation/1493673;Weiherwaldschule
+Weinbrennerschule;;8.377536;49.004517;name;1.00;node/564766794;Weinbrennerschule
+Werner-von-Siemens-Schule;;8.369101;49.031056;name;1.00;way/1126353072;Werner-von-Siemens-Schule
+Lidellschule (SBBZ);;8.432306;49.010115;name;0.80;node/525166780;Lidellschule
+Schule am Turmberg (SBBZ);;8.483339;49.000707;name;0.80;way/1315212775;Schule am Turmberg
+Vogesenschule (SBBZ);;8.355243;49.010447;name;0.80;way/540038373;Vogesenschule
+Drais-Gemeinschaftsschule;Radschulwegplan;8.367345;49.015110;fest;1.00;node/5866133794;Drais-Gemeinschaftsschule
+Max-Planck-Gymnasium;;8.414615;48.976675;fest;1.00;way/111185536;Max-Planck-Gymnasium
+Humboldt-Gymnasium;;8.371759;49.033079;fest;1.00;way/334797399;Humboldt-Gymnasium

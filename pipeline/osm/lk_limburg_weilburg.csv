@@ -1,0 +1,68 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/216537819;ARS B-Gebäude;8.075509;50.374932;;;0;
+node/10562274714;Adolf-Reichwein-Schule;8.076282;50.374950;Heinrich-von-Kleist-Straße;14;0;Limburg an der Lahn
+way/1537682307;Adolf-Reichwein-Schule;8.076269;50.375179;;;0;
+node/1706818743;Albert-Schweitzer-Schule;8.077398;50.376961;Wiesbadener Straße;13;0;Limburg an der Lahn
+way/32602010;Albert-Wagner-Schule;8.194405;50.502040;In der Hembach;1;1;Merenberg
+way/1028352534;Amanaschule;8.250580;50.404427;Seelbacher Straße;20;1;Villmar
+node/10174027183;Astrid-Lindgren-Schule;8.075737;50.377073;Wiesbadener Straße;11;0;Limburg an der Lahn
+way/1418966826;Atzelschule;8.267371;50.303445;;;1;
+node/12895411557;Christian-Spielmann-Schule;8.277712;50.486857;;;0;
+way/1355131409;Elbtalschule;8.065095;50.499287;Vogelsanger Weg;4;0;Elbtal
+node/1706797565;Erich Kästner-Schule;8.070935;50.379835;Goethestraße;2a;1;Limburg an der Lahn
+way/541348454;Erlenbachschule;8.035500;50.414572;;;1;
+way/838220323;Franz-Leuninger-Schule;8.160275;50.562256;Dillhäuser Weg;1;1;Mengerskirchen
+way/170305589;Freiherr-vom-Stein-Schule Dauborn;8.170210;50.325027;Elisabeth-Koch-Straße;;0;Hünfelden
+node/272455419;Freiherr-von-Schütz-Schule;8.270434;50.294846;Frankfurter Straße;15-19;0;Bad Camberg
+node/1706816403;Friedrich-Dessauer-Schule;8.070900;50.375659;Blumenröder Straße;49;0;Limburg an der Lahn
+way/222049374;Fürst-Johann-Ludwig-Schule | FJLS;8.034000;50.443859;Freiherr-vom-Stein-Straße;;0;Hadamar
+way/1359793855;Grundschule Ahlbach;8.089777;50.438476;Schulstraße;20;1;Limburg an der Lahn
+way/931276966;Grundschule Auf dem Falkenflug;8.266181;50.507804;Wallstraße;;1;Löhnberg
+way/975161046;Grundschule Beselich;8.132814;50.456669;Schupbacher Straße;41;1;Beselich
+way/1044271705;Grundschule Dehrn;8.094482;50.420434;Blankenstraße;19;1;Runkel
+way/1021276239;Grundschule Ellar;8.090092;50.508204;Hauser Straße;2;1;Waldbrunn
+way/1254215897;Grundschule Hausen;8.097415;50.524277;Schulstraße;9;1;Waldbrunn (Westerwald)
+way/51097853;Grundschule Hintermeilingen;8.115360;50.495990;Am Spielplatz;3;1;Waldbrunn (Westerwald)
+way/1497088953;Grundschule Lahr;8.135774;50.513622;Ahornweg;7;1;Waldbrunn
+way/486869648;Grundschule Langendernbach;8.045201;50.539595;;;1;
+way/286154918;Grundschule Linter;8.094648;50.368077;Jahnstraße;5;1;Limburg an der Lahn
+way/462388332;Grundschule Niederhadamar;8.032949;50.434589;;;1;
+relation/14622400;Grundschule Oberbrechen;8.193442;50.355711;Kapellenstraße;12;1;Brechen
+way/27074131;Grundschule Oberbrechen;8.193013;50.355849;;;1;
+way/1164293171;Grundschule Offheim;8.064206;50.416112;Dietkircher Straße;14;1;Limburg an der Lahn
+way/1009113156;Grundschule Staffel;8.033753;50.398710;Schulstraße;16;1;Limburg an der Lahn
+way/147711701;Grundschule Steinbach;8.102840;50.471548;Langstraße;13;1;Hadamar
+way/499556418;Grundschule Thalheim;8.011127;50.487280;Schulstraße;6;1;Dornburg
+way/167616736;Grundschule Weilmünster Laubuseschbach;8.335609;50.392438;Vor dem Hag;0;1;Weilmünster
+way/332855718;Grundschule Würges;8.274701;50.280416;Schulstraße;77a;1;Bad Camberg
+way/907144800;Grundschule am Elbbach – Außenstelle Niederzeuzheim | Grundschule Niederzeuzheim;8.037197;50.469409;Schulstraße;7;1;Hadamar
+node/12895411558;Gymnasium Philippinum Weilburg;8.276587;50.487204;;;0;
+way/30930993;Heinrich-von-Gagern-Schule;8.281471;50.490471;Am Windhof;;0;Weilburg
+way/167917433;Herzenbergschule Hadamar;8.048130;50.447456;Nonnengasse;32a;1;Hadamar
+way/918313893;Jakob-Mankel-Schule;8.262215;50.492989;Waldhäuser Weg;;0;Weilburg
+relation/1868053;Johann-Christian-Senckenberg-Schule;8.165836;50.404918;Jakob-Hart-Straße;7;0;Runkel
+way/306115165;Johann-Christian-Senckenberg-Schule - Arfurt | Grundschule Arfurt;8.202210;50.407189;Sportplatzstraße;2;1;Runkel
+way/32022404;Johann-Christian-Senckenberg-Schule - Villmar;8.191996;50.398947;Ferdinand-Dirichs-Straße;5;1;Villmar
+node/1706797581;Johann-Wolfgang-von-Goethe-Schule | Goetheschule;8.070230;50.380109;Gartenstraße;22;0;Limburg an der Lahn
+way/645934109;Karl-Schapper-Schule;8.288412;50.438024;;;1;
+way/23781722;Leo-Sternberg-Schule;8.070063;50.395892;Im Ansper;6;1;Limburg an der Lahn
+way/126056897;Lindenschule;8.126455;50.374220;Am Wingert;3;1;Limburg an der Lahn
+way/23781721;Marienschule;8.065342;50.385924;Graupfortstraße;5;0;Limburg an der Lahn
+node/6814627407;Mehrgenerationenhaus Löhnberg;8.272512;50.511739;Am Berg;;0;Löhnberg
+way/1299568459;Mittelpunktschule Goldener Grund;8.239992;50.338749;Goethestraße;10;1;Selters (Taunus)
+way/572349937;Mittelpunktschule St. Blasius;8.023436;50.508587;;;1;
+node/1699786702;Oranienschule Elz;8.028906;50.406908;Oranienstraße;30;1;Elz
+way/918313892;Pestalozzi-Schule;8.261076;50.493309;Konrad-Adenauer-Straße;2;0;Weilburg
+way/1576918917;Peter-Paul-Cahensly-Schule;8.077027;50.374014;Zeppelinstraße;39;0;Limburg an der Lahn
+way/167635636;Peter-Paul-Cahensly-Schule;8.077260;50.374308;Zeppelinstraße;39;0;Limburg an der Lahn
+node/286333559;Regenbogenschule;8.259693;50.310068;Horstweg;2;1;Bad Camberg
+node/731940321;Schule am Eschilishov;8.099723;50.390983;Kirchstraße;10;1;Limburg an der Lahn
+way/550126896;Schule am Sonnenhang;8.131883;50.408476;Schulstraße;28;1;Runkel
+way/1118076271;Schule im Emsbachtal;8.162749;50.366074;;;1;
+way/1022690119;Staatliche Technikakademie Weilburg;8.275353;50.479994;Frankfurter Straße;40;0;Weilburg
+way/192640433;Taunusschule;8.267493;50.300053;;;0;
+way/432848344;Theodor-Heuss-Schule;8.054060;50.387016;Freiherr-vom-Stein-Platz;1;1;Limburg an der Lahn
+way/1104083739;Tilemannschule;8.049266;50.386310;;;0;
+way/1465457550;Weiltalschule | WTS;8.378875;50.429015;;;0;
+way/931133145;Wilhelm-Knapp-Schule;8.273928;50.481968;Frankfurter Straße;39;0;Weilburg
+way/152376393;Wohnheim Windhof, Technikakademie Weilburg | Jagdschloss Windhof;8.284278;50.486608;;;0;

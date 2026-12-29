@@ -1,0 +1,46 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/293383809;Abendschule;8.693146;50.578509;Alter Steinbacher Weg;28;0;Gießen
+node/9409893465;Agnes-Neuhaus-Schule;8.662072;50.563791;Adolph-Kolping-Straße;14/15;0;Gießen
+way/913957082;Albert-Schweitzer-Schule;8.715398;50.585684;Grünberger Straße;218;0;Gießen
+way/389438358;Alexander-von-Humboldt-Schule;8.658543;50.592801;;;0;
+way/389438359;Aliceschule;8.660132;50.593817;Gleiberger Weg;18;0;Gießen
+relation/7161858;August-Hermann-Francke Schule;8.688194;50.574310;;;0;
+way/19212322;Brüder-Grimm-Schule | BGS;8.639162;50.555180;;;0;
+way/391738545;Caritas-Kindertagesstätte St. Vinzenz;8.670962;50.578407;Liebigstraße;40;0;Gießen
+node/1814113455;Fachschule für Heilerziehungspflege der DAA Gießen;8.688279;50.570292;Sandkauter Weg;15;0;Gießen
+way/26490283;Friedrich-Ebert-Schule;8.705058;50.606949;;;0;
+way/32211816;Georg-Büchner-Schule;8.676196;50.596466;Egerländer Straße;5;0;Gießen
+node/293384031;Gesamtschule Gießen Ost;8.693980;50.578161;Alter Steinbacher Weg;28;0;Gießen
+way/419911902;Goetheschule;8.667525;50.584320;;;0;Gießen
+way/392799235;Grundschule - Kleebachschule;8.617919;50.548403;Hüttenbergstraße;23;1;Gießen
+way/392799232;Grundschule West;8.660405;50.600777;Paul-Schneider-Straße;87;1;Gießen
+way/22796658;Hedwig-Burgheim-Schule;8.753541;50.603019;Großen-Busecker Straße;22;0;Gießen
+way/481533891;Helmut-von-Bracken-Schule;8.711969;50.586138;Grünberger Straße;186;0;Gießen
+way/234298740;Herderschule;8.658878;50.591616;Kropbacher Weg;45;0;Gießen
+way/1354206418;Jugenverkehrsschule;8.658708;50.596070;;;0;
+way/161535601;Kinderhaus Alter Wetzlarer Weg;8.660403;50.576477;Alter Wetzlarer Weg;59;0;Gießen
+way/167238309;Kindertagesstätte Regenbogenland;8.680866;50.575359;Hoher Rain;16;0;Gießen
+way/389254405;Kindertagesstätte und Familienzentrum Krofdorfer Straße;8.663930;50.591409;Krofdorfer Straße;38;0;Gießen
+way/116169421;Kita Heinrich-Will-Straße;8.685215;50.599818;;;0;
+node/3951316850;Kita St. Lioba;8.668332;50.579838;Liebigstraße;20;0;Gießen
+node/4766885823;Korczak-Schule;8.693886;50.578711;Alter Steinbacher Weg;24;0;
+way/30535837;Käthe-Kollwitz-Schule;8.692717;50.600971;Spitzwegring;131;0;Gießen
+way/26518174;Landgraf-Ludwigs-Gymnasium | LLG;8.677065;50.597127;Reichenberger Straße;3;0;Gießen
+way/326920310;Liebigschule | Lio;8.679542;50.581276;Bismarckstraße;21;0;Gießen
+way/392799238;Lindbachschule;8.623415;50.534647;;;0;
+way/298829141;Ludwig-Uhland-Schule;8.668171;50.572634;Aulweg;120;0;Gießen
+way/391432722;Martin-Buber-Schule;8.659449;50.567555;Carl-Franz-Straße;18;0;Gießen
+way/392799240;Max-Weber-Schule;8.672253;50.588287;Georg-Schlosser-Straße;18;0;Gießen
+way/392799242;Pestalozzischule;8.688949;50.586075;Pestalozzistraße;40;0;Gießen
+way/310726044;Ricarda-Huch-Schule;8.674303;50.589591;;;0;Gießen
+way/331190233;Sandfeldschule;8.675183;50.604580;;;0;Gießen
+node/9944523851;Schule f. Physiotherapie am UKGM;8.669375;50.571494;Wartweg;50;0;Gießen
+way/483932213;Schulzentrum Gießen-Ost;8.692740;50.578274;;;0;
+way/1026018333;Sophie-Scholl-Schule Primarstufe;8.717908;50.586277;Grünberger Straße;222;0;Gießen
+node/2600528913;Sophie-Scholl-Schule Sekundarstufe;8.725234;50.589066;Rödgener Straße;72;0;Gießen
+way/390632167;Theodor-Litt-Schule;8.684152;50.595031;Ringallee;62;0;Gießen
+way/34568428;Weiße Schule;8.702514;50.604968;Lichtenauer Weg;3;0;Gießen
+way/1311086000;Weiße Schule Wieseck - Haus 2;8.707644;50.610873;Kiesweg;30;0;Gießen
+way/391432723;Willy-Brandt-Schule;8.660610;50.567938;Carl-Franz-Straße;14;0;Gießen
+way/392799230;Wirtschaftsschule am Oswaldsgarten;8.671860;50.588058;;;0;Gießen
+way/402362401;Wirtschaftsschule am Oswaldsgarten;8.669796;50.586782;Albert-Schweitzer-Straße;1;0;Gießen

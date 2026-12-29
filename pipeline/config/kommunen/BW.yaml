@@ -1,0 +1,4932 @@
+# Schulwegpläne in Baden-Württemberg – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: stuttgart
+  ags: "08111000"
+  name: Stuttgart
+  lage: [9.177, 48.7823]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: claude_gesperrt
+  liste: https://www.stuttgart.de/leben/bildung/schulen/schulwegplaene
+  basis: https://www.stuttgart.de/medien/ibs/
+  hinweis: >-
+    Ein PDF für fast alle Grundschulen, dazu Radschulwegpläne für einige Bezirke. Seite Stand
+    28.09.2026, je Plan kein Datum.
+
+- code: karlsruhe
+  ags: "08212000"
+  name: Karlsruhe
+  lage: [8.4044, 49.0094]
+  zugang: plaene_online
+  umfang: 50
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.karlsruhe.de/mobilitaet-stadtbild/mobilitaet/zu-fuss-in-karlsruhe-unterwegs/schulwegplaene-der-grundschulen
+  basis: https://www.karlsruhe.de/fileadmin/user_upload/05_Mobilitaet_Stadtbild/051_Mobilitaet/1_Zu_Fuss_unterwegs/Schulwegplaene/
+  hinweis: >-
+    Für alle Grundschulen und drei Förderzentren (SBBZ), dazu ein Elternbrief in acht Sprachen.
+
+- code: mannheim
+  ags: "08222000"
+  name: Mannheim
+  lage: [8.4669, 49.4891]
+  zugang: plaene_online
+  umfang: 50
+  stand_aus: upload
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.mannheim.de/de/service-bieten/verkehr/schulwegplaene
+  basis: https://www.mannheim.de/sites/default/files/
+  hinweis: >-
+    Monat im Dateipfad ist das Hochladedatum. Zu den Plänen der Grundschulen kommen acht Blätter mit
+    Radschulwegen für die weiterführenden Schulen.
+
+- code: heilbronn
+  ags: "08121000"
+  name: Heilbronn
+  lage: [9.2205, 49.1399]
+  zugang: plaene_online
+  umfang: 24
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.heilbronn.de/bildung/schulen/grund-undwerkrealschulen/schulwegplaene.html
+  basis: https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/bildung/schulwegplaene/
+  hinweis: >-
+    Pläne von 2024 für die Grundschulen nach Stadtteilen und für die Förderzentren (SBBZ), dazu
+    Hinweise in vier Sprachen.
+
+- code: pforzheim
+  ags: "08231000"
+  name: Pforzheim
+  lage: [8.6989, 48.8844]
+  zugang: plaene_online
+  umfang: 9
+  stand_aus: dateiname
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.pforzheim.de/buerger/bildung/schulwegplaene.html
+  basis: https://cdn.pforzheim-web.de/fileadmin/user_upload/bildung/
+  hinweis: >-
+    Pläne von 2019 bis 2026 nebeneinander, fünf ohne Datum im Namen.
+
+- code: sindelfingen
+  ags: "08115045"
+  name: Sindelfingen
+  lage: [9.0167, 48.7]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.sindelfingen.de/bildung-betreuung/schulen/schulwegplaene
+  basis: https://www.sindelfingen.de/fileadmin/Website/01_Sindelfingen/Dateien/Schulen/
+  hinweis: >-
+    Auch im Geoportal der Stadt (Arbeitsbereich schulwege).
+
+- code: freiburg
+  ags: "08311000"
+  name: Freiburg im Breisgau
+  lage: [7.8522, 47.9959]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: ungeprueft
+  hinweis: >-
+    Pläne der Stadt liegen auf den Seiten einzelner Schulen, eine zentrale Liste ist nicht
+    gefunden.
+
+- code: ravensburg
+  ags: "08436064"
+  name: Ravensburg
+  lage: [9.6114, 47.7831]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ravensburg.de/rv/bildung-betreuung/schulen/schulwegplan.php
+  basis: https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/
+  hinweis: >-
+    Gehschulwegpläne von 2026 für die städtischen Grundschulen, dazu Pläne dreier freier Schulen.
+
+- code: baden_baden
+  ags: "08211000"
+  name: Baden-Baden
+  lage: [8.2408, 48.7619]
+  zugang: plaene_online
+  umfang: 21
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.baden-baden.de/leben-und-lernen/familie-und-bildung/schulen/grundschulen-
+  basis: https://www.baden-baden.de/site/Baden-Baden/get/
+  hinweis: >-
+    Für alle Grundschulen und die meisten weiterführenden Schulen, dazu eine Karte „Sicherer
+    Schulweg zur Grundschule“ für jede Adresse.
+
+- code: boeblingen
+  ags: "08115003"
+  name: Böblingen
+  lage: [9.0, 48.6833]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.boeblingen.de/leben--lernen/bildung--betreuung/schulen/grundschulen
+  basis: https://www.boeblingen.de/site/Boeblingen-Internet/get/
+  hinweis: >-
+    Ein Plan je Grundschule, auf der Seite der Grundschulen.
+
+- code: waiblingen
+  ags: "08119079"
+  name: Waiblingen
+  lage: [9.317, 48.8303]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.waiblingen.de/de/Die-Stadt/Leben-in-Waiblingen/Bildung/Schulen/Schulwegplaene
+  basis: https://www.waiblingen.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan je Grundschule. Ältere Fassungen, zum Teil von 2009, liegen noch auf den Seiten zur
+    Mobilität.
+
+- code: esslingen
+  ags: "08116019"
+  name: Esslingen am Neckar
+  lage: [9.3108, 48.7406]
+  zugang: plaene_online
+  pflege: jährlich
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.esslingen.de/leben-und-lernen/familie-und-bildung/schulen/sichere-schulwege/schulwege-zu-fuss
+  mindestens: true
+  hinweis: >-
+    Die Stadt erneuert die Pläne jährlich mit den Grundschulen und der Polizei. Bisher stehen hier
+    nur Pläne, die Schulen selbst verlinken.
+
+- code: bietigheim_bissingen
+  ags: "08118079"
+  name: Bietigheim-Bissingen
+  lage: [9.1361, 48.9494]
+  zugang: plaene_online
+  umfang: 16
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bietigheim-bissingen.de/familie-soziales-bildung/schulen/schulwegplaene/
+  basis: https://www.bietigheim-bissingen.de/fileadmin/user_upload_stadtverwaltung/seitenstruktur/familie-soziales-bildung/schulen/schulwegplaene/
+  hinweis: >-
+    Gehpläne für die Grundschulen und Radschulwegpläne für die weiterführenden Schulen.
+
+- code: bruchsal
+  ags: "08215009"
+  name: Bruchsal
+  lage: [8.6, 49.1333]
+  zugang: plaene_online
+  umfang: 22
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bruchsal.de/leben/bildung/schulen/schulwegplaene
+  basis: https://www.bruchsal.de/site/Bruchsal-Internet-2023/get/
+  hinweis: >-
+    Für Grundschulen und weiterführende Schulen, viele getrennt für Fuß und Rad.
+
+- code: ettlingen
+  ags: "08215017"
+  name: Ettlingen
+  lage: [8.4, 48.9333]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ettlingen.de/informieren/bildung/schulen/Schulen
+  basis: https://www.ettlingen.de/site/Ettlingen-2021/get/
+  hinweis: >-
+    Gehschulwegpläne vom Juni 2022, für die Geschwister-Scholl-Schule von 2015.
+
+- code: ehingen
+  ags: "08425033"
+  name: Ehingen
+  lage: [9.7236, 48.2833]
+  zugang: plaene_online
+  umfang: 15
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ehingen.de/stadt-buerger/bildung-familie-soziales/schulen-in-ehingen/grundschulen/sicher-zur-schule-schulwegplaene
+  basis: https://www.ehingen.de/fileadmin/Dateien/Cross7/Vorseite/
+  hinweis: >-
+    Für alle Schulen, für die Grundschule Erbstetten ein Plan je Teilort.
+
+- code: vaihingen_enz
+  ags: "08118073"
+  name: Vaihingen an der Enz
+  lage: [8.9564, 48.9328]
+  zugang: plaene_online
+  umfang: 16
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.vaihingen.de/bildung-betreuung/schulen/schulwegplaene
+  basis: https://www.vaihingen.de/fileadmin/Dateien/Dateien/Schulwegplaene/
+  hinweis: >-
+    Ein Plan je Stadtteil vom Juli 2024, dazu ein Plan mit Radrouten für alle Schulen.
+
+- code: sinsheim
+  ags: "08226085"
+  name: Sinsheim
+  lage: [8.8833, 49.25]
+  zugang: plaene_online
+  umfang: 13
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.sinsheim.de/fileadmin/Dateien/Website/Dateien/Bildung___Soziales/
+  hinweis: >-
+    Ein Plan je Grundschule, für Reihen auch für die Teilorte, dazu ein Geh- und Radwegeplan für die
+    Kernstadt.
+
+- code: emmendingen
+  ags: "08316011"
+  name: Emmendingen
+  lage: [7.8492, 48.1214]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.emmendingen.de/fileadmin/Dateien/Dateien/Schulen/
+  hinweis: >-
+    Gehschulwegpläne für das Schuljahr 2026/27, dazu Radschulwegpläne für drei weiterführende
+    Schulen von 2024.
+
+- code: nuertingen
+  ags: "08116049"
+  name: Nürtingen
+  lage: [9.3353, 48.6267]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.nuertingen.de/stadt-nuertingen/bildung-betreuung/schulen/schulwegeplanung
+  basis: https://www.nuertingen.de/fileadmin/Dateien/
+  hinweis: >-
+    Gehschulwegpläne für die Grundschulen, dazu Pläne zweier weiterführender Schulen von 2022.
+
+- code: albstadt
+  ags: "08417079"
+  name: Albstadt
+  lage: [9.0239, 48.2119]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.albstadt.de/uploads_new/downloads/Dokumente/Schulen/
+  hinweis: >-
+    Ein Plan je Grundschule und für zwei Schulzentren.
+
+- code: schwetzingen
+  ags: "08226084"
+  name: Schwetzingen
+  lage: [8.5667, 49.3833]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schwetzingen.de/startseite/leben/Schulwegplaene.html
+  basis: https://www.schwetzingen.de/site/Schwetzingen/get/
+  hinweis: >-
+    Für die Grundschulen als PDF, für die Schimper-Gemeinschaftsschule als Karte im Netz.
+
+- code: achern
+  ags: "08317001"
+  name: Achern
+  lage: [8.0739, 48.6314]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.achern.de/de/Leben-Lernen/Schulen/Schulweg-und-Radwegplaene
+  basis: https://www.achern.de/ceasy/resource/
+  hinweis: >-
+    Schulweg- und Radwegpläne für alle Schulen der Stadt.
+
+- code: neckarsulm
+  ags: "08125065"
+  name: Neckarsulm
+  lage: [9.2244, 49.1917]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.neckarsulm.de/startseite/willkommen/schuelerbefoerderung+i+schulwegeplaene.html
+  basis: https://www.neckarsulm.de/site/Neckarsulm-2022/get/
+  hinweis: >-
+    Von 2022 bis 2024 für jede Schule neu, zum Teil getrennt für Fuß und Rad.
+
+- code: kornwestheim
+  ags: "08118046"
+  name: Kornwestheim
+  lage: [9.185, 48.8597]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kornwestheim.de/start/bildung/schulen.html
+  basis: https://www.kornwestheim.de/site/Kornwestheim_Internet/get/
+  hinweis: >-
+    Schulweg- und Schulradwegpläne für alle Schulen, vom August 2023.
+
+- code: bretten
+  ags: "08215007"
+  name: Bretten
+  lage: [8.7061, 49.0364]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.bretten.de/sites/default/files/
+  hinweis: >-
+    Von Schule, Polizei und Stadt, für die Grundschulen und zwei weiterführende Schulen.
+
+- code: geislingen_steige
+  ags: "08117024"
+  name: Geislingen an der Steige
+  lage: [9.8306, 48.6245]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.geislingen.de/fileadmin/Dateien/Dateien/PDF-Dateien/Schulen/
+  hinweis: >-
+    Ein Plan je Schule, auch für die weiterführenden.
+
+- code: biberach
+  ags: "08426021"
+  name: Biberach an der Riß
+  lage: [9.7886, 48.0981]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.biberach-riss.de/
+  hinweis: >-
+    Ein Plan je Grundschule und für die Waldorfschule.
+
+- code: winnenden
+  ags: "08119085"
+  name: Winnenden
+  lage: [9.3978, 48.8764]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.winnenden.de/bildung--betreuung/schulen
+  basis: https://www.winnenden.de/site/Winnenden-2025/get/
+  hinweis: >-
+    Ein Plan je Grundschule und einer für die Bildungszentren.
+
+- code: waldkirch
+  ags: "08316056"
+  name: Waldkirch
+  lage: [7.9608, 48.0939]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-waldkirch.de/start/bauen+_+mobilitaet/verkehrsplanung.html
+  basis: https://www.stadt-waldkirch.de/site/Waldkirch/get/
+  hinweis: >-
+    Ein Plan je Schule und ein Gesamtplan vom August 2022.
+
+- code: bad_rappenau
+  ags: "08125006"
+  name: Bad Rappenau
+  lage: [9.1028, 49.2389]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.badrappenau.de/stadtleben/aktuelles/sicherer-in-der-schule-ankommen-mit-dem-schulwegeplan2
+  basis: https://www.badrappenau.de/images/Aktuellesbilder/Schulwegplaene-2022/
+  hinweis: >-
+    Ein Plan je Stadtteil, von 2022 bis 2026.
+
+- code: wiesloch
+  ags: "08226098"
+  name: Wiesloch
+  lage: [8.6983, 49.2942]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wiesloch.de/leben--bildung/schulen/schulwegeplaene
+  basis: https://www.wiesloch.de/site/Wiesloch2024/get/
+  hinweis: >-
+    Für alle Grundschulen und drei weiterführende Schulen.
+
+- code: filderstadt
+  ags: "08116077"
+  name: Filderstadt
+  lage: [9.2167, 48.6667]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.filderstadt.de/start/bildung/schulwegplaene.html
+  basis: https://www.filderstadt.de/site/Filderstadt-Internet-2019/get/
+  hinweis: >-
+    Ein Plan je Grundschule. Die Seite nennt zu jeder Datei, wann sie hochgeladen wurde, meist 2021.
+
+- code: stutensee
+  ags: "08215109"
+  name: Stutensee
+  lage: [8.4717, 49.0647]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.stutensee.de/ceasy/resource/
+  hinweis: >-
+    Für alle Grundschulen, dazu ein Radschulwegplan für die Realschule.
+
+- code: eislingen
+  ags: "08117019"
+  name: Eislingen/Fils
+  lage: [9.7067, 48.6933]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.eislingen.de/ceasy/resource/
+  hinweis: >-
+    Radschulwegpläne für zwei Grundschulen, die Realschule und das Schulzentrum Ösch. Pläne für den
+    Fußweg nicht gefunden.
+
+- code: rheinstetten
+  ags: "08215108"
+  name: Rheinstetten
+  lage: [8.2897, 48.9605]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rheinstetten.de/bildung-und-soziales/schulen/schulwegplaene
+  basis: https://www.rheinstetten.de/site/Rheinstetten/get/
+  hinweis: >-
+    Ein Plan je Grundschule, für die Albert-Schweitzer-Schule zum Schuljahr 2026/27 neu.
+
+- code: leimen
+  ags: "08226041"
+  name: Leimen
+  lage: [8.6911, 49.3481]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.leimen.de/fileadmin/Dateien/Webseite/Dateien/
+  hinweis: >-
+    Ein Plan je Stadtteil.
+
+- code: ditzingen
+  ags: "08118011"
+  name: Ditzingen
+  lage: [9.0667, 48.8264]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ditzingen.de/leben-wohnen/familien/sicherer-schulweg-1
+  basis: https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/
+  hinweis: >-
+    Ein Plan je Stadtteil.
+
+- code: ludwigsburg
+  ags: "08118048"
+  name: Ludwigsburg
+  lage: [9.192, 48.8975]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ludwigsburg.de/start/leben+in+ludwigsburg/schulwege.html
+  hinweis: >-
+    Alle Schulwege stehen in der digitalen Stadtkarte. Dazu gibt es zwei Faltblätter der Stadt mit
+    Radschulwegen und Pläne auf den Seiten der Schulen, von denen hier erst einer erfasst ist.
+
+- code: backnang
+  ags: "08119008"
+  name: Backnang
+  lage: [9.4306, 48.9464]
+  zugang: plaene_online
+  mindestens: true
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.backnang.de/klima_+mobilitaet+und+umwelt/mobilitaet-und-verkehr/schulmobilitaetskonzept
+  basis: https://www.backnang.de/site/Backnang-Internet/get/params_E-1792485361/16814315/
+  hinweis: >-
+    Gefunden ist nur der Radschulwegplan von 2015. Neue Pläne für Grundschulen und weiterführende
+    Schulen entstehen laut Stadt nach und nach.
+
+- code: rheinfelden
+  ags: "08336069"
+  name: Rheinfelden (Baden)
+  lage: [7.7917, 47.5611]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rheinfelden.de/Schulwegplaene
+  basis: https://www.rheinfelden.de/resources/02%20Datenobjekte/PDF/Adressen/Schulen/Gesamt_Radschulwegpl%C3%A4ne_2019.pdf/
+  hinweis: >-
+    Ein Heft mit Radschulwegplänen für alle Schulen von 2019. Weitere Pläne auf der Seite der Stadt
+    noch nicht erfasst.
+
+- code: bad_waldsee
+  ags: "08436009"
+  name: Bad Waldsee
+  lage: [9.7519, 47.9211]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.bad-waldsee.de/fileadmin/Dateien/Website/Dateien/Buerger/Bildung___Betreuung/Schulen/
+  hinweis: >-
+    Ein Gehschulwegeplan für die Stadt.
+
+- code: ellwangen
+  ags: "08136019"
+  name: Ellwangen (Jagst)
+  lage: [10.1305, 48.9611]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.ellwangen.de/buerger/bildung-betreuung/schulen-bildung/schulen/schulwege-ellwangen
+  basis: https://www.ellwangen.de/fileadmin/Dateien/PDF_Dateien/Buerger_-_Kultur/
+  hinweis: >-
+    Alle Schulwegepläne der Stadt in einem Heft.
+
+- code: laupheim
+  ags: "08426070"
+  name: Laupheim
+  lage: [9.8797, 48.2289]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.laupheim.de/fileadmin/Dateien/Dateien/Buergerservice/
+  hinweis: >-
+    Bisher nur der Plan für Obersulmetingen gefunden.
+
+- code: waldshut_tiengen
+  ags: "08337126"
+  name: Waldshut-Tiengen
+  lage: [8.2144, 47.6231]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/
+  hinweis: >-
+    Heißen hier Schulwegempfehlung, ein Blatt je Schule.
+
+- code: weinstadt
+  ags: "08119091"
+  name: Weinstadt
+  lage: [9.3656, 48.8111]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.weinstadt.de/de/Leben-Lernen/Schulen/Schulwegempfehlung
+  basis: https://www.weinstadt.de/ceasy/resource/
+  hinweis: >-
+    Heißt hier Schulwegempfehlung: ein Plan je Ortsteil und zwei zum Bildungszentrum. Bei Baustellen
+    stellt die Stadt eigene Pläne dazu.
+
+- code: tuebingen
+  ags: "08416041"
+  name: Tübingen
+  lage: [9.0556, 48.52]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.tuebingen.de/26689/39137.html
+  basis: https://www.tuebingen.de/Dateien/
+  hinweis: >-
+    Für alle Grundschulen der Kernstadt und für Unterjesingen, als PDF und im Internet-Stadtplan.
+
+- code: pfullingen
+  ags: "08415059"
+  name: Pfullingen
+  lage: [9.2261, 48.4656]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.pfullingen.de/leistung/Schulwege-und-sicheres-Zur-Schule-gehen-service6324
+  hinweis: >-
+    Die Stadt hat mit Eltern und Lehrkräften Schulwegpläne erstellt. Sie stehen im BürgerGIS, der
+    digitalen Karte der Stadt.
+
+- code: goeppingen
+  ags: "08117026"
+  name: Göppingen
+  lage: [9.6528, 48.7025]
+  zugang: plaene_online
+  umfang: 18
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.goeppingen.de/start/lernen/Grundschulen.html
+  basis: https://www.goeppingen.de/
+  hinweis: >-
+    Auf der Seite jeder Grundschule ein PDF und eine Karte im Stadtplan, für drei Schulen nur die
+    Karte. Dazu ein Radschulwegplan für die ganze Stadt.
+
+- code: oberkirch
+  ags: "08317089"
+  name: Oberkirch
+  lage: [8.0786, 48.5322]
+  zugang: plaene_online
+  umfang: 26
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.oberkirch.de/fileadmin/Dateien/Cross7/Startseite/Kultur_und_Bildung/Schulen_und_Bildung/Allgemein/
+  hinweis: >-
+    Für jede Schule getrennt für Fuß und Rad, zum Teil auch je Ortsteil.
+
+- code: malsch
+  ags: "08215046"
+  name: Malsch (Kreis Karlsruhe)
+  lage: [8.3342, 48.8808]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.malsch.de/site/Malsch-2022/get/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: eberbach
+  ags: "08226013"
+  name: Eberbach
+  lage: [8.9833, 49.4667]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.eberbach.de/leben/familie-und-bildung/schul--und-kindergartenwegeplan
+  basis: https://www.eberbach.de/site/eberbach_2023root/get/
+  hinweis: >-
+    Schul- und Kindergartenwegeplan mit Einzelplänen je Schulbezirk und Stadtteil.
+
+- code: salem
+  ags: "08435052"
+  name: Salem
+  lage: [9.2958, 47.7667]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.salem-baden.de/fileadmin/Dateien/Dateien/schulwege/
+  hinweis: >-
+    Ein Plan je Teilort.
+
+- code: waldbronn
+  ags: "08215110"
+  name: Waldbronn
+  lage: [8.4758, 48.9244]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.waldbronn.de/site/Waldbronn/get/
+  hinweis: >-
+    Zum Schuljahr 2026/27 erneuert, das Faltblatt für das Schulzentrum Karlsbad ist von 2017.
+
+- code: herbrechtingen
+  ags: "08135020"
+  name: Herbrechtingen
+  lage: [10.1739, 48.6253]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.herbrechtingen.de/site/Herbrechtingen/get/
+  hinweis: >-
+    Pläne für die Kernstadt und Bolheim, dazu ein Radschulwegplan. Für Bissingen gibt es einen als
+    Bild.
+
+- code: weil_der_stadt
+  ags: "08115050"
+  name: Weil der Stadt
+  lage: [8.8706, 48.7508]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.weil-der-stadt.de/mitteilung/Schulwegplan-2026-2027-article9769
+  basis: https://www.weil-der-stadt.de/resources/02%20Datenobjekte/Mitteilungen/Schulwegeplan/
+  hinweis: >-
+    Ein Plan je Stadtteil. Die Fassung von 2025 gilt auch im Schuljahr 2026/27.
+
+- code: meckenbeuren
+  ags: "08435035"
+  name: Meckenbeuren
+  lage: [9.5625, 47.7]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.meckenbeuren.de/de/wohnen-soziales/schulen-betreuung/schulen/
+  hinweis: >-
+    Ein Plan je Grundschule von 2021.
+
+- code: tauberbischofsheim
+  ags: "08128115"
+  name: Tauberbischofsheim
+  lage: [9.6628, 49.6225]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.tauberbischofsheim.de/leben-und-lernen/bildung--betreuung/schulbildung/schulwegplaene
+  basis: https://www.tauberbischofsheim.de/site/Tauberbischofsheim-2025/get/
+  hinweis: >-
+    Ein Plan je Stadtteil, die meisten von 2026.
+
+- code: ammerbuch
+  ags: "08416048"
+  name: Ammerbuch
+  lage: [8.9669, 48.5544]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.ammerbuch.de/leben-wohnen/kinderbetreuung-bildung/schulwegeplan
+  basis: https://www.ammerbuch.de/fileadmin/Dateien/familiebildungkultur/Schulen/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: oestringen
+  ags: "08215064"
+  name: Östringen
+  lage: [8.7108, 49.2194]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.oestringen.de/leben-wohnen/schulen/schulwegeplaene
+  basis: https://www.oestringen.de/fileadmin/Dateien/Stadt_Oestringen/Dateien/Leben_Wohnen/Schulen/
+  hinweis: >-
+    Schulweg- und Radschulwegpläne je Ortsteil, mit Polizei und Schulen erarbeitet.
+
+- code: murrhardt
+  ags: "08119044"
+  name: Murrhardt
+  lage: [9.5783, 48.9794]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.murrhardt.de/de/Leben-in-Murrhardt/Schulwegplaene
+  basis: https://www.murrhardt.de/ceasy/resource/
+  hinweis: >-
+    Für alle Grundschulen, die großen in zwei Teilen.
+
+- code: burladingen
+  ags: "08417013"
+  name: Burladingen
+  lage: [9.1094, 48.2903]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.burladingen.de/rathaus-service/aktuelles/neuigkeiten/649/neues-schuljahr-sichere-schulwege
+  basis: https://www.burladingen.de/fileadmin/Dateien/Website/Dateien/
+  hinweis: >-
+    Die Stadt hat 2025 Pläne entwickelt. Als PDF gefunden ist bisher der für Hausen, die anderen
+    stehen als Bild in einer Meldung.
+
+- code: ubstadt_weiher
+  ags: "08215084"
+  name: Ubstadt-Weiher
+  lage: [8.625, 49.1656]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.ubstadt-weiher.de/leben-wohnen/kinderbetreuung-bildung/schulwegplaene
+  basis: https://www.ubstadt-weiher.de/fileadmin/Website/Dateien/Schule/
+  hinweis: >-
+    Ein Plan je Ortsteil und ein Radschulwegplan.
+
+- code: kraichtal
+  ags: "08215097"
+  name: Kraichtal
+  lage: [8.7147, 49.1242]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.kraichtal.de/fileadmin/Dateien/Website_2020/Bilder_Stadt/3_Leben_Freizeit/Schule_Bildung/
+  hinweis: >-
+    Ein Plan je Schule, mit den Nachbarorten.
+
+- code: bad_saeckingen
+  ags: "08337096"
+  name: Bad Säckingen
+  lage: [7.9472, 47.5533]
+  zugang: plaene_online
+  umfang: 26
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.bad-saeckingen.de/fileadmin/Dateien/Website/Dateien/Schulwegplaene/
+  hinweis: >-
+    Für alle Schulen getrennt für Fuß und Rad. Die meisten Dateien sind von 2021, zwei von 2026.
+
+- code: gernsbach
+  ags: "08216017"
+  name: Gernsbach
+  lage: [8.3342, 48.7633]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gernsbach.de/site/GernsbachRoot/get/params_E798165280_Dattachment/3906694/
+  hinweis: >-
+    Bisher nur der Plan für Scheuern und Lautenbach gefunden.
+
+- code: eggenstein_leopoldshafen
+  ags: "08215102"
+  name: Eggenstein-Leopoldshafen
+  lage: [8.3925, 49.0778]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.egg-leo.de/de/Bauen-Verkehr-Wirtschaft/Verkehr/Schulwegeplaene
+  basis: https://www.egg-leo.de/ceasy/resource/
+  hinweis: >-
+    Ein Faltblatt je Schule und ein Gesamtplan.
+
+- code: ketsch
+  ags: "08226037"
+  name: Ketsch
+  lage: [8.5336, 49.3658]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ketsch.de/startseite/wohnen-und-leben/schulen.html
+  basis: https://www.ketsch.de/site/ketsch-2024/get/params_E-805606573_Dattachment/3681396/
+  hinweis: >-
+    Ein Kindergarten- und Schulwegplan für die Gemeinde.
+
+- code: oftersheim
+  ags: "08226062"
+  name: Oftersheim
+  lage: [8.5847, 49.3706]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oftersheim.de/3126629
+  basis: https://www.oftersheim.de/site/Oftersheim/get/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: besigheim
+  ags: "08118007"
+  name: Besigheim
+  lage: [9.1414, 48.9989]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.besigheim.de/24420393
+  basis: https://www.besigheim.de/site/Besigheim-2023/get/
+  hinweis: >-
+    Geh- und Radschulwegplan für die Stadt, dazu ein Plan für Ottmarsheim.
+
+- code: renningen
+  ags: "08115041"
+  name: Renningen
+  lage: [8.9347, 48.7661]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.renningen.de/renninger-in/bildungsportal/schulen/schulwege/
+  basis: https://www.renningen.de/dokumente/bildungsportal/
+  hinweis: >-
+    Schulweg- und Radschulwegplan je Ortsteil, Fassung 2026.
+
+- code: donzdorf
+  ags: "08117015"
+  name: Donzdorf
+  lage: [9.8167, 48.6833]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.donzdorf.de/fileadmin/Medienpool/Leben_Wohnen/Jugend___Familie/Schulen/Radwegeplan/
+  hinweis: >-
+    Ein Plan je Stadtteil für das Schuljahr 2026/27.
+
+- code: spaichingen
+  ags: "08327046"
+  name: Spaichingen
+  lage: [8.7378, 48.0758]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.spaichingen.de/ceasy/resource/
+  hinweis: >-
+    Geh- und Radschulwegplan für die Stadt vom Juni 2023, dazu ein Blatt des Gymnasiums.
+
+- code: steinheim_murr
+  ags: "08118070"
+  name: Steinheim an der Murr
+  lage: [9.2833, 48.9667]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.stadt-steinheim.de/fileadmin/Dateien/Website/Dateien/03_Leben_in_Steinheim/
+  hinweis: >-
+    Zwei Pläne von 2024, der für Höpfigheim ist von 2012.
+
+- code: moeglingen
+  ags: "08118051"
+  name: Möglingen
+  lage: [9.1292, 48.8883]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.moeglingen.de/de/Leben-in-Moeglingen/Bildung,-Kinder,-Jugend/Schulen/Schulwegeplan
+  basis: https://www.moeglingen.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: plochingen
+  ags: "08116056"
+  name: Plochingen
+  lage: [9.4164, 48.7117]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.plochingen.de/start/leben+_+wohnen/schulen.html
+  basis: https://www.plochingen.de/site/Plochingen-Layout-2019/get/params_E1775474965/17225062/
+  hinweis: >-
+    Ein Plan für die Stadt, als Bild.
+
+- code: holzgerlingen
+  ags: "08115024"
+  name: Holzgerlingen
+  lage: [9.0108, 48.6392]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.holzgerlingen.de/de/die-stadt/kinder-jugend-bildung/schulen/schulweg.php
+  basis: https://www.holzgerlingen.de/de-wAssets/docs/a_die-stadt/kinder-jugend-bildung/Schulen/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: walldorf
+  ags: "08226095"
+  name: Walldorf (Baden)
+  lage: [8.65, 49.3]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/
+  hinweis: >-
+    Ein Plan je Grundschule, dazu ein Blatt mit Hinweisen.
+
+- code: karlsdorf_neuthard
+  ags: "08215103"
+  name: Karlsdorf-Neuthard
+  lage: [8.5439, 49.1364]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.karlsdorf-neuthard.de/resources/
+  hinweis: >-
+    Ein Plan je Schule.
+
+- code: gerlingen
+  ags: "08118019"
+  name: Gerlingen
+  lage: [9.0653, 48.8]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gerlingen.de/24316230
+  basis: https://www.gerlingen.de/site/Gerlingen-Internet-2021/get/params_E3680427/24317359/
+  hinweis: >-
+    Ein gemeinsamer Plan für die drei Grundschulen.
+
+- code: denkendorf
+  ags: "08116015"
+  name: Denkendorf
+  lage: [9.3175, 48.6958]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.denkendorf.de/fileadmin/Dateien/Newsartikel/2017/News_3-2017/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: remchingen
+  ags: "08236071"
+  name: Remchingen
+  lage: [8.5764, 48.95]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.remchingen.de/tools/downloads/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: st_leon_rot
+  ags: "08226103"
+  name: St. Leon-Rot
+  lage: [8.5986, 49.2653]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.st-leon-rot.de/bildung-familie-soziales/kinder-jugend/schulwegeplan
+  basis: https://www.st-leon-rot.de/fileadmin/Dateien/Dateien/Schulwegplan/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: marbach
+  ags: "08118049"
+  name: Marbach am Neckar
+  lage: [9.2575, 48.9406]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.schillerstadt-marbach.de/fileadmin/standard/inhalt/dateien/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: pfinztal
+  ags: "08215101"
+  name: Pfinztal
+  lage: [8.5433, 48.9878]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://pfinztal.de/wp-content/uploads/2025/11/
+  hinweis: >-
+    Zwölf Pläne in einem Dokument, fortgeschrieben 2022.
+
+- code: tamm
+  ags: "08118071"
+  name: Tamm
+  lage: [9.1206, 48.9217]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.tamm.org/fileadmin/Dateien/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: korntal_muenchingen
+  ags: "08118080"
+  name: Korntal-Münchingen
+  lage: [9.1214, 48.8306]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.korntal-muenchingen.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für Fuß und Rad.
+
+- code: schwieberdingen
+  ags: "08118067"
+  name: Schwieberdingen
+  lage: [9.075, 48.8778]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schwieberdingen.de/lernen-und-gesellschaft/bildung-und-betreuung/schulwegeplan
+  basis: https://www.schwieberdingen.de/site/Schwieberdingen-2025/get/params_E-2123348798/24585384/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: niefern_oeschelbronn
+  ags: "08236046"
+  name: Niefern-Öschelbronn
+  lage: [8.7842, 48.9164]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.niefern-oeschelbronn.de/fileadmin/Dateien/Website/Dateien/3_Leben_Wohnen/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: durmersheim
+  ags: "08216009"
+  name: Durmersheim
+  lage: [8.2769, 48.9383]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.durmersheim.de/web/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: teningen
+  ags: "08316043"
+  name: Teningen
+  lage: [7.8103, 48.1269]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.teningen.de/site/Teningen-2020/get/documents_E966806744/teningen/Dateien-Schule-HebelGS/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: rutesheim
+  ags: "08115042"
+  name: Rutesheim
+  lage: [8.945, 48.8097]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rutesheim.de/start/familie+_+bildung/schulen.html
+  basis: https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/params_E922454658/18812412/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: philippsburg
+  ags: "08215066"
+  name: Philippsburg
+  lage: [8.4547, 49.2369]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.philippsburg.de/files/philippsburg/leben/schulen/
+  hinweis: >-
+    Bisher nur der Plan für den Schulcampus gefunden.
+
+- code: weilheim_teck
+  ags: "08116070"
+  name: Weilheim an der Teck
+  lage: [9.5386, 48.615]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.weilheim-teck.de/familien-senioren/schulen-kinderbetreuung/schulwege
+  basis: https://www.weilheim-teck.de/fileadmin/Dateien/Dateien/Schulen/Schulwege/
+  hinweis: >-
+    Schulweg- und Radschulwegplan für die Stadt, dazu einer für Hepsisau.
+
+- code: blaustein
+  ags: "08425141"
+  name: Blaustein
+  lage: [9.9189, 48.4164]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.blaustein.de/fileadmin/Dateien/Cross7/Startseite/Leben_in_Blaustein/Jugend_%26_Bildung/Schulen/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: bad_wildbad
+  ags: "08235079"
+  name: Bad Wildbad
+  lage: [8.5503, 48.7503]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.bad-wildbad.de/tools/downloads/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: wernau
+  ags: "08116072"
+  name: Wernau (Neckar)
+  lage: [9.4222, 48.6886]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.wernau.de/medien/dokumente/hauptamt/verschiedenes/
+  hinweis: >-
+    Stadtplan mit eingezeichneten Schulwegen.
+
+- code: korb
+  ags: "08119041"
+  name: Korb
+  lage: [9.3611, 48.8417]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.korb.de/broschuere/
+  hinweis: >-
+    Drei Blätter, nach Straßen geordnet.
+
+- code: denzlingen
+  ags: "08316009"
+  name: Denzlingen
+  lage: [7.8825, 48.0683]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.denzlingen.de/eip/
+  hinweis: >-
+    Zwei Pläne, einer davon für das Schulhaus Hauptstraße.
+
+- code: suessen
+  ags: "08117049"
+  name: Süßen
+  lage: [9.7575, 48.6797]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.suessen.de/home/buerger+und+service/schulen.html
+  basis: https://www.suessen.de/site/Suessen-Internet/get/params_E-1461474209_Dattachment/21470083/
+  hinweis: >-
+    Ein Radschulwegplan für die Stadt. Einen für den Fußweg haben wir nicht gefunden.
+
+- code: bruehl_baden
+  ags: "08226009"
+  name: Brühl (Baden)
+  lage: [8.5353, 49.4]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bruehl-baden.de/schulwegplaene/schulwegplaene-id_1994/
+  hinweis: >-
+    Von Gemeinde und Polizei erstellt. Zum Schuljahr 2026/27 hat die Gemeinde wieder darauf
+    hingewiesen.
+
+- code: magstadt
+  ags: "08115029"
+  name: Magstadt
+  lage: [8.965, 48.7422]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://umap.openstreetmap.de/de/map/schulwegeplan-magstadt_99214
+  hinweis: >-
+    Eine digitale Karte der Gemeinde auf uMap, mit Hinweisen von 2024.
+
+- code: weil_schoenbuch
+  ags: "08115051"
+  name: Weil im Schönbuch
+  lage: [9.0611, 48.6214]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.weil-im-schoenbuch.de/ceasy/resource/
+  hinweis: >-
+    Bisher nur der Plan für Breitenstein gefunden.
+
+- code: weissach
+  ags: "08115052"
+  name: Weissach
+  lage: [8.9203, 48.8481]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.weissach.de/fileadmin/Dateien/Dateien/02_Hauptamt/SG_Ordnung/
+  hinweis: >-
+    Ein Plan je Schulstandort.
+
+- code: jettingen
+  ags: "08115053"
+  name: Jettingen (Kreis Böblingen)
+  lage: [8.7808, 48.5669]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.jettingen.de/de/Fuer-Jung-und-Alt/Bildung-und-Betreuung/Schulen/Schulwegeplan
+  basis: https://www.jettingen.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: grafenau_boeblingen
+  ags: "08115054"
+  name: Grafenau (Württemberg)
+  lage: [8.9111, 48.7142]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gemeindegrafenau.de/fileadmin/Dateien/Website_2021/Bilder/Leben_Wohnen/Bildung_und_Betreuung/Grundschule/
+  hinweis: >-
+    Bisher nur der Plan für Dätzingen gefunden, als Bild.
+
+- code: neckartenzlingen
+  ags: "08116042"
+  name: Neckartenzlingen
+  lage: [9.2461, 48.5892]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.neckartenzlingen.de/fileadmin/Dateien/Neckartenzlingen/Dateien/Schulzentrum/
+  hinweis: >-
+    Schulweg- und Radschulwegplan für das Schulzentrum von 2018.
+
+- code: neuffen
+  ags: "08116046"
+  name: Neuffen
+  lage: [9.3756, 48.5544]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.neuffen.de/fileadmin/Dateien/Administrator/Bilder/Leben_Wohnen/
+  hinweis: >-
+    Als Karte und in Textform.
+
+- code: wolfschlugen
+  ags: "08116073"
+  name: Wolfschlugen
+  lage: [9.2889, 48.6531]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.wolfschlugen.de/fileadmin/Dateien/Dateien_Gemeinde/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: aichwald
+  ags: "08116076"
+  name: Aichwald
+  lage: [9.3803, 48.7581]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.aichwald.de/site/Aichwald-Responsive/get/
+  hinweis: >-
+    Ein Plan je Ortsteil vom September 2023.
+
+- code: lenningen
+  ags: "08116079"
+  name: Lenningen
+  lage: [9.4719, 48.55]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.lenningen.de/fileadmin/Dateien/Dateien/Schulwege/
+  hinweis: >-
+    Zwei Pläne von 2018.
+
+- code: heiningen
+  ags: "08117030"
+  name: Heiningen
+  lage: [9.6483, 48.6619]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.heiningen-online.de/fileadmin/Dateien/Bilder/Schule_und_Jugendhaus/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: rechberghausen
+  ags: "08117038"
+  name: Rechberghausen
+  lage: [9.6397, 48.7306]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.rechberghausen.de/fileadmin/Dateien/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: grossbottwar
+  ags: "08118021"
+  name: Großbottwar
+  lage: [9.2931, 49.0014]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://daten2.verwaltungsportal.de/dateien/seitengenerator/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: oberstenfeld
+  ags: "08118060"
+  name: Oberstenfeld
+  lage: [9.3194, 49.0239]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oberstenfeld.de/mitteilung/Schulwegeplan-article4619
+  basis: https://www.oberstenfeld.de/resources/02%20Datenobjekte/Mitteilungen/Bilder/Schule/
+  hinweis: >-
+    Ein Plan als Bild.
+
+- code: pleidelsheim
+  ags: "08118063"
+  name: Pleidelsheim
+  lage: [9.2042, 48.9614]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.pleidelsheim.de/fileadmin/Dateien/Website/Dateien/Familie_Bildung_Buergerbeteiligung/Schule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: urbach
+  ags: "08119076"
+  name: Urbach
+  lage: [9.5789, 48.8133]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.urbach.de/site/Urbach-2023/get/
+  hinweis: >-
+    Ein Plan je Grundschule von 2025.
+
+- code: berglen
+  ags: "08119089"
+  name: Berglen
+  lage: [9.4695, 48.8614]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.berglen.de/gemeindeinfo-wirtschaft/aktuelles/935/schulwegempfehlung
+  basis: https://www.berglen.de/fileadmin/Dateien/Bilder/Schulen/
+  hinweis: >-
+    Heißen hier Schulwegempfehlung, zwei Pläne von 2020.
+
+- code: beilstein
+  ags: "08125008"
+  name: Beilstein (Württemberg)
+  lage: [9.3144, 49.0414]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.beilstein.de/wp-content/uploads/2025/03/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: steinheim_albuch
+  ags: "08135032"
+  name: Steinheim am Albuch
+  lage: [10.0642, 48.6922]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.steinheim.com/fileadmin/Dateien/Website/Bilder/Leben_Wohnen/Schule/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: abtsgmuend
+  ags: "08136002"
+  name: Abtsgmünd
+  lage: [10.0039, 48.8942]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.abtsgmuend.de/fileadmin/Dateien/PDF_Dateien/Plaene/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: westhausen
+  ags: "08136082"
+  name: Westhausen
+  lage: [10.1864, 48.8839]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.westhausen.de/fileadmin/Website/Dateien/Verkehr_und_Mobilit%C3%A4t/
+  hinweis: >-
+    Ein Plan für den Fußweg und einer fürs Rad.
+
+- code: walzbachtal
+  ags: "08215089"
+  name: Walzbachtal
+  lage: [8.6075, 49.0117]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.walzbachtal.de/Familie-und-Soziales/Kinder-und-Jugendliche/Schulwegeplaene-2025
+  basis: https://www.walzbachtal.de/resources/02%20Datenobjekte/Mitteilungen/Gemeindemitteilungen%20%28Startseite%29/
+  hinweis: >-
+    Ein Plan je Ortsteil von 2025.
+
+- code: bietigheim
+  ags: "08216005"
+  name: Bietigheim (Baden)
+  lage: [8.253, 48.9103]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bietigheim.de/web/leben_familie_schulen_schulwegekonzept.html
+  basis: https://www.bietigheim.de/web/
+  hinweis: >-
+    Mit Sammelpunkten für Laufgemeinschaften, den Hardty-Haltestellen.
+
+- code: muggensturm
+  ags: "08216033"
+  name: Muggensturm
+  lage: [8.2794, 48.8725]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.muggensturm.de/leben-wohnen/kinder-jugend-familien/schulwegeplan-kinderortsplan
+  hinweis: >-
+    Schulwegeplan und Kinderortsplan in einem, als Bild auf der Seite der Gemeinde.
+
+- code: ottersweier
+  ags: "08216041"
+  name: Ottersweier
+  lage: [8.1108, 48.6711]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.ottersweier.de/fileadmin/Dateien/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: osterburken
+  ags: "08225075"
+  name: Osterburken
+  lage: [9.4261, 49.4308]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.osterburken.de/leben-wohnen/schulen-bildung/schulwegplan
+  basis: https://www.osterburken.de/fileadmin/Dateien/Bilder/Schulen/Schulwegplan/
+  hinweis: >-
+    Als PDF und als Karte auf uMap.
+
+- code: altlussheim
+  ags: "08226003"
+  name: Altlußheim
+  lage: [8.5, 49.2997]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.altlussheim.de/fileadmin/Dateien/Website_2022/Dateien/Leben_Wohnen/Schulen/Albert_Schweizer/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: ilvesheim
+  ags: "08226036"
+  name: Ilvesheim
+  lage: [8.5675, 49.4725]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.ilvesheim.de/fileadmin/Dateien/Dateien/Grundschule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: neulussheim
+  ags: "08226059"
+  name: Neulußheim
+  lage: [8.5219, 49.2933]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.neulussheim.de/fileadmin/Website/Bilder/Schule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: reilingen
+  ags: "08226068"
+  name: Reilingen
+  lage: [8.5692, 49.2947]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.reilingen.de/fileadmin/Dateien/Dateien/Schule/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: angelbachtal
+  ags: "08226102"
+  name: Angelbachtal
+  lage: [8.775, 49.2317]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.angelbachtal.de/fileadmin/user_upload/
+  hinweis: >-
+    Ein Plan als Bild.
+
+- code: neuhausen_enzkreis
+  ags: "08236044"
+  name: Neuhausen (Enzkreis)
+  lage: [8.7786, 48.7933]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.neuhausen-enzkreis.de/fileadmin/Dateien/Neuhausen_im_Enzkreis/Dateien/1_Unsere_Gemeinde/Ortspl%C3%A4ne/Schulwegplan/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: tiefenbronn
+  ags: "08236062"
+  name: Tiefenbronn
+  lage: [8.8003, 48.8242]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.tiefenbronn.de/fileadmin/Dateien/Website/Dateien/Kinderbetreuung_und_Schule/
+  hinweis: >-
+    Pläne für alle drei Ortsteile in einem Dokument.
+
+- code: waldachtal
+  ags: "08237074"
+  name: Waldachtal
+  lage: [8.5647, 48.4894]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.waldachtal.de/fileadmin/Dateien/Cross7/Root/de/Bildung_und_Soziales/Schule%2C_Ausbildung/Grundschule_Waldachtal/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: kappelrodeck
+  ags: "08317056"
+  name: Kappelrodeck
+  lage: [8.1175, 48.5911]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.kappelrodeck.de/fileadmin/Dateien/Bilder/Leben_und_Wohnen/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: wolfach
+  ags: "08317145"
+  name: Wolfach
+  lage: [8.2228, 48.2994]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.wolfach.de/fileadmin/Dateien/Bilder/06Kinderbetreuung_-_Jugend_-_Bildung/Schulwegplan/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: neuried_ortenau
+  ags: "08317151"
+  name: Neuried (Baden)
+  lage: [7.8039, 48.4653]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gs-ichenheim.de/images/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: blumberg
+  ags: "08326005"
+  name: Blumberg
+  lage: [8.5342, 47.8392]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.stadt-blumberg.de/fileadmin/Dateien/Website/PDF/Schulen/
+  hinweis: >-
+    Ein Plan je Schulstandort.
+
+- code: reichenau
+  ags: "08335066"
+  name: Reichenau
+  lage: [9.0617, 47.6989]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.reichenau.de/ceasy/resource/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: zell_wiesental
+  ags: "08336103"
+  name: Zell im Wiesental
+  lage: [7.8514, 47.7069]
+  zugang: plaene_online
+  umfang: 16
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.zell-im-wiesental.de/leben-in-zell/schulen-schulwegeplaene/schulwegeplaene
+  basis: https://www.zell-im-wiesental.de/fileadmin/Dateien/Dateien/PDF_Dateien/Schulwegeplanung/
+  hinweis: >-
+    Eine Übersicht und Pläne je Ortsteil und Gefahrenstelle vom April 2016.
+
+- code: eberdingen
+  ags: "08118012"
+  name: Eberdingen
+  lage: [8.9653, 48.8794]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.eberdingen.de/website/de/bildung/schulen/der-sichere-schulwegeplan
+  basis: https://www.eberdingen.de/resources/
+  hinweis: >-
+    Pläne für alle drei Ortsteile.
+
+- code: gaeufelden
+  ags: "08115016"
+  name: Gäufelden
+  lage: [8.8192, 48.5528]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gaeufelden.de/fileadmin/Dateien/Dateien/Schule/
+  hinweis: >-
+    Bisher nur der Plan für Öschelbronn gefunden, neu vom Februar 2026.
+
+- code: murg
+  ags: "08337076"
+  name: Murg
+  lage: [8.0242, 47.5547]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://daten2.verwaltungsportal.de/dateien/seitengenerator/4ae5960b1da2f7f87cd30dc345f4b14637272/
+  hinweis: >-
+    Bisher nur der Plan für Niederhof gefunden.
+
+- code: wannweil
+  ags: "08415080"
+  name: Wannweil
+  lage: [9.1508, 48.5147]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://wannweil.de/wp-content/uploads/2021/01/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: walddorfhaeslach
+  ags: "08415087"
+  name: Walddorfhäslach
+  lage: [9.1811, 48.5889]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.walddorfhaeslach.com/files/daten/soziales-bildung/Schulen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: lichtenstein
+  ags: "08415092"
+  name: Lichtenstein (Württemberg)
+  lage: [9.2536, 48.4269]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gemeinde-lichtenstein.de/fileadmin/Dateien/Website_Buerger/Dateien/Schule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: bisingen
+  ags: "08417008"
+  name: Bisingen
+  lage: [8.9171, 48.3102]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gemeinde-bisingen.de/fileadmin/user_upload/Einrichtungen/Einrichtungen/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: dornstadt
+  ags: "08425031"
+  name: Dornstadt
+  lage: [9.9417, 48.4692]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.dornstadt.de/bildung-betreuung/schulwegplan
+  basis: https://www.dornstadt.de/fileadmin/Website/Dateien/Bildung___Betreuung/
+  hinweis: >-
+    Für das Schuljahr 2025/26, je Ortsteil und als Gesamtansicht.
+
+- code: ertingen
+  ags: "08426045"
+  name: Ertingen
+  lage: [9.4667, 48.1]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.ertingen.de/fileadmin/Dateien/Cross7/Startseite/Leben/Kommunale_Schulkindbetreuung/
+  hinweis: >-
+    Ein Plan je Ortsteil von 2025.
+
+- code: haigerloch
+  ags: "08417025"
+  name: Haigerloch
+  lage: [8.805, 48.3647]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.haigerloch.de/de/Familie-Leben/Kinder,Jugend-Bildung/Schulen/Schulwegplan
+  hinweis: >-
+    Ein Plan auf der Seite der Stadt.
+
+- code: pluederhausen
+  ags: "08119055"
+  name: Plüderhausen
+  lage: [9.6011, 48.795]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.pluederhausen.de/tools/downloads/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: alfdorf
+  ags: "08119001"
+  name: Alfdorf
+  lage: [9.7189, 48.8453]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.alfdorf.de/fileadmin/Website/Dateien/Schulen/
+  hinweis: >-
+    Ein Plan je Ortsteil aus dem Schulwegekonzept von 2025.
+
+- code: oberboihingen
+  ags: "08116050"
+  name: Oberboihingen
+  lage: [9.3667, 48.6469]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.oberboihingen.de/fileadmin/Dateien/Website/Dateien/Kirchrainschule/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: oetigheim
+  ags: "08216039"
+  name: Ötigheim
+  lage: [8.2364, 48.8911]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oetigheim.de/pb/startseite/bildung+_+familien/schulwegekonzept+willi+wachsam.html
+  basis: https://www.oetigheim.de/pb/site/Oetigheim_2019/get/params_E19601264_Dattachment/2704382/
+  hinweis: >-
+    Mit Haltestellen für Laufgemeinschaften, den Willi-Wachsam-Haltestellen.
+
+- code: gaggenau
+  ags: "08216015"
+  name: Gaggenau
+  lage: [8.3194, 48.8039]
+  zugang: plaene_online
+  umfang: 5
+  mindestens: true
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gaggenau.de/
+  hinweis: >-
+    Heißt hier Schulwegempfehlung. Die Stadt hat wohl weitere, gefunden sind fünf.
+
+- code: ehningen
+  ags: "08115013"
+  name: Ehningen
+  lage: [8.9403, 48.6589]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gaertringen
+  ags: "08115015"
+  name: Gärtringen
+  lage: [8.9006, 48.6408]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: herrenberg
+  ags: "08115021"
+  name: Herrenberg
+  lage: [8.8708, 48.5967]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: leonberg
+  ags: "08115028"
+  name: Leonberg
+  lage: [9.0131, 48.8014]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: moetzingen
+  ags: "08115034"
+  name: Mötzingen
+  lage: [8.7734, 48.5336]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: steinenbronn
+  ags: "08115046"
+  name: Steinenbronn
+  lage: [9.1225, 48.6647]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.steinenbronn.de/leben-wohnen/schule-bildung/schulwegplan
+  hinweis: >-
+    Ein Plan für den ganzen Ort, von der Gemeinde.
+
+- code: waldenbuch
+  ags: "08115048"
+  name: Waldenbuch
+  lage: [9.1317, 48.6372]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: altbach
+  ags: "08116004"
+  name: Altbach
+  lage: [9.3797, 48.7239]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: altdorf
+  ags: "08116005"
+  name: Altdorf
+  lage: [9.2693, 48.5944]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: deizisau
+  ags: "08116014"
+  name: Deizisau
+  lage: [9.3892, 48.7133]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dettingen_unter_teck
+  ags: "08116016"
+  name: Dettingen unter Teck
+  lage: [9.4517, 48.6161]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: grossbettlingen
+  ags: "08116022"
+  name: Großbettlingen
+  lage: [9.3068, 48.5929]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kirchheim_unter_teck
+  ags: "08116033"
+  name: Kirchheim unter Teck
+  lage: [9.4511, 48.6483]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: neckartailfingen
+  ags: "08116041"
+  name: Neckartailfingen
+  lage: [9.2684, 48.6089]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: reichenbach_an_der_fils
+  ags: "08116058"
+  name: Reichenbach an der Fils
+  lage: [9.4661, 48.7100]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wendlingen_am_neckar
+  ags: "08116071"
+  name: Wendlingen am Neckar
+  lage: [9.3817, 48.6747]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: leinfelden_echterdingen
+  ags: "08116078"
+  name: Leinfelden-Echterdingen
+  lage: [9.1428, 48.6928]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: ebersbach_an_der_fils
+  ags: "08117018"
+  name: Ebersbach an der Fils
+  lage: [9.5236, 48.7147]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: gingen_an_der_fils
+  ags: "08117025"
+  name: Gingen an der Fils
+  lage: [9.7880, 48.6537]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hattenhofen
+  ags: "08117029"
+  name: Hattenhofen
+  lage: [9.5727, 48.6675]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ottenbach
+  ags: "08117037"
+  name: Ottenbach
+  lage: [9.7462, 48.7378]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: uhingen
+  ags: "08117051"
+  name: Uhingen
+  lage: [9.5919, 48.7058]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Die Schulen verlinken einen Plan der Kommune.
+
+- code: boennigheim
+  ags: "08118010"
+  name: Bönnigheim
+  lage: [9.0950, 49.0408]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: erdmannhausen
+  ags: "08118014"
+  name: Erdmannhausen
+  lage: [9.2956, 48.9422]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: freudental
+  ags: "08118016"
+  name: Freudental
+  lage: [9.0562, 49.0096]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hemmingen
+  ags: "08118027"
+  name: Hemmingen
+  lage: [9.0319, 48.8661]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hessigheim
+  ags: "08118028"
+  name: Hessigheim
+  lage: [9.1889, 48.9960]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kirchheim_am_neckar
+  ags: "08118040"
+  name: Kirchheim am Neckar
+  lage: [9.1464, 49.0439]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: mundelsheim
+  ags: "08118053"
+  name: Mundelsheim
+  lage: [9.2119, 48.9981]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sersheim
+  ags: "08118068"
+  name: Sersheim
+  lage: [9.0139, 48.9617]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sachsenheim
+  ags: "08118076"
+  name: Sachsenheim
+  lage: [9.0647, 48.9600]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: ingersheim
+  ags: "08118077"
+  name: Ingersheim
+  lage: [9.1820, 48.9611]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: remseck_am_neckar
+  ags: "08118081"
+  name: Remseck am Neckar
+  lage: [9.2764, 48.8689]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: leutenbach
+  ags: "08119042"
+  name: Leutenbach
+  lage: [9.3914, 48.8883]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: schorndorf
+  ags: "08119067"
+  name: Schorndorf
+  lage: [9.5333, 48.8000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: winterbach
+  ags: "08119086"
+  name: Winterbach
+  lage: [9.4800, 48.7992]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: aspach
+  ags: "08119087"
+  name: Aspach
+  lage: [9.3975, 48.9667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: remshalden
+  ags: "08119090"
+  name: Remshalden
+  lage: [9.4208, 48.8144]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: brackenheim
+  ags: "08125013"
+  name: Brackenheim
+  lage: [9.0667, 49.0833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ellhofen
+  ags: "08125024"
+  name: Ellhofen
+  lage: [9.3221, 49.1480]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eppingen
+  ags: "08125026"
+  name: Eppingen
+  lage: [8.9167, 49.1333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gemmingen
+  ags: "08125034"
+  name: Gemmingen
+  lage: [8.9833, 49.1500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gueglingen
+  ags: "08125038"
+  name: Güglingen
+  lage: [9.0000, 49.0667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lauffen_am_neckar
+  ags: "08125056"
+  name: Lauffen am Neckar
+  lage: [9.1567, 49.0764]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: leingarten
+  ags: "08125058"
+  name: Leingarten
+  lage: [9.1167, 49.1500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: loewenstein
+  ags: "08125059"
+  name: Löwenstein
+  lage: [9.3823, 49.0941]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neckarwestheim
+  ags: "08125066"
+  name: Neckarwestheim
+  lage: [9.1875, 49.0439]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neuenstadt_am_kocher
+  ags: "08125069"
+  name: Neuenstadt am Kocher
+  lage: [9.3333, 49.2333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: schwaigern
+  ags: "08125086"
+  name: Schwaigern
+  lage: [9.0500, 49.1333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: untereisesheim
+  ags: "08125096"
+  name: Untereisesheim
+  lage: [9.2039, 49.2116]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weinsberg
+  ags: "08125102"
+  name: Weinsberg
+  lage: [9.2858, 49.1519]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obersulm
+  ags: "08125110"
+  name: Obersulm
+  lage: [9.3833, 49.1333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bretzfeld
+  ags: "08126011"
+  name: Bretzfeld
+  lage: [9.4333, 49.1833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kuenzelsau
+  ags: "08126046"
+  name: Künzelsau
+  lage: [9.6901, 49.2804]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: oehringen
+  ags: "08126066"
+  name: Öhringen
+  lage: [9.5000, 49.2000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: braunsbach
+  ags: "08127009"
+  name: Braunsbach
+  lage: [9.7907, 49.2006]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: crailsheim
+  ags: "08127014"
+  name: Crailsheim
+  lage: [10.0706, 49.1347]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: fichtenberg
+  ags: "08127023"
+  name: Fichtenberg
+  lage: [9.7141, 48.9881]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gaildorf
+  ags: "08127025"
+  name: Gaildorf
+  lage: [9.7667, 49.0000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: kirchberg_an_der_jagst
+  ags: "08127046"
+  name: Kirchberg an der Jagst
+  lage: [9.9836, 49.1961]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: oberrot
+  ags: "08127062"
+  name: Oberrot
+  lage: [9.6683, 49.0173]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obersontheim
+  ags: "08127063"
+  name: Obersontheim
+  lage: [9.8967, 49.0578]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rot_am_see
+  ags: "08127071"
+  name: Rot am See
+  lage: [10.0233, 49.2508]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schrozberg
+  ags: "08127075"
+  name: Schrozberg
+  lage: [9.9806, 49.3444]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schwaebisch_hall
+  ags: "08127076"
+  name: Schwäbisch Hall
+  lage: [9.7375, 49.1122]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: untermuenkheim
+  ags: "08127086"
+  name: Untermünkheim
+  lage: [9.7358, 49.1543]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: vellberg
+  ags: "08127089"
+  name: Vellberg
+  lage: [9.8838, 49.0908]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wolpertshausen
+  ags: "08127099"
+  name: Wolpertshausen
+  lage: [9.8475, 49.1684]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kressberg
+  ags: "08127101"
+  name: Kreßberg
+  lage: [10.2372, 49.1353]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: frankenhardt
+  ags: "08127103"
+  name: Frankenhardt
+  lage: [9.9783, 49.0817]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_mergentheim
+  ags: "08128007"
+  name: Bad Mergentheim
+  lage: [9.7731, 49.4908]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: freudenberg
+  ags: "08128039"
+  name: Freudenberg
+  lage: [9.3265, 49.7479]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: igersheim
+  ags: "08128058"
+  name: Igersheim
+  lage: [9.8167, 49.4931]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kuelsheim
+  ags: "08128064"
+  name: Külsheim
+  lage: [9.5206, 49.6694]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weikersheim
+  ags: "08128126"
+  name: Weikersheim
+  lage: [9.8992, 49.4817]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dischingen
+  ags: "08135010"
+  name: Dischingen
+  lage: [10.3632, 48.6941]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: giengen_an_der_brenz
+  ags: "08135016"
+  name: Giengen an der Brenz
+  lage: [10.2450, 48.6217]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heidenheim_an_der_brenz
+  ags: "08135019"
+  name: Heidenheim an der Brenz
+  lage: [10.1545, 48.6761]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: essingen
+  ags: "08136021"
+  name: Essingen
+  lage: [10.0278, 48.8083]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: huettlingen
+  ags: "08136033"
+  name: Hüttlingen
+  lage: [10.1006, 48.8928]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: jagstzell
+  ags: "08136035"
+  name: Jagstzell
+  lage: [10.0964, 49.0318]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lorch
+  ags: "08136042"
+  name: Lorch
+  lage: [9.6883, 48.7983]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rosenberg
+  ags: "08136060"
+  name: Rosenberg
+  lage: [10.0306, 49.0184]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: aalen
+  ags: "08136088"
+  name: Aalen
+  lage: [10.0698, 48.8418]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: marxzell
+  ags: "08215047"
+  name: Marxzell
+  lage: [8.4624, 48.8569]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: graben_neudorf
+  ags: "08215099"
+  name: Graben-Neudorf
+  lage: [8.4894, 49.1592]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: bad_schoenborn
+  ags: "08215100"
+  name: Bad Schönborn
+  lage: [8.6475, 49.2022]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: linkenheim_hochstetten
+  ags: "08215105"
+  name: Linkenheim-Hochstetten
+  lage: [8.4100, 49.1261]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: buehl
+  ags: "08216007"
+  name: Bühl
+  lage: [8.1350, 48.6953]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rastatt
+  ags: "08216043"
+  name: Rastatt
+  lage: [8.2031, 48.8572]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: sinzheim
+  ags: "08216049"
+  name: Sinzheim
+  lage: [8.1669, 48.7619]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heidelberg
+  ags: "08221000"
+  name: Heidelberg
+  lage: [8.6947, 49.4094]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: buchen_odenwald
+  ags: "08225014"
+  name: Buchen (Odenwald)
+  lage: [9.3233, 49.5217]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hassmersheim
+  ags: "08225033"
+  name: Haßmersheim
+  lage: [9.1492, 49.3003]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: limbach
+  ags: "08225052"
+  name: Limbach
+  lage: [9.2101, 49.4601]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen. Die Schule am Schlossplatz hat für jeden Ort, aus dem
+    Kinder kommen, einen eigenen Plan.
+
+- code: dossenheim
+  ags: "08226012"
+  name: Dossenheim
+  lage: [8.6722, 49.4492]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eschelbronn
+  ags: "08226020"
+  name: Eschelbronn
+  lage: [8.8704, 49.3175]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heddesheim
+  ags: "08226028"
+  name: Heddesheim
+  lage: [8.6033, 49.5053]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hockenheim
+  ags: "08226032"
+  name: Hockenheim
+  lage: [8.5472, 49.3181]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/hockenheim/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor. Dazu gibt es Pläne auf den Webseiten der Schulen.
+
+- code: ladenburg
+  ags: "08226038"
+  name: Ladenburg
+  lage: [8.6092, 49.4719]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: meckesheim
+  ags: "08226049"
+  name: Meckesheim
+  lage: [8.8153, 49.3214]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neckargemuend
+  ags: "08226056"
+  name: Neckargemünd
+  lage: [8.7975, 49.3939]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  umfang: 2
+  liste: https://www.neckargemuend.de/start/erleben/schulen.html
+  hinweis: >-
+    Die Stadt verlinkt die Pläne in ihrer Schulliste.
+
+- code: nussloch
+  ags: "08226060"
+  name: Nußloch
+  lage: [8.6939, 49.3236]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schoenau
+  ags: "08226080"
+  name: Schönau
+  lage: [8.8090, 49.4418]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weinheim
+  ags: "08226096"
+  name: Weinheim
+  lage: [8.6697, 49.5561]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: hirschberg_an_der_bergstrasse
+  ags: "08226107"
+  name: Hirschberg an der Bergstraße
+  lage: [8.6622, 49.4994]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: althengstett
+  ags: "08235007"
+  name: Althengstett
+  lage: [8.7939, 48.7233]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dobel
+  ags: "08235018"
+  name: Dobel
+  lage: [8.4939, 48.7978]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ebhausen
+  ags: "08235020"
+  name: Ebhausen
+  lage: [8.6782, 48.5870]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: egenhausen
+  ags: "08235022"
+  name: Egenhausen
+  lage: [8.6186, 48.5628]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gechingen
+  ags: "08235029"
+  name: Gechingen
+  lage: [8.8294, 48.6968]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neuweiler
+  ags: "08235050"
+  name: Neuweiler
+  lage: [8.6035, 48.6588]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schoemberg
+  ags: "08235065"
+  name: Schömberg
+  lage: [8.6442, 48.7867]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: simmersfeld
+  ags: "08235066"
+  name: Simmersfeld
+  lage: [8.5124, 48.6226]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wildberg
+  ags: "08235080"
+  name: Wildberg
+  lage: [8.7472, 48.6239]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: calw
+  ags: "08235085"
+  name: Calw
+  lage: [8.7375, 48.7144]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: koenigsbach_stein
+  ags: "08236076"
+  name: Königsbach-Stein
+  lage: [8.6089, 48.9664]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: alpirsbach
+  ags: "08237002"
+  name: Alpirsbach
+  lage: [8.4039, 48.3461]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: freudenstadt
+  ags: "08237028"
+  name: Freudenstadt
+  lage: [8.4111, 48.4633]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: breisach_am_rhein
+  ags: "08315015"
+  name: Breisach am Rhein
+  lage: [7.5800, 48.0289]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: breitnau
+  ags: "08315016"
+  name: Breitnau
+  lage: [8.0774, 47.9394]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: buchenbach
+  ags: "08315020"
+  name: Buchenbach
+  lage: [8.0061, 47.9633]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gundelfingen
+  ags: "08315047"
+  name: Gundelfingen
+  lage: [7.8657, 48.0425]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: kirchzarten
+  ags: "08315064"
+  name: Kirchzarten
+  lage: [7.9500, 47.9667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: muellheim_im_markgraeflerland
+  ags: "08315074"
+  name: Müllheim im Markgräflerland
+  lage: [7.6308, 47.8083]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: staufen_im_breisgau
+  ags: "08315108"
+  name: Staufen im Breisgau
+  lage: [7.7314, 47.8814]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sulzburg
+  ags: "08315111"
+  name: Sulzburg
+  lage: [7.7127, 47.8409]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: elzach
+  ags: "08316010"
+  name: Elzach
+  lage: [8.0717, 48.1747]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: endingen_am_kaiserstuhl
+  ags: "08316012"
+  name: Endingen am Kaiserstuhl
+  lage: [7.7064, 48.1408]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sasbach_am_kaiserstuhl
+  ags: "08316038"
+  name: Sasbach am Kaiserstuhl
+  lage: [7.6093, 48.1372]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ottenhoefen_im_schwarzwald
+  ags: "08317102"
+  name: Ottenhöfen im Schwarzwald
+  lage: [8.1512, 48.5623]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: renchen
+  ags: "08317110"
+  name: Renchen
+  lage: [8.0106, 48.5858]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sasbach
+  ags: "08317116"
+  name: Sasbach
+  lage: [8.0917, 48.6383]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schutterwald
+  ags: "08317122"
+  name: Schutterwald
+  lage: [7.8831, 48.4583]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: seebach
+  ags: "08317126"
+  name: Seebach
+  lage: [8.1701, 48.5761]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: willstaett
+  ags: "08317141"
+  name: Willstätt
+  lage: [7.8964, 48.5417]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dunningen
+  ags: "08325014"
+  name: Dunningen
+  lage: [8.5072, 48.2114]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hardt
+  ags: "08325024"
+  name: Hardt
+  lage: [8.4105, 48.1850]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: oberndorf_am_neckar
+  ags: "08325045"
+  name: Oberndorf am Neckar
+  lage: [8.5725, 48.2914]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rottweil
+  ags: "08325049"
+  name: Rottweil
+  lage: [8.6247, 48.1681]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: schramberg
+  ags: "08325053"
+  name: Schramberg
+  lage: [8.3842, 48.2270]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: sulz_am_neckar
+  ags: "08325057"
+  name: Sulz am Neckar
+  lage: [8.6317, 48.3628]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: villingendorf
+  ags: "08325060"
+  name: Villingendorf
+  lage: [8.5883, 48.2025]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_duerrheim
+  ags: "08326003"
+  name: Bad Dürrheim
+  lage: [8.5333, 48.0167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: donaueschingen
+  ags: "08326012"
+  name: Donaueschingen
+  lage: [8.5033, 47.9531]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: huefingen
+  ags: "08326027"
+  name: Hüfingen
+  lage: [8.4900, 47.9261]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: triberg_im_schwarzwald
+  ags: "08326060"
+  name: Triberg im Schwarzwald
+  lage: [8.2343, 48.1316]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: villingen_schwenningen
+  ags: "08326074"
+  name: Villingen-Schwenningen
+  lage: [8.4930, 48.0632]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: boettingen
+  ags: "08327006"
+  name: Böttingen
+  lage: [8.8077, 48.1019]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bubsheim
+  ags: "08327007"
+  name: Bubsheim
+  lage: [8.8303, 48.1199]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: tuttlingen
+  ags: "08327050"
+  name: Tuttlingen
+  lage: [8.8233, 47.9850]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: emmingen_liptingen
+  ags: "08327057"
+  name: Emmingen-Liptingen
+  lage: [8.8781, 47.9349]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: allensbach
+  ags: "08335002"
+  name: Allensbach
+  lage: [9.0714, 47.7153]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: engen
+  ags: "08335022"
+  name: Engen
+  lage: [8.7714, 47.8528]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gaienhofen
+  ags: "08335025"
+  name: Gaienhofen
+  lage: [8.9827, 47.6872]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gailingen_am_hochrhein
+  ags: "08335026"
+  name: Gailingen am Hochrhein
+  lage: [8.7535, 47.6944]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: konstanz
+  ags: "08335043"
+  name: Konstanz
+  lage: [9.1753, 47.6633]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  umfang: 12
+  liste: https://www.konstanz.de/leben+in+konstanz/bildung/schulen+und+ausserschulische+bildungsangebote/uebersicht_+schulen+in+konstanz
+  basis: https://www.konstanz.de/site/Konstanz/get/
+  hinweis: >-
+    Ein Plan je Grundschule. Für die Stephansschule ist hier der neuere Plan von der Webseite der
+    Schule verlinkt.
+
+- code: radolfzell_am_bodensee
+  ags: "08335063"
+  name: Radolfzell am Bodensee
+  lage: [8.9697, 47.7369]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: singen_hohentwiel
+  ags: "08335075"
+  name: Singen (Hohentwiel)
+  lage: [8.8400, 47.7628]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: volkertshausen
+  ags: "08335081"
+  name: Volkertshausen
+  lage: [8.8673, 47.8230]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bodman_ludwigshafen
+  ags: "08335098"
+  name: Bodman-Ludwigshafen
+  lage: [9.0544, 47.8186]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rielasingen_worblingen
+  ags: "08335100"
+  name: Rielasingen-Worblingen
+  lage: [8.8386, 47.7314]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hasel
+  ags: "08336034"
+  name: Hasel
+  lage: [7.8953, 47.6547]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: loerrach
+  ags: "08336050"
+  name: Lörrach
+  lage: [7.6614, 47.6156]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: todtnau
+  ags: "08336087"
+  name: Todtnau
+  lage: [7.9414, 47.8272]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dettighofen
+  ags: "08337030"
+  name: Dettighofen
+  lage: [8.5098, 47.6362]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hoechenschwand
+  ags: "08337051"
+  name: Höchenschwand
+  lage: [8.1633, 47.7320]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: klettgau
+  ags: "08337062"
+  name: Klettgau
+  lage: [8.4228, 47.6583]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: st_blasien
+  ags: "08337097"
+  name: St. Blasien
+  lage: [8.1269, 47.7591]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: stuehlingen
+  ags: "08337106"
+  name: Stühlingen
+  lage: [8.4458, 47.7453]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wehr
+  ags: "08337116"
+  name: Wehr
+  lage: [7.9042, 47.6330]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hayingen
+  ags: "08415034"
+  name: Hayingen
+  lage: [9.4800, 48.2774]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: metzingen
+  ags: "08415050"
+  name: Metzingen
+  lage: [9.2858, 48.5367]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: muensingen
+  ags: "08415053"
+  name: Münsingen
+  lage: [9.4953, 48.4128]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: pliezhausen
+  ags: "08415060"
+  name: Pliezhausen
+  lage: [9.2058, 48.5586]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: reutlingen
+  ags: "08415061"
+  name: Reutlingen
+  lage: [9.2167, 48.4833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: engstingen
+  ags: "08415089"
+  name: Engstingen
+  lage: [9.3007, 48.3871]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bodelshausen
+  ags: "08416006"
+  name: Bodelshausen
+  lage: [8.9725, 48.3942]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dettenhausen
+  ags: "08416009"
+  name: Dettenhausen
+  lage: [9.1006, 48.6075]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gomaringen
+  ags: "08416015"
+  name: Gomaringen
+  lage: [9.0997, 48.4519]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kusterdingen
+  ags: "08416023"
+  name: Kusterdingen
+  lage: [9.1208, 48.5222]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rottenburg_am_neckar
+  ags: "08416036"
+  name: Rottenburg am Neckar
+  lage: [8.9344, 48.4772]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: balingen
+  ags: "08417002"
+  name: Balingen
+  lage: [8.8506, 48.2731]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ulm
+  ags: "08421000"
+  name: Ulm
+  lage: [9.9911, 48.3986]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: blaubeuren
+  ags: "08425020"
+  name: Blaubeuren
+  lage: [9.7850, 48.4119]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  umfang: 7
+  liste: https://www.blaubeuren.de/de/Buerger/Lebenswertes-Staedtle/Bildung/Schulen
+  hinweis: >-
+    Die Stadt verlinkt die Pläne in ihrer Schulliste, der des Gymnasiums steht auf dessen Webseite.
+    Der Link zum Plan der Grundschule Asch ist tot.
+
+- code: lonsee
+  ags: "08425075"
+  name: Lonsee
+  lage: [9.9214, 48.5433]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: oberdischingen
+  ags: "08425088"
+  name: Oberdischingen
+  lage: [9.8306, 48.2986]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weidenstetten
+  ags: "08425130"
+  name: Weidenstetten
+  lage: [9.9991, 48.5499]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: staig
+  ags: "08425138"
+  name: Staig
+  lage: [9.9885, 48.2997]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_buchau
+  ags: "08426013"
+  name: Bad Buchau
+  lage: [9.6115, 48.0665]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: erolzheim
+  ags: "08426044"
+  name: Erolzheim
+  lage: [10.0693, 48.0947]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: immenstaad_am_bodensee
+  ags: "08435024"
+  name: Immenstaad am Bodensee
+  lage: [9.3667, 47.6667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: meersburg
+  ags: "08435036"
+  name: Meersburg
+  lage: [9.2708, 47.6958]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: tettnang
+  ags: "08435057"
+  name: Tettnang
+  lage: [9.5875, 47.6708]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: ueberlingen
+  ags: "08435059"
+  name: Überlingen
+  lage: [9.1650, 47.7667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: aulendorf
+  ags: "08436008"
+  name: Aulendorf
+  lage: [9.6389, 47.9542]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: baienfurt
+  ags: "08436011"
+  name: Baienfurt
+  lage: [9.6517, 47.8269]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: isny_im_allgaeu
+  ags: "08436049"
+  name: Isny im Allgäu
+  lage: [10.0394, 47.6919]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: kisslegg
+  ags: "08436052"
+  name: Kißlegg
+  lage: [9.8842, 47.7900]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: leutkirch_im_allgaeu
+  ags: "08436055"
+  name: Leutkirch im Allgäu
+  lage: [10.0222, 47.8256]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schlier
+  ags: "08436069"
+  name: Schlier
+  lage: [9.6992, 47.8000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: vogt
+  ags: "08436078"
+  name: Vogt
+  lage: [9.7664, 47.7776]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wilhelmsdorf
+  ags: "08436083"
+  name: Wilhelmsdorf
+  lage: [9.4222, 47.8628]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bingen
+  ags: "08437008"
+  name: Bingen
+  lage: [9.2755, 48.1118]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gammertingen
+  ags: "08437031"
+  name: Gammertingen
+  lage: [9.2175, 48.2494]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: inzigkofen
+  ags: "08437059"
+  name: Inzigkofen
+  lage: [9.1785, 48.0713]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: mengen
+  ags: "08437076"
+  name: Mengen
+  lage: [9.3300, 48.0497]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: messkirch
+  ags: "08437078"
+  name: Meßkirch
+  lage: [9.1125, 47.9928]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: ostrach
+  ags: "08437086"
+  name: Ostrach
+  lage: [9.3814, 47.9525]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_saulgau
+  ags: "08437100"
+  name: Bad Saulgau
+  lage: [9.5010, 48.0158]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: sigmaringen
+  ags: "08437104"
+  name: Sigmaringen
+  lage: [9.2167, 48.0869]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: stetten_am_kalten_markt
+  ags: "08437107"
+  name: Stetten am kalten Markt
+  lage: [9.0756, 48.1216]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wald
+  ags: "08437118"
+  name: Wald
+  lage: [9.1709, 47.9357]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heitersheim
+  ags: "08315050"
+  name: Heitersheim
+  lage: [7.6572, 47.8753]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eichstetten
+  ags: "08315030"
+  name: Eichstetten am Kaiserstuhl
+  lage: [7.7444, 48.0919]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: efringen_kirchen
+  ags: "08336014"
+  name: Efringen-Kirchen
+  lage: [7.5658, 47.6556]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/efringen-kirchen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: kandern
+  ags: "08336045"
+  name: Kandern
+  lage: [7.6608, 47.7144]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/kandern/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: schliengen
+  ags: "08336078"
+  name: Schliengen
+  lage: [7.5772, 47.7556]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/schliengen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: binzen
+  ags: "08336008"
+  name: Binzen
+  lage: [7.6206, 47.6303]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/binzen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: eimeldingen
+  ags: "08336019"
+  name: Eimeldingen
+  lage: [7.5931, 47.6322]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/eimeldingen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: ruemmingen
+  ags: "08336073"
+  name: Rümmingen
+  lage: [7.6406, 47.6417]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/ruemmingen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: schallbach
+  ags: "08336075"
+  name: Schallbach
+  lage: [7.6208, 47.6589]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/schallbach/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: offenburg
+  ags: "08317096"
+  name: Offenburg
+  lage: [7.9408, 48.4708]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: ganz_gesperrt
+  liste: https://www.offenburg.de/de/bauen-und-umwelt/verkehr/verkehr-in-offenburg/radverkehr/
+  hinweis: >-
+    Radschulwegpläne für die weiterführenden Schulen, laut Dateinamen von 2016. robots.txt sperrt
+    alle Robots, darum ist die Liste nicht einzeln gelesen; zwei Pläne nennt die Websuche.
+
+- code: ostfildern
+  ags: "08116080"
+  name: Ostfildern
+  lage: [9.2631, 48.7228]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sontheim_an_der_brenz
+  ags: "08135031"
+  name: Sontheim an der Brenz
+  lage: [10.2910, 48.5523]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: waldbrunn
+  ags: "08225118"
+  name: Waldbrunn
+  lage: [9.0750, 49.4613]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: maulbronn
+  ags: "08236038"
+  name: Maulbronn
+  lage: [8.8108, 49.0003]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: fluorn_winzeln
+  ags: "08325070"
+  name: Fluorn-Winzeln
+  lage: [8.4815, 48.3014]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: niederstetten
+  ags: "08128082"
+  name: Niederstetten
+  lage: [9.9186, 49.3981]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  hinweis: >-
+    Das Bildungszentrum zeigt einen Plan je Ort seines Einzugsgebiets.
+
+- code: gemmrigheim
+  ags: "08118018"
+  name: Gemmrigheim
+  lage: [9.1575, 49.0267]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gemmrigheim.de/start/gemmrigheim%20im%20ueberblick/Schule.html
+  hinweis: >-
+    Die Gemeinde zeigt die Fassung von 2023, die Schule noch die von 2022.
+
+- code: rudersberg
+  ags: "08119061"
+  name: Rudersberg
+  lage: [9.5281, 48.8856]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.rudersberg.de/fileadmin/Dateien/Dateien/Leben/Bildung/
+  hinweis: >-
+    Pläne der Gemeinde für die Wege aus den Ortsteilen zum Schulzentrum und für den Kernort.
+
+- code: hildrizhausen
+  ags: "08115022"
+  name: Hildrizhausen
+  lage: [8.9700, 48.6250]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hildrizhausen.de/leben-wohnen/schulen-betreuung/schulwegplan
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde, dazu ein Textteil auf derselben Seite.
+
+- code: altenriet
+  ags: "08116006"
+  name: Altenriet
+  lage: [9.2206, 48.5908]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.altenriet.de/leben-wohnen/grundschule/in-der-uebersicht
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: bempflingen
+  ags: "08116008"
+  name: Bempflingen
+  lage: [9.2697, 48.5719]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: hochdorf
+  ags: "08116027"
+  name: Hochdorf
+  lage: [9.4695, 48.6953]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hochdorf.de/rathaus-service/rathaus-news/385/achtung-geaenderte-schulwegplanung
+  hinweis: >-
+    Eine Meldung von 2018 nennt einen Schulwegplan, der wegen einer Baustelle geändert wurde. Der
+    Plan selbst ist noch nicht gefunden.
+
+- code: holzmaden
+  ags: "08116029"
+  name: Holzmaden
+  lage: [9.5172, 48.6336]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.holzmaden.de/leben-wohnen/bildung-betreuung/schulen
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: kohlberg
+  ags: "08116036"
+  name: Kohlberg
+  lage: [9.3356, 48.5578]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.kohlberg.de/leben-wohnen/schule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: owen
+  ags: "08116054"
+  name: Owen
+  lage: [9.4514, 48.5883]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.owen.de/leben-wohnen/bildung-betreuung/sibylle-von-der-teck-grundschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: schlaitdorf
+  ags: "08116063"
+  name: Schlaitdorf
+  lage: [9.2244, 48.6036]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schlaitdorf.de/leben-und-wohnen/grundschule/schulwegeplan
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: unterensingen
+  ags: "08116068"
+  name: Unterensingen
+  lage: [9.3556, 48.6558]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.unterensingen.de/leben-wohnen/bildung-betreuung/grundschulbetreuung
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: adelberg
+  ags: "08117001"
+  name: Adelberg
+  lage: [9.5997, 48.7619]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.adelberg.de/bildung-betreuung/bildungseinrichtungen/grundschule-adelberg/schulwegplan
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: schlat
+  ags: "08117043"
+  name: Schlat
+  lage: [9.7078, 48.6525]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schlat.de/schulwegplan.html
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: schlierbach
+  ags: "08117044"
+  name: Schlierbach
+  lage: [9.5181, 48.6739]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: zell_unter_aichelberg
+  ags: "08117060"
+  name: Zell unter Aichelberg
+  lage: [9.5753, 48.6497]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://zellua.de/leben-und-erleben/grundschule.html
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: affalterbach
+  ags: "08118001"
+  name: Affalterbach
+  lage: [9.3217, 48.9219]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.affalterbach.de/rathaus-service/aktuelles/rathaus-aktuell/993/aktueller-schulwegplan-fuer-affalterbach
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: allmersbach_im_tal
+  ags: "08119003"
+  name: Allmersbach im Tal
+  lage: [9.4689, 48.9064]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.allmersbach.de/de/buerger-wohnen/schulen/grundschule-im-wacholder/allgemeines
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: eberstadt
+  ags: "08125021"
+  name: Eberstadt
+  lage: [9.3167, 49.1833]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.eberstadt.de/leben-wohnen/grundschule/im-ueberblick
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: siegelsbach
+  ags: "08125087"
+  name: Siegelsbach
+  lage: [9.0833, 49.2667]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.siegelsbach.de/leben-wohnen/bildung-betreuung/grundschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: ellenberg
+  ags: "08136018"
+  name: Ellenberg
+  lage: [10.2169, 49.0153]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.ellenberg.de/grundschule
+  hinweis: >-
+    Der Plan gilt für die Zeit einer Baustelle, der vorübergehende Weg ist rot eingezeichnet.
+
+- code: iggingen
+  ags: "08136034"
+  name: Iggingen
+  lage: [9.8778, 48.8331]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.iggingen.de/leben-soziales/kinder-jugend-bildung/grundschule-iggingen
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: kirchheim_am_ries
+  ags: "08136037"
+  name: Kirchheim am Ries
+  lage: [10.4000, 48.8833]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.kirchheim-am-ries.de/leben-wohnen/schule-bildung/schulen
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: lauchheim
+  ags: "08136038"
+  name: Lauchheim
+  lage: [10.2444, 48.8717]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.lauchheim.de/stadt-daten/klimaschutz/rad-und-fussverkehr
+  hinweis: >-
+    Zwei Pläne für die ganze Stadt, zu Fuß und mit dem Rad, aus dem Rad- und Fußverkehrskonzept von
+    2023.
+
+- code: weisenbach
+  ags: "08216059"
+  name: Weisenbach
+  lage: [8.3519, 48.7272]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: neidenstein
+  ags: "08226058"
+  name: Neidenstein
+  lage: [8.8847, 49.3169]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.neidenstein.de/de/leben-wohnen/bildung/grundschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: enzkloesterle
+  ags: "08235025"
+  name: Enzklösterle
+  lage: [8.4714, 48.6681]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: hoefen_an_der_enz
+  ags: "08235035"
+  name: Höfen an der Enz
+  lage: [8.5842, 48.8033]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.hoefen-enz.de/leben-wohnen/kindergarten-schule/grundschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde, in einer Übersicht und zwei Teilen.
+
+- code: bad_teinach_zavelstein
+  ags: "08235084"
+  name: Bad Teinach-Zavelstein
+  lage: [8.6881, 48.6883]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.bad-teinach-zavelstein.de/leben-wohnen/schulwegeplan-zur-grundschule
+  hinweis: >-
+    Ein Plan je Stadtteil.
+
+- code: rheinhausen_im_breisgau
+  ags: "08316053"
+  name: Rheinhausen im Breisgau
+  lage: [7.7125, 48.2267]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: meissenheim
+  ags: "08317075"
+  name: Meißenheim
+  lage: [7.7736, 48.4100]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: ohlsbach
+  ags: "08317097"
+  name: Ohlsbach
+  lage: [7.9969, 48.4328]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: rust
+  ags: "08317114"
+  name: Rust
+  lage: [7.7278, 48.2683]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: sasbachwalden
+  ags: "08317118"
+  name: Sasbachwalden
+  lage: [8.1272, 48.6183]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: balgheim
+  ags: "08327005"
+  name: Balgheim
+  lage: [8.7667, 48.0667]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.balgheim.de/de/Leben-Wohnen/Kinder-Jugend/Schulen
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: frittlingen
+  ags: "08327017"
+  name: Frittlingen
+  lage: [8.7056, 48.1278]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.frittlingen.de/de/wohnen-leben/leintalschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde, als Karte und als Flyer.
+
+- code: talheim
+  ags: "08327048"
+  name: Talheim (Kreis Tuttlingen)
+  lage: [8.6642, 48.0100]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://gemeinde-talheim.de/grundschule
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: tengen
+  ags: "08335080"
+  name: Tengen
+  lage: [8.6592, 47.8144]
+  zugang: plaene_online
+  umfang: 9
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.tengen.de/leben+in+tengen/bildung/schulwegeplaene
+  hinweis: >-
+    Ein Plan je Stadtteil.
+
+- code: hohenfels
+  ags: "08335096"
+  name: Hohenfels
+  lage: [9.1094, 47.8856]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.hohenfels.de/wohnen-arbeiten/wohnen/betreuung-und-bildung/grundschule
+  hinweis: >-
+    Eine Datei mit einem Plan je Ort.
+
+- code: maulburg
+  ags: "08336057"
+  name: Maulburg
+  lage: [7.7794, 47.6450]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.maulburg.de/de/Schulwegeplan
+  hinweis: >-
+    Im Februar 2026 vom Gemeinderat beschlossen, nach einer Umfrage unter 442 Kindern der Schule.
+
+- code: schwoerstadt
+  ags: "08336082"
+  name: Schwörstadt
+  lage: [7.8803, 47.5928]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://schwoerstadt.de/bildung/schule+am+heidenstein/schulwegeplan
+  hinweis: >-
+    Drei Pläne: Schwörstadt, Dossenbach und Niederdossenbach.
+
+- code: dogern
+  ags: "08337032"
+  name: Dogern
+  lage: [8.1675, 47.6086]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.dogern.de/de/leben-wohnen/bildung-erziehung/grundschule
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: lottstetten
+  ags: "08337070"
+  name: Lottstetten
+  lage: [8.5722, 47.6289]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde, aus dem Schuljahr 2014/15.
+
+- code: bitz
+  ags: "08417010"
+  name: Bitz
+  lage: [9.0908, 48.2439]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.bitz.de/verzeichnis/visitenkarte.php?mandat=215077
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: schoemberg_zollernalb
+  ags: "08417057"
+  name: Schömberg (Zollernalbkreis)
+  lage: [8.7617, 48.2114]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-schoemberg.de/leben-arbeiten/familien-soziales/schulen/detailansicht/?tx_wesfacilities_facility%5BshowUid%5D=16&tx_wesfacilities_pi1%5BcategoryUid%5D=60&tx_wesfacilities_pi1%5Bid%5D=16&cHash=42230e4d669e3a9f46776d46f72e8821
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: beimerstetten
+  ags: "08425014"
+  name: Beimerstetten
+  lage: [9.9811, 48.4842]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.beimerstetten.de/leben-wohnen/schule-bildung/grundschule-beimerstetten
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: duermentingen
+  ags: "08426035"
+  name: Dürmentingen
+  lage: [9.5350, 48.1142]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.duermentingen.de/unser-duermentingen/schulen-schulwegplan-und-busfahrplan
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: kirchdorf_an_der_iller
+  ags: "08426066"
+  name: Kirchdorf an der Iller
+  lage: [10.1294, 48.0750]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kirchdorf-iller.de/bildung-soziales/schule-bildung/grundschule-kirchdorf-an-der-iller
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: uttenweiler
+  ags: "08426124"
+  name: Uttenweiler
+  lage: [9.6130, 48.1483]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: wain
+  ags: "08426125"
+  name: Wain
+  lage: [10.0203, 48.1880]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.wain.de/verzeichnis/visitenkarte/229160/grundschule-wain
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: owingen
+  ags: "08435047"
+  name: Owingen
+  lage: [9.1708, 47.8083]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.owingen.de/leben-bauen-wohnen/schule-bildung/auentalschule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: altshausen
+  ags: "08436005"
+  name: Altshausen
+  lage: [9.5442, 47.9314]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.altshausen.de/de/leben-wohnen/bildung-jugend/schulen
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: berg
+  ags: "08436013"
+  name: Berg (Schussental)
+  lage: [9.6003, 47.8119]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.berg-schussental.de/de/unsere-gemeinde/bildung-betreuung/schule
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: bergatreute
+  ags: "08436014"
+  name: Bergatreute
+  lage: [9.7478, 47.8505]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: wolfegg
+  ags: "08436085"
+  name: Wolfegg
+  lage: [9.7939, 47.8194]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wolfegg.de/buerger-und-rathaus/leben-wohnen/schule-bildung/grundschule-wolfegg
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: hettingen
+  ags: "08437047"
+  name: Hettingen
+  lage: [9.2314, 48.2161]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hettingen.de/familien-staerken/bildung/grundschule-hettingen-inneringen
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: riegel_am_kaiserstuhl
+  ags: "08316037"
+  name: Riegel am Kaiserstuhl
+  lage: [7.7500, 48.1506]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gemeinde-riegel.de/de/Leben-in-Riegel/Gesund-aufwachsen-in-Riegel/Sicher-zur-Kita-Schule-
+  hinweis: >-
+    Ein Ortsplan für die Planung des Wegs zu Kindergarten und Schule, mit gefährlichen Stellen.
+
+- code: iffezheim
+  ags: "08216023"
+  name: Iffezheim
+  lage: [8.1422, 48.8206]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.iffezheim.de/gemeinde/bildung
+  hinweis: >-
+    Ein Plan je Schule auf der Webseite der Gemeinde.

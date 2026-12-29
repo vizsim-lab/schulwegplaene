@@ -1,0 +1,21 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/11998474803;Albert-Einstein-Schule | AES;8.389774;48.948472;Gehrnstraße;3-5;0;Ettlingen
+way/67544866;Albert-Einstein-Schule | AES;8.396970;48.940805;Beethovenstraße;1;0;Ettlingen
+node/441209819;Albertus-Magnus-Gymnasium;8.402918;48.936240;;;0;
+node/30087152;Anne-Frank Realschule;8.402050;48.935974;Middelkerker Straße;1-5;0;Ettlingen
+relation/3489399;Bertha-von-Suttner-Schule;8.397419;48.940464;Beethovenstraße;1;0;Ettlingen
+way/4624965;Berufliches Bildungszentrum;8.396812;48.940888;Beethovenstraße;1;0;Ettlingen
+way/4809523;Eichendorff-Gymnasium;8.402425;48.941230;Goethestraße;2-10;0;Ettlingen
+way/65439519;Erich-Kästner-Schule;8.391053;48.929242;;;0;
+way/4723274;Ettlinger Schulzentrum;8.402260;48.935970;;;0;
+way/1109063878;Gartenschule;8.387541;48.950151;;;0;
+node/13514838076;Geschwister-Scholl-Schule;8.369964;48.928045;Schulstraße;6;1;Ettlingen
+way/118132190;Grundschule Oberweier;8.381275;48.911927;Bergstraße;18;1;Ettlingen
+way/143420058;Hans-Thoma-Schule;8.428443;48.914002;Grübstraße;26;0;Ettlingen
+way/4625001;Heisenberg-Gymnasium;8.408311;48.947405;;;0;
+node/1854063588;Johann-Peter Hebel Grundschule;8.422199;48.895016;Burbacher Straße;7;1;Ettlingen
+way/1035058353;Philipp-Thiebauth-Schule;8.411994;48.941421;;;0;
+way/1035094613;Schillerschule;8.406619;48.943606;;;0;
+way/4809532;Wilhelm-Lorenz-Realschule;8.395307;48.941976;;;0;
+way/67666661;Wilhelm-Lorenz-Realschule;8.394886;48.942131;Karl-Friedrich-Straße;24;0;Ettlingen
+way/996154233;Wilhelm-Röpke-Schule;8.396840;48.940391;Beethovenstraße;1;0;Ettlingen

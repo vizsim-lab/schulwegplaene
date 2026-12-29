@@ -1,0 +1,8 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/304097464;Erwin-Teufel Kreisberufsschule;8.734690;48.078555;;;0;
+relation/6700587;Gymnasium Spaichingen;8.733019;48.074015;;;0;
+way/303504487;Realschule Spaichingen;8.739417;48.071646;Bahnhofstraße;4;0;Spaichingen
+relation/6700588;Rupert-Mayer-Schule;8.734624;48.074095;;;0;
+node/414054776;Schillerschule;8.741353;48.079881;Schillerstraße;20;0;Spaichingen
+way/1162444113;Schillerschule;8.741133;48.079356;;;0;
+way/432205705;Technikgebäude Realschule Spaichingen;8.738452;48.071452;;;0;

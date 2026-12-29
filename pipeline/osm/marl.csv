@@ -1,0 +1,29 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/238647891;Bartholomäusschule;7.054971;51.627114;Im Breil;13;0;Marl
+way/249458403;Bartholomäusschule;7.055664;51.626745;;;0;
+way/300113187;Bildungszentrum des Handels;7.126115;51.680878;Bachackerweg;191;0;Marl
+way/251473714;Bonifatiusschule;7.088772;51.657758;Bonifatiusstraße;20;1;Marl
+node/897692560;Canisiusschule;7.144867;51.657540;;;0;
+way/245833094;Ernst-Immel-Realschule | EIR;7.136165;51.662239;Droste-Hülshoff-Straße;36;0;Marl
+node/535872547;GGS Haard- / Johannesschule;7.186400;51.665900;In de Flaslänne;22;0;Marl
+way/565485334;Glück-auf-Schule | Glück auf-Schule;7.080427;51.664291;Brassertstraße;126;1;Marl
+way/255783009;Goethe-Schule;7.076008;51.653679;Hervester Straße;81;1;Marl
+way/90659996;Grundschule Sickingmühle;7.123583;51.699225;;;1;
+way/814481335;Gymnasium im Loekamp | GiL;7.128837;51.661519;Loekampstraße;80;0;Marl
+way/403053373;Haard-Johannesschule;7.186132;51.665614;;;0;
+way/251473710;Hans-Böckler Berufskolleg Marl | HBBK;7.097160;51.660210;Hagenstraße;28;0;Marl
+node/245970189;Harkortschule;7.112221;51.671804;;;0;
+way/888872827;Heinrich-Kielhorn-Schule;7.074011;51.651569;Riegestraße;84;1;Marl
+way/204803286;Hermann-Claudius-Schule;7.138701;51.681392;Merkelheider Weg;196;0;Marl
+node/2413542715;Insel Forum;7.097009;51.653629;;;0;
+way/64968139;Katholische Hauptschule Marl;7.126054;51.689798;Merkelheider Weg;21;0;Marl
+way/204803287;Käthe-Kollwitz-Schule;7.138947;51.682381;Merkelheider Weg;194;0;Marl
+way/668236745;Käthe-Kollwitz-Schule;7.138284;51.682370;;;0;
+way/1062682737;Martin-Buber-Schule;7.105535;51.651407;;;0;
+way/835572152;Martin-Luther-King-Gesamtschule;7.147078;51.663281;Georg-Herwegh-Straße;67;0;Marl
+way/26982543;Overberggrundschule;7.084320;51.645011;Ophoffstraße;27;1;Marl
+way/740487103;Pestalozzischule;7.126805;51.671394;;;0;
+way/1295382465;Scharoun-Schule;7.112775;51.650252;;;0;
+node/535662862;VHS Marl;7.117282;51.660529;Wiesenstraße;22;0;Marl
+way/300113355;Wilhelm-Raabe-Schule;7.126735;51.680809;Bachackerweg;191;0;Marl
+way/247414633;Willy-Brandt-Gesamtschule | WBG;7.098784;51.649478;Willy-Brandt-Allee;1;0;Marl

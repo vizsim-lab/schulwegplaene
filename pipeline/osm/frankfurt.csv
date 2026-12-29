@@ -1,0 +1,229 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1783596951;Abendgymnasium Frankfurt am Main;8.697996;50.110376;Martin-Elsässer-Weg;6;0;Frankfurt am Main
+node/9954817241;Abendhaupt- und Abendrealschule;8.698193;50.111964;Hanauer Landstraße;26;0;Frankfurt am Main
+way/140756965;Ackermannschule;8.625495;50.099400;Ackermannstraße;35-37;1;Frankfurt am Main
+way/23450316;Adolf-Reichwein-Schule;8.503345;50.101591;Lenzenbergstraße;70;1;Frankfurt am Main
+way/771797878;Adorno-Gymnasium;8.663543;50.130835;Miquelallee;160;0;Frankfurt am Main
+node/1761858577;Aktive Schule Frankfurt;8.678815;50.164755;Wacholderweg;5;0;Frankfurt am Main
+way/4616635;Albert-Schweitzer-Schule;8.674996;50.167423;Berkersheimer Weg;26;1;Frankfurt am Main
+way/82758371;Albrecht-Dürer-Schule;8.570458;50.120635;Sossenheimer Riedstraße;13;1;Frankfurt am Main
+node/13104527366;Alexander-Puschkin-Schule;8.684012;50.122072;Humboldtstraße;12;0;Frankfurt am Main
+way/156816097;Alois-Eckert-Schule;8.684651;50.119707;Eschenheimer Anlage;20a;1;Frankfurt am Main
+way/1086626227;Anna-Schmidt-Schule;8.675467;50.118612;Gärtnerweg;29;0;Frankfurt am Main
+way/136192016;Anna-Schmidt-Schule;8.711893;50.203207;Untere Burggasse;1;0;Frankfurt am Main
+node/1784416585;Anne-Frank-Schule;8.672700;50.143496;Fritz-Tarnow-Straße;29;0;Frankfurt am Main
+way/48802584;Anni-Albers-Schule für Mode, Medien und Gestaltung | Frankfurter Schule für Bekleidung und Mode;8.647202;50.114670;Hamburger Allee;23;0;Frankfurt am Main
+way/783292635;Astrid-Lindgren-Schule;8.661902;50.137708;Platenstraße;75;1;Frankfurt am Main
+way/96198407;August-Gräser-Schule;8.576908;50.087970;Gerolsteiner Straße;2;1;Frankfurt am Main
+node/6304567096;Ausbildungswerkstatt;8.625944;50.087622;Schwanheimer Ufer;167;0;Frankfurt am Main
+node/1133907419;BTZ Berufsbildungs- und Technologiezentrum;8.656826;50.101354;;;0;
+node/1779956235;Bergiusschule;8.691722;50.106671;Frankensteiner Platz;1-5;0;Frankfurt am Main
+way/560074816;Berkersheimer Schule;8.687129;50.167856;In den Gräben;5;1;Frankfurt am Main
+way/155463240;Berthold-Otto-Schule;8.609342;50.098445;Kiefernstraße;18a;1;Frankfurt am Main
+node/1781575820;Berthold-Simonsohn-Schule;8.640314;50.103464;Kostheimer Straße;11-13;1;Frankfurt am Main
+way/4797021;Berufliche Schulen Berta Jourdan;8.683000;50.124183;Adlerflychtstraße;24;0;Frankfurt am Main
+way/54171254;Berufliche Schulen Berta Jourdan (Glauburgschule);8.689797;50.126920;;;0;
+node/7267115320;Berufsfachschule für Kosmetik & Make-up S. Schäfer Famous Face Academy;8.676046;50.111477;;;0;
+way/151086816;Bethmannschule;8.698709;50.110413;Paul-Arnsberg-Platz;5;0;Frankfurt am Main
+way/89068519;Bettinaschule | Bettina;8.662806;50.116997;Feuerbachstraße;37-47;0;Frankfurt am Main
+node/1811020135;Bildungszentrum Hermann Hesse;8.694552;50.096615;Hainer Weg;98;0;Frankfurt am Main
+way/158183565;Boehleschule;8.605986;50.091177;Jungmannstraße;3-5;1;Frankfurt am Main
+way/48802587;Bonifatiusschule;8.645104;50.115746;Hamburger Allee;43;0;Frankfurt am Main
+way/88715136;Brentanoschule;8.603729;50.120405;Biedenkopfer Weg;33;1;Frankfurt am Main
+way/151266078;Brüder-Grimm-Schule;8.712028;50.120043;Luxemburgerallee;1-3;0;Frankfurt am Main
+node/1781557748;Bürgermeister-Grimm-Schule;8.625403;50.099580;Ackermannstraße;39;1;Frankfurt am Main
+way/166552095;Carl-Schurz-Schule | CSS;8.676461;50.100979;Holbeinstraße;21-23;0;Frankfurt am Main
+way/74128092;Carl-von-Weinberg-Schule;8.612733;50.079551;Zur Waldau;21;0;Frankfurt am Main
+relation/15555287;Carlo-Mierendorff-Schule (IGS);8.697937;50.153623;;;0;
+way/4886965;Charles-Hallgarten-Schule;8.720484;50.132939;Am Bornheimer Hang;10;1;Frankfurt am Main
+way/149539963;Comeniusschule;8.700602;50.126440;Burgstraße;59;1;Frankfurt am Main
+way/33889702;Deutschherrenschule;8.694515;50.104253;Willemerstraße;24;0;Frankfurt am Main
+node/9843560613;Diesterwegschule;8.645592;50.142500;Ginnheimer Waldgasse;30;1;Frankfurt am Main
+way/1322319456;Diesterwegschule;8.645294;50.142510;Ginnheimer Waldgasse;30;1;Frankfurt am Main
+node/1639294792;Dr. Hoch's Konservatorium;8.699473;50.109933;;;0;
+way/44178399;Ebelfeldschule;8.613309;50.141181;Praunheimer Hohl;4;1;Frankfurt am Main
+way/103201477;Edith-Stein-Schule | ESS;8.559696;50.119088;Schaumburger Straße;66-68;0;Frankfurt am Main
+way/5184205;Eichendorffschule;8.601925;50.103263;Waldschulstraße;83;1;Frankfurt am Main
+way/4794774;Elisabethenschule;8.675877;50.125880;Vogtstraße;35-37;0;Frankfurt am Main
+way/4795028;Elisabethenschule (Außenstelle);8.672357;50.126920;Holzhausenstraße;98;0;Frankfurt am Main
+way/167202114;Elsa-Brändström-Schule;8.661196;50.115135;Lindenstraße;2;1;Frankfurt am Main
+way/1433618264;Emma-Kann-Grundschule;8.628197;50.109229;Maastrichter Ring;"2;4;6";1;Frankfurt am Main
+way/4795030;Engelbert-Humperdinck-Schule;8.670658;50.124008;Wolfsgangstraße;106;1;Frankfurt am Main
+node/277652034;Erasmus Frankfurter Stadtschule;8.697342;50.109820;Sonnemannstraße;9-11;1;Frankfurt am Main
+way/4805847;Erich Kästner Schule;8.621647;50.161530;Praunheimer Weg;44;1;Frankfurt am Main
+way/141311772;Ernst-Reuter-Schule;8.626993;50.159784;Hammarskjöldring;17a;0;Frankfurt am Main
+way/895957321;Ernst-Reuter-Schule 1 | Ernst-Reuter-Schule I;8.624767;50.160239;Hammarskjöldring;17a;0;Frankfurt am Main
+way/4805834;Ernst-Reuter-Schule II;8.624405;50.159183;Hammarskjöldring;17a;0;Frankfurt am Main
+way/1274811519;Erweiterte Schulische Betreuung;8.640551;50.187296;;;0;
+node/8563918701;Erweiterte Schulische Betreuung der Textorschule;8.681417;50.102817;;;0;
+way/1086975349;European School of Design;8.644333;50.115841;Hamburger Allee;45;0;Frankfurt am Main
+way/4805829;Europäische Schule Frankfurt;8.623555;50.158755;Praunheimer Weg;126;1;Frankfurt am Main
+way/13988533;Falkschule;8.657390;50.109667;Ludwigstraße;34-38;0;Frankfurt am Main
+node/7933994402;Fintosch Mehrsprachige Grundschule;8.655068;50.113380;Schumannstraße;4-6;1;Frankfurt am Main
+way/23429253;Franckeschule;8.645091;50.124526;Falkstraße;71;0;Frankfurt am Main
+way/4794753;Franz-Böhm-Schule;8.662477;50.141807;Eichendorffstraße;67-69;0;Frankfurt am Main
+way/166457152;Frauenhofschule;8.650934;50.088952;Niederräder Landstraße;60-62;1;Frankfurt am Main
+way/678812936;Freie Christliche Schule Frankfurt;8.756733;50.132158;Orber Straße;4;1;Frankfurt am Main
+node/1780007603;Freie Schule Frankfurt;8.666481;50.097804;Vogelweidstraße;3;1;Frankfurt am Main
+way/247897679;Freie Schule Frankfurt;8.689166;50.151233;Ronneburgstraße;16;1;Frankfurt am Main
+way/540250037;Freie Waldorfschule Frankfurt;8.675895;50.147150;Friedlebenstraße;52;1;Frankfurt am Main
+way/69659401;Freiherr-vom-Stein-Schule;8.683618;50.099543;Schweizer Straße;87;0;Frankfurt am Main
+node/35790436;Freiligrathschule;8.768243;50.120158;Fachfeldstraße;32;1;Frankfurt am Main
+way/106087168;Fridtjof-Nansen-Schule;8.578909;50.098414;Dürkheimer Straße;47;1;Frankfurt am Main
+way/31055366;Fried-Lübbecke-Schule;8.654499;50.163424;Im Uhrig;17;1;Frankfurt am Main
+way/40138036;Friedrich-Dessauer-Gymnasium | FDG;8.542916;50.104678;Michael-Stumpf-Straße;2;0;Frankfurt am Main
+way/8604016;Friedrich-Fröbel-Schule;8.643408;50.079587;Else-Alken-Straße;3;1;Frankfurt am Main
+way/84760708;Friedrich-List-Schule;8.580492;50.108021;Heusingerstraße;14;1;Frankfurt am Main
+node/9969972721;Fritz-Redl-Schule;8.552591;50.107246;Kurmainzer Straße;20;1;Frankfurt am Main
+way/135032498;Fürstenbergerschule;8.675903;50.125453;Fürstenbergerstraße;152;0;Frankfurt am Main
+node/11585362873;Genussakademie Medienhaus;8.657074;50.109157;;;0;
+way/8079184;Georg-August-Zinn-Schule;8.609632;50.097663;Am Mühlgewann;1;0;Frankfurt am Main
+way/4948503;Georg-Büchner-Schule;8.637527;50.116043;Pfingstbrunnenstraße;15-19;1;Frankfurt am Main
+way/4794745;Geschwister-Scholl-Schule;8.636869;50.151440;Hadrianstraße;18;0;Frankfurt am Main
+way/76820830;Goethe-Gymnasium;8.658725;50.111187;Friedrich-Ebert-Anlage;24;0;Frankfurt am Main
+node/6276669523;Goethe-Gymnasium Dependance;8.657360;50.112562;;;0;
+way/96864524;Goldsteinschule;8.607624;50.080426;Am Wiesenhof;109;1;Frankfurt am Main
+way/158020313;Griechische Schule;8.608370;50.092083;Linkstraße;25;0;Frankfurt am Main
+way/4917988;Grundschule Harheim;8.691306;50.186045;In den Schafgärten;25;1;Frankfurt am Main
+way/132219947;Grundschule Kalbach;8.641833;50.188141;Kalbacher Hauptstraße;54;1;Frankfurt am Main
+way/4925531;Grundschule Riedberg;8.638181;50.177791;Zur Kalbacher Höhe;15;1;Frankfurt am Main
+way/288916350;Gruneliusschule;8.726390;50.097846;Wiener Straße;13;1;Frankfurt am Main
+way/1373664920;Gruneliusschule (Grundschule);8.713041;50.099636;Offenbacher Landstraße;231;1;Frankfurt am Main
+way/595164808;Gymnasium Nord (Westhausen);8.609017;50.139642;Muckermannstraße;1;0;Frankfurt am Main
+way/164703339;Gymnasium Riedberg | GRB;8.626438;50.178964;Friedrich-Dessauer-Straße;2;0;Frankfurt am Main
+way/608611425;Gymnasium Römerhof;8.609019;50.107363;Am Römerhof;13c;0;Frankfurt am Main
+way/166552478;Gymnasium Süd;8.682808;50.101712;Diesterwegstraße;11;0;Frankfurt am Main
+way/145977280;Günderrodeschule;8.642276;50.104045;Hufnagelstraße;25;1;Frankfurt am Main
+way/149540115;Hans-Böckler-Schule;8.696850;50.128763;Rohrbachstraße;38;0;Frankfurt am Main
+node/1780007392;Heinrich-Hoffmann-Schule;8.649128;50.092286;Marienburgstraße;4;0;Frankfurt am Main
+way/33637707;Heinrich-Kleyer-Schule;8.682091;50.136173;Kühhornshofweg;27;0;Frankfurt am Main
+way/34591057;Heinrich-Kromer-Schule;8.626240;50.166004;Niederurseler Landstraße;60;1;Frankfurt am Main
+way/957390353;Heinrich-Seliger-Schule;8.674584;50.141742;Mierendorffstraße;8;1;Frankfurt am Main
+way/40359720;Heinrich-von-Gagern-Gymnasium;8.699651;50.114390;Bernhard-Grzimek-Allee;6-8;0;Frankfurt am Main
+way/146395317;Hellerhofschule;8.638246;50.105542;Idsteiner Straße;47;1;Frankfurt am Main
+way/150667787;Helmholtzschule;8.707603;50.118969;Habsburgerallee;57-59;0;Frankfurt am Main
+way/990225975;Henri-Dunant-Schule;8.560743;50.119601;Schaumburger Straße;62;1;Frankfurt am Main
+node/9925583525;Hermann-Herzog-Schule;8.650737;50.096977;Gutleutstraße;295-301;1;Frankfurt am Main
+way/138484520;Hermann-Luppe-Schule;8.624644;50.150185;An der Praunheimer Mühle;7;1;Frankfurt am Main
+node/13179103465;Hessenkolleg Frankfurt;8.698074;50.110388;Martin-Elsässer-Weg;6;0;Frankfurt am Main
+node/9979532941;Hochschule Fresenius;8.648793;50.092035;Marienburgstraße;6;0;Frankfurt am Main
+way/736961846;Holzhausenschule;8.665064;50.130890;Miquelallee;162;1;Frankfurt am Main
+way/1000941320;Holzhausenschule (im Umbau);8.671926;50.128302;Bremer Straße;25;0;Frankfurt am Main
+way/210639764;Hostatoschule;8.541029;50.099954;Hostatostraße;38;1;Frankfurt am Main
+way/210639765;Hostatoschule (Außenstelle);8.544181;50.100389;Hostatostraße;;1;Frankfurt am Main
+way/138261100;I. E. Lichtigfeld-Schule;8.687146;50.120897;Hebelstraße;15-19;0;Frankfurt am Main
+way/1089468401;I. E. Lichtigfeld-Schule (Grundschule) | Isaak-Emil-Lichtigfeld-Schule;8.660868;50.113973;Westendstraße;45-47;1;Frankfurt am Main
+way/363618057;IGS 15;8.559211;50.106703;Palleskestraße;60;0;Frankfurt am Main
+way/12164911;IGS Eschersheim;8.659606;50.159365;Zehnmorgenstraße;20;1;Frankfurt am Main
+way/4938199;IGS Friedrich Ebert | FrESch | Friedrich-Ebert-Schule;8.715679;50.140878;Arolser Straße;11;0;Frankfurt am Main
+way/75078042;IGS Herder | Herderschule;8.701817;50.117538;Wittelsbacherallee;6-12;0;Frankfurt am Main
+way/4828860;IGS Nordend | Integrierte Gesamtschule Nordend;8.702641;50.128111;Hartmann-Ibach-Straße;54-58;0;Frankfurt am Main
+relation/16069545;IGS Süd;8.679130;50.098611;Textorstraße;104;0;Frankfurt am Main
+way/422992242;IGS Süd | (Interimsstandort);8.619535;50.118271;Biegweg;41;0;Frankfurt am Main
+way/370897952;IGS West | Integrierte Gesamtschule West;8.555098;50.104935;Palleskestraße;20;0;Frankfurt am Main
+node/9985738272;IKS - Interkulturelle Schule Rhein Main;8.681111;50.165701;Kaiserkronenweg;1;1;Frankfurt am Main
+way/1062913961;International Bilingual Montessori School | ibms;8.653699;50.117441;Senckenberganlage;20-22;1;Frankfurt am Main
+way/447724982;International School Frankfurt Rhein-Main | ISF;8.503872;50.086438;Straße zur Internationalen Schule;33;1;Frankfurt am Main
+way/53004785;Japanische Internationale Schule;8.630615;50.131608;Langweidenstraße;8-12;1;Frankfurt am Main
+way/12164912;Johann-Hinrich-Wichern-Schule;8.662425;50.157874;Victor-Gollancz-Weg;4;1;Frankfurt am Main
+way/1034643776;Johanna-Tesch-Schule;8.646783;50.124560;Falkstraße;60;0;Frankfurt am Main
+way/617554412;Johanna-Tesch-Schule;8.639216;50.128751;;;1;
+way/293695602;Josephine-Baker-Gesamtschule | IGS Kalbach-Riedberg;8.637123;50.179811;Gräfin-Dönhoff-Straße;11;0;Frankfurt am Main
+way/882334181;Judith-Kerr-Schule;8.616597;50.175837;Carl-Hermann-Rudloff-Allee;11;0;Frankfurt am Main
+way/156816099;Julius-Leber-Schule | JLS;8.691211;50.116679;Seilerstraße;32;0;Frankfurt am Main
+way/802798703;KGS Niederrad Standort Mainfeld;8.642938;50.090811;Mainfeldstraße;45;0;Frankfurt am Main
+way/1138623867;KGS-Niederrad Standort Goldsteinstraße;8.645050;50.084858;;;0;
+way/160177649;Karl-von-Ibell-Schule;8.527192;50.109605;Schmalkaldener Straße;8;1;Frankfurt am Main
+way/230544902;Karmeliterschule;8.667504;50.106288;Moselstraße;11;1;Frankfurt am Main
+way/212454800;Kasinoschule;8.551648;50.101626;Kasinostraße;40;1;Frankfurt am Main
+way/4891105;Kerschensteinerschule;8.622214;50.132610;Am Spritzenhaus;2;1;Frankfurt am Main
+way/1550305397;Kinderzentrum Dürkheimer Straße;8.578983;50.097622;;;0;
+way/1063093963;Kinderzentrum Kiefernstraße 24a | Kita 102;8.609164;50.099107;;;0;
+way/1063093528;Kinderzentrum Kiefernstraße 26a | Kita 58;8.607835;50.099271;;;0;
+way/152072682;Kirchnerschule;8.712114;50.128293;Berger Straße;268;1;Frankfurt am Main
+way/1259535668;Kita 97 (Milseburgstraße);8.761242;50.144928;Milseburgstraße;32;0;Frankfurt am Main
+way/673850973;Kita Morgenstern;8.661318;50.138198;;;0;
+way/4828874;Klingerschule;8.693462;50.118371;Hermesweg;10;0;Frankfurt am Main
+way/4903627;Konrad-Haenisch-Schule;8.752595;50.134484;Lauterbacher Straße;2;1;Frankfurt am Main
+way/783900186;Käthe-Kollwitz-Schule;8.495453;50.093507;West-Höchster Straße;103;1;Frankfurt am Main
+way/203013136;Leibnizschule;8.541768;50.105324;Gebeschusstraße;24;0;Frankfurt am Main
+way/26925632;Leibnizschule;8.750504;50.096765;Brandsbornstraße;11;0;Offenbach am Main
+way/4795027;Lessing-Gymnasium;8.672066;50.125123;Fürstenbergerstraße;166;0;Frankfurt am Main
+node/268918233;Liebfrauenschule;8.684701;50.116715;;;0;
+way/166971206;Liebfrauenschule;8.684746;50.117179;Schäfergasse;23;1;Frankfurt am Main
+way/51415017;Liebigschule;8.609285;50.134212;Kollwitzstraße;3;0;Frankfurt am Main
+way/82803984;Liesel-Oestreicher-Schule;8.700139;50.157414;Boskoopstraße;6;1;Frankfurt am Main
+way/93448665;Linnéschule;8.706518;50.121925;Linnéstraße;18-20;1;Frankfurt am Main
+relation/10888687;Louise-von-Rothschild-Schule;8.705731;50.131332;Usinger Straße;24;0;Frankfurt am Main
+node/11942556082;Ludwig Fresenius Schulen Frankfurt (Rödelheim);8.598075;50.122607;Westerbachstraße;59;0;Frankfurt am Main
+way/122557555;Ludwig-Börne-Schule;8.693957;50.114290;Lange Straße;30-36;0;Frankfurt am Main
+way/34254248;Ludwig-Erhard-Schule;8.534593;50.110797;Legienstraße;5;0;Frankfurt am Main
+way/4823624;Ludwig-Richter-Schule;8.661265;50.153856;Hinter den Ulmen;10;1;Frankfurt am Main
+way/418680975;Ludwig-Weber-Schule;8.504796;50.087607;Paul-Kirchhof-Platz;13;1;Frankfurt am Main
+way/51408317;Lycée Français Victor Hugo | Französische Schule Lycee Victor Hugo;8.607765;50.135044;Gontardstraße;11;1;Frankfurt am Main
+node/9988538764;Main Schule;8.681407;50.116632;Stiftstraße;30;1;Frankfurt am Main
+node/9985837823;Margarete-Steiff-Schule;8.662513;50.137673;Platenstraße;75;1;Frankfurt am Main
+node/12141642633;Margot-Friedländer-Gymnasium | Neues Gymnasium Frankfurt;8.628120;50.124990;Elisabeth-Norgall-Straße;1;0;Frankfurt am Main
+way/328224149;Marie-Curie-Schule | Grundschule Riedberg II;8.620518;50.179979;Graf-von-Stauffenberg-Allee;55;1;Frankfurt am Main
+way/111452796;Martin-Buber-Schule;8.681011;50.085807;Großer Hasenpfad;42-48;1;Frankfurt am Main
+way/4795050;Max-Beckmann-Schule;8.648088;50.125134;Sophienstraße;70;0;Frankfurt am Main
+way/106143225;Mediacampus Frankfurt;8.739150;50.150160;Wilhelmshöher Straße;283;0;Frankfurt am Main
+relation/10888686;Meisterschule;8.513942;50.079094;Herbert-von-Meister-Straße;5;1;Frankfurt am Main
+way/135283890;Merianschule;8.696249;50.123778;Burgstraße;21;1;Frankfurt am Main
+way/156176806;Metropolitan School Frankfurt | MSF;8.595347;50.129579;Eschborner Landstraße;134-142;1;Frankfurt am Main
+way/155152208;Michael-Ende-Schule | Arndtschule;8.611256;50.128523;Niddagaustraße;29;0;Frankfurt am Main
+way/90845120;Michael-Ende-Schule - Außenstelle | Körnerschule;8.615523;50.126594;Assenheimer Straße;38-40;1;Frankfurt am Main
+way/38358627;Michael-Grzimek-Schule;8.670844;50.200321;An der Walkmühle;10;1;Frankfurt am Main
+way/72089723;Michael-Schule;8.590790;50.103390;Eichhörnchenpfad;4;1;Frankfurt am Main
+way/7829222;Minna-Specht-Schule;8.586999;50.085872;Lilo-Günzler-Straße;18;1;Frankfurt am Main
+node/1780419682;Monikahausschule;8.640301;50.103575;Kostheimer Straße;11-13;1;Frankfurt am Main
+node/8563918709;Monster AG;8.679894;50.099754;Oppenheimer Landstraße;56 H;0;
+way/4805840;Mosaikschule;8.611810;50.162348;Gerhart-Hauptmann-Ring;240a;1;Frankfurt am Main
+way/4797020;Musterschule;8.685353;50.121819;Oberweg;5-9;0;Frankfurt am Main
+way/4904710;Münzenbergerschule;8.685129;50.149469;Engelthaler Straße;34;1;Frankfurt am Main
+way/5057434;Otto-Hahn-Schule | OHS;8.667477;50.202654;Urseler Weg;27;0;Frankfurt am Main
+way/158186374;PTA-Lehranstalt Frankfurt;8.598733;50.091484;Haeussermannstraße;1;0;Frankfurt am Main
+way/161700712;Panoramaschule;8.577784;50.103722;Werner-Bockelmann-Straße;3;1;Frankfurt am Main
+way/1111845051;Paul-Ehrlich-Schule;8.543565;50.097902;;;0;
+way/142270600;Paul-Hindemith-Schule;8.634578;50.105046;Schwalbacher Straße;71-77;0;Frankfurt am Main
+way/5062162;Pestalozzischule;8.733099;50.132796;Vatterstraße;1;1;Frankfurt am Main
+node/679161988;Pflegeschule der Rotkreuz-Schwesternschaften in Frankfurt | Krankenpflegeschule der Rotkreuz-Schwesternschaften in Frankfurt;8.688446;50.120685;;;0;
+way/28730193;Philipp-Holzmann-Schule;8.664690;50.130006;Siolistraße;41;0;Frankfurt am Main
+way/1139148221;Phorms Schule Frankfurt;8.680719;50.125620;Fürstenbergerstraße;3-9;1;Frankfurt am Main
+way/4795029;Private Kant-Schule;8.676602;50.124793;Hammanstraße;9;1;Frankfurt am Main
+way/120569857;Riedhofschule;8.673875;50.093375;Riedhofweg;15-19;1;Frankfurt am Main
+way/156230367;Robert-Blum-Schule;8.549506;50.108034;Gerlachstraße;1;1;Frankfurt am Main
+way/211963301;Robert-Koch-Schule;8.543369;50.098997;Luciusstraße;2;0;Frankfurt am Main
+way/36581979;Robert-Schumann-Schule;8.645578;50.158603;Heddernheimer Kirchstraße;13;1;Frankfurt am Main
+way/23623372;Römerstadtschule;8.633130;50.153695;In der Römerstadt;120e;1;Frankfurt am Main
+node/10002261849;SRH Fachschule für Sozialpädagogik;8.649333;50.104668;Mainzer Landstraße;199;0;Frankfurt am Main
+way/232366741;Schillerschule;8.677335;50.101886;Morgensternstraße;3;0;Frankfurt am Main
+way/136192049;Schule am Erlenbach;8.711071;50.205714;Im Feldchen;26;1;Frankfurt am Main
+node/10001516079;Schule am Hang (Auslagerungsstandort);8.763509;50.147795;Barbarossastraße;65;1;Frankfurt am Main
+way/5061770;Schule am Hang (im Umbau);8.755728;50.152550;Am Bächelchen;23;1;Frankfurt am Main
+way/166929792;Schule am Landgraben;8.749567;50.156629;Landgraben;2;1;Frankfurt am Main
+node/34686315;Schule am Mainbogen;8.768793;50.119685;Fachfeldstraße;34;0;Frankfurt am Main
+way/4903605;Schule am Ried | SaR | Riedschule;8.762737;50.148250;Barbarossastraße;65;0;Frankfurt am Main
+node/9925583526;Schule am Sommerhoffpark;8.649787;50.097658;Gutleutstraße;295-301;1;Frankfurt am Main
+way/61334664;Schule am Sommerhoffpark;8.650166;50.097228;Gutleutstraße;295;0;Frankfurt am Main
+way/110968469;Schule im Reinhardshof;8.705526;50.206445;Alt-Erlenbach;87;0;Frankfurt am Main
+way/4795085;Schwarzburgschule;8.688590;50.127577;Lenaustraße;81;1;Frankfurt am Main
+node/12141642630;Stadtgymnasium Frankfurt;8.628539;50.125123;Elisabeth-Norgall-Straße;1;0;Frankfurt am Main
+way/151631711;Stauffenbergschule;8.705673;50.123718;Arnsburger Straße;44;0;Frankfurt am Main
+way/132747839;Steffi-Jones-Schule | August-Jaspert-Schule;8.667467;50.182788;Harheimer Weg;16;1;Frankfurt am Main
+way/770561337;Textorschule;8.681629;50.102733;Oppenheimer Landstraße;15;1;Frankfurt am Main
+relation/9237296;Theobald-Ziegler-Schule;8.690832;50.148167;Theobald-Ziegler-Straße;10;1;Frankfurt am Main
+way/783292634;Toni-Sender-Oberstufe | TSO | NGO | Neue Gymnasiale Oberstufe;8.641509;50.116475;Voltastraße;1a;0;Frankfurt am Main
+way/151086926;Uhlandschule;8.698111;50.112232;Ostendstraße;35;1;Frankfurt am Main
+way/134514609;Valentin-Senger-Schule | VSS;8.700498;50.139849;Valentin-Senger-Straße;9;1;Frankfurt am Main
+way/4795037;Viktor-Frankl-Schule;8.671306;50.143486;Fritz-Tarnow-Straße;27;0;Frankfurt am Main
+way/154751110;Viktoria-Luise-Schule;8.624745;50.113164;Leonardo-da-Vinci-Allee;11;1;Frankfurt am Main
+way/208093630;Walter-Kolb-Schule;8.543207;50.113018;Sossenheimer Weg;50-54;1;Frankfurt am Main
+way/230544904;Weißfrauenschule | August-Henze-Schule;8.668008;50.106114;Gutleutstraße;38;1;Frankfurt am Main
+way/166579536;Werner-von-Siemens-Schule;8.645631;50.096120;Gutleutstraße;333-335;0;Frankfurt am Main
+way/152071330;Wilhelm-Merton-Schule;8.712410;50.127544;Andreaestraße;24;0;Frankfurt am Main
+way/302489153;Willemerschule;8.693422;50.103814;;;0;
+way/4795032;Wöhlerschule;8.675091;50.141042;Mierendorffstraße;6;0;Frankfurt am Main
+way/4833203;Zentgrafenschule;8.727274;50.142719;Wilhelmshöher Straße;124;1;Frankfurt am Main
+way/12164907;Ziehenschule;8.659222;50.156996;Josephskirchstraße;9;0;Frankfurt am Main
+node/1552512683;caritas Kita St Martin;8.620286;50.105816;;;0;

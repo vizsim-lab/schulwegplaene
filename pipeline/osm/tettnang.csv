@@ -1,0 +1,14 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/220530088;Elektronikschule Tettnang | EST;9.596762;47.661921;Oberhofer Straße;25;0;Tettnang
+way/381995233;Gemeinschaftsschule Manzenberg | GMS Manzenberg;9.588165;47.665170;Manzenbergstraße;12;0;Tettnang
+way/92675861;Grundschule Kau;9.550118;47.668854;Sängerstraße;9;1;Tettnang
+way/1490921439;Grundschule Laimnau;9.634438;47.636334;Römerstraße;10;1;Tettnang
+way/1336652742;Grundschule Manzenberg;9.592734;47.666529;Lindauer Straße;48;1;Tettnang
+way/776931927;Grundschule Obereisenbach;9.640090;47.682318;An der Schule;3;1;Tettnang
+node/8912896187;Janusz-Korzcak-Schule;9.590792;47.669491;Lindauer Straße;19;1;Tettnang
+way/22919690;Landesberufsschule für Hotel- und Gaststättenberufe;9.584149;47.672371;Weinstraße;10;0;Tettnang
+way/116955389;Montfort-Gymnasium Tettnang | MGTT | Montfortgymnasium;9.586281;47.663314;Manzenbergstraße;30;0;Tettnang
+relation/5684666;Realschule Tettnang;9.587226;47.664241;Manzenbergstraße;24;0;Tettnang
+way/110766477;Ritter-Arnold-Schule;9.655679;47.623039;Ritter-Arnold-Straße;15;1;Tettnang
+way/1337249027;Schillerschule;9.585460;47.673350;Friedhofstraße;7;1;Tettnang
+way/1337249033;Uhlandschule;9.586154;47.672973;Weinstraße;4;1;Tettnang

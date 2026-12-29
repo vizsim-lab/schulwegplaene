@@ -1,0 +1,9 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1279114707;Albeck-Gymnasium Sulz;8.619633;48.356377;;;0;
+way/228895411;Berufliche Schulen Oberndorf-Sulz | Standort Sulz;8.627303;48.362119;Neckarstraße;8;0;Sulz am Neckar
+node/4846861052;Grund- und Werkrealschule Sulz am Neckar;8.621313;48.358789;Jahnstraße;6;0;Sulz am Neckar
+way/509589915;Grundschule Bergfelden;8.684414;48.346246;Kirchstraße;7;1;Sulz am Neckar
+node/765054715;Grundschule Fischingen;8.675576;48.389344;;;1;
+node/4908663021;Grundschule Holzhausen;8.652020;48.366291;Holzhauser Hauptstraße;40;1;Sulz am Neckar
+way/361226440;Grundschule Hopfau;8.574898;48.372542;;;1;
+way/1360098239;Lina-Hähnle-Realschule;8.623817;48.359645;Karl-Schöpfer-Weg;2;0;Sulz am Neckar

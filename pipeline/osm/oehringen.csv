@@ -1,0 +1,13 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1400895338;Albert-Schweitzer-Schule;9.496875;49.202288;;;0;
+way/208875658;August-Weygang-Gemeinschaftsschule | AWGMS | Weygangschule;9.509408;49.200335;;;0;
+way/181356277;Gewerbliche Schule Öhringen;9.497827;49.207377;Sudetenstraße;4;0;Öhringen
+way/1365716588;Grundschule Limespark;9.529293;49.205460;Ströllerbachallee;80;1;
+way/717903749;Grundschule Michelbach;9.559649;49.176714;;;1;
+way/770752935;Grundschule Verrenberg;9.467645;49.187888;;;1;
+way/329328051;Hohenlohe-Gymnasium | HGÖ;9.507316;49.200559;Weygangstraße;13-15;0;Öhringen
+way/702553137;Hungerfeldschule;9.509629;49.194674;;;1;
+way/702683121;Realschule Öhringen;9.513309;49.195698;;;0;
+way/186913078;Richard-von-Weizsäcker-Schule;9.495922;49.208434;Am Maßholderbach;2;0;Öhringen
+way/126363793;Schillerschule;9.499555;49.202597;Schillerstraße;1;1;Öhringen
+node/2320947259;Stadtkapelle Öhringen e.V. Probelokal;9.497491;49.202369;Büttelbronner Straße;19;0;Öhringen

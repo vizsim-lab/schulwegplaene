@@ -1,0 +1,45 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/2172062838;Abendschulen Marburg;8.777551;50.801977;Weintrautstraße;33;0;Marburg
+way/112453954;Adolf-Reichwein-Schule | ARS;8.776922;50.801521;Weintrautstraße;33;0;Marburg
+way/172988429;Anna-Freud-Schule;8.771380;50.789418;Cappeler Straße;98;0;Marburg
+way/1142174689;Astrid-Lindgren-Schule;8.781563;50.793438;Sudetenstraße;35;1;Marburg
+way/206777776;Bettina-von-Arnim-Schule;8.742843;50.789447;Rudolf-Breitscheid-Straße;22;0;Marburg
+way/207076877;Brüder-Grimm-Schule;8.782731;50.804863;Alter Kirchhainer Weg;8;1;Marburg
+way/40912080;Carl-Strehl-Schule (Deutsche Blindenstudienanstalt);8.760806;50.814988;;;0;
+way/206844301;Daniel-Cederberg-Schule;8.725404;50.799329;Neuhöfe;17;0;Marburg
+way/202605480;Elisabethschule | E-Schule;8.756701;50.802069;Leopold-Lucas-Straße;5;0;Marburg
+way/191288886;Emil-von-Behring-Schule | EvB;8.763409;50.807726;Sybelstraße;9;1;Marburg
+way/206777159;Erich-Kästner-Schule;8.770899;50.780508;Paul-Natorp-Straße;9-11;1;Marburg
+node/3837797419;Eselsbrücke Marburg;8.759285;50.803188;;;0;
+node/3837834457;Eselsbrücke Marburg;8.765111;50.805515;;;0;
+node/1814122933;Fachschule für Sozialwirtschaft Fachrichtung Heilerziehungspflege;8.777301;50.784332;Raiffeisenstraße;18;0;Marburg
+way/191304821;Freie Schule Marburg;8.740329;50.790369;Anne-Frank-Straße;2;1;Marburg
+way/384687299;Freie Waldorfschule Marburg;8.757236;50.803223;Ockershäuser Allee;14;0;Marburg
+way/207083062;Gerhart-Hauptmann-Schule;8.785578;50.798102;Gerhart-Hauptmann-Straße;1-3;1;Marburg
+way/195581394;Geschwister-Scholl-Schule;8.780408;50.822322;Geschwister-Scholl-Straße;30;1;Marburg
+way/273689834;Grundschule Cyriaxweimar;8.711627;50.778683;Cyriaxstraße;1;1;Marburg
+way/196029253;Grundschule Elnhausen;8.693408;50.812792;Sankt-Florian-Straße;13;1;Marburg
+way/1307962172;Grundschule Marbach;8.751145;50.815042;Haselhecke;15-17;1;Marburg
+way/195461148;Grundschule Michelbach;8.714136;50.845597;Birkenstraße;10;1;Marburg
+way/195587463;Grundschule Wehrshausen;8.723136;50.811956;Wehrshäuser Straße;2;1;Marburg
+way/243336464;Gymnasium Philippinum | Phille;8.756922;50.800742;Leopold-Lucas-Straße;18;0;Marburg
+way/243103281;Jugendverkehrsschule Marburg;8.754675;50.799584;;;0;
+way/206842869;Julie-Spannagel-Schule;8.726143;50.798641;Neuhöfe;21;0;Marburg
+way/243338792;Kaufmännische Schulen der Universitätsstadt Marburg;8.756241;50.799741;;;0;
+way/1363888661;Käthe-Kollwitz-Schule;8.778915;50.817904;Schützenstraße;46;0;Marburg
+way/164292606;Käthe-Kollwitz-Schule;8.780493;50.815872;Rudolf-Bultmann-Straße;3;0;
+way/195584022;Käthe-Kollwitz-Schule;8.781422;50.815964;Georg-Voigt-Straße;2;0;Marburg
+way/245497054;Landschulheim Steinmühle;8.757067;50.770198;Steinmühlenweg;21;0;Marburg
+node/2168947429;Marburger Bibelseminar;8.760713;50.799071;;;0;
+way/129537213;Martin-Luther-Schule | MLS;8.776118;50.810386;Savignystraße;2;0;Marburg
+node/2059159780;Montessorischule;8.761135;50.815178;Am Schlag;4;1;Marburg
+way/207080240;Mosaikschule;8.771854;50.796423;Großseelheimer Straße;12;0;Marburg
+way/207073621;Otto-Ubbelohde-Schule;8.770264;50.806553;Schulstraße;3;1;Marburg
+way/1142174691;Richtsbergschule;8.780733;50.794225;Karlsbader Weg;3;0;Marburg
+way/219825845;Schule am Schwanhof | Pestalozzischule;8.759486;50.798212;;;0;
+node/2060038827;Schule für Kranke des Landes Hessen am Klinikum der Philipps Uni MR;8.781940;50.818230;Hans-Sachs-Straße;4;0;Marburg
+node/7204790104;Simulationszentrum Mittelhessen;8.761674;50.786507;Im Rudert;11;0;Marburg
+way/186824281;Sophie-von-Brabant-Schule - Europaschule;8.754394;50.796141;Willy-Mock-Straße;12;1;Marburg
+way/195579161;Tausendfüßler-Schule;8.823105;50.820654;Zum Lahnberg;41;1;Marburg
+way/207084343;Tausendfüßler-Schule;8.828481;50.786455;Zelterstraße;12;1;Marburg
+way/195465334;Waldschule Wehrda;8.750453;50.835666;Lärchenweg;29;1;Marburg

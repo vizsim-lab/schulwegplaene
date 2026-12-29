@@ -1,0 +1,120 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/123271222;Adam-Remmele-Schule;8.340000;48.999243;;;0;
+way/157561467;Albschule und Weiherwaldschule;8.392015;48.980349;Scheibenhardter Weg;23;0;Karlsruhe
+way/116001854;Anne-Frank-Schule Karlsruhe;8.365404;48.987867;Bonhoefferstraße;12;0;Karlsruhe
+way/131712834;Augustenburg Gemeinschaftsschule Grötzingen;8.499345;49.003671;;;0;
+way/27267947;Bergwaldschule;8.469146;48.970759;Elsa-Brändström-Straße;7;0;Karlsruhe
+node/12534733829;Berufsfachschule für Kosmetikfachkräfte;8.383065;49.011402;Röntgenstraße;8;0;Karlsruhe
+way/1050020853;Berufskolleg Grafikdesign Carl-Hofer-Schule;8.477623;49.003869;;;0;
+way/159880102;Bismarck-Gymnasium;8.394829;49.013475;Bismarckstraße;8;0;Karlsruhe
+node/5809338253;Carl-Benz-Schule;8.381915;48.997871;Steinhäuserstraße;23;0;Karlsruhe
+node/10634922869;Carl-Engler-Schule;8.381250;48.998232;Steinhäuserstraße;23;0;Karlsruhe
+way/162249623;Carl-Hofer-Schule;8.408572;49.007271;;;0;
+node/5866133794;Drais-Gemeinschaftsschule;8.367345;49.015110;Tristanstraße;1;0;Karlsruhe
+way/4225283;Drais-Grundschule, Drais-Gemeinschaftsschule;8.367614;49.014945;;;1;
+node/7080703603;Draisschule Karlsruhe | Drais Grundschule;8.366778;49.014716;Tristanstraße;1;1;Karlsruhe
+way/125626167;Eichelgartenschule;8.413166;48.974736;;;1;
+way/482287697;Eichendorffschule;8.446333;49.037240;Lötzener Straße;2;1;Karlsruhe
+node/29847217;Elisabeth-Selbert-Schule;8.383339;48.997174;Steinhäuserstraße;25-27;0;Karlsruhe
+node/10170180603;Engelbert-Bohn-Schule;8.361375;48.991597;Joachim-Kurzaj-Weg;4;0;Karlsruhe
+way/1230253897;Erich Kästner-Schule;8.366665;49.018791;Moltkestraße;136;0;Karlsruhe
+way/132825637;Ernst-Reuter-Schule | ERS;8.436608;49.030339;;;0;
+way/156959753;Europäische Schule Karlsruhe;8.445918;49.046448;Albert-Schweitzer-Straße;1;0;Karlsruhe
+node/339071155;Evangelische Fachschule für Sozialpädagogik Bethlehem;8.373464;49.032403;;;0;
+way/516896377;Evangelische Jakobusschule;8.373713;49.033319;;;0;
+node/9900687402;FOM - Hochschule für Berufstätige;8.364491;49.002188;;;0;
+way/27081689;Federbachschule;8.326661;49.004731;;;0;
+relation/6260880;Fichte-Gymnasium;8.393453;49.006631;Sophienstraße;12-16;0;Karlsruhe
+way/1026132871;Freie Aktive Schule Karlsruhe;8.392476;49.054343;Hermann-Höpker-Aschoff-Straße;3;0;Karlsruhe
+way/129991043;Freie Waldorfschule Karlsruhe;8.442156;49.032817;Neisser Straße;2;1;Karlsruhe
+way/1230055668;Friedrich Ebert Grundschule;8.363570;49.008535;;;1;
+node/29847215;Friedrich-Ebert-Schule | Friedrich-Ebert-Grundschule;8.363560;49.008557;;;1;
+way/163061673;Friedrich-List-Schule;8.414615;49.005983;Ludwig-Erhard-Allee;3;0;Karlsruhe
+way/519023810;Friedrich-Realschule | Friedrichschule;8.469234;48.999884;Pfinztalstraße;78;0;Karlsruhe
+way/115853080;Friedrich-Schlick-Schule;8.363388;48.987842;;;0;
+way/91369025;Gartenschule;8.395159;49.004525;Gartenstraße;20-22;1;Karlsruhe
+way/975389538;Gewerbeschule Durlach;8.484434;49.004289;;;0;
+way/91369238;Goethe-Gymnasium | GGK;8.395891;49.003801;Renckstraße;2;0;Karlsruhe
+way/27077701;Grund- und Hauptschule Daxlanden;8.333241;49.004781;Pfalzstraße;8;0;Karlsruhe
+way/132472258;Grund- und Realschule am Rennbuckel;8.361604;49.024850;Bonner Straße;22;0;Karlsruhe
+way/118944135;Grundschule Aue;8.454453;48.991188;Grazer Straße;9;1;Karlsruhe
+way/159321110;Grundschule Beiertheim;8.386633;48.992687;;;1;
+way/1000287731;Grundschule Bulach;8.379702;48.988543;Grünwinkler Straße;10;1;Karlsruhe
+way/192656758;Grundschule Evangelische Jakobusschule;8.374160;49.033395;Sengestraße;7;1;Karlsruhe
+way/1110749962;Grundschule Grünwinkel;8.353561;48.998890;;;1;
+way/219490339;Grundschule Hagsfeld;8.459138;49.029415;;;1;
+way/291507143;Grundschule Knielingen;8.335858;49.032583;;;1;
+node/4171917602;Grundschule Rintheim;8.446366;49.012431;Weinweg;1;1;Karlsruhe
+way/50832715;Grundschule Stupferich;8.511719;48.954253;;;1;
+way/1056454306;Grundschule Wolfartsweier;8.451579;48.973187;;;1;
+way/901598099;Grundschule am Wasserturm | Grundschule Südstadt-Ost;8.417579;49.003101;;;1;
+way/157500118;Gutenberg-Schule;8.376205;49.010019;;;0;
+way/161707904;Hans-Thoma-Schule;8.406050;49.007591;Markgrafenstraße;42;1;Karlsruhe
+way/119931062;Hardtschule;8.355490;49.010741;Hardtstraße;3;0;Karlsruhe
+node/5359487139;Hardtwaldschule;8.399764;49.047864;;;0;
+way/109861633;Haus der Gemeinden;8.387249;49.012240;Hoffstraße;1b;0;Karlsruhe
+way/159871038;Hebel- Grund- und Realschule;8.395904;49.015010;;;0;
+node/10634922870;Heinrich-Hertz-Schule;8.383471;48.998096;Südendstraße;51;0;Karlsruhe
+way/261096857;Heinrich-Hübsch-Schule;8.409296;49.006641;;;0;
+way/160457863;Heinrich-Meidinger-Schule;8.419653;49.009591;Bertholdstraße;1;0;Karlsruhe
+way/1091275075;Heinz-Barth Schule Wettersbach;8.477370;48.953446;;;0;
+way/1085014308;Heisenberg-Gymnasium;8.389931;49.026676;;;0;
+way/160732178;Helmholtz-Gymnasium;8.383729;49.011050;Kaiserallee;6;0;Karlsruhe
+relation/7011483;Hochschule Karlsruhe | HKA | Hochschule Karlsruhe – Technik und Wirtschaft | FH Karlsruhe;8.405895;49.015042;Moltkestraße;30;0;Karlsruhe
+way/334797399;Humboldt-Gymnasium | HGK;8.371759;49.033079;Wilhelm-Hausenstein-Allee;22;0;Karlsruhe
+node/990057517;IB Bildungszentrum;8.381933;49.009199;;;0;
+node/3449390462;Institut für Berufsbildung;8.383262;49.005707;Kriegsstraße;216a;0;Karlsruhe
+way/86503824;Johannes-Kepler Privatschulen;8.355286;49.026880;Daimlerstraße;7;0;Karlsruhe
+way/154916407;Kant-Gymnasium;8.410111;49.010508;;;0;
+way/611846938;Karl-Stockmeyer-Schule;8.458391;49.035469;;;0;
+way/97965270;Kimmelmannschule;8.388633;48.997573;Graf-Rhena-Straße;18;0;Karlsruhe
+way/160612274;Leopoldschule;8.390327;49.008427;;;0;
+way/159696053;Lessing-Gymnasium Karlsruhe;8.375062;49.007840;Sophienstraße;147;0;Karlsruhe
+node/525166780;Lidellschule;8.432306;49.010115;;;0;
+way/313853068;Ludwig-Erhard-Schule;8.411017;49.010361;Englerstraße;12;0;Karlsruhe
+node/9324845585;Marienhaus;8.422817;49.007303;;;0;
+way/23229351;Markgrafen-Gymnasium | MGG;8.477457;48.998899;;;0;
+way/1027110481;Marylandschule;8.388801;49.026018;;;0;
+way/111185536;Max-Planck-Gymnasium | MPG;8.414615;48.976675;Krokusweg;49;0;Karlsruhe
+way/103313576;Nebenius Grund- und Realschule;8.407593;48.996971;Nebeniusstraße;22;0;Karlsruhe
+node/7192820097;Nebenius Grundschule;8.407283;48.997134;Nebeniusstraße;22;1;Karlsruhe
+node/7192820096;Nebenius Realschule;8.408002;48.997075;Nebeniusstraße;22;0;Karlsruhe
+way/132049336;Nordschule;8.381291;49.052703;;;0;
+way/118469677;Oberwaldschule Aue;8.454298;48.991959;Grazer Straße;25;0;Karlsruhe
+way/34300511;Otto-Hahn-Gymnasium;8.443775;49.032640;Im Eichbäumle;1;0;Karlsruhe
+way/113132673;Parzival-Zentrum;8.457839;49.035519;;;0;
+way/4404324;Pestalozzischule | Pestalozzischule Durlach;8.460528;48.999552;;;0;
+way/325928224;Realschule Rüppurr;8.413021;48.975179;;;0;
+node/603624207;Rennbuckel Realschule;8.361374;49.024873;Bonner Straße;22;0;Karlsruhe
+way/126129628;Riedschule;8.403011;48.968478;Riedstraße;11;0;Karlsruhe
+node/3581700277;Schachschule Karlsruhe;8.403367;49.001650;;;0;
+way/163061675;Schillerschule, Grund- und Hauptschule;8.415824;49.007354;Kapellenstraße;11;0;Karlsruhe
+way/23232312;Schloss-Schule Durlach;8.473617;48.998221;;;0;
+way/1315212775;Schule am Turmberg;8.483339;49.000707;Am Steinbruch;20;0;Karlsruhe
+way/416450453;Schule am Weinweg | Schule am Weinweg - Schule für Sehbehinderte;8.446729;49.012435;Weinweg;1;0;Karlsruhe
+way/1042986149;Schule im Lustgarten;8.478273;48.965432;;;0;
+way/568624491;Schulkindergarten Kieselsteine;8.388219;49.025900;Rhode-Island-Allee;62;0;Karlsruhe
+way/414829372;Schulkindergarten Sandhasen | Schulkindergarten mit dem Förderschwerpunkt körperliche und motorische Entwicklung;8.445297;49.019190;Mannheimer Straße;67;0;Karlsruhe
+way/334589656;Schulzentrum Neureut | Gymnasium;8.378218;49.045164;Unterfeldstraße;6;0;Karlsruhe
+node/10170180602;Sophie-Scholl-Realschule;8.360896;48.991827;Joachim-Kurzaj-Weg;4;0;Karlsruhe
+way/539890286;St.-Dominikus-Gymnasium | Domi | St. Dominikus Mädchengymnasium;8.394316;49.014038;Seminarstraße;5;0;Karlsruhe
+way/102711303;Städtische Kindertageseinrichtung Haid-und-Neu-Straße;8.433972;49.014156;Haid-und-Neu-Straße;56c;0;
+way/593474186;Städtische Kindertagesstätte Nordstadt;8.391598;49.022821;Kentuckyallee;120;0;Karlsruhe
+way/860028045;Südendschule | Südend-Grundschule;8.388615;48.997968;;;1;
+way/1392446690;Südschule Neureut;8.371490;49.045198;Welschneureuter Straße;14;0;Karlsruhe
+node/10734155619;Tai Chi Chuan Schule S. Ishu;8.420388;49.007606;Lachnerstraße;7;0;Karlsruhe
+way/93338360;Tullaschule;8.432635;49.009684;;;0;
+way/100650913;Uhlandschule;8.406613;49.002826;;;0;
+relation/4151078;Viktor-von-Scheffel-Schule;8.341031;49.033260;;;0;
+way/540038373;Vogesenschule;8.355243;49.010447;;;0;
+way/540038378;Vogesenschule;8.355192;49.010447;Hardtstraße;1;0;Karlsruhe
+node/5046578630;Waldschule;8.399917;49.048290;;;1;
+node/6648291447;Waldschule Neureut;8.400459;49.048118;Moldaustraße;37;0;
+way/430660496;Walter-Eucken-Schule;8.379271;48.998403;Ernst-Frey-Straße;2;0;Karlsruhe
+relation/1493673;Weiherwaldschule;8.392433;48.980234;Scheibenhardter Weg;23;1;Karlsruhe
+node/564766794;Weinbrennerschule;8.377536;49.004517;Kriegsstraße;141;1;Karlsruhe
+way/115413447;Weinbrennerschule;8.377270;49.004114;;;0;
+way/1126353072;Werner-von-Siemens-Schule;8.369101;49.031056;Anebosweg;2;0;Karlsruhe
+way/334797459;Werner-von-Siemens-Schule;8.371338;49.031267;Kurt-Schumacher-Straße;1;0;Karlsruhe
+node/4338770616;element-i Gemeinschaftsschule Karlsruhe | Freie Gemeinschaftsschule Karlsruhe | Freie Duale Fachschule für Pädagogik Karlsruhe;8.437310;49.023892;Konrad-Zuse-Straße;11-13;1;Karlsruhe
+node/4281094368;element-i-Schule im Technido | Freie Grundschule Karlsruhe;8.437504;49.024105;Konrad-Zuse-Straße;11-13;1;Karlsruhe

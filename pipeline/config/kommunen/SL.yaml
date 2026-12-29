@@ -1,0 +1,13 @@
+# Schulwegpläne im Saarland – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: saarbruecken
+  ags: "10041100"
+  name: Saarbrücken
+  lage: [7.0, 49.2333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://mobilitaetsplan.saarbruecken.de/verkehrsplaene/verkehrsentwicklungsplan_2030/verkehrssicherheit/schulwegplanung
+  basis: https://mobilitaetsplan.saarbruecken.de/media/
+  hinweis: >-
+    Die ersten beiden Pläne aus der Schulwegplanung des Verkehrsentwicklungsplans 2030.

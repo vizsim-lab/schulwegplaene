@@ -1,0 +1,10 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/111455852;Astrid-Lindgren-Schule;9.500115;48.408634;;;0;
+node/3374854193;Berufliche Schule Münsingen;9.495443;48.410810;Bismarckstraße;19;0;Münsingen
+way/529358913;Bildungszentrum Lautertal;9.481973;48.350071;;;0;
+node/2237544693;Grundschule am Eisenrüttel Dottingen;9.434200;48.424227;Reutlinger Straße;56;1;Münsingen
+node/528735613;Grundschule am Hardt;9.517041;48.413303;;;1;
+way/111456838;Gustav-Mesmer-Realschule;9.496585;48.409058;;;0;
+way/111455858;Gymnasium Münsingen;9.500655;48.407435;;;0;
+way/142900449;KBF Schule;9.501472;48.407150;;;0;
+way/111456850;Schillerschule;9.497713;48.409138;Schillerstraße;38;0;Münsingen

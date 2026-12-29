@@ -1,0 +1,10 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/234137355;Grundschule Baldham;11.787843;48.097227;Brunnenstraße;3;1;Baldham
+way/305036344;Grundschule Parsdorf;11.792906;48.141565;;;1;
+way/541032752;Grundschule Vaterstetten | Grundschule Vaterstetten an der Wendelsteinstraße | Wendelsteinschule;11.769153;48.104830;Wendelsteinstraße;8;1;Vaterstetten
+way/234024393;Humboldt-Gymnasium;11.786768;48.106575;Johann-Strauß-Straße;41;0;Vaterstetten-Baldham
+way/4701929;Karlheinz Böhm Grund- und Mittelschule;11.780724;48.108734;;;1;
+way/234137356;Staatliche Realschule Vaterstetten;11.788822;48.097538;Neue Poststraße;6;0;Baldham
+node/5232654066;VHS-Bildungszentrum;11.778234;48.111285;Baldhamer Straße;39;0;Vaterstetten
+node/5232654064;VHS-Kursort;11.769341;48.105278;Wendelsteinstraße;8;0;Vaterstetten
+node/5232654065;VHS-Kursort;11.771086;48.103077;Zugspitzstraße;46;0;Vaterstetten

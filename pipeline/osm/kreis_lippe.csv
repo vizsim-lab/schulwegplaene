@@ -1,0 +1,162 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/365260996;Albert-Schweitzer-Schule;8.788119;52.014515;;;0;
+way/333303240;Alexander-Zeiß-Grundschule | Grundschule Schwalenberg;9.195727;51.875909;Brinkfeldweg;2;1;Schieder-Schwalenberg
+way/243554144;Astrid-Lindgren-Schule;8.860315;52.044691;Kleines Holz;12;0;Lemgo
+way/894688286;Astrid-Lindgren-Schule;8.912860;52.033515;;;0;
+node/6982766371;August-Hermann-Francke Gesamtschule Schlangen;8.840852;51.810598;Rosenstraße;15;0;Schlangen
+way/205831161;August-Hermann-Francke-Grundschule;8.909471;52.026020;Regenstorstraße;29;1;Lemgo
+way/264639728;August-Hermann-Francke-Grundschule;8.735445;51.984352;Ehlenbrucher Straße;97;1;Lage
+way/165435127;August-Hermann-Francke-Grundschule Detmold;8.896086;51.946685;Richthofenstraße;106;1;Detmold
+way/111343832;August-Hermann-Francke-Hauptschule Detmold;8.894697;51.946763;Moritz-Rülf-Straße;5;0;Detmold
+way/60097315;August-Hermann-Francke-Schulen;8.876741;51.950961;;;0;
+way/83337978;Bachschule Detmold;8.866584;51.937371;Emilienstraße;37-41;1;Detmold
+way/343989354;Berufskolleg Stiftung Eben-Ezer;8.902597;52.047766;;;0;
+way/1530882683;Bildungsschule Harzberg;9.203687;51.927982;Am Harzberg;1;1;Lügde
+node/1845681850;Bunte Schule Grundschulverbund Hörste Müssen/Teilstandort Hörste | Grundschule Hörste;8.756039;51.945162;Hörster Bruch;18;1;Lage
+way/362774817;Bunte Schule Grundschulverbund Hörste Müssen/Teilstandort Müssen | Grundschule Müssen;8.778064;51.966369;;;1;
+way/111343748;Christian Morgenstern Schule;8.893059;51.947956;;;0;
+way/198638774;Dat Huisken;8.749462;52.079779;Hoffmannstraße;5;0;Bad Salzuflen
+way/1516312744;Diakonis Pflegeschule Lage;8.795690;51.992434;Schulstraße;3;0;Lage
+way/28218949;Dietrich Bonhoeffer Berufskolleg;8.862610;51.941416;Elisabethstraße;86;0;
+way/103743661;Dietrich-Bonhoeffer-Berufskolleg;8.862635;51.941433;Elisabethstraße;86;0;Detmold
+node/278028984;Dr. Conrad;8.741440;52.087136;Friedrich-Ebert-Straße;25;0;Bad Salzuflen
+node/14430789964;ESTA Pflegeschule;8.763058;52.071132;;;0;
+node/270898342;Eduard-Hoffmann-Realschule | EHR;8.764985;52.077756;Wasserfuhr;25e;0;Bad Salzuflen
+way/48901044;Engelbert-Kaempfer-Gymnasium | EKG;8.895999;52.027141;Rampendal;63;0;Lemgo
+way/27639257;Erich-Kästner-Schule;8.751609;52.061628;Otto-Hahn-Straße;69;0;Bad Salzuflen
+node/13944912134;Felix-Fechenbach-Gesamtschule | FFG;8.690796;52.018523;Schulstraße;25;0;Leopoldshöhe
+way/249110186;Fibs OGS;9.089879;51.944913;Schulstraße;9;0;Blomberg
+way/89693027;Freie Waldorfschule Lippe-Detmold;8.897957;51.932254;;;0;
+way/383688621;Freie aktive Schule Belle;9.056980;51.898356;Molkenberg;6;1;Horn-Bad Meinberg
+way/32761444;Freiligrathschule des Grundschulverbunds Freiligrathschule/Werretalschule | Freiligrathschule;8.880854;51.924689;Berliner Allee;50;1;Detmold
+node/12912800340;Förderzentrum Detmold;8.843740;51.926827;Vorbruch;;0;Detmold
+way/1486207595;Fürstin-Pauline-Schule;8.893072;51.947132;;;0;
+node/12345948081;Geschwister-Scholl Gesamtschule;8.854721;51.939605;Sprottauer Straße;9;0;Detmold
+way/642142441;Grabbe-Gymnasium | Christian-Dietrich-Grabbe-Gymnasium;8.885035;51.934147;Küster-Meyer-Platz;2;0;Detmold
+way/30690759;"Grundschule ""Schule am Leistruper Wald""";8.949432;51.929975;Leistruper-Wald-Straße;13;1;Detmold
+way/344303937;Grundschule Ahornstraße;8.750764;52.082461;Ahornstraße;7;1;Bad Salzuflen
+way/27883230;Grundschule Am Habichtsberg;8.969713;52.145559;An der Heide;6;1;Kalletal
+way/41728176;Grundschule Asemissen;8.674913;51.984470;Berliner Straße;10;1;Leopoldshöhe
+way/183628491;Grundschule Augustdorf;8.724006;51.906724;;;1;
+way/32887432;Grundschule Bildungshaus Weerth-Schule Standort Richthofenstraße;8.896384;51.944368;Richthofenstraße;93;1;Detmold
+way/34150757;Grundschule Bildungshaus Weerth-Schule Standort Siegfriedstraße;8.883343;51.938701;Siegfriedstraße;4;1;Detmold
+way/32513573;Grundschule Bösingfeld;9.127647;52.066447;Hummerbrucher Straße;9a;1;Extertal
+way/32513709;Grundschule Bösingfeld;9.128121;52.066608;Hummerbrucher Straße;9a;1;Extertal
+way/32513716;Grundschule Bösingfeld;9.128520;52.066580;Hummerbrucher Straße;9a;1;Extertal
+way/32513747;Grundschule Bösingfeld;9.128817;52.066263;Hummerbrucher Straße;9a;1;Extertal
+way/1530154893;Grundschule Dörentrup-Ost;9.051576;52.025872;Auf dem Kamp;14;1;Dörentrup
+way/1530154891;Grundschule Dörentrup-West | Grundschulverbund Gemeinschaftsgrundschule Dörentrup, Standort West;9.007049;52.038815;Grenzstraße;2;1;Dörentrup
+way/117497807;Grundschule Ehrentrup;8.791508;51.986317;In der Bülte;52;1;Lage
+way/479572032;Grundschule Ehrentrup;8.791548;51.986267;In der Bülte;52;1;
+way/344303938;Grundschule Elkenbreder Weg | Städtische Grundschule Elkenbreder Weg;8.735885;52.091137;Elkenbreder Weg;20;1;Bad Salzuflen
+way/1530874848;Grundschule Großenmarpe;9.017422;51.975163;Turnhallenstraße;9;1;Blomberg
+way/617882439;Grundschule Hardissen;8.808761;52.008180;Ricarda-Huch-Weg;1;1;Lage
+way/94028225;Grundschule Hasselbachschule;8.806674;51.951046;Stifterstraße;2;1;Detmold
+way/365820087;Grundschule Heiden;8.847902;51.981580;Clausewitzstraße;3;1;Lage
+way/92169265;Grundschule Heidenoldendorf;8.832863;51.944901;Adolf-Meier-Straße;40;1;Detmold
+way/111040661;Grundschule Heiligenkirchen;8.877145;51.906058;Hohler Weg;10;1;Detmold
+way/89329961;Grundschule Helpup;8.710187;51.969039;Lagesche Straße;26;1;Oerlinghausen
+node/13950684941;Grundschule Hohenhausen;8.951408;52.103364;Hohle Straße;5;1;Kalletal
+way/308246035;Grundschule Holzhausen;8.759280;52.032378;Alt-Sylbacher Weg;9;1;Bad Salzuflen
+node/2835444722;Grundschule Horn;8.944158;51.869112;Franz-Hausmann-Straße;16;1;Horn-Bad Meinberg
+way/276266602;Grundschule Horn;8.943954;51.869030;Franz-Hausmann-Straße;16;1;Horn-Bad Meinberg
+way/43917845;Grundschule Hörstmar;8.848672;52.010915;;;1;
+way/362265436;Grundschule Kachtenhausen;8.745085;51.979498;Am Sportplatz;17;1;Lage
+way/28438679;Grundschule Kampstraße;8.898830;52.032587;Kampstraße;4;1;Lemgo
+way/245735099;Grundschule Kirchheide;8.866204;52.082392;Wilhelm-Stölting-Weg;12;1;Lemgo
+way/242631513;Grundschule Kirchplatz;8.756724;52.071977;Am Kirchplatz;3;1;Bad Salzuflen
+way/27638989;Grundschule Knetterheide;8.727900;52.061556;Asper Platz;19;1;Bad Salzuflen
+way/233619593;Grundschule Kusselberg-Schule;8.786271;51.942820;Am Zwiebelkamp;8;1;Detmold
+way/138744255;Grundschule Lage;8.798647;51.991319;Sedanplatz;3;1;
+way/1529637084;Grundschule Lemgo West;8.828376;52.026016;Bielefelder Straße;164;1;Lemgo
+way/792485561;Grundschule Lipperreihe | Grundschulverbund Oerlinghausen, Teilstandort Lipperreihe;8.636741;51.936357;Schulstraße;19;1;Oerlinghausen
+way/1529996932;Grundschule Lockhausen;8.684276;52.063981;Schötmarsche Straße;2;1;Bad Salzuflen
+node/13944912133;Grundschule Nord;8.690818;52.017531;Schulstraße;21;1;Leopoldshöhe
+way/118294669;Grundschule Oetternbachschule Standort Jerxen-Orbke;8.861273;51.954716;Lagesche Str.;191;1;Detmold
+way/87322155;Grundschule Oetternbachschule Standort Klüt;8.885123;51.960423;Schmiedestraße;5;1;Detmold
+way/243151619;Grundschule Reelkirchen;9.032090;51.917246;Fasanenweg;3;1;Blomberg
+way/116133549;Grundschule Retzen;8.798907;52.051669;Kirchweg;6;1;Bad Salzuflen
+way/313153601;Grundschule Rischenau;9.286516;51.880122;Müernstraße;2;1;Lügde
+node/6982766372;Grundschule Schlangen;8.840424;51.811383;Friedrich-Copei-Platz;2;1;Schlangen
+way/461339839;Grundschule Senne;8.748759;51.910484;;;1;
+way/51785924;Grundschule Silixen;9.067320;52.135864;;;1;
+way/331362309;Grundschule St. Marien | Grundschule Sankt Marien;9.253618;51.958996;Waldstraße;1;1;Lügde
+way/48906303;Grundschule Süd | Südschule;8.894269;52.015077;Am Stiftsland;8;1;Lemgo
+way/362898484;Grundschule Waddenhausen;8.772545;52.017099;Altdorferstraße;60;1;Lage
+way/242632561;Grundschule Wasserfuhr | Luisenschule;8.767093;52.068794;Wasserfuhr;112;1;Bad Salzuflen
+way/1529996934;Grundschule Wüsten;8.801566;52.098430;Kirchheider Straße;44;1;Bad Salzuflen
+way/202266960;Grundschule am Schloss;8.913567;52.014028;Güldene Mine;1;1;Lemgo
+node/311917496;Grundschule am Schlosspark;9.153730;51.916736;Parkallee;7;1;Schieder-Schwalenberg
+way/862176331;Grundschule am Schlosspark | Grundschule Schieder;9.153898;51.916391;Parkallee;7;1;Schieder-Schwalenberg
+way/25942794;Grundschule am Sennerand;8.836052;51.837225;Zur Kammersenne;14;1;Schlangen
+way/1530862730;Grundschule am Silvaticum;8.976747;51.897626;Am Müllerberg;5;1;Horn-Bad Meinberg
+node/3035134201;Grundschule am Weinberg;9.089621;51.944728;;;1;
+way/249110193;Grundschule am Weinberg;9.089313;51.945074;Schulstraße;11;1;Blomberg
+way/773095767;Grünes Klassenzimmer;8.736088;52.063535;;;0;
+node/13953767467;Gustav-Heinemann-Schule;8.855065;51.940835;Heidenoldendorfer Straße;80;1;Detmold
+node/346332576;Gymnasium Horn-Bad Meinberg;8.941582;51.866892;Südholzweg;31;0;Horn-Bad Meinberg
+way/35860374;Gymnasium Leopoldinum;8.883380;51.931449;Hornsche Straße;48;0;Detmold
+relation/5808876;Gymnasium der Stadt Lage;8.802555;51.984793;Breite Straße;30;0;Lage
+way/312121070;Hanse-Berufskolleg;8.909347;52.017824;Johannes-Schuchen-Straße;7;0;Lemgo
+way/91608385;Hauptschule Heidenoldendorf;8.841484;51.947181;;;0;
+node/270898341;Hauptschule Lohfeld;8.764273;52.077491;Wasserfuhr;25e;0;Bad Salzuflen
+node/2579609462;Heinrich-Drake-Hauptschule;8.907092;52.033687;Vogelsang;8a;0;Lemgo
+node/13953767466;Heinrich-Drake-Realschule | Realschule II | HDR;8.856367;51.939984;Sprottauer Straße;7;0;Detmold
+way/868448931;Heinz-Sielmann-Schule;8.660435;51.961376;Weerthstraße;2;0;Oerlinghausen
+way/868448935;Heinz-Sielmann-Schule;8.662011;51.961294;Weerthstraße;2;0;Oerlinghausen
+node/13952485641;Hermann-Vöchting-Gymnasium;9.102785;51.947777;Ostring;14;0;Blomberg
+way/37366330;Hermann-Vöchting-Gymnasium;9.105122;51.946943;Ostring;20;0;Blomberg
+way/996665031;Institut St. Bonifatius;8.812940;51.935491;Auf dem Kupferberg;1;0;
+way/267718238;Irmela-Wendt-Schule;8.742312;52.009616;Krentruper Straße;15;0;Lage
+node/13950684942;Jacobischule | Jacobischule - Sekundarschule der Gemeinde Kalletal;8.952599;52.103868;Weinkamp;14;0;Kalletal
+way/331362938;Johannes-Gigas-Schule;9.238282;51.955245;Am Ramberg;1;0;Lügde
+way/49571255;Karla-Raveh-Gesamtschule;8.913112;52.035334;Vogelsang;31;0;Lemgo
+node/3346130205;Komm e.V.;9.110525;51.991462;;;0;
+way/28563449;Marianne-Weber-Gymnasium | MWG;8.895835;52.032271;Franz-Liszt-Straße;34;0;Lemgo
+node/4173427890;"NABU Umweltbildungsstätte ""Rolfscher Hof""";8.869360;51.895632;Hahnbruchweg;5;0;Detmold
+way/1434024691;Niklas-Luhmann-Gymnasium;8.659558;51.962686;Ravensberger Straße;11;0;Oerlinghausen
+way/156299245;Offene Ganztagsschule an der Grundschule Ehrentrup;8.791712;51.986658;In der Bülte;52;1;Lage
+node/3346147976;Office for Kids;9.111824;51.990480;;;0;
+way/205832317;Ostschule;8.912918;52.027244;Schultwete;5;1;Lemgo
+node/13952485665;Pestalozzischule Blomberg;9.105617;51.947476;Ulmenallee;11;1;Blomberg
+way/199451682;Pestalozzischule Extertal;9.098102;52.068373;;;0;
+way/29329361;Pestalozzischule Extertal;9.098754;52.068505;Meiersfelder Straße;1;0;Extertal
+way/1448675234;Peter Gläsel Schule;8.854361;51.946176;Klingenbergstraße;12;1;Detmold
+way/940415500;Peter Gläsel Schule;8.854409;51.946103;Klingenbergstraße;12;0;Detmold
+way/244181413;Pflegeschule Lippe;9.043708;51.947734;Detmolder Straße;50;0;Blomberg
+way/85333656;Privatschulinternat Schloss Varenholz;8.984949;52.172529;;;0;
+way/24756804;Realschule | Bürgermeister-Gräfer-Realschule;8.908547;52.032794;Kleiststraße;11;0;Lemgo
+way/29302722;Realschule;9.121373;52.065240;Hackemackweg;25;0;Extertal
+relation/11880854;Realschule 1 | R1;8.885052;51.930595;Hornsche Straße;50;0;Detmold
+way/462785348;Realschule Augustdorf;8.729617;51.906438;Akazienstraße;5;0;Augustdorf
+way/189501192;Realschule Lage;8.803372;51.983956;Breite Straße;3;0;
+way/370758621;Regenbogenschule;9.062027;52.004907;Bahnhofstraße;13;0;Dörentrup
+node/270898340;Rudolph-Brandes-Gymnasium | RBG;8.763674;52.077197;Wasserfuhr;25e;0;Bad Salzuflen
+way/329575354;Schule Am Teimer | Schule Am Teimer - Gemeinschaftsgrundschule der Gemeinde Kalletal;8.940724;52.078464;Am Teimer;5;1;Kalletal
+node/2835679072;Schule am Teutoburger Wald;8.945482;51.866963;Schulstraße;10;0;Horn-Bad Meinberg
+node/8906860272;Schule im Klinikum;8.763951;52.075528;;;0;
+node/5571152400;Schulungszentrum Lemgo;8.906970;52.027698;Ostertor;1;0;Lemgo
+way/300008504;Schulzentrum Aspe;8.733520;52.064115;Paul-Schneider-Straße;5;0;Bad Salzuflen
+way/1530874850;Schulzentrum Blomberg;9.104789;51.947636;;;0;
+way/430594758;Schulzentrum Kalletal;8.951904;52.103656;;;0;
+node/194253049;Schulzentrum Werreanger;8.801196;51.984765;;;0;
+node/13952485663;Sekundarschule Blomberg | Städtische Sekundarschule Blomberg | Haupt- und Realschule Blomberg;9.104444;51.948162;Ulmenallee;11;0;Blomberg
+node/13952331128;Sekundarschule Horn-Bad Meinberg;8.942529;51.867431;Südholzweg;29;0;Horn-Bad Meinberg
+node/2835518467;Sekundarschule Horn-Bad Meinberg;8.941568;51.867672;Südholzweg;29;0;Horn-Bad Meinberg
+way/87552463;Sekundarschule Lage;8.797592;51.992739;;;0;
+way/29302704;Sekundarschule Nordlippe;9.121577;52.064739;Hackemackweg;25a;0;Extertal
+way/961930431;Sekundarschule der Stadt Lage;8.802604;51.997530;Brahmsstraße;9;0;Lage
+way/155274852;Seminargebäude Klinikum;8.881946;51.939740;Robert-Koch-Straße;7;0;Detmold
+way/155281267;Sozialseminar Detmold;8.892657;51.936416;;;0;
+way/156299243;Sporthalle;8.790998;51.986590;;;0;
+way/288630320;Sporthalle Dietrich-Bonhoeffer-Berufskolleg;8.863642;51.942312;Wittekindstraße;1;0;Detmold
+way/36946897;Stadtgymnasium Detmold;8.859853;51.934410;Martin-Luther-Straße;4;0;Detmold
+way/109624144;Städtische Grundschule Hiddesen;8.843993;51.927078;Jahnstraße;15a;1;Detmold
+way/51220066;Städtisches Gymnasium Barntrup;9.117404;51.987404;Große Twete;5;0;Barntrup
+way/1530267228;Südstadtschule | Grundschulverbund Oerlinghausen, Hauptstandort Südstadt;8.656572;51.942240;Albert-Schweitzer-Straße;50;1;Oerlinghausen
+way/343989355;Topehlen-schule;8.905434;52.049170;;;0;
+node/12533864376;VHS Ost-Lippe;9.114545;51.991119;;;0;
+way/326257247;Von-Haxthausen-Schule | von Haxthausen-Schule Grundschulverbund Barntrup/Alverdissen | Grundschule Alverdissen;9.122854;52.029968;Herrengarten;5;1;Barntrup
+way/48632983;Von-Haxthausen-Schule | von Haxthausen-Schule Grundschulverbund Barntrup/Alverdissen | Grundschule Barntrup;9.113989;51.988462;Große Twete;2;1;Barntrup
+way/28563453;Wallschule;8.895068;52.030495;;;0;
+way/111472083;Werretalschule des Grundschulverbunds Freiligrathschule/Werretalschule | Werretalschule;8.910005;51.914727;In der Fried;13;1;Detmold

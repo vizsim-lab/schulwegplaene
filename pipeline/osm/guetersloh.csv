@@ -1,0 +1,37 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/151592224;Altstadtschule;8.376918;51.908156;;;0;
+way/98699695;Anne-Frank-Gesamtschule;8.360729;51.907789;Saligmannsweg;40;0;Gütersloh
+way/272550863;Blücherschule;8.377795;51.915066;;;0;
+way/1454699631;Carl-Miele-Berufskolleg | Carl-Miele-Berufskolleg für Technik;8.367508;51.902876;Wilhelm-Wolf-Straße;2;0;Gütersloh
+way/151594336;Edith Stein Schule;8.431641;51.891296;;;0;
+way/139701014;Ehemalige Neiße Grundschule;8.387397;51.929082;;;1;
+way/151592229;Elly-Heuss-Knapp Realschule;8.376214;51.909012;;;0;
+way/151593999;Evangelisch Stiftisches Gymnasium | ESG;8.372646;51.905236;;;0;
+way/360154469;Freie Waldorf-Schule;8.484195;51.937359;;;0;
+way/91986304;Gesamtschule an der Ahornallee | GadA | 3. Gesamtschule;8.392634;51.927065;Ahornallee;46;0;Gütersloh
+node/7151096930;Geschwister-Scholl-Realschule;8.406542;51.900971;Am Anger;54;0;Gütersloh
+way/281583614;Grundschule Avenwedde-Bahnhof;8.443095;51.936280;;;1;
+way/283142891;Grundschule Blankenhagen;8.363359;51.931772;;;1;
+node/14308654060;Grundschule Farbenfroh;8.387011;51.927658;Austernbrede;30;1;Gütersloh
+way/290515463;Grundschule Große Heide;8.478706;51.935956;Pelikanweg;4;1;Gütersloh
+way/267040780;Grundschule Heidewald;8.395063;51.887920;Alte Heidewaldstraße;1;1;Gütersloh
+way/151593665;Grundschule Isselhorst;8.403465;51.948411;;;1;
+way/217730885;Grundschule Kattenstroth;8.366151;51.897267;;;1;
+way/151714539;Grundschule Neißeweg Ausweichstandort;8.386533;51.927628;;;1;
+way/108043309;Grundschule Nordhorn;8.411695;51.914088;;;1;
+way/151590782;Grundschule Pavenstädt;8.348597;51.908427;;;1;
+way/155193938;Grundschule Sundern;8.400667;51.903715;;;1;
+way/161702459;Hermann-Hesse-Schule;8.388861;51.903394;;;0;
+way/267069745;Hermann-Hesse-Schule;8.378727;51.898628;Neuenkirchener Straße;43;0;Gütersloh
+way/277796137;Hundertwasserschule;8.394109;51.906863;;;0;
+way/98701537;Janusz Korczak-Gesamtschule | JKG;8.366517;51.884464;;;0;
+way/151593769;Josefschule;8.407544;51.881438;Bruder-Konrad-Straße;116;0;Gütersloh
+way/255531289;Kapellenschule;8.435957;51.912131;;;0;
+way/289863097;Michaelis-Schule;8.363140;51.888432;;;0;
+way/151593111;Mosaikschule;8.410027;51.901979;;;0;
+relation/19692197;Overbergschule;8.376662;51.899201;Neuenkirchener Straße;44;0;Gütersloh
+way/262733389;Paul-Gerhardt-Schule;8.371934;51.890707;Südring;53;0;Gütersloh
+relation/20367187;Reinhard-Mohn-Berufskolleg;8.367353;51.901711;Wiesenstraße;29;0;Gütersloh
+way/211424749;Schule im FiLB;8.357769;51.883271;Auf'm Kampe;10;0;Gütersloh
+way/151593112;Schulzentrum Ost;8.407020;51.900819;Am Anger;54;0;Gütersloh
+way/113320122;Städtisches Gymnasium;8.377804;51.909878;Schulstraße;18;0;Gütersloh

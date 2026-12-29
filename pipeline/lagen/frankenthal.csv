@@ -1,0 +1,12 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Schulwege in Mörsch;;8.377806;49.551491;name;0.82;way/236978324;Grundschule Mörsch
+Schulwege in Eppstein;;;;;0.40;;unsicher: Grundschule Eppstein-Flomersheim (way/235114225)
+Schulwege in Flomersheim;;;;;0.50;;unsicher: Grundschule Eppstein-Flomersheim (way/235114225)
+Schulwege in Studernheim;;8.362545;49.507721;name;0.82;way/34964782;Grundschule Studernheim
+Lessingschule;;8.358530;49.548338;name;1.00;relation/2175828;Lessingschule Grundschule
+Neumayerschule;;8.351307;49.531696;name;1.00;way/155783046;Neumayerschule
+Erkenbertschule;;8.340032;49.538802;name;1.00;way/158968562;Erkenbert-Grundschule
+Pestalozzischule;;8.352862;49.540548;name;1.00;way/638186862;Pestalozzischule
+Carl-Bosch-Schule;;8.346369;49.523570;name;1.00;way/623040827;Carl-Bosch-Schule
+Robert-Schuman-Schule;;8.369547;49.541242;fest;1.00;relation/20020669;Robert-Schumann-Integrierte Gesamtschule und Realschule Plus
+Friedrich-Ebert-Schule;;8.359560;49.523486;name;1.00;way/233127856;Friedrich-Ebert-Schule

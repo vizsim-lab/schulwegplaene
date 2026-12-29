@@ -1,0 +1,38 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/58001845;(Informations-)Technisches Gymnasium;7.942499;48.473010;;;0;
+node/268808515;Anne-Frank Schule;7.953844;48.479433;Prinz-Eugen-Straße;76;0;
+way/1070711765;Astrid Lindgren Schule;7.939529;48.477069;;;0;
+node/5866510985;Bau C;7.950294;48.461072;;;0;
+node/13034029802;Christliches Jugenddorf;7.935231;48.445349;Robert-Bosch-Straße;4;0;
+way/90548069;Erich Kästner Anne Frank Schule;7.954207;48.479591;;;0;
+node/268808514;Erich-Kästner-Realschule;7.954075;48.479609;;;0;
+node/268808543;Freie Schule SPATZ;7.955547;48.479028;;;1;
+way/90548065;Freie Waldorfschule Offenburg;7.960547;48.484385;Moltkestraße;3;0;Offenburg
+way/153992811;Friedrich-August-Haselwander-Gewerbeschule;7.953921;48.471339;Moltkestraße;23;0;Offenburg
+way/1073118640;Gemeinschaftsschule Eichendorff;7.923805;48.460541;;;0;
+way/87993497;Georg-Monsch-Schule;7.947940;48.471149;Turnhallestraße;2;0;Offenburg
+way/948258341;Georg-Monsch-Schule;7.947704;48.471000;;;0;
+way/154229305;Gewerbeakademie;7.935971;48.471162;Wasserstraße;19;0;Offenburg
+way/153465888;Grimmelshausen-Gymnasium | Grimmels;7.945247;48.467517;Gymnasiumstraße;9;0;Offenburg
+way/153465932;Grimmelshausen-Gymnasium;7.944693;48.467648;Gymnasiumstraße;7;0;Offenburg
+way/1071026977;Grund- und Werkrealschule Offenburg Nord Sommerfeld Schule | Sommerfeld-Schule Windschläg;7.957759;48.513045;Alemannenstraße;8;0;Offenburg
+way/1072408153;Grundschule Elgersweier;7.951080;48.439495;Kirchstraße;23;1;Offenburg
+way/1024653016;Grundschule Griesheim;7.927045;48.510644;Zum Gottsacker;4;1;Offenburg
+way/1071956770;Grundschule Rammersweier;7.972206;48.480053;;;1;
+way/1073206665;Hansjakob-Schule;7.935770;48.459441;;;0;
+node/9813340775;Haus Fichtenhalde;7.986174;48.458823;Senator-Burda-Straße;45;0;Offenburg
+way/1073206657;Helme-Heine-Schule;7.935353;48.460778;;;0;
+way/1071345676;Hubert-Burda Schule;7.975784;48.464627;;;0;
+way/598833302;Jugendverkehrsschule;7.921115;48.452383;Am Flugplatz;2a;0;Offenburg
+way/292598141;Klosterschulen Offenburg;7.945379;48.471259;;;0;
+way/89935485;Konrad-Adenauer-Ganztagsgrundschule;7.937211;48.459685;Platanenallee;9;1;Offenburg
+way/603492582;Kreisschulzentrum;7.950535;48.461526;;;0;
+way/298104966;Lorenz-Oken-Schule;7.946065;48.494384;Am Rosenhag;2;0;
+way/1072621036;Montessori-Zentrum Ortenau;7.926954;48.465399;;;0;
+way/1070711775;Oken-Gymnasium;7.939844;48.477549;;;0;
+way/57729704;Schiller-Gymnasium;7.951352;48.473804;Zeller Straße;33;0;Offenburg
+way/1024663215;Sommerfeld-Schule Außenstelle Weier | Grundschule Weier;7.921589;48.495330;Hubertusstraße;1c;1;Offenburg
+way/1070711793;Theodor-Heuss-Realschule;7.937309;48.479227;Vogesenstraße;16;0;Offenburg
+node/11310219969;Waldbachschule II;7.937229;48.477712;;;0;
+way/1070711785;Waldbachschule II;7.937080;48.477754;;;0;
+way/625814315;Weingartenschule;7.982648;48.476216;;;0;

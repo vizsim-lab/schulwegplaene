@@ -1,0 +1,11 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/3049588951;Fachoberschule Oberhaching;11.586660;48.034598;Keltenring;16;0;Oberhaching
+way/56206485;Grundschule Deisenhofen;11.578930;48.019071;;;1;
+way/107049514;Grundschule Oberhaching;11.597322;48.025571;Kirchplatz;12;1;Oberhaching
+relation/3438442;Gymnasium Oberhaching;11.591318;48.023509;Kastanienallee;20;0;Oberhaching
+way/39169914;Mittel-und-Wirtschaftsschule Oberhaching;11.590046;48.021964;Kastanienallee;18;0;Oberhaching
+way/75765779;Offene Ganztagsschule am Gymnasium Oberhaching (OGTS) | OGTS Gymnasium Oberhaching;11.591201;48.022045;Pestalozzistraße;6;0;Oberhaching
+way/1054403492;Realschule Deisenhofen (Vorläuferklassen);11.577741;48.018499;Ödenpullacher Straße;27;0;Oberhaching
+way/27364576;Sportschule Oberhaching;11.590934;48.036968;;;0;
+node/3687930854;VHS Kursort;11.588681;48.024622;;;0;
+node/3687930855;VHS Kursort;11.588453;48.024700;;;0;

@@ -1,0 +1,8 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/135319518;Dr. Weiß Schule;8.986894;49.460541;Weidenstraße;1;1;Eberbach
+relation/3376519;Gemeinschaftsschule Eberbach;8.992415;49.478958;Steigestraße;105;0;Eberbach
+way/365410008;Hohenstaufen-Gymnasium | HSG;8.977691;49.467493;;;0;
+way/115857700;Realschule Eberbach;8.994033;49.479078;Pestalozzistraße;2;0;Eberbach
+way/184325629;Steige-Grundschule Eberbach;8.991710;49.478513;;;1;
+way/369594582;Theodor-Frey-Schule;8.978135;49.465366;Friedrich-Ebert-Straße;40;0;Eberbach
+node/3733688883;Zentrum beruflicher Schulen;8.978714;49.465716;Friedrich-Ebert-Straße;40;0;Eberbach

@@ -1,0 +1,26 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/388289311;Annette-Kolb-Gymnasium;12.637085;47.870103;;;0;
+way/201583391;Berufliche Fortbildungszentrum der Bayerischen Wirtschaft (bfz) gemeinnützige GmbH;12.633735;47.880326;Gewerbepark Kaserne;17;0;Traunstein
+way/53501974;Berufsschule I;12.638011;47.878497;Wasserburger Straße;52;0;Traunstein
+way/396276011;Bildungszentrum Traunstein;12.634034;47.855276;Mühlwiesen;4;0;Traunstein
+node/1144474957;Bildungszentrum für Gesundheitsberufe (BiG);12.641066;47.869733;;;0;
+way/366925009;Chiemgau-Gymnasium;12.645493;47.872236;;;0;
+way/255651665;Chiemsee-Schule Zimmermann;12.624448;47.855573;Sonntagshornstraße;21;0;Traunstein
+way/55509382;FOS / BOS;12.639210;47.877023;Wasserburger Straße;48;0;Traunstein
+node/11359971824;Fachakademie für Sozialpädagogik Traunstein;12.640704;47.870324;Herzog-Friedrich-Straße;6a;0;Traunstein
+node/3335851887;Fachakademie für Sozialpädagogik Traunstein;12.640948;47.869776;;;0;
+way/223829480;Franz von Kohlbrenner Mittelschule;12.641464;47.866717;Rosenheimer Straße;3;0;Traunstein
+way/98935299;Förderschule;12.639263;47.878415;;;0;
+way/453039332;Grundschule Haslach;12.619639;47.861236;;;1;
+way/219241597;Grundschule Kammer;12.651714;47.922621;Hopfengartenweg;4;1;Traunstein
+way/1315563139;Grundschule Traunstein;12.645047;47.870842;;;1;
+way/125388551;Landwirtschaftsschule;12.631862;47.877301;Schnepfenluckstraße;10;0;Traunstein
+way/93776775;Maria Ward Realschule;12.655109;47.866253;;2;0;Traunstein
+node/3693293879;Montessorischule Traunstein;12.627629;47.881465;;;0;
+way/55509381;Reiffenstuel-Realschule;12.639532;47.877630;Wasserburger Straße;46;0;Traunstein
+node/9602520231;Schule der Phantasie;12.647615;47.867170;;;0;
+way/784307510;Schulzentrum an der Wasserburger Straße;12.638630;47.877674;;;0;
+way/366925010;Sonderpädagogisches Förderzentrum Traunstein;12.647668;47.872740;;;0;
+way/94243875;Staatliche Berufsschule II Traunstein;12.636024;47.865148;Prandtnerstraße;3;0;Traunstein
+way/125388549;Staatliche Berufsschule III mit Berufsfachschulen;12.632754;47.877303;Schnepfenluckstraße;12;0;Traunstein
+node/9560843364;vhs;12.648135;47.867095;;;0;

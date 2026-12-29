@@ -1,0 +1,451 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/211255188;Abendgymnasium;11.593248;48.113534;Schlierseestraße;47;0;München
+node/9676973014;Abraxas Musical Akademie;11.530819;48.101931;Hofmannstraße;5;0;München
+way/473663381;Adolf-Kolping-Berufsschule;11.544825;48.188879;;;0;
+way/143939720;Agilolfingerschule;11.564856;48.115092;;;0;
+way/122727543;Akademie des Städtischen Klinikums München;11.574794;48.175112;Kraepelinstraße;18;0;München
+way/159752785;Albert-Einstein-Gymnasium;11.560006;48.094495;Lautererstraße;2;0;München
+node/6004258386;Arrow ECS Trainingszentrum;11.518926;48.141130;Elsenheimerstraße;1;0;
+way/34725666;Asam-Gymnasium;11.591337;48.114362;;;0;
+node/10543784362;Aton-Schule;11.631027;48.092018;Bayerwaldstraße;3-5;1;München
+node/13999756741;Ausbildungszentrum S-Bahn (S-Bahn Akademie);11.648277;48.136027;Kronstadter Straße;50;0;München
+node/3984193488;Bavarian International School gAG - City Campus;11.586078;48.175674;Leopoldstraße;208;0;München
+way/329675258;Bayerische Landesschule für Körperbehinderte;11.568616;48.104678;Kurzstraße;2;0;
+way/116788465;Bazeilles-Grundschule;11.596864;48.125778;;;1;
+way/823735592;Berufliche Schulzentren Deroystraße und Pranckhstraße;11.546915;48.145689;;;0;
+way/10054545;Berufliches Bildungszentrum an der Bergsonstraße;11.434499;48.162784;;;0;
+node/7690853877;Berufliches Schulzentrum Alois Senefelder;11.547496;48.145695;Pranckhstraße;2;0;München
+way/508799595;Berufliches Schulzentrum an der Nordhaide;11.563431;48.214543;;;0;
+way/42694497;Berufsbildungszentrum für Farbe und Raumgestaltung;11.597640;48.112034;;;0;
+relation/5231468;Berufsfachschule für Pflegekräfte;11.575067;48.175277;Kraepelinstraße;18;0;München
+node/1803121313;Berufsschule zur Berufsintegration;11.604836;48.104037;Balanstraße;208;0;München
+node/13097106136;Berufsschule zur Berufsvorbereitung;11.603360;48.180120;;;0;
+node/9175910890;BildungsLokal Neuaubing-Westkreuz;11.435512;48.149503;;;0;
+way/504632609;Bildungscampus Freiham;11.405458;48.141270;;;0;
+node/1405087466;Bilinguale Grundschule Phorms;11.601210;48.147387;;;1;
+node/1405087468;Bilinguales Gymnasium Phorms;11.601377;48.147017;;;0;
+way/1411412562;Blindeninstitut München;11.527468;48.156142;;;0;
+node/261056061;Caritas Don Bosco Schulen für Kinderpflege;11.595178;48.124094;Auerfeldstraße;19;0;
+way/1431129310;Caritas Kindergarten Vinzenz von Paul;11.542749;48.143927;Marlene-Dietrich-Straße;25;0;München
+node/2809963239;Caritas Kinderkrippe Herzogspitalstraße;11.567691;48.137163;Herzogspitalstraße;7;0;München
+node/11811173246;Carl Duisberg Centrum München;11.549169;48.155635;Pfänderstraße;6;0;München
+node/8603332260;Carl Remigius Medical School;11.643853;48.101869;Charles-de-Gaulle-Straße;2;0;München
+way/948402238;Chemieschule Dr. Erwin Elhardt;11.566253;48.110938;;;0;
+way/43993056;Christophorus-Schule;11.681877;48.142198;Leibengerstraße;16;1;München
+node/9765002736;Coffe & Art - Die Ermutigungswerkstatt;11.533643;48.155356;Volkartstraße;16;0;München
+relation/12043403;Dante-Gymnasium München;11.543399;48.115342;Wackersberger Straße;61;0;München
+node/11783536066;Deutschinstitut Integra;11.561278;48.138368;Schillerstraße;7;0;
+node/2036298321;Deutschinstitut Integra;11.558461;48.136063;Goethestraße;28;0;München
+way/474050251;Dom-Pedro-Grundschule;11.534277;48.159266;Dom-Pedro-Platz;2;1;München
+node/703266518;EAM School of International Business | Europa Akademie München - School Of International Business GmbH;11.574664;48.138714;Frauenplatz;11;0;München
+relation/8867116;ESM Grundschule;11.604627;48.094450;Auguste-Kent-Platz;3;1;München
+node/2431272944;Echo Music School;11.577311;48.096535;Naupliastraße;36;0;München
+way/117026528;Edith-Stein-Gymnasium;11.601682;48.131450;;;0;
+relation/2262886;Erasmus-Grasser-Gymnasium;11.503593;48.122981;Fürstenrieder Straße;159;0;München
+way/103649340;Erasmus-Grasser-Gymnasium;11.506911;48.122777;Gilmstraße;2;0;München
+way/108552591;Ernst-Barlach Schulen | Ernst-Barlach-Real- & Fachoberschule;11.576912;48.177326;Barlachstraße;36;0;München
+node/9004518225;Ernst-Reuter Grundschule;11.610988;48.136007;Ernst-Reuter-Straße;4;1;München
+node/7858255311;Erzbischöfliche Maria-Ward-Realschule Nymphenburg;11.504427;48.161710;Maria-Ward-Straße;5;0;München
+node/4623316402;Erzbischöfliches Maria-Ward-Gymnasium Nymphenburg;11.504421;48.161967;Maria-Ward-Straße;5;0;München
+way/30985900;Europäische Schule München;11.640197;48.096505;Elise-Aulinger-Straße;21;1;München
+node/4720844503;Evangelische PflegeAkademie – Berufsfachschule für Altenpflege;11.530821;48.091063;Baierbrunner Straße;105;0;München
+node/1142514805;Evangelisches Bildungszentrum | Evangelische Stadtakademie München;11.566571;48.135375;Herzog-Wilhelm-Straße;24;0;München
+node/12175031247;FOS Nord;11.560947;48.204059;Freudstraße;15;0;München
+node/4728224677;Fachschule für Farb- und Lacktechnik;11.527551;48.098157;Hofmannstraße;42;0;München
+way/160792605;Feldbergschule;11.668119;48.117931;;;0;
+way/231427513;Forellenschule | Grundschule an der Forellenstraße;11.658386;48.121944;Forellenstraße;5;0;München
+relation/13458063;Freie Waldorfschule München Südwest;11.502100;48.093735;;;0;
+relation/14752278;Friedel-Eder-Schule;11.652844;48.153678;Max-Proebstl-Straße;11;0;München
+way/144250108;Förderschule an der Gilmstraße;11.506542;48.120408;;;0;
+node/2493656150;Förderschule an der Herrnstraße;11.581460;48.136683;Herrnstraße;21;0;München
+way/90432980;Förderschule und Heilpädagogische Tagesstätte;11.423859;48.135186;Köferinger Straße;20;0;München
+node/7728141641;Förderzentrum Förderschwerpunkt Hören;11.646245;48.170738;Musenbergstraße;32;0;München
+node/13946297294;Förderzentrum München-Ost;11.706164;48.131261;Astrid-Lindgren-Straße;5;0;München
+node/11418333669;Galli;11.577287;48.151837;Türkenstraße;86;0;München
+way/644922575;Georg-Büchner-Realschule;11.509295;48.127265;Droste-Hülshoff-Straße;5;0;München
+way/198989980;Gertrud-Bäumer-Grundschule;11.546254;48.163629;Gertrud-Bäumer-Straße;19;1;München
+node/266655293;Gisela-Gymnasium;11.573265;48.156693;Arcisstraße;65;0;München
+node/9661350855;Grillviertel | Der Saftladen;11.605392;48.124672;;;0;
+way/175001807;Grund u- Mittelschule Grosshaderner Straße;11.482874;48.121614;;;0;
+way/448145164;Grund- u. Mittelschule Guardinistraße;11.494843;48.118577;Guardinistraße;60;0;München
+way/28265851;Grund- und Mittelschule Toni-Pfülf-Straße;11.533077;48.201105;Toni-Pfülf-Straße;30;1;
+way/156638768;Grund- und Mittelschule am Strehleranger;11.631842;48.109099;;;0;
+way/9229747;Grund- und Mittelschule am Winthirplatz 6;11.526601;48.153494;Winthirplatz;6;0;München
+way/702126551;Grund- und Mittelschule an der Alfonsstraße;11.543002;48.151820;;;0;
+relation/283605;Grund- und Mittelschule an der Fromundstraße 5;11.576814;48.108215;;;1;
+way/24823454;Grund- und Mittelschule an der Führichstraße 53;11.615478;48.115949;Führichstraße;53;0;München
+node/12748974232;Grund- und Mittelschule an der Hochstraße;11.586825;48.126059;Hochstraße;31;0;München
+way/856493188;Grund- und Mittelschule an der Implerstraße;11.549378;48.120731;Implerstraße;35;0;München
+way/30670637;Grund- und Mittelschule an der Knappertsbuschstraße;11.639062;48.163084;Knappertsbuschstraße;43;0;
+way/808705398;Grund- und Mittelschule an der Lehrer-Wirth-Straße 31;11.693817;48.127721;Lehrer-Wirth-Straße;31;0;München
+node/9678553048;Grund- und Mittelschule an der Peslmüllerstraße;11.446028;48.141800;Peslmüllerstraße;8;0;München
+way/116787714;Grund- und Mittelschule an der Rockefellerstraße 11;11.578773;48.206226;;;0;
+way/30803848;Grund- und Mittelschule an der Schrobenhausener Straße;11.512754;48.136427;Schrobenhausener Straße;15;0;München
+way/141138003;Grund- und Mittelschule an der Stuntzstraße 55;11.622805;48.141884;;;0;
+way/391208566;Grund- und Mittelschule an der Torquato-Tasso-Straße;11.581768;48.180008;Torquato-Tasso-Straße;38;0;München
+way/429543816;Grund- und Mittelschule an der Walliser Straße;11.482952;48.091873;Walliser Straße;5;0;München
+way/119928818;Grund- und Mittelschule an der Weilerstraße | Weilerschule;11.587779;48.123055;;;0;
+way/50816137;Grundschule - Tagesheim - Kindertagesstätte An der St.-Martin-Straße 30;11.585301;48.115945;;;1;
+way/1285346339;Grundschule Aidenbachstraße;11.525154;48.098896;;;1;
+way/440676436;Grundschule Aubinger Allee 152;11.407554;48.153085;Aubinger Allee;152;1;München
+way/715981504;Grundschule Berg-am-Laim;11.628791;48.128392;Berg-am-Laim-Straße;142;1;München
+node/10779152411;Grundschule Blumenau;11.473662;48.127609;Blumenauer Straße;11;1;München
+way/144336130;Grundschule Burmesterstraße 23;11.616402;48.205012;;;1;
+way/450396601;Grundschule Dachauer Straße;11.557258;48.152749;Dachauer Straße;98;1;München
+way/25455375;Grundschule Dietzfelbingerplatz 5;11.637640;48.086564;Dietzfelbingerplatz;5;1;München
+way/79103192;Grundschule Feldmochinger Straße 251;11.523354;48.200562;Feldmochinger Straße;251;1;
+relation/11889590;Grundschule Grafinger Straße;11.616918;48.125735;;;1;
+way/80457814;Grundschule Guldeinschule;11.533276;48.138341;Guldeinstraße;27;1;München
+way/440676435;Grundschule Gustl-Bayrhammer-Straße;11.408612;48.146583;;;1;
+way/24404965;Grundschule Gänselieselstraße 33;11.678063;48.081429;Gänselieselstraße;33;1;München
+node/9136041266;Grundschule Haager Straße 18;11.609407;48.125668;Haager Straße;18;1;
+way/1098858964;Grundschule Haager Straße 18;11.608459;48.125518;;;1;
+way/35003982;Grundschule Kafkastraße 9;11.651780;48.098777;Kafkastraße;9;1;München
+way/32138800;Grundschule Konrad-Celtis-Straße;11.527450;48.111451;;;1;
+node/12182895111;Grundschule Königswieser Straße;11.483173;48.082003;Bühler Weg;2;1;München
+way/698078854;Grundschule Lehrer-Götz-Weg München;11.669161;48.125732;Lehrer-Götz-Weg;21;1;München
+node/698066749;Grundschule Maria-Ward-Straße;11.505176;48.160327;Maria-Ward-Straße;1;1;
+way/59455143;Grundschule Max-Kolmsperger-Straße 6;11.653821;48.106102;Max-Kolmsperger-Straße;6;1;München
+way/67408503;Grundschule Rennertstraße 10;11.639361;48.094567;Rennertstraße;10;1;München
+way/1141581789;Grundschule Schwanthalerstraße;11.552828;48.137093;Schwanthalerstraße;87;1;München
+node/11364660953;Grundschule Stielerstraße 6;11.551694;48.127670;Stielerstraße;6;1;
+way/127871309;Grundschule Tumblingerstrasse;11.560572;48.127840;Tumblingerstraße;6;1;München
+way/152113209;Grundschule Von-der-Pfordten-Straße;11.493853;48.134917;;;1;
+node/10925169740;Grundschule Von-der-Pfordten-Straße (ehemals Camerloher Straße);11.494794;48.134948;Von-der-Pfordten-Straße;80;1;München
+way/540786246;Grundschule am Amphionpark;11.515267;48.175004;;;1;
+way/795573891;Grundschule am Bauhausplatz;11.592208;48.185842;Bauhausplatz;9;1;
+way/27276748;Grundschule am Bayernplatz;11.567143;48.164790;;;1;
+way/35833459;Grundschule am Canisiusplatz;11.480623;48.113730;Canisiusplatz;2;1;München
+node/9952352845;Grundschule am Gotzinger Platz;11.550768;48.117437;Gotzinger Platz;1;1;München
+way/108338026;Grundschule am Gärtnerplatz | Klenzeschule;11.577247;48.132157;Klenzestraße;27;1;München
+way/369994690;Grundschule am Hedernfeld;11.469481;48.120628;;;1;
+way/144847539;Grundschule am Hildegard-von-Bingen-Anger;11.570620;48.210748;;;1;
+way/69143085;Grundschule am Karl-Marx-Ring;11.659877;48.105228;Karl-Marx-Ring;67;1;München
+node/12748974233;Grundschule am Mariahilfplatz;11.587953;48.126659;Hochstraße;29;1;München
+node/656248222;Grundschule am Mariahilfplatz;11.582011;48.124706;Mariahilfplatz;18;1;München
+way/53304456;Grundschule am Pfanzeltplatz;11.631726;48.100496;;;1;
+way/29552820;Grundschule am Ravensburger Ring;11.439519;48.152000;Ravensburger Ring;37;1;München
+relation/14753239;Grundschule am Schererplatz | Schererschule;11.463193;48.144270;Schererplatz;3;1;München
+way/32707370;Grundschule am Schubinweg;11.403855;48.180373;Schubinweg;3;1;München
+way/1578740823;Grundschule am Theodor-Heuss-Platz - Böglstraße 18;11.635835;48.099572;;;1;
+node/3023249070;Grundschule an der Astrid-Lindgren-Straße;11.705932;48.129922;Astrid-Lindgren-Straße;11;1;München
+way/123392751;Grundschule an der Bad-Soden-Straße 27;11.581912;48.186030;;;1;
+way/998737990;Grundschule an der Baierbrunner Straße 53;11.531695;48.094195;;;1;
+way/112171645;Grundschule an der Balanstraße;11.607308;48.103800;;;1;
+way/106226574;Grundschule an der Bergmannstraße;11.536641;48.135413;Bergmannstraße;36;1;München
+way/162202144;Grundschule an der Berner Straße;11.493711;48.097024;Berner Straße;6;1;München
+way/180186363;Grundschule an der Blutenburgstraße;11.548027;48.147785;;;1;
+way/128070554;Grundschule an der Boschetsrieder Straße | Boschetsrieder Grundschule;11.536011;48.099733;Boschetsrieder Straße;35;1;München
+node/13782477692;Grundschule an der Bäckerstraße;11.460585;48.139390;Bäckerstraße;58;1;München
+way/511516006;Grundschule an der Dieselstraße;11.537463;48.185809;Dieselstraße;12;1;München
+way/216762188;Grundschule an der Droste-Hülshoff-Straße;11.508027;48.127598;Droste-Hülshoff-Straße;9;1;München
+node/11029479540;Grundschule an der Emmy-Noether-Straße;11.530257;48.172594;Emmy-Noether-Straße;5;1;München
+way/147975936;Grundschule an der Eversbuschstraße 182;11.458977;48.199250;;;1;
+way/29094345;Grundschule an der Farinellistraße;11.564819;48.161431;Farinellistraße;7;1;München
+node/2661592964;Grundschule an der Feldbergstraße;11.668472;48.117512;Feldbergstraße;85;1;München
+node/8538650321;Grundschule an der Flurstraße;11.605326;48.133599;Flurstraße;4;1;München
+way/150856997;Grundschule an der Forstenrieder Allee;11.496869;48.086195;;;1;
+way/135459432;Grundschule an der Fritz-Lutz-Straße;11.643708;48.145536;Fritz-Lutz-Straße;24;1;
+way/1140285748;Grundschule an der Fröttmaninger Straße;11.596850;48.177088;Fröttmaninger Straße;21;1;
+way/30721685;Grundschule an der Gebelestraße;11.611228;48.150326;Gebelestraße;2;1;
+node/12162020187;Grundschule an der Gerastraße;11.518750;48.185519;Gerastraße;6;1;München
+way/144250131;Grundschule an der Gilmstraße;11.506751;48.120215;;;1;
+way/144250123;Grundschule an der Gilmstraße 46 & Sonderpädagogisches Förderzentrum München Mitte 3 — am Westpark;11.506131;48.120247;;;1;
+way/32706892;Grundschule an der Gotzmannstraße;11.410183;48.160285;Gotzmannstraße;19;1;München
+node/8117330265;Grundschule an der Grafinger Straße;11.616944;48.125505;Grafinger Straße;71;1;München
+way/589617322;Grundschule an der Grandlstraße;11.463453;48.163044;Grandlstraße;5a;1;München
+way/1141503631;Grundschule an der Haimhauserstraße;11.591822;48.162431;Haimhauserstraße;23;1;München
+node/320205167;Grundschule an der Hanselmannstraße;11.564879;48.181155;Hanselmannstraße;45;1;München
+way/180186364;Grundschule an der Helmholtzstraße;11.539737;48.144858;Helmholtzstraße;6;1;München
+way/60810931;Grundschule an der Helsinkistraße;11.689838;48.128134;;;1;
+way/1312341935;Grundschule an der Hermine-von-Parish-Straße;11.477559;48.150655;Hermine-von-Parish-Straße;15;1;München
+node/2654727020;Grundschule an der Herrnstraße;11.581282;48.136548;Herrnstraße;21;1;München
+way/429967589;Grundschule an der Herterichstraße;11.519568;48.075660;Herterichstraße;41;1;München
+way/1497908661;Grundschule an der Hugo-Wolf-Straße;11.570328;48.206392;Schliemannweg;71;1;München
+node/11104682675;Grundschule an der Infanteriestraße 25;11.553373;48.160180;;;1;
+way/123538949;Grundschule an der Ittlingerstraße;11.557106;48.209958;;;1;
+node/8842614735;Grundschule an der Kirchenstraße;11.599599;48.134562;Kirchenstraße;11;1;München
+way/100318418;Grundschule an der Klenzestraße;11.571972;48.129547;;;1;
+way/162383862;Grundschule an der Lerchenauer Straße 322;11.531456;48.214058;Lerchenauer Straße;322;1;
+relation/17444692;Grundschule an der Limesstraße;11.418100;48.151180;Limesstraße;38;1;München
+relation/1593473;Grundschule an der Manzostraße;11.483308;48.183879;Manzostraße;79;1;München
+way/159373593;Grundschule an der Menaristraße;11.494626;48.127326;Menaristraße;7;1;
+way/915021124;Grundschule an der Oberföhringer Straße;11.629331;48.171301;Oberföhringer Straße;224b;1;
+way/141425577;Grundschule an der Oselstraße;11.460243;48.152858;Oselstraße;21;1;München
+way/25859389;Grundschule an der Ostpreußenstraße 88;11.642599;48.155955;Ostpreußenstraße;88;1;München
+way/144535794;Grundschule an der Paulckestraße;11.551240;48.217158;;;1;
+way/103359076;Grundschule an der Pfarrer-Grimm-Straße;11.462135;48.179477;Pfarrer-Grimm-Straße;1;1;München
+way/29418824;Grundschule an der Plinganserstraße;11.539422;48.119182;Plinganserstraße;28;1;München
+node/2399832597;Grundschule an der Plinganserstraße - Außenstelle Meindlstraße;11.537986;48.118765;Meindlstraße;8;1;München
+way/72335320;Grundschule an der Regina-Ullmann-Straße 6;11.637411;48.169234;Regina-Ullmann-Straße;6;1;München
+way/589660904;Grundschule an der Ruth-Drexel-Straße;11.631860;48.164290;;;1;
+node/10174359153;Grundschule an der Sambergerstraße 14;11.507518;48.080285;;;1;
+way/120462483;Grundschule an der Schwindstraße;11.563541;48.154496;;;1;
+way/52420017;Grundschule an der Schäferwiese;11.442422;48.158711;An der Schäferwiese;5;1;München
+node/12925568227;Grundschule an der St.-Veit-Straße 46;11.641274;48.121164;Sankt-Veit-Straße;46;1;München
+way/1141522495;Grundschule an der Südlichen Auffahrtsallee;11.510223;48.157823;Südliche Auffahrtsallee;82;1;München
+way/1044774326;Grundschule an der Theoder-Fischer-Straße;11.449206;48.182703;;;1;
+way/220680651;Grundschule an der Turnerstraße | Turnerschule;11.695310;48.111674;Turnerstraße;46;1;München
+way/34040609;Grundschule an der Türkenstraße;11.576480;48.150602;Türkenstraße;68;1;München
+way/27615254;Grundschule an der Waldmeisterstraße;11.549951;48.196411;Waldmeisterstraße;38;1;München
+relation/2110129;Grundschule an der Walliser Straße;11.482554;48.091220;Walliser Straße;5;1;München
+relation/9395978;Grundschule an der Weißenseestraße;11.585623;48.106358;Weißenseestraße;45;1;München
+way/374049313;Grundschule an der Weißenseestraße;11.584358;48.106354;;;1;
+way/224132423;Grundschule an der Werdenfelsstraße;11.507311;48.109841;;;1;
+way/597839822;Grundschule mit Tagesheim an der Jenaer Straße;11.517325;48.179868;;;1;
+way/858538914;Grundschule mit Tagesheim an der Margarethe-Danzi-Straße 17;11.500077;48.146136;;;1;
+way/144346589;Grundschule mit Tagesheim an der Thelottstraße 20;11.563205;48.223541;Thelottstraße;20;1;
+way/34040620;Grundschule und Städtischer Hort an der Türkenstraße 68;11.576870;48.150811;Türkenstraße;68;1;München
+way/304916708;Grundschule und Tagesheim;11.680941;48.143670;;;1;
+node/13953965663;Grundschule und Tagesheim Eduard-Spranger-Straße;11.549376;48.206583;;;1;
+node/10215176276;Grundschule und Tagesstätte Ichostraße 2;11.578514;48.115709;Ichostraße;2;1;München
+node/12889373953;Gymnasium Freiham;11.405195;48.140755;Hildegard-Hamm-Brücher-Straße;5;0;München
+node/4205018993;Gymnasium Fürstenried;11.481443;48.090048;;;0;
+way/124010637;Gymnasium Max-Josef-Stift;11.610496;48.141939;Mühlbaurstraße;15;0;
+way/111222710;Gymnasium München Feldmoching;11.531740;48.208801;Georg-Zech-Allee;16;0;München
+way/1550889478;Gymnasium München Feldmoching - Zweigstelle;11.533644;48.201641;Toni-Pfülf-Straße;32;0;
+way/1550889479;Gymnasium München Feldmoching - Zweigstelle;11.535411;48.200179;Max-Wönner-Straße;2;0;
+node/11871383569;Gymnasium München Riem;11.683763;48.135804;Paul-Wassermann-Straße;18;0;München
+way/470052003;Gymnasium München-Nord;11.572323;48.199746;Knorrstraße;171;0;
+node/365937473;Gymnasium München/Moosach | GMM;11.518991;48.184781;Gerastraße;6;0;München
+way/1066095408;Gymnasium Neufreimann;11.597478;48.197688;Friederike-Nadig-Allee;48;0;München
+way/25890410;Gymnasium Trudering;11.674898;48.109831;Friedenspromenade;64;0;München
+node/315969648;Hablas Español | Cinebank;11.540766;48.149665;Blutenburgstraße;41a;0;München
+node/3681346755;Heimerer Schulen;11.553842;48.138980;Bayerstraße;73;0;München
+relation/17069601;Helene Habermann Gymnasium;11.604109;48.095330;Lincolnstraße;92;0;München
+node/8603332257;Hochschule Fresenius;11.643885;48.101940;Charles-de-Gaulle-Straße;2;0;München
+way/273803051;Hochschule Fresenius;11.553925;48.158838;;;0;
+node/6449323699;Hotelberufsfachschule Kermess;11.461420;48.136650;;;0;
+node/2503241037;IFP Institut zur Förderung publizistischen Nachwuchses;11.563140;48.124300;Kapuzinerstraße;38;0;München
+node/3946316480;Immanuel-Schule;11.510424;48.109452;;;0;
+node/1255559552;Inklusive Monte Balan;11.604515;48.116739;;;0;
+node/3216441280;Innung der Friseure München | Friseurinning München;11.568391;48.130564;Holzstraße;8;0;München
+node/2401545078;Institut für Berufliche Bildung AG | IBB AG;11.554206;48.137003;Schwanthalerstraße;75a;0;
+node/676956220;Internationale Montessori-Schule München;11.543924;48.202177;Lerchenstraße;14;0;München
+node/10753858794;Internationale Montessorischule München | Campus Di Monaco;11.645577;48.107056;Albert-Schweitzer-Straße;68;0;München
+node/11781022745;Isabella Atelier;11.572160;48.159225;Isabellastraße;35;0;München
+way/476175502;Isar Grundschule / Privates Gymnasium Huber;11.529921;48.094384;;;1;
+node/862997698;Jan-Amos-Comenius-Schule;11.458638;48.149913;;;0;
+way/836020776;Japanische Internationale Schule München;11.545935;48.110901;Bleyerstraße;4;0;München
+node/4205018994;Joseph-von-Fraunhofer-Schule - Staatliche Realschule München II;11.480992;48.090490;;;0;
+way/137682474;Jules-Vernes-Campus;11.630096;48.091071;;;0;
+way/10479006;Karlsgymnasium | KGP;11.452424;48.140853;Am Stadtpark;21;0;München
+way/327101857;Katholische Fachakademie für Sozialpädagogik München;11.561177;48.085035;Theodolindenstraße;24;0;München
+way/19222462;Keilberthschule;11.601257;48.204801;;;0;
+way/1431124792;Kinderhaus St. Vitus;11.558122;48.148613;Dachauer Straße;61;0;München
+node/7960239401;Kinderkrippe Herzogspitalstraße;11.568003;48.137620;Herzogspitalstraße;7;0;München
+way/1141591532;Kirchl. Fachakademie für Hauswirtschaft;11.584748;48.124457;;;0;
+way/1141591533;Kirchl. Fachakademie für Sozialpädagogik;11.584106;48.124574;Mariahilfplatz;14;0;München
+way/26295727;Klenze-Gymnasium München;11.543705;48.115403;Wackersberger Straße;59;0;
+way/943313948;Kompetenzzentrum für Erziehungsberufe München Mitte;11.553333;48.122979;;;0;
+node/1381920175;Konfuzius-Institut München e.V.;11.460150;48.147506;;;0;
+way/497857786;Käthe-Kollwitz-Gymnasium;11.518080;48.152156;Nibelungenstraße;51a;0;München
+node/10699471303;Lehrinstitut Bauer;11.567708;48.135399;Kreuzstraße;14;0;München
+node/2351144134;Lehrinstitut Derksen;11.479406;48.108475;Pfingstrosenstraße;73;0;
+node/8603332258;Ludwig Fresenius Schulen;11.643893;48.101959;Charles-de-Gaulle-Straße;2;0;München
+relation/1637238;Ludwigsgymnasium;11.504994;48.122111;Fürstenrieder Straße;159a;0;München
+way/141171349;Luitpold-Gymnasium | Luitpold Gymnasium | Gymnasium an der Englschalkinger Straße;11.626787;48.152356;Elektrastraße;61;0;München
+node/9422579452;Lukas-Realschule;11.501533;48.140378;Helmpertstraße;9;0;
+way/159571145;Lukas-Schule (Grundschule);11.480826;48.122122;;;1;
+way/42694495;Lycée Français Jean Renoir;11.597282;48.109435;Ungsteiner Straße;50;0;München
+way/244077899;Lycée Jean Renoir;11.542228;48.124217;Berlepschstraße;3;0;München
+node/11554690069;MVHS (Volkshochschule München);11.600882;48.125393;;;0;
+way/147028665;Manzoschule;11.483435;48.184490;;;0;
+way/117953689;Maria-Theresia-Gymnasium;11.588713;48.124308;Regerplatz;1;0;
+node/281259575;Maria-Ward Mädchenrealschule;11.628623;48.127094;;;0;
+way/469085836;Marieluise-Fleißer-Realschule;11.600958;48.106420;Aschauer Straße;9;0;München
+way/108464843;Mathilde-Eller-Schule / Heilpädagogische Tagesstätte Klenzestraße;11.577717;48.131355;Klenzestraße;27;0;München
+way/19592502;Max-Planck-Gymnasium;11.470231;48.139606;Weinbergerstraße;29;0;München
+way/37229098;Maximiliansgymnasium;11.584774;48.164904;Karl-Theodor-Straße;9;0;München
+node/8603332259;Mentor Fortbildungen;11.643842;48.101843;Charles-de-Gaulle-Straße;2;0;München
+way/266352371;Michaeli-Gymnasium München;11.638982;48.120905;Hachinger-Bach-Straße;25;0;München
+way/59455865;Mittel- und Förderschule am Gerhart-Hauptmann-Ring;11.653124;48.101477;Gerhart-Hauptmann-Ring;15;0;München
+relation/2139330;Mittelschule Blumenau | Mittelschule an der Blumenauer Straße;11.474065;48.127732;Blumenauer Straße;11;0;München
+node/2661592962;Mittelschule Feldbergstraße;11.667882;48.118171;Feldbergstraße;85;0;München
+node/10215176275;Mittelschule Ichostraße 2;11.578496;48.115667;Ichostraße;2;0;München
+way/597839823;Mittelschule München Moosach;11.518570;48.178516;Leipziger Straße;7;0;München
+way/24034485;Mittelschule München an der Perlacher Straße 114;11.589440;48.108966;;;0;
+way/116791784;Mittelschule Wörthstraße;11.597937;48.131552;;;0;
+way/162204637;Mittelschule Zielstattstraße;11.504200;48.095401;Würmseestraße;71;0;
+node/13805927915;Mittelschule am Echardinger Grünstreifen;11.621113;48.121673;Innsbrucker Ring;75;0;
+node/9952352846;Mittelschule am Gotzinger Platz;11.550769;48.117356;Gotzinger Platz;1;0;München
+way/115323934;Mittelschule am Inzeller Weg 4;11.649497;48.127265;;;0;
+way/220670823;Mittelschule an der Albert-Schweitzer-Straße;11.647711;48.108185;Albert-Schweitzer-Straße;59;0;
+relation/1589885;Mittelschule an der Cincinnatistraße 63;11.601287;48.093145;Cincinnatistraße;63;0;München
+way/858543532;Mittelschule an der Elisabeth-Kohn-Straße 4;11.553925;48.164477;;;0;
+way/54185241;Mittelschule an der Franz-Nißl-Straße;11.460900;48.193495;Franz-Nißl-Straße;55;0;München
+way/27943682;Mittelschule an der Reichenaustraße;11.435736;48.147107;Reichenaustraße;3;0;München
+way/406471469;Mittelschule an der Ridlerstraße;11.537741;48.131831;Ridlerstraße;26;0;München
+node/10174359154;Mittelschule an der Sambergerstraße;11.508213;48.080286;;;0;
+way/520144967;Mittelschule an der Situlistraße;11.617620;48.195405;;;0;
+way/163399035;Mittelschule an der Walliser Straße;11.482623;48.091945;;;0;
+way/27927738;Mittelschule an der Wiesentfelser Straße;11.413144;48.145573;Wiesentfelser Straße;53;0;München
+way/549699204;Montessori Fachoberschule München;11.611036;48.194951;;;0;
+node/8660031282;Montessori Schule München;11.478250;48.107460;Heiglhofstraße;63;0;München
+way/138096037;Montessori-Schule im Olympiapark;11.546119;48.169137;Willi-Gebhardt-Ufer;32;0;München
+way/244295664;München Klinik Akademie;11.575113;48.175207;;;0;
+node/1803121318;Münchenkolleg, Gymnasium des Zweiten Bildungsweges;11.593128;48.113925;Schlierseestraße;47;0;München
+node/332544444;Münchner Schmink und Kosmetikschule;11.560207;48.142098;Dachauer Straße;5;0;München
+node/11870077508;Münchner Volkshochschule;11.684846;48.136330;Paul-Wassermann-Straße;10;0;München
+node/5785125053;Münchnervolkshochschule MVHS;11.557406;48.213606;Blodigstraße;4;0;München
+way/410108167;Nadischule | Grundschule an der Nadistraße;11.550829;48.181358;;;0;
+way/31853989;Nymphenburger Schulen;11.521611;48.165750;Sadelerstraße;10;0;
+way/186812259;Obermenzinger Gymnasium | Privatgymnasium Dr. Chmiel;11.476800;48.169221;Freseniusstraße;47;0;München
+way/172706037;Oskar-von-Miller-Gymnasium;11.584023;48.164948;Siegfriedstraße;22;0;München
+node/13647228447;Osteopathie Schule Deutschland;11.561015;48.104725;Quagliostraße;9;0;München
+node/1096318121;Otto-Falckenberg-Schule;11.582730;48.136821;Stollbergstraße;7a;0;München
+node/1096318127;Otto-Falckenberg-Schule;11.582207;48.137624;Falckenbergstraße;2;0;München
+node/12966834801;Otto-Steiner-Schule, privates Förderzentrum geistige Entwicklung;11.553244;48.208825;Rainfarnstraße;44;0;
+node/3674013026;Parzivâl-Schule | Private Förderschule zur Lernförderung;11.553380;48.163111;Ackermannstraße;83;0;
+way/110382587;Pavillon;11.463883;48.180848;;;0;
+way/257759631;Pflegeschule der Schwesternschaft vom BRK;11.532333;48.153341;Rotkreuzplatz;8;0;München
+node/2528516008;Prisma e.V. | Prisma Sprachenschule;11.551839;48.137704;Hermann-Lingg-Straße;13;0;München
+node/656646642;"Private Griechische Schulen „Sokrates“ ""ΣΩΚΡΑΤΗΣ""";11.630126;48.137434;Zamdorfer Straße;26;0;
+node/8243526309;Private Pestalozzi Realschule München;11.665760;48.124618;Truderinger Straße;265b;0;München
+node/1729066349;Private Realschule Gut Warnberg;11.510243;48.066439;Warnbergstraße;1;0;München
+node/1302026639;Private Wirtschaftsschule begemann e. V.;11.461421;48.139438;;;0;
+node/259775795;Privatgymnasium Dr. Florian Überreiter;11.599497;48.127356;Pariser Straße;30;0;München
+way/456607209;Prof.-Otto-Speck-Schule | Professor-Otto-Speck-Schule – Förderzentrum für emotionale und soziale Entwicklung;11.557841;48.152105;Dachauer Straße;96;0;München
+node/12070674660;Pythagoras-Schule;11.455123;48.147754;Ernsbergerstraße;3;0;München
+node/274617205;Rabennest;11.605239;48.133293;Flurstraße;2;0;München
+way/1140218136;Rotbuchenschule;11.574555;48.097528;Rotbuchenstraße;81;1;München
+way/118899972;Rothpletzschule;11.581862;48.197704;;;0;
+way/1448049985;Rudolf-Steiner-Schule;11.582979;48.156982;Leopoldstraße;17;0;München
+way/32812817;Rudolf-Steiner-Schule;11.653052;48.154632;Max-Proebstl-Straße;7;1;München
+way/174549751;Rupprecht-Gymnasium;11.543906;48.151303;;;0;
+way/78499386;SDI-Campus;11.531617;48.096770;Baierbrunner Straße;28;0;München
+node/13315435209;SFZ München Nord-West;11.596270;48.197998;;;0;
+node/5324257216;Sabel;11.557763;48.137267;Schwanthalerstraße;51;0;München
+node/1645036906;Sabel GBS Fachschulen;11.558366;48.137750;Goethestraße;12;0;München
+way/361647224;Samuel-Heinicke-Fachoberschule;11.445750;48.137110;Dachstraße;19;0;München
+way/198990000;Samuel-Heinicke-Realschule und Internat;11.507963;48.166072;In den Kirschen;1;1;München
+way/1424996876;Sankt-Anna-Grundschule;11.586672;48.141027;Sankt-Anna-Straße;22;1;München
+way/77649041;Sankt-Anna-Gymnasium;11.587210;48.140995;Sankt-Anna-Straße;20;0;München
+node/9196096446;Schkola Nr.1;11.502621;48.108587;;;0;
+way/886034852;Schulcampus Ungererstraße 191;11.603909;48.180349;Ungererstraße;191;0;München
+way/159674547;Schule an der Fürstenrieder Straße;11.502168;48.139117;Fürstenrieder Straße;30;0;München
+way/109791269;Schule an der Hirschbergstraße;11.530447;48.147657;;;0;
+way/482564210;Schulen an der Fernpaßstraße;11.521138;48.120902;;;0;
+way/56184518;Schulungszentrum McDonald's;11.504295;48.088288;Drygalski-Allee;51;0;
+node/1375373861;Schulverbund München;11.589067;48.129050;Hochstraße;13;0;München
+node/312793352;Schulverbund München;11.581505;48.132205;Kohlstraße;5;0;München
+way/429543817;Schulzentrum Fürstenried-West;11.481693;48.090751;;;0;
+way/32539616;Schulzentrum an der Gerastraße;11.519156;48.185017;;;0;
+way/26977619;Schulzentrum an der Quiddestraße;11.648143;48.110439;Quiddestraße;4;0;München
+way/177581290;Schwimmbad;11.537765;48.132244;;;0;
+way/145736232;Silvia-Görres-Schule;11.582013;48.211356;;;0;
+way/244295675;Simmernschule;11.583565;48.167604;Simmernstraße;2;0;München
+node/4528621923;Sonderpädagogisches Förderzentrum München Mitte 1 | SFZ München Mitte 1;11.556776;48.152425;Dachauer Straße;98;0;München
+way/31661006;Sonderpädagogisches Förderzentrum München Nord;11.553888;48.222228;Heinrich-Braun-Weg;11;0;München
+way/795573890;Sonderpädagogisches Förderzentrum München Nord-Ost (Haus 2);11.592382;48.185218;Gertrud-Grunow-Straße;51;0;München
+node/274617211;Sonderpädagogisches Förderzentrum München-Mitte 2 Filiale Kirchenstr. 13;11.600067;48.134348;Kirchenstraße;13;0;München
+node/13805924492;Sonderpädagogisches Förderzentrum München-Mitte 4 | Sonderpädagogisches Förderzentrum Innsbrucker Ring;11.621728;48.121325;Innsbrucker Ring;75;0;München
+node/2498823796;Sonderpädagogisches Förderzentrum München-Süd;11.552051;48.127370;Stielerstraße;6;0;
+node/11364660952;Sozialpädagogischen Fachschulen in München Giesing;11.593517;48.113061;Schlierseestraße;47;0;München
+way/874046354;St. George’s School Munich;11.609636;48.199005;;;0;
+way/241101005;Staatliche Berufliche Oberschule für Wirtschaft;11.547336;48.124461;Lindwurmstraße;90;0;München
+node/12999559297;Staatliche Berufsfachschule für Logopädie am Klinikum der Universität München;11.564429;48.134317;Pettenkoferstraße;4a;0;München
+way/43994788;Staatliche Berufsschule München-Land;11.674778;48.144299;Graf-Lehndorff-Straße;28;0;
+node/4943998739;Staatliche Dieter-Hildebrandt-Wirtschaftsschule München;11.537761;48.119000;Meindlstraße;8a;0;München
+node/11733965625;Staatliche Fachober- und Berufsoberschule Technik München;11.601966;48.126404;Orleansstraße;44;0;München
+node/3201191552;Staatliche Fachoberschule München-West;11.435598;48.163113;Bergsonstraße;109;0;München
+node/2514307036;Staatliche Fachoberschule und Berufsoberschule für Wirtschaft München Filiale Lipowskystraße 15;11.544090;48.124838;Lipowskystraße;15;0;München
+way/24633191;Staatliche Grundschule Markgrafenstraße | Markgrafenschule;11.676236;48.108633;Markgrafenstraße;33;1;München
+node/13982283601;Staatliche Realschule Freiham;11.405903;48.140858;Hildegard-Hamm-Brücher-Straße;3;0;
+way/23025920;Staatliche Realschule München VI;11.604389;48.201598;Paul-Hindemith-Allee;7;0;
+way/159091598;Staatliches Luitpold-Gymnasium;11.592448;48.144625;Seeaustraße;1;0;München
+way/113545072;Staatliches Pestalozzi-Gymnasium;11.582382;48.127487;Eduard-Schmid-Straße;1;0;München
+way/191554544;Staatliches Wilhelmsgymnasium;11.588742;48.138194;Thierschstraße;46;0;München
+node/2399331486;Stiftung ICP München;11.517745;48.115440;Garmischer Straße;241;0;München
+node/835205260;Stiftung Journalistenakademie Dr. Hooffacker GmbH & Co. KG;11.528352;48.150567;Renatastraße;41;0;München
+node/4646072989;Studienkolleg München;11.555092;48.158060;Infanteriestraße;7a;0;
+way/216762182;Studienseminar Albertinum;11.507191;48.123991;;;0;
+node/6770462115;Städt. Berufsschule für Augenoptik;11.547311;48.147019;Marsplatz;8;0;München
+way/1214712232;Städt. Berufsschule für Fahrzeugtechnik, Eisenbahn und Fahrbetrieb;11.573484;48.157320;Elisabethplatz;4;0;München
+node/13341544305;Städt. Berufsschule für Rechts- und Verwaltungsberufe;11.706245;48.132742;Astrid-Lindgren-Straße;1;0;München
+way/509205191;Städt. Bildungszentrum für Augenoptik und Optometrie;11.547250;48.147089;Marsplatz;8;0;München
+node/11185375951;Städt. Fachakademie für Heilpädagogik;11.553835;48.122915;Ruppertstraße;3;0;München
+node/11185375950;Städt. Fachakademie für Sozialpädagogik München Mitte;11.553428;48.123078;Ruppertstraße;3;0;München
+node/6770462116;Städt. Fachschule für Augenoptik;11.547153;48.147338;Marsplatz;8;0;München
+node/11185375952;Städt. Fachschule für Grundschulkindbetreuung;11.553789;48.122881;Ruppertstraße;3;0;München
+way/1285346340;Städt. Thomas-Mann-Gymnasium;11.524689;48.096812;Gmunder Straße;45;0;
+node/8538650320;Städtische Adalbert-Stifter-Realschule;11.605588;48.133831;Flurstraße;4;0;München
+node/9954479743;Städtische Anne-Frank-Realschule;11.460798;48.138784;Bäckerstraße;58;0;München
+node/365937579;Städtische Artur-Kutscher-Realschule | AKR;11.517912;48.185184;Gerastraße;6;0;München
+way/117588830;Städtische Balthasar-Neumann Realschule;11.569005;48.206925;;;0;
+relation/1448587;Städtische Berufliche Schulen Orleansstraße 46;11.602940;48.126858;Orleansstraße;46;0;
+node/13432899643;Städtische Berufsschule für Farbe und Gestaltung;11.646266;48.086227;Carl-Wery-Straße;41;0;München
+node/7690853876;Städtische Berufsschule für Fertigungstechnik;11.546362;48.145657;Deroystraße;1;0;München
+node/13341544306;Städtische Berufsschule für Finanz-, Immobilien- und Automobilwirtschaft;11.706509;48.132023;Astrid-Lindgren-Straße;1;0;München
+node/3201193998;Städtische Berufsschule für Industrieelektronik;11.434777;48.163509;Bergsonstraße;109;0;München
+node/11254427710;Städtische Berufsschule für Kfz-Technik;11.573689;48.157445;Elisabethplatz;4;0;München
+node/11428446102;Städtische Berufsschule für Lagerlogistik, Groß- und Außenhandel | Blumenschule;11.568076;48.133378;Sendlinger-Tor-Platz;14;0;München
+node/9514084055;Städtische Berufsschule für Metall-Design-Mechatronik;11.546498;48.146010;Deroystraße;1;0;München
+way/703946493;Städtische Berufsschule für Spedition und Touristik;11.562552;48.145553;;;0;
+way/23411279;Städtische Berufsschule für das Hotel, Gaststätten- und Braugewerbe;11.592050;48.125676;Simon-Knoll-Platz;3;0;München
+node/3201187868;Städtische Berufsschule für elektrische Anlagen- und Gebäudetechnik;11.434366;48.163707;Bergsonstraße;109;0;München
+node/1404255268;Städtische Berufsschule zur Berufsvorbereitung;11.602226;48.148460;Bogenhauser Kirchplatz;3;0;München
+way/112504992;Städtische Berufsschulen Balanstraße 208;11.604920;48.103686;;;0;
+way/100184321;Städtische Carl-Spitzweg-Realschule;11.463083;48.180391;Zwiedineckstraße;35;0;München
+way/406471474;Städtische Carl-von-Linde Realschule München;11.536931;48.132126;Ridlerstraße;26;0;München
+node/11871378268;Städtische Elly-Heuss-Realschule;11.683731;48.136502;Paul-Wassermann-Straße;14;0;München
+way/123537828;Städtische Erich-Kästner-Realschule;11.556599;48.216761;;;0;
+node/1803121315;Städtische Fachoberschule für Gestaltung;11.596942;48.112445;Ungsteiner Straße;46;0;München
+node/12669638194;Städtische Fachschule für Bautechnik München;11.561131;48.142951;Luisenstraße;9-11;0;München
+node/11254427711;Städtische Fachschule für Fahrzeugtechnik und Elektromobilität München;11.573645;48.157195;Elisabethplatz;4;0;München
+node/13432899642;Städtische Fachschule für Farb- und Lacktechnik;11.647200;48.086394;Carl-Wery-Straße;41;0;München
+node/888547815;Städtische Franz-Auweck-Abendschule;11.544504;48.153924;Kapschstraße;4;0;München
+way/226441086;Städtische Fridtjof-Nansen-Realschule;11.611819;48.135860;Ernst-Reuter-Straße;4;0;München
+way/908354926;Städtische Grundschule an der Pfeuferstraße 1;11.540316;48.127595;Pfeuferstraße;1;1;München
+way/331855193;Städtische Helen-Keller-Realschule;11.595659;48.149931;Oettingenstraße;78;0;München
+way/35767993;Städtische Hermann-Frieb-Realschule;11.566185;48.161371;Hohenzollernstraße;140;0;München
+way/843398164;Städtische Ludwig-Thoma-Realschule;11.622075;48.124084;;;0;
+node/9952352844;Städtische Maria-Probst-Realschule;11.550100;48.117515;Gotzinger Platz;1a;0;München
+node/13432899641;Städtische Meisterschule für das Maler- und Lackiererhandwerk;11.646982;48.086597;Carl-Wery-Straße;41;0;München
+node/13432899640;Städtische Meisterschule für das Vergolderhandwerk;11.646482;48.086047;Carl-Wery-Straße;41;0;München
+node/6780625504;Städtische Nelson-Mandela-Berufsoberschule Wirtschaft;11.562974;48.213929;Schleißheimer Straße;510;0;München
+node/1455802364;Städtische Rainer-Werner-Fassbinder-Fachoberschule für Sozialwesen;11.593355;48.113360;Schlierseestraße;47;0;München
+way/35670939;Städtische Ricarda-Huch-Realschule, Grundschule, Kindertagesstätte;11.582670;48.161568;;;1;
+way/783165806;Städtische Ricarda-Huch-Realschule, Zweigstelle;11.572585;48.169049;Karl-Theodor-Straße;90;0;München
+way/81645897;Städtische Riemerschmid Wirtschaftsschule München;11.579214;48.134785;Frauenstraße;19;0;München
+node/11062038861;Städtische Robert-Bosch-Fachoberschule Wirtschaft;11.562954;48.214054;Schleißheimer Straße;510;0;München
+way/60084209;Städtische Rudolf-Diesel-Realschule;11.533765;48.151621;Schulstraße;3;0;München
+way/93216484;Städtische Salvator-Realschule;11.569032;48.137075;Damenstiftstraße;3;0;München
+node/4210808143;Städtische Schulartunabhängige Orientierungsstufe;11.648855;48.109772;Quiddestraße;4;0;München
+node/4210808144;Städtische Werner-von-Siemens-Realschule;11.648715;48.110073;Quiddestraße;4;0;München
+way/67902000;Städtische Wilhelm-Busch-Realschule;11.635038;48.104962;Krehlebogen;16;0;München
+way/1416341200;Städtischen Rudolf-Diesel-Realschule München;11.517486;48.151617;;;0;
+way/432755765;Städtischer Berufsschulcampus Moosach;11.537738;48.180180;Riesstraße;30-44;0;München
+way/174549761;Städtisches Adolf-Weber-Gymnasium | AWG;11.543977;48.153456;Kapschstraße;4;0;München
+node/9678553047;Städtisches Bertolt-Brecht-Gymnasium;11.447257;48.141502;Peslmüllerstraße;6;0;
+way/31238371;Städtisches Berufsschulzentrum an der Orleansstraße;11.602534;48.126620;;;0;
+node/12669638195;Städtisches Berufsschulzentrum für das Bau- und Kunsthandwerk München;11.562092;48.143707;Luisenstraße;9-11;0;München
+way/28039941;Städtisches Elsa-Brändström-Gymnasium;11.464266;48.145579;Ebenböckstraße;1;0;München
+way/25477559;Städtisches Heinrich-Heine-Gymnasium | HHG;11.638722;48.091081;Max-Reinhardt-Weg;27;0;München
+way/116731840;Städtisches Lion-Feuchtwanger-Gymnasium;11.580877;48.178102;Freiligrathstraße;71;0;München
+relation/446995;Städtisches Louise-Schroeder-Gymnasium;11.463170;48.179626;Pfarrer-Grimm-Straße;1;0;München
+way/29288899;Städtisches Luisengymnasium;11.561105;48.142718;Luisenstraße;7;0;
+way/309049749;Städtisches Sophie-Scholl-Gymnasium | SSG;11.571967;48.168124;;;0;
+way/1140218138;Städtisches Theodolinden-Gymnasium | TLG;11.575713;48.097457;Am Staudengarten;2;0;München
+node/4210808145;Städtisches Werner-von-Siemens-Gymnasium;11.648522;48.110331;Quiddestraße;4;0;München
+way/309049750;Städtisches Willi-Graf-Gymnasium;11.571998;48.169608;;;0;
+way/981496474;Städtisches berufliches Schulzentrum für Farbe und Gestaltung | Münchner Farbe Schulen;11.646788;48.086357;Carl-Wery-Straße;41;0;München
+node/3201193997;Technikerschule München - Städtische Fachschule für Maschinenbau-, Mechatronik-, Metallbau-, Informatik- und Elektrotechnik;11.435188;48.163311;Bergsonstraße;109;0;München
+way/1141591535;Theresia-Gerhardinger- Mädchenrealschule;11.584726;48.125012;;;0;
+node/1576527684;Theresia-Gerhardinger-Grundschule am Anger;11.572824;48.133609;;;1;
+node/1576528339;Theresia-Gerhardinger-Gymnasium am Anger;11.572167;48.133348;;;0;
+way/448154022;Theresien-Gymnasium;11.556762;48.131852;;;0;
+node/338723406;Waldklassenzimmer;11.474258;48.208302;;;0;
+node/9328316719;Walner-Akademie für Rettungsmedizin;11.649279;48.141717;Stefan-George-Ring;23;0;München
+relation/1761397;Wichern Zentrum;11.554092;48.221267;Heinrich-Braun-Weg;9;0;München
+way/445043200;Wilhelm-Grundschule;11.582704;48.161791;Wilhelmstraße;29;1;München
+way/922416766;Wilhelm-Hausenstein-Gymnasium;11.641632;48.164325;;;0;
+way/68420678;Wilhelm-Röntgen-Realschule München;11.657146;48.096731;Klabundstraße;8;0;München
+node/13315435208;Willy-Brandt-Gesamtschule;11.561659;48.204067;Freudstraße;15;0;München
+way/129129708;Wittelsbacher Mittelschule;11.570255;48.125052;Wittelsbacherstraße;10;0;München
+way/153292466;Wittelsbacher-Gymnasium;11.548503;48.145361;Marsplatz;1;0;München
+way/1051118306;Zweigstelle Böglstraße der Grundschule am Pfanzeltplatz;11.634507;48.100406;;;1;
+node/12806532303;campus42;11.516288;48.096906;;;0;
+node/5898836785;deutschakademie;11.562978;48.137569;;;0;
+node/4853554625;inlingua;11.566009;48.132755;Sendlinger-Tor-Platz;6;0;München
+node/2390626502;neuhof Schulen;11.540387;48.101593;Plinganserstraße;138;0;München

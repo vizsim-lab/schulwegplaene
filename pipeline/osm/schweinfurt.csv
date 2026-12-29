@@ -1,0 +1,37 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/277176647;Adolph-Kolping-Berufsschule;10.214292;50.036117;Hauptbahnhofstraße;5;0;Schweinfurt
+relation/543664;Albert-Schweitzer-Schule;10.201948;50.039516;Albert-Schweitzer-Straße;3;0;Schweinfurt
+way/53369508;Albert-Schweitzer-Schule;10.201532;50.039952;;;0;
+way/339535577;Auenschule;10.223827;50.050706;Friedhofstraße;35;0;Schweinfurt
+way/121255936;Carl-Sonnenschein-Schule;10.242515;50.050378;Robert-Koch-Straße;3;0;Schweinfurt
+way/647048344;Celtis-Gymnasium;10.227741;50.046837;;;0;
+way/53385888;Dr.-Georg-Schäfer-Schule | Berufsschule I;10.199435;50.044859;Geschwister-Scholl-Straße;18;0;Schweinfurt
+node/12959442933;Dr.-Pfeiffer-Grundschule;10.205458;50.027591;Fuchsgasse;1;1;Schweinfurt
+way/53387284;Evang.-Luth. Fachakademie für Sozialpädagogik;10.191825;50.044677;Geschwister-Scholl-Straße;34;0;Schweinfurt
+node/3889498257;Fachschule für Heilerziehungspflege der GGSD;10.234505;50.036938;Carl-Zeiss-Straße;14;0;Schweinfurt
+node/10033865382;Franziskus-Schule Schweinfurt;10.231114;50.053535;Deutschhöfer Straße;22;0;Schweinfurt
+way/53033833;Frieden-Volksschule Schweinfurt | Friedensschule;10.223885;50.043305;Ludwigstraße;5;0;Schweinfurt
+way/1485453392;Friedrich-Fischer-Schule | Fachoberschule, Berufliche Oberschule;10.217149;50.046821;Goethestraße;5;0;Schweinfurt
+way/222961504;Friedrich-Rückert-Grundschule | Rückert-Grundschule;10.228563;50.040485;Gunnar-Wester-Straße;9;1;Schweinfurt
+way/203165029;Gartenstadtschule;10.216649;50.059731;Kleinflürleinsweg;38;0;Schweinfurt
+way/1465442018;Hans-Weinberger-Akademie;10.214909;50.020679;;;0;
+way/54222836;International School Mainfranken;10.199800;50.057629;Kalifornienstraße;1;0;Schweinfurt
+relation/446267;Julius-Kardinal-Döpfner-Schule | Kardinal Döpfner Schule;10.231207;50.053397;Deutschhöfer Straße;24;0;Schweinfurt
+relation/1603558;Kerschensteiner-Volksschule;10.244163;50.059600;Kerschensteinerstraße;4;0;Schweinfurt
+node/298289089;Kolping Bildungszentrum;10.218205;50.046803;;;0;
+node/579997655;Ludwig-Erhard-Berufsschule | Staatliche Berufsschule II;10.217432;50.045517;Ignaz-Schön-Straße;10;0;Schweinfurt
+node/11650371227;Maria-Theresia Berufsfachschule für Ernährung und Versorgung;10.225766;50.042933;;;0;
+way/141855201;Montessori-Schule;10.197862;50.044804;;;0;
+relation/1257785;Olympia-Morata-Gymnasium;10.212723;50.044547;Ignaz-Schön-Straße;9;0;Schweinfurt
+way/95919886;Paul-Maar Grundschule | ehemalige Körner-Grundschule;10.220781;50.046903;Körnerstraße;1;1;Schweinfurt
+way/1578002671;Paul-Maar-Grundschule;10.195738;50.051242;;;1;
+relation/536285;Pestalozzi-Förderschule;10.205490;50.027816;Fuchsgasse;1;0;Schweinfurt
+node/597835288;Private Wirtschaftsschule O. Pelzl;10.207975;50.035570;Wirsingstraße;7;0;Schweinfurt
+way/52026608;Schiller-Grundschule | Schillerschule;10.231651;50.053322;Deutschhöfer Straße;22;1;Schweinfurt
+way/127453653;Schule für Kranke;10.241842;50.050533;Gustav-Adolf-Straße;4;0;Schweinfurt
+relation/17554211;Staatliches Berufliches Schulzentrum Alfons Goppel | Berufsschule III | Staatliches Berufsbildungszentrum;10.193240;50.044955;Geschwister-Scholl-Straße;28-32;0;Schweinfurt
+way/53369511;Turnhalle 1 Albert-Schweitzer-Schule;10.200868;50.039378;;;0;
+way/389855252;Turnhalle 2 Albert-Schweitzer-Schule;10.200647;50.039672;;;0;
+way/53380482;Walther-Rathenau-Schulen;10.213700;50.044653;Ignaz-Schön-Straße;7;0;Schweinfurt
+node/298289082;Wilhelm-Sattler-Realschule;10.217682;50.046110;;;0;
+way/1292202111;Wilhelm-Sattler-Realschule und Ludwig-Erhardt-Berufsschule;10.217073;50.045730;;;0;

@@ -1,0 +1,28 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/7187386209;CJG Sankt Ansgar Schule;7.298318;50.795569;Siebengebirgsweg;25;0;Hennef (Sieg)
+relation/10168943;Carl-Reuther-Berufskolleg | CRBK;7.271428;50.777874;Fritz-Jacobi-Straße;20;0;
+way/370713417;Freie Christliche Grundschule Hennef;7.251820;50.782066;;;1;
+way/1463934790;Freie Schule Rhein-Sieg;7.261740;50.769784;;;1;
+way/724416157;GGS Gartenstraße (Haus D);7.275947;50.777009;;;0;
+way/184002607;GSG Grundschule am Steimel;7.368252;50.736799;Finkenweg;25;1;Hennef (Sieg)
+way/117617255;Gemeinschaftsgrundschule Gartenstraße | GGS Gartenstraße;7.276451;50.777449;Gartenstraße;17;1;
+way/123934137;Gemeinschaftsgrundschule Siegtal | GGS Siegtal;7.308593;50.774128;;;1;
+way/34234174;Gesamtschule Hennef Meiersheide;7.308964;50.768489;Meiersheide;20;0;Hennef (Sieg)
+way/254347062;Gesamtschule Hennef-West | Berufsschule Hennef;7.275321;50.777481;;;0;
+way/724416160;Gesamtschule Hennef-West | Kopernikus Realschule;7.275515;50.777082;;;0;
+way/63971161;Gesamtschule Hennef-West (Klasse 8-13) | GEHW | Kopernikus Realschule;7.273892;50.776471;Fritz-Jacobi-Straße;10;0;
+way/736213205;Gesamtschule Hennef-West (Klasse 8-13) | GEHW;7.274556;50.776801;;;0;
+way/724416158;Gesamtschule Hennef-West (Neubau);7.275670;50.777322;Gartenstraße;24;0;
+way/252551776;Gesamtschule Hennef-West (Stufen 5-7) | GEHW;7.268001;50.773876;Wehrstraße;80;0;
+way/860365036;Grundschule Hanftal;7.301898;50.767188;Hanftalstraße;33;1;Hennef (Sieg)
+way/120176469;Kastanienschule | GGS Obergemeinde / Stadt Hennef;7.274172;50.747605;;;0;
+way/252551778;Katholische Grundschule Wehrstraße | KGS Hennef;7.265883;50.773932;;;1;
+way/125830409;LANO-Standort Hennef;7.263753;50.770031;;;0;
+way/183158928;Regenbogenschule;7.307727;50.801909;;;0;
+way/120471606;Rhein-Sieg-Akademie | RSAK;7.274883;50.773927;Wehrstraße;143;0;Hennef (Sieg)
+way/120471706;Rhein-Sieg-Akademie - Gebäude I | RSAK;7.276183;50.774098;;;0;
+way/120471531;Rhein-Sieg-Akademie - Gebäude II | RSAK;7.277095;50.773311;Wehrstraße;12;0;Hennef (Sieg)
+way/120471568;Rhein-Sieg-Akademie - Gebäude III | RSAK;7.274577;50.773935;Wehrstraße;145;0;Hennef (Sieg)
+way/25985514;Richard-Schirrmann-Schule;7.314512;50.787849;;;0;
+way/82969285;Schule in der Geisbach;7.301412;50.767824;Hanftalstraße;33;1;Hennef (Sieg)
+way/38163745;Städtisches Gymnasium Hennef;7.273039;50.777604;Fritz-Jacobi-Straße;18;0;

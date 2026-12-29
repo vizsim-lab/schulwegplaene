@@ -1,0 +1,26 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/1058218009;Bildungszentrum Landkreis Wolfenbüttel;10.536117;52.160522;Harzstraße;;0;Wolfenbüttel
+way/123748882;Carl-Gotthard-Langhans-Schule - Berufsbildende Schulen des Landkreises Wolfenbüttel;10.523613;52.154910;;;0;
+node/12269297629;Dr. David Mansfeld - Schule;10.560951;52.184629;;;1;
+way/25075217;Erich-Kästner-Hauptschule;10.558432;52.156932;;;0;
+way/1034908969;Grundschule Fümmelse;10.479846;52.161215;Fümmelser Straße;65;1;Wolfenbüttel
+node/9705536336;Grundschule Groß Stöckheim;10.517616;52.174975;Gemeindeweg;4;1;Wolfenbüttel
+node/2493513835;Grundschule Halchter;10.549212;52.141336;Harzburger Straße;16;1;Wolfenbüttel
+way/70978657;Grundschule Harztorwall;10.539212;52.159827;Robert-Everlien-Platz;1;1;Wolfenbüttel
+way/395796841;Grundschule Karlstraße;10.541075;52.160675;;;1;
+way/206678036;Grundschule Salzdahlum;10.585425;52.198445;Braunschweiger Straße;6;1;
+way/125083547;Grundschule am Geitelplatz;10.560036;52.168931;Geitelplatz;5;1;Wolfenbüttel
+way/123748889;Gymnasium Große Schule;10.535277;52.165439;Rosenwall;12;0;
+way/514290214;Gymnasium im Schloss | GiS;10.528677;52.162486;Schloßplatz;13;0;Wolfenbüttel
+way/123748894;Henriette-Breymann-Gesamtschule | HBG;10.519390;52.158550;Ravensberger Straße;19;0;Wolfenbüttel
+way/755592066;IGS Wallstraße - Gymnasiale Oberstufe | Oberstufe Wallstraße;10.546053;52.160274;Lindener Straße;11a;0;Wolfenbüttel
+way/393422593;Integrierte Gesamtschule Wallstraße | IGS Wallstraße;10.543152;52.162565;Wallstraße;22-26;0;Wolfenbüttel
+way/208570817;Landesmusikakademie / Jugendgästehaus;10.527974;52.161421;Am Seeligerpark;1;0;Wolfenbüttel
+way/25075210;Leibniz-Realschule;10.559530;52.155798;Cranachstraße;5;0;Wolfenbüttel
+node/9723630610;Oskar Kämmer Schule;10.522797;52.157647;Wullenweberstraße;1a;0;Wolfenbüttel
+relation/3923803;Peter-Räuber-Schule;10.548370;52.159539;Lindener Straße;13;0;Wolfenbüttel
+node/922847557;Schule am Teichgarten;10.547135;52.160735;;;0;
+way/510264423;Schule am Teichgarten;10.547027;52.160104;;;0;
+way/123748913;Theodor-Heuss-Gymnasium | THG;10.525568;52.156811;Karl-von-Hörsten-Straße;7-9;0;Wolfenbüttel
+way/25075229;Wilhelm-Busch-Grundschule;10.560243;52.157188;Cranachstraße;3;1;Wolfenbüttel
+way/123723290;Wilhelm-Raabe-Schule;10.510832;52.159903;;;0;

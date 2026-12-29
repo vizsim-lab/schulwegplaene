@@ -1,0 +1,28 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/80444286;Adolf-Grimme-Gesamtschule;10.479077;51.901414;Bei der Eiche;5;0;Goslar
+way/80643412;Alte Schule;10.428316;51.904898;;;0;
+way/81129256;Berufsbildende Schule Am Stadtgarten | Berufsbildende Schulen Goslar -Am Stadtgarten- | BBS Am Stadtgarten | BBS 1 Goslar;10.426571;51.915076;Heinrich-Pieper-Straße;3-7;0;
+way/181478800;Berufsbildende Schulen Goslar-Baßgeige | BBS2 Baßgeige | BBS Baßgeige;10.421849;51.923314;Bornhardtstraße;14;0;Goslar
+node/3226638559;Christian-von-Dohm-Gymnasium | CvD;10.423714;51.922080;Bornhardtstraße;16;0;Goslar
+way/500033022;Grundschule;10.581676;51.959691;Wülperoder Straße;8;1;Goslar
+way/141508168;Grundschule Goetheschule;10.431705;51.906638;Kornstraße;91;1;Goslar
+way/647277947;Grundschule Goetheschule;10.431767;51.906853;Kornstraße;91;1;Goslar
+way/647277950;Grundschule Goetheschule;10.431654;51.906999;;;1;
+way/29237882;Grundschule Hahndorf;10.432305;51.953008;Wiesenweg;17;1;Goslar
+way/1034811709;Grundschule Immenrode;10.485400;51.960747;Am Kindergarten;4;1;Goslar
+node/1847030364;Grundschule Jerstedt;10.383057;51.952194;;;1;
+way/87606134;Grundschule Jürgenohl;10.441830;51.924772;Kösliner Straße;8;1;Goslar
+way/80519693;Grundschule Oker;10.483575;51.911437;Wolfenbütteler Straße;51;1;Goslar
+way/122788866;Grundschule Schillerschule;10.427894;51.918521;Hoher Brink;35;1;Goslar
+way/81114285;Grundschule Schillerschule;10.428366;51.918529;Hoher Brink;35;1;Goslar
+relation/5807539;Grundschule Sudmerberg;10.458943;51.915705;;;1;
+way/141509155;Grundschule Sudmerberg;10.458880;51.915705;;;1;
+node/727347217;Grundschule Vienenburg;10.564313;51.951321;;;1;
+way/104254933;Grundschule Worthschule;10.421453;51.907807;;;1;
+way/81188839;Grundschule Worthschule;10.421433;51.907796;Zehntstraße;25;1;Goslar
+way/80638710;Ratsgymnasium;10.425266;51.908583;Schilderstraße;10;0;Goslar
+node/3226638974;Realschule Goldene Aue;10.423512;51.922081;Bornhardtstraße;16;0;Goslar
+way/354877860;Sankt Jakobushaus;10.426778;51.911648;;;0;
+way/85729819;Schule am Harly;10.549046;51.957184;Stadionstraße;1;0;Goslar
+way/103200049;Siebensteinschule;10.479587;51.900495;Bei der Eiche;3;0;Goslar
+node/305410223;Vicco von Bülow Oberschule Vienenburg;10.550322;51.956150;Breslauer Straße;31;0;Goslar

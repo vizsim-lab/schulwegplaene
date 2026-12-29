@@ -1,0 +1,20 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/13149144056;Bildungszentrum Rheinfelden;7.786021;47.559874;Karl-Fürstenberg-Straße;13;0;Rheinfelden (Baden)
+node/14423298002;Christian-Heinrich-Zeller-Schule;7.808272;47.585352;Steigweg;1;0;Rheinfelden (Baden)
+way/54905333;Dinkelberg Schule;7.790352;47.600477;Wiesentalstraße;33;0;Rheinfelden (Baden)
+node/1794698212;Dinkelbergschule;7.756603;47.599230;;;0;
+node/14423298001;Dinkelbergschule Minseln;7.790451;47.600437;Wiesentalstraße;33;0;Rheinfelden (Baden)
+way/1126728658;Eichendorffschule;7.780814;47.566108;;;0;
+way/1393776177;Fridolinschule;7.748000;47.569451;;;0;
+way/133335906;Georg-Büchner-Gymnasium;7.776905;47.562059;Maurice-Sadorge-Straße;6;0;Rheinfelden (Baden)
+way/133335907;Gertrud-Luckner-Realschule;7.787604;47.564301;;;0;
+node/981397161;Gewerbeschule;7.781243;47.564089;;;0;
+way/1126728657;Goetheschule;7.782350;47.566578;;;0;
+way/133335909;Hans-Thoma-Schule;7.767682;47.555489;;;0;
+way/374413141;Hebelschule Nollingen Altbau;7.771553;47.573445;;;0;
+way/374413129;Hebelschule Nollingen Neubau;7.775721;47.570939;Neumattenweg;11;0;Rheinfelden (Baden)
+node/5333672921;Karl-Rolfus-Schule;7.729118;47.554866;Hauptstraße;1;0;Rheinfelden (Baden)
+way/1393223703;Scheffelschule;7.734874;47.553634;Bahnhofstraße;24;0;Rheinfelden (Baden)
+way/67153395;Schillerschule;7.790656;47.563500;;;0;
+node/8916714574;Schule Tüllinger Höhe - Beuggen;7.812873;47.580670;;;1;
+way/374413138;Spielplatz Hebelschule;7.775776;47.570628;;;0;

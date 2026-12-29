@@ -1,0 +1,16 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1490842175;Bismarckschule;7.334272;52.146549;Bismarckstraße;2;0;Steinfurt
+way/39009510;Bismarckschule (Grundschule);7.333827;52.146486;;;1;
+way/569089841;Dumter Schule;7.369992;52.115096;;12;0;Steinfurt
+way/32524823;Graf Ludwig Schule;7.321229;52.144363;Königsberger Straße;1;0;Steinfurt
+way/38894600;Gymnasium Arnoldinum;7.343552;52.154927;;;0;
+node/376036121;Hauptschule Steinfurt;7.348743;52.149824;;;0;
+way/669680893;Heinrich-Neuy Schule;7.394383;52.117165;Kaiser-Otto-Straße;5;0;Steinfurt
+way/297311988;Marienschule;7.397085;52.125885;Nikomedesstraße;6;0;Steinfurt
+way/192262703;Realschule am Buchenberg | RSB;7.392930;52.131158;Emsdettener Straße;46;0;Steinfurt
+way/1116962424;Regenbogenschule;7.401356;52.132871;;;0;
+way/294166896;Schulgelände Michael-Ende-Schule | Schulgelände Erich-Kästner-Schule;7.397702;52.111088;;;0;
+node/2641577579;Städtische Realschule Burgsteinfurt;7.348761;52.151930;Tecklenburger Straße;46;0;Steinfurt
+way/190337243;Städtisches Gymnasium Borghorst | GymBo;7.406198;52.127143;Herderstraße;6;0;Steinfurt
+way/197239712;Willibrord-Grundschule kath.;7.327074;52.142232;;;1;
+way/197239714;Willibrordschule;7.326467;52.142230;Kreuzstiege;23;0;Steinfurt

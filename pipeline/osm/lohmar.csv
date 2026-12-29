@@ -1,0 +1,9 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1325373800;GGS Lohmar Waldschule;7.216499;50.836083;Hermann-Löns-Straße;37;0;Lohmar
+way/55914611;GGS Wahlscheid;7.266274;50.895350;;;0;
+way/1260501414;Gemeinschaftsgrundschule Birk;7.272747;50.832245;Zur neuen Schule;1;1;Lohmar
+node/1325373827;Gesamtschule Lohmar;7.218259;50.836554;Hermann-Löns-Straße;35;0;Lohmar
+node/3699542309;Gesamtschule Lohmar;7.221401;50.845004;;;0;
+way/104199641;Gesamtschule Lohmar;7.221724;50.845507;Donrather Dreieck;8;0;Lohmar
+node/3523969493;Gymnasium Lohmar;7.222615;50.845890;Donrather Dreieck;;0;Lohmar
+way/111540895;Naturschule Aggerbogen;7.246835;50.891199;Am Aggerbogen;1;0;Lohmar

@@ -1,0 +1,41 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/93670870;Berufliches Ausbildungszentrum Esslingen;9.316267;48.740406;Urbanstraße;28;0;Esslingen am Neckar
+node/2756684629;Berufsausbildung;9.271316;48.743608;Palmwaldstraße;28;0;Esslingen
+way/836337264;Eichendorffschule;9.292784;48.727021;Eichendorffstraße;62;0;Esslingen am Neckar
+way/286435759;Elisabeth-Selbert-Realschule;9.289535;48.736699;Eberhard-Bauer-Straße;27;0;Esslingen am Neckar
+way/482540451;Elisabeth-Selbert-Realschule;9.289472;48.736666;Eberhard-Bauer-Straße;25;0;Esslingen
+node/9021295497;Freie Evangelische Schule Esslingen;9.274902;48.753618;;;0;
+way/169096387;Freie Waldorfschule Esslingen;9.288695;48.736329;Weilstraße;90;0;Esslingen
+node/559198010;Friedrich-Ebert-Schule;9.354927;48.720975;;;0;Esslingen
+way/838517518;Friedrich-Ebert-Schule / Käthe-Kollwitz-Schule;9.356296;48.720626;Steinbeisstraße;17;0;Esslingen am Neckar
+way/837850134;GMS Schule Innenstadt Esslingen;9.315547;48.734884;Blumenstraße;10;0;Esslingen am Neckar
+way/837806518;Georgii-Gymnasium;9.300971;48.742514;Lohwasen;1;0;Esslingen am Neckar
+way/836787448;Grundschule Hegensberg - Liebersbronn;9.337715;48.746324;Im Gehren;3;1;Esslingen am Neckar
+way/124806866;Grundschule Mettingen;9.279256;48.749716;;;1;
+way/838239139;Grundschule Pliensauschule;9.297531;48.734719;Breitenstraße;19;1;Esslingen am Neckar
+way/838549981;Grundschule Silcherschule;9.322892;48.737167;Urbanstraße;110;1;Esslingen am Neckar
+way/834703405;Grundschule St. Bernhardt;9.320876;48.746700;Bernhard-Denzel-Weg;9;1;Esslingen am Neckar
+way/188000602;Grundschule Sulzgries;9.292240;48.759218;;;1;
+way/838545768;Grundschule Zell;9.363442;48.725356;Mettenhaldenstraße;2;1;Esslingen am Neckar
+way/13622270;Hainbachschule;9.321545;48.754887;;;0;
+way/346608015;Herderschule;9.333637;48.730011;Hindenburgstraße;177;0;Esslingen am Neckar
+node/559198256;John F.-Kennedy-Schule;9.352699;48.721157;;;0;Esslingen
+way/838518632;John-F.-Kennedy-Schule;9.353013;48.721301;Steinbeisstraße;25;0;Esslingen am Neckar
+way/693946718;Katharinenschule;9.315618;48.739228;;;0;
+node/2629275206;KiSS Kindersportschule Esslingen;9.294368;48.758463;;;0;
+node/535858861;Käthe-Kollwitz-Schule;9.356103;48.721406;;;0;Esslingen
+way/835783547;Lerchenäckerschule;9.338081;48.738421;Potsdamer Straße;71-75;0;Esslingen am Neckar
+way/195409349;Medizinisch Technische Akademie;9.305858;48.741095;Kesselwasen;17;0;Esslingen am Neckar
+way/693946717;Mörike-Gymnasium;9.309745;48.736600;Neckarstraße;38;0;Esslingen am Neckar
+node/249283645;Pliensauschule;9.297362;48.734853;;;0;
+way/281905165;Privates Gymnasium Esslingen;9.324496;48.746431;;;0;
+way/642937479;Realschule Oberesslingen;9.339381;48.731404;Banatstraße;20;0;Esslingen am Neckar
+node/177368825;Rohräckerschule;9.307939;48.725502;Traifelbergstraße;2;0;Esslingen am Neckar
+way/161592658;Schelztor-Gymnasium;9.306602;48.754012;Barbarossastraße;85;0;Esslingen am Neckar
+way/838441470;Schillerschule Berkheim;9.323790;48.716146;Schulstraße;56;0;Esslingen am Neckar
+way/31727124;Schule Innenstadt;9.315354;48.734925;Blumenstraße;10;0;Esslingen am Neckar
+way/537354085;Seewiesenschule;9.310865;48.753058;Seracher Straße;;0;Esslingen am Neckar
+way/836136181;Sonderpädagogisches Bildungs- und Beratungszentrum Rohräckerschule;9.309107;48.725437;;;0;
+way/346608016;Theodor-Heuss-Gymnasium;9.341887;48.731363;Breslauer Straße;19;0;Esslingen am Neckar
+way/32126640;Waisenhofschule;9.305089;48.742710;Marktplatz;9;0;Esslingen am Neckar
+way/836309198;Zollberg Realschule;9.306353;48.727185;;;0;

@@ -1,0 +1,68 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/8531657717;Abendgymnasium Saarbrücken;7.000701;49.234480;Landwehrplatz;3;0;Saarbrücken
+way/111972551;Aschbachschule;6.911774;49.238175;;;0;
+way/996074598;Aschbachschule;6.910977;49.237833;;;0;
+way/125311573;Ausbildungszentrum AGV Bau Saar - Außenstelle;7.044079;49.222929;;;0;
+way/125315103;Ausbildungszentrum AGV Bau Saar - Zentrale;7.045334;49.224078;;;0;
+way/99234317;Deutsch-Französisches Gymnasium | DFG;7.016926;49.229845;Halbergstraße;112;0;Saarbrücken
+node/9925671938;Ecole Française de Sarrebruck | EFSD;7.016182;49.230170;;;1;
+node/2225222337;Erweiterte Realschule Herz-Jesu;7.067724;49.201294;;;0;
+way/1258856216;Europäische Schule Saarland;6.967611;49.240050;;;0;
+way/162141019;Freie Waldorfschule Saarbrücken;6.914448;49.258046;Schulstraße;11;0;Saarbrücken
+node/9998428023;Freiwillige Ganztagsgrundschule Klarenthal | Grundschule Saarbrücken-Klarenthal;6.898436;49.229481;;;1;
+way/123352261;Freiwillige Ganztagsgrundschule Max Ophüls – Am Rotenberg | Max-Ophüls-Grundschule, Standort Rotenberg | Grundschule Rotenberg;7.002215;49.237527;Schumannstraße;42;1;Saarbrücken
+way/31680564;Freiwillige Ganztagsgrundschule Ost | GS Ost;7.014498;49.231720;Halbergstraße;5;1;Saarbrücken
+way/366644542;Freiwillige Ganztagsgrundschule Rastpfuhl | Grundschule Rastpfuhl;6.965322;49.251297;Im Knappenroth;2;1;Saarbrücken
+way/400466562;Freiwillige Ganztagsgrundschule Saarbrücken-Folsterhöhe | Grundschule Heidenhübel;6.962077;49.216099;;;1;
+relation/11494144;Freiwillige Ganztagsgrundschule St. Arnual | Grundschule St. Arnual | Arnulfschule;7.016709;49.218590;Arnulfstraße;15;1;Saarbrücken
+way/125536039;Freiwillige Ganztagsgrundschule Wallenbaum;6.975870;49.241601;;;1;
+way/117631128;Freiwillige Ganztagsschule Plus Albert-Schweitzer-Schule;7.047873;49.268980;;;0;
+way/498254040;Friedrich-Joachim-Stengel-Schule;6.961550;49.252062;;;0;
+way/1083334492;Ganztagsgrundschule Saarbrücken Füllengarten;6.928944;49.246278;;;1;
+way/1003496351;Ganztagsgrundschule Saarbrücken-Scheidt;7.052878;49.248905;;;1;
+way/650298245;Gebundene Ganztagsgrundschule Dellengarten | GTGS Dellengarten;6.981107;49.231068;Dellengartenstraße;2;1;Saarbrücken
+way/125534652;Gebundene Ganztagsgrundschule Kirchberg;6.973491;49.241027;;;1;
+way/366644540;Gebundene Ganztagsgrundschule Rastpfuhl | Ganztagsgrundschule Rastpfuhl | GTGS Rastpfuhl;6.965882;49.251853;Im Knappenroth;4;1;Saarbrücken
+way/402650530;Gemeinschafts- und Gesamtschule Saarbrücken Ludwigspark | Erweiterte Realschule Im Ludwigspark;6.983945;49.245630;Ziegelstraße;17;0;Saarbrücken
+way/714739712;Gemeinschaftsausbildungsstätte Saarbrücken-Halberg;7.028780;49.214278;;;0;
+way/124014221;Gemeinschaftschule Saarbrücken-Bellevue | Gemeinschafts-/Gesamtschule Saarbrücken Bellevue;6.975882;49.226925;Am Hagen;30;0;Saarbrücken
+way/98704899;Gemeinschaftsschule Bruchwiese | Erweiterte Realschule Bruchwiese;7.008812;49.233717;Sachsenweg;8;0;Saarbrücken
+way/401626169;Gemeinschaftsschule Güdingen | Grund- und Erweiterte Realschule Güdingen;7.029658;49.200717;;;0;
+way/117635592;Gemeinschaftsschule Saarbrücken-Dudweiler;7.031671;49.275754;An der Mühlenschule;3;0;Saarbrücken
+way/98869160;Gesamtschule Rastbachtal;6.957730;49.246543;;;0;
+way/140061487;Grundschule;7.045271;49.182340;;;1;
+way/219084075;Grundschule Am Ordensgut;6.970493;49.230817;;;1;
+way/129101605;Grundschule Herrensohr / Jägersfreude (Theodor Heuss);7.010232;49.274697;;;1;
+way/125450263;Grundschule Hohe Wacht;6.985895;49.220850;Hohe Wacht;25;1;Saarbrücken
+way/366646156;Grundschule Rodenhof;6.985816;49.247182;;;1;
+way/444030750;Grundschule Saarbrücken Eschberg | freiwillige Ganztagsschule Eschberg;7.042467;49.236170;;;1;
+way/290579112;Grundschule Saarbrücken-Am Geisberg;7.066702;49.222047;Friedrich-Ebert-Straße;23;1;Saarbrücken
+node/11582510260;Grundschule St. Arnual;7.067567;49.201388;;;1;
+way/766638493;Grundschule Turmschule | Freiwillige Ganztagsgrundschule Dudweiler;7.037102;49.279250;;;1;
+way/877635147;Grundschule und Ganztagsgrundschule Saarbrücken-Brebach-Fechingen Wiedheck | Wiedheckschule;7.049322;49.212301;Peter-und-Paul-Straße;38;1;Saarbrücken
+way/31615407;Gymnasium am Rotenbühl | GAR;7.013282;49.242282;Neugrabenweg;66-90;0;Saarbrücken
+way/125500519;Gymnasium am Schloss | Städtisches Reform-Realgymnasium | Städtische Hindenburgschule | Städtisches Knabenrealgymnasium | Staatliches Knabengymnasium;6.992462;49.228785;Spichererbergstraße;15;0;Saarbrücken
+way/1037449009;Günter-Wöhe-Gymnasium für Wirtschaft | GWG;6.983734;49.232089;;;0;
+way/123071835;Günter-Wöhe-Schulen für Wirtschaft | GWS;6.984653;49.233180;;;0;
+way/125309721;Integrierte Montessori-Gesamtschule Saarbrücken;7.049886;49.225305;;;0;
+way/880065963;KBBZ Halberg;7.046160;49.206834;;;0;
+node/9998428024;Katharine-Weißgerber-Schule | Gemeinschaftsschule Saarbrücken-Klarenthal | KWS | Erweiterte Realschule Klarenthal | ERS Klarenthal;6.899308;49.229273;;;0;
+node/262213449;Katharine-Weißgerber-Schule – Außenstelle Gersweiler;6.922232;49.231405;;;0;
+way/41312039;Landesfeuerwehrschule des Saarlandes;6.956893;49.245528;Weißenburger Straße;17a;0;Saarbrücken
+way/117672335;Ludwigsgymnasium | LG;6.983596;49.233131;Stengelstraße;31;0;Saarbrücken
+way/556836792;Maria-Montessori-Grundschule;6.974753;49.257844;Am Hof;28;1;Saarbrücken
+way/99543808;Marienschule;6.981610;49.234528;;;0;
+way/220056793;"Max-Ophüls-Grundschule - Schulhaus Am Homburg | Grundschule Am Homburg (Dependance von „Max Ophüls"") | Rotenberg-Schule";7.008930;49.248666;;;1;
+way/98853797;Otto-Hahn-Gymnasium | OHG;7.001004;49.234838;Landwehrplatz;3;0;Saarbrücken
+way/69221859;SHG Bildung;6.953570;49.241100;Konrad-Zuse-Straße;3a;0;Saarbrücken
+way/514149227;Sankt-Barbara-Grundschule;6.913927;49.260801;Kirchstraße;1-3;1;Saarbrücken
+way/784131477;Schule in den Grasgärten - Förderschule Lernen;6.915305;49.247883;;;0;
+way/192232248;Sozialpflegerisches Berufsbildungszentrum Saarbrücken | SBBZ;7.004329;49.235856;;;0;
+way/231601441;Staatliche Förderschule soziale Entwicklung | Staatliche Schule für Erziehungshilfe;6.953115;49.276671;;;0;
+way/204676964;Technisch-Gewerbliches Berufsbildungszentrum I & II | Mügelsbergschule | TGBBZ I & II;7.001138;49.239453;;;0;
+relation/1388058;Technisch-gewerbliches Berufsbildungszentrum 2 Saarbrücken — Außenstelle Malstatt | TGBBZ2;6.967649;49.239593;;;0;
+way/99234318;Weyersberg-Schule;6.947610;49.243005;;;1;
+way/98704909;Willi-Graf-Schulen;7.007661;49.235426;Sachsenweg;3;0;Saarbrücken
+way/96785694;Wirtschaftswissenschaftliches Gymnasium / Saarland Kolleg;6.958135;49.247362;Rheinstraße;95;0;Saarbrücken
+way/31619657;ehemalige Grundschule;7.099026;49.188402;;;1;
+node/10008262672;taylorix, Niederlassung Saarbrücken;7.025880;49.224664;Brebacher Landstraße;9;0;

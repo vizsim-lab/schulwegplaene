@@ -1,0 +1,82 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/182652300;4. Aachener Gesamtschule;6.086798;50.780631;Sandkaulstraße;75;0;Aachen
+way/372086692;4. Aachener Gesamtschule;6.089499;50.779824;Heinzenstraße;19;0;Aachen
+way/32130284;Amos Comenius Gymnasium;6.098091;50.766309;Kurbrunnenstraße;6;0;Aachen
+way/84291517;Annaschule;6.081318;50.772974;Jesuitenstraße;18,20;1;Aachen
+node/576564314;Anne-Frank-Gymnasium | AFG;6.051480;50.804875;Hander Weg;89;0;Aachen
+way/454478211;Berufskolleg für Gestaltung und Technik | Berufskolleg für Gestaltung und Technik der StädteRegion Aachen | BK GuT | GuT;6.123646;50.788655;Neuköllner Straße;15;0;Aachen
+way/84744584;Berufskolleg für Wirtschaft und Verwaltung | BWV;6.094277;50.770867;Lothringerstraße;10;0;Aachen
+way/79197939;Bischöfliche Marienschule;6.092040;50.772640;Harscampstraße;45;1;Aachen
+way/157819258;Bischöfliches Pius-Gymnasium;6.084459;50.752894;Eupener Straße;158;0;Aachen
+way/103017862;Couven-Gymnasium;6.071285;50.763303;Lütticher Straße;111a;0;Aachen
+node/6772262641;David-Hirsch-Schule;6.053184;50.804377;Hander Weg;95;1;Aachen
+node/1418349027;Domsingschule;6.083073;50.775338;Ritter-Chorus-Straße;1-4;1;Aachen
+way/182651839;Einhard-Gymnasium;6.092643;50.756730;Robert-Schuman-Straße;4;0;Aachen
+way/157514060;Freie Waldorfschule Aachen;6.075849;50.760723;Anton-Kurze-Allee;10;1;Aachen
+way/432406652;Gemeinschaftsgrundschule Am Haarbach;6.128704;50.794887;Haarbachtalstraße;10;1;Aachen
+way/428716221;Gemeinschaftsgrundschule Am Höfling | GGS Am Höfling;6.099694;50.760692;Am Höfling;14;1;Aachen
+way/131475357;Gemeinschaftsgrundschule Brander Feld;6.152191;50.749063;Schagenstraße;40;1;Aachen
+way/342729752;Gemeinschaftsgrundschule Brühlstraße;6.151116;50.779547;Brühlstraße;2;1;Aachen
+way/115828753;Gemeinschaftsgrundschule Driescher Hof;6.143597;50.753098;Gleiwitzer Straße;10;1;Aachen
+way/31574678;Gemeinschaftsgrundschule Düppelstraße | GGS Düppelstraße | Katholische Grundschule Düppelstraße;6.114283;50.775603;Düppelstraße;19;1;Aachen
+way/182729075;Gemeinschaftsgrundschule Gut Kullen;6.041462;50.771312;Philipp-Neri-Weg;12;1;Aachen
+way/28879770;Gemeinschaftsgrundschule Laurensberg;6.052067;50.802747;Vetschauer Straße;2;1;Aachen
+way/148076488;Gemeinschaftsgrundschule Malmedyer Straße;6.091336;50.758999;Malmedyer Straße;12;1;Aachen
+way/539235535;Gemeinschaftsgrundschule Oberforstbach;6.141659;50.722907;Oberforstbacher Straße;332;1;Aachen
+way/342714011;Gemeinschaftsgrundschule Richterich;6.057554;50.815362;Grünenthaler Straße;2;1;Aachen
+way/159708275;Gemeinschaftsgrundschule Richterich, katholischer Teilstandort Horbach;6.043140;50.832358;Oberdorfstraße;11;1;Aachen
+way/24763539;Gemeinschaftsgrundschule Schönforst;6.135548;50.767159;Schwalbenweg;4;1;Aachen
+way/170698851;Gemeinschaftsgrundschule Vaalserquartier;6.028263;50.768479;Keltenstraße;19,21;1;Aachen
+way/539235538;Gemeinschaftsgrundschule Walheim;6.176278;50.706671;Kirchberg;14;1;Aachen
+way/481355583;Gemeinschaftshauptschule Aretzstraße;6.103506;50.775838;Aretzstraße;10-20;0;Aachen
+way/31862395;Gemeinschaftshauptschule Drimborn;6.118259;50.763119;Obere Drimbornstraße;50;0;Aachen
+way/115990087;Gemeinschaftshauptschule Drimborn, Teilstandort Ankommensklassen;6.099988;50.789212;Alkuinstraße;40;0;Aachen
+way/86222091;Gerlachschule;6.076737;50.769952;Gerlachstraße;7;1;Aachen
+relation/3125137;Gesamtschule Brand;6.153247;50.750403;Rombachstraße;99;0;Aachen
+way/25615024;Geschwister-Scholl-Gymnasium;6.122643;50.775840;Stolberger Straße;200;0;Aachen
+way/83726798;Grundschule am Fischmarkt;6.082451;50.773948;Jesuitenstraße;8;1;Aachen
+way/319902809;Gymnasium St. Leonhard;6.082850;50.772830;Jesuitenstraße;9;0;Aachen
+node/317435877;Heinrich-Heine-Gesamtschule | HHG;6.049850;50.804629;Hander Weg;89;0;Aachen
+way/54682933;Hugo-Junkers-Realschule;6.106340;50.777940;Bischofstraße;21;0;Aachen
+way/26220234;Inda-Gymnasium;6.177468;50.725392;Gangolfsweg;52;0;Aachen
+way/224161682;Janusz-Korczak-Schule;6.042422;50.772198;Neuenhofer Weg;21a;1;Aachen
+way/413961120;Kaiser-Karls-Gymnasium;6.082021;50.776992;Augustinerbach;7;0;Aachen
+way/115861033;Karl-Kuck-Schule;6.161911;50.753116;Karl-Kuck-Straße;35;1;Aachen
+way/104717361;Katholische Grundschule Am Römerhof;6.109828;50.759665;Am Römerhof;31;1;Aachen
+way/167589133;Katholische Grundschule Auf der Hörn;6.059449;50.780178;Ahornstraße;60;1;Aachen
+way/327087220;Katholische Grundschule Beeckstraße;6.093798;50.773809;Beeckstraße;15;1;Aachen
+way/51425993;Katholische Grundschule Bildchen;6.048496;50.739640;Hauseter Weg;1;1;Aachen
+way/409264170;Katholische Grundschule Birkstraße;6.163131;50.782452;Birkstraße;6;1;Aachen
+way/425932395;Katholische Grundschule Feldstraße | KGS Feldstraße;6.115516;50.791778;Feldstraße;59;1;Aachen
+way/496296251;Katholische Grundschule Forster Linde;6.131589;50.759765;Lintertstraße;68;1;Aachen
+way/131516207;Katholische Grundschule Hanbruch;6.068758;50.768873;Hanbrucher Straße;29;1;Aachen
+way/504250564;Katholische Grundschule Höfchensweg;6.080936;50.753368;Höfchensweg;44;1;Aachen
+way/539235539;Katholische Grundschule Kornelimünster;6.181175;50.730445;Abteigarten;15;1;Aachen
+way/34976291;Katholische Grundschule Luisenstraße;6.101748;50.771152;Luisenstraße;42;1;Aachen
+way/196635005;Katholische Grundschule Marktschule;6.162444;50.748220;Marktstraße;25;1;Aachen
+way/539444766;Katholische Grundschule Passstraße;6.098901;50.780435;Passstraße;10;1;Aachen
+way/25423144;Katholische Grundschule Verlautenheide;6.151500;50.797176;Heider-Hof-Weg;12;1;Aachen
+way/432408092;Kleebachschule Abteilung Lindenstraße;6.157385;50.772926;Lindenstraße;91;1;Aachen
+way/435782660;Kleebachschule Abteilung Von-Coels-Straße;6.156670;50.776585;Von-Coels-Straße;162;1;Aachen
+way/420326063;Käthe-Kollwitz-Schule;6.096205;50.756653;Bayernallee;6;0;Aachen
+way/432406934;Lindenschule;6.130688;50.796752;Tonbrennerstraße;2;1;Aachen
+way/25361044;Luise-Hensel-Realschule;6.102161;50.764203;Im Gillesbachtal;35;0;Aachen
+way/25361251;Maria-Montessori-Gesamtschule;6.104356;50.766152;Bergische Gasse;18;0;Aachen
+way/169170292;Martin Luther King-Schule;6.114385;50.784919;Talbotstraße;20;0;Aachen
+way/17247055;Mies-van-der-Rohe-Schule;6.123006;50.789573;Neuköllner Straße;17;0;Aachen
+way/902250818;Montessori Grundschule Eilendorf;6.135006;50.777995;Barbarastraße;1-3;1;Aachen
+way/54657581;Montessori-Grundschule Mataréstraße;6.122555;50.769519;Mataréstraße;11;1;Aachen
+way/425969397;Montessori-Schule Reumontstraße;6.079865;50.766748;Reumontstraße;52;1;Aachen
+way/359398923;Parzival-Schule Aachen;6.075117;50.760132;Aachener-und-Münchener-Allee;5;1;Aachen
+relation/8248789;Paul-Julius-Reuter-Berufskolleg für Wirtschaft und Verwaltung;6.093254;50.773035;Beeckstraße;23-25;0;Aachen
+way/412368189;Peter-Härtling-Schule | Städtische Förderschule Elsassstraße;6.120135;50.775440;Elsassstraße;94;1;Aachen
+way/182652189;Rhein-Maas-Gymnasium;6.086655;50.757616;Rhein-Maas-Straße;2;0;Aachen
+way/425919983;Schule Eintrachtstraße;6.104352;50.779184;Eintrachtstraße;3;0;Aachen
+way/90133797;Schule am Lousberg;6.084314;50.781539;Saarstraße;66;1;Aachen
+way/24764274;Schule am Rödgerbach, Städtische Förderschule;6.139518;50.764312;Sonnenscheinstraße;1;1;Aachen
+way/90133796;St. Ursula Gymnasium;6.083809;50.780420;Bergdriesch;32-36;0;Aachen
+way/277370716;Städtische Gemeinschaftsschule Michaelsbergstraße;6.095692;50.764024;Michaelsbergstraße;14-22;0;Aachen
+way/117738081;Viktor Frankl Schule;6.099985;50.754971;Kalverbenden;89;1;Aachen
+way/79530448;Viktoriaschule;6.096177;50.768165;Warmweiherstraße;4-8;0;Aachen
+node/11773225116;Vincerola - Montessori Grundschule;6.044504;50.784762;Campus-Boulevard;60;1;Aachen
+node/6772262639;dreieins-Grundschule;6.053263;50.803885;Hander Weg;95;1;Aachen

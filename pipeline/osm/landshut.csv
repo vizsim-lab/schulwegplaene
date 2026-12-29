@@ -1,0 +1,44 @@
+osm;namen;lon;lat;strasse;nummer;grundschule
+node/1888844302;1. Bayerische Fleischerschule;12.140165;48.563293;Straubinger Straße;18;0
+way/220951217;Berufliche Schulen Schönbrunn;12.198054;48.559694;Am Lurzenhof;5;0
+node/13827394654;Berufsschule I;12.142914;48.539243;Luitpoldstraße;26;0
+node/6685204266;Fachakademie für Sozialpädagogik;12.148127;48.541634;Bismarckplatz;14;0
+way/1456011273;Grundschule Berg;12.158900;48.526492;Weinzierlstraße;38;1
+way/384715017;Grundschule Carl-Orff;12.130794;48.535700;Lortzingweg;8;1
+way/114814287;Grundschule Konradin Auloh;12.205188;48.564276;Sankt-Vinzenz-Platz;4;1
+way/1578340654;Grundschule Nord-West;12.124227;48.546995;;;1
+node/6685204263;Grundschule Seligenthal;12.148536;48.542480;Bismarckplatz;14;1
+node/2503800934;Grundschule St. Nikola;12.145699;48.540676;Nikolastraße;2;1
+way/388402618;Grundschule St. Peter und Paul;12.167927;48.541438;Niedermayerstraße;14;1
+way/186001430;Grundschule St. Wolfgang;12.133234;48.553753;Weilerstraße;19;1
+node/6685204264;Gymnasium Seligenthal;12.147623;48.541933;Bismarckplatz;14;0
+way/1027286771;Hans-Carossa-Gymnasium | HCG;12.159490;48.536036;Freyung;630a;0
+way/384714794;Hans-Leinberger-Gymnasium;12.125651;48.542332;;;0
+relation/18725219;Hauptschule St. Wolfgang;12.132666;48.553980;Weilerstraße;21;0
+way/856457780;Karl-Heiß-Grundschule;12.141575;48.527199;Neue Bergstraße;4;1
+node/9966705406;Keramikerschule;12.161043;48.536710;Marienplatz;8;0
+node/4581225680;LOS Lesen und Schreiben;12.153995;48.534785;Neustadt;498;0
+way/725909460;Mittelschule Landshut-Schönbrunn;12.185476;48.546187;Am Schallermoos;15;0
+node/2503800935;Mittelschule St. Nikola;12.145181;48.541018;Nikolastraße;2;0
+way/384714196;Pestalozzi-Schule;12.126943;48.541248;Jürgen-Schumann-Straße;18;0
+way/772880044;Seligenthal;12.146733;48.542311;Bismarckplatz;14;0
+way/158252078;Sonderpädagogisches Förderzentrum Landshut;12.189471;48.548838;Schulstraße;3;0
+node/13827515911;Staatl. Berufsfachschule für Ernährung und Versorgung Landshut;12.197817;48.559861;Am Lurzenhof;5;0
+node/13827394655;Staatl. Berufsfachschule für techn. Assistenten für Informatik | Berufsfachschule für Informatik;12.143039;48.539047;Luitpoldstraße;26;0
+node/13827383766;Staatl. Schule für Kranke im RBZ Niederbayern;12.133291;48.536698;Prof.-Buchner-Straße;22;0
+node/13827515912;Staatliche Berufsfachschule für Kinderpflege;12.197998;48.559796;Am Lurzenhof;5;0
+way/227396356;Staatliche Berufsoberschule Landshut;12.144353;48.539261;Papiererstraße;27;0
+node/13827515915;Staatliche Berufsoberschule für Agrarwirtschaft, Bio- und Umwelttechnologie sowie Sozialwesen;12.198550;48.559599;;;0
+way/1266353674;Staatliche Berufsschule;12.143572;48.539399;;;0
+way/142178308;Staatliche Berufsschule 2 Landshut;12.132063;48.555278;Weilerstraße;25;0
+node/13827515913;Staatliche Berufsschule IV für Agrarwirtschaft;12.198165;48.559738;Am Lurzenhof;5;0
+node/13827515916;Staatliche Fachakademie für Sozialpädagogik;12.198714;48.559539;;;0
+node/9966705405;Staatliche Fachoberschule Landshut;12.161031;48.537485;Marienplatz;11;0
+node/13827515914;Staatliche Fachoberschule für Agrarwirtschaft, Bio- und Umwelttechnologie (ABU) sowie Gesundheit;12.198357;48.559670;Am Lurzenhof;5;0
+way/143239592;Staatliche Fachschule (Technikerschule) für Maschinenbautechnik | Maschinenbauschule Landshut;12.162057;48.537678;Marienstraße;1;0
+way/925852474;Staatliche Realschule Landshut;12.110178;48.541299;;;0
+way/100352622;Staatliche Wirtschaftsschule Landshut;12.122056;48.547096;Parkstraße;41;0
+node/4207213495;Ursulinen-Realschule-Landshut;12.155439;48.537669;Regierungsplatz;537a;0
+node/10136227309;Waldorfschule;12.132601;48.563395;Im Spitalfeld;2;0
+node/6685204265;Wirtschaftsschule Seligenthal;12.147611;48.542203;Bismarckplatz;14;0
+way/217813173;ehem. Martinsschule;12.153366;48.534076;Neustadt;474;0

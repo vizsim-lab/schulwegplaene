@@ -1,0 +1,14 @@
+# Schulwegpläne in Hamburg – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: hamburg
+  ags: "02000000"
+  name: Hamburg
+  lage: [9.993, 53.5507]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://geoportal-hamburg.de/schulinfosystem/?isinitopen=SchoolRoutePlanning
+  hinweis: >-
+    Schulwegroutenplaner im Schulinfosystem der Stadt, er zeigt für eine Adresse einen Weg zur
+    Schule. Gedruckte Pläne soll es in den Sekretariaten der Grundschulen geben, das steht nur in
+    einer Quelle aus zweiter Hand. Dazu Pläne zweier Schulen.

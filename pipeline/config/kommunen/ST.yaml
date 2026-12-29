@@ -1,0 +1,22 @@
+# Schulwegpläne in Sachsen-Anhalt – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: halle
+  ags: "15002000"
+  name: Halle (Saale)
+  lage: [11.9795, 51.4816]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.gruene-fraktion-halle.de/2011/08/26/bereitstellung-von-schulwegplaenen-auf-der-staedtischen-internetseite/
+  hinweis: >-
+    2011 beantragt, die Pläne ins Netz zu stellen; heutiger Stand offen.
+
+- code: merseburg
+  ags: "15088220"
+  name: Merseburg
+  lage: [11.9928, 51.3544]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

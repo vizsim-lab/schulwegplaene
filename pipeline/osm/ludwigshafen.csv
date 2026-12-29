@@ -1,0 +1,55 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/741066594;Adolf-Diesterweg-Schule;8.364385;49.490470;;;0;
+way/293680065;Albert-Einstein-Schule;8.421940;49.495883;;;0;
+way/294308265;Albert-Einstein-Schule;8.405494;49.492038;;;0;
+way/294389952;Albert-Schweitzer-Schule;8.431748;49.471159;;;0;
+way/28138861;Alfred-Delp-Schule;8.371723;49.456344;;;0;
+node/9991875773;Anna-Freud-Schule - Außenstelle Hochfeldschule;8.407247;49.461622;;;0;
+relation/12454475;Anne-Frank-Realschule plus;8.425835;49.477655;Bruchwiesenstraße;310;0;Ludwigshafen am Rhein
+way/688820115;Astrid-Lindgren-Schule;8.326402;49.472463;;;0;
+way/642082253;Berufsbildende Schule;8.421866;49.469673;;;0;
+way/200033018;Berufsbildende Schule Naturwissenschaften;8.421904;49.469153;Franz-Zang-Straße;3, 5, 7;0;Ludwigshafen am Rhein
+way/200033019;Berufsbildende Schule Technik 1 und 2;8.422078;49.470112;Franz-Zang-Straße;3, 5, 7;0;Ludwigshafen am Rhein
+way/107571550;Berufsbildende Schule Wirtschaft 1;8.451515;49.474683;;;0;
+way/1484168608;Berufsbildende Schule Wirtschaft II Ludwigshafen | BBS W2;8.448180;49.480453;;;0;
+way/411767041;Berufsbildungs- und Technologiezentrum Ludwigshafen;8.408641;49.476015;;;0;
+way/75117776;Brüder-Grimm-Schule;8.452183;49.475893;;;0;
+way/294389956;Carl-Bosch-Gymnasium;8.441745;49.483080;;;0;
+way/294389960;Erich Kästner-Schule;8.440114;49.480660;;;0;
+way/208913129;Ernst-Reuter-Schule;8.411018;49.454491;;;0;
+node/10112086362;Freilandklassenzimmer;8.428235;49.484174;;;0;
+way/1321662344;Förderschule Schillerschule Mundenheim;8.426914;49.459262;Rheingönheimer Straße;103;0;Ludwigshafen am Rhein
+way/1508164918;Förderschule Schillerschule Mundenheim;8.425742;49.457964;;;0;
+way/998967310;Georgens-Schule;8.372008;49.503418;;;0;
+node/662800985;Geschwister-Scholl-Gymnasium;8.452332;49.473462;Friedrich-Heene-Straße;9-11;0;Ludwigshafen am Rhein
+way/298126146;Goethe-Mozart-Schule;8.399199;49.521006;;;0;
+way/293680061;Goetheschule Nord;8.430656;49.488318;Goethestraße;19;0;Ludwigshafen am Rhein
+way/326489161;Grundschule Gräfenauschule;8.437930;49.486418;Von-der-Tann-Straße;37;1;Ludwigshafen am Rhein
+way/376351254;Grundschule In der Langgewann;8.358480;49.494005;;;1;
+way/408145179;Grundschule Pfingstweide;8.387352;49.538651;;;1;
+way/1110462915;Grundschule Schillerschule Mundenheim;8.426089;49.459333;Rheingönheimer Straße;103;1;Ludwigshafen am Rhein
+way/1090889118;Hochfeldschule;8.407038;49.461529;;;0;
+way/114659750;Integrierte Gesamtschule Edigheim;8.380394;49.529514;;;0;
+way/470501968;Integrierte Gesamtschule Ernst Bloch;8.365967;49.485647;;;0;
+way/28846706;Integrierte Gesamtschule Gartenstadt;8.403048;49.468336;;;0;
+way/1106253203;Jugendverkehrsschule Wilhelm-Leuschner;8.406128;49.492145;;;0;
+way/689046573;Karl-Kreuter-Schule;8.373670;49.504193;;;0;
+way/1340233493;Kinderhort Don Bosco;8.427633;49.481204;;;0;
+way/1090328135;LUKAS-Schule;8.422465;49.478825;;;0;
+way/114658703;Lessingschule;8.391688;49.530011;;;0;
+way/293680063;Luitpoldschule;8.411956;49.497986;;;0;
+way/288197972;Max-Planck-Gymnasium;8.423567;49.494317;;;0;
+way/1081655532;Mosaikschule;8.363632;49.485393;;;0;
+way/256949773;Mozartschule Rheingönheim;8.416799;49.446626;;;0;
+way/28846707;Niederfeldschule;8.405401;49.468820;;;0;
+way/337346706;Realschule plus am Ebertpark;8.423712;49.488711;;;0;
+way/1106491127;Rupprechtschule;8.421324;49.495548;;;0;
+way/1095306094;Schillerschule Oggersheim;8.372951;49.493418;;;0;
+way/1095305413;Schloss-Schule;8.379125;49.493226;;;0;
+way/209233002;Schule;8.451899;49.473559;;;0;
+way/185590933;Schule an der Blies;8.417986;49.475580;Krummlachstraße;10;0;Ludwigshafen am Rhein
+way/185592722;Schule an der Blies;8.418272;49.475363;;;0;
+way/1105584519;Schulzentrum Mundenheim;8.432148;49.464688;;;0;
+relation/12454474;Theodor-Heuss-Gymnasium;8.426846;49.478164;Freiastraße;10;0;Ludwigshafen am Rhein
+way/114658459;Wilhelm-von-Humboldt-Gymnasium;8.383214;49.529368;;;0;
+way/124269529;Wittelsbachschule;8.445539;49.474569;;;0;

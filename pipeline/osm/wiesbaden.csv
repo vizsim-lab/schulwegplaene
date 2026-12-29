@@ -1,0 +1,120 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/1228959969;Abendgymnasium;8.257746;50.066111;;;0;
+way/1228963319;Adalbert-Stifter-Schule;8.260860;50.060207;Brunhildenstraße;2;1;Wiesbaden
+way/1063179601;Adolf-Reichwein-Schule;8.267487;50.118336;Trompeterstraße;51;1;Wiesbaden
+node/1726390804;Agnes-Neuhaus-Schule;8.229566;50.088234;Platter Straße;72-80;0;Wiesbaden
+way/1096069215;Albert-Schweitzer-Schule;8.303394;50.014530;;;0;
+way/1001538638;Alexej-von-Jawlensky-Schule | IGS Alexej von Jawlensky | AvJ;8.192349;50.068971;Hans-Böckler-Straße;1;0;Wiesbaden
+way/25837946;Alfred-Delp-Schule;8.163983;50.067758;Alfred-Delp-Straße;53;1;Wiesbaden
+way/193101384;Amelia Earhart Schule;8.249816;50.080259;;;1;
+way/120648305;Anton-Gruner-Schule;8.238888;50.087442;Lehrstraße;10;1;Wiesbaden
+way/1099612156;Aukamm Elementary School;8.273597;50.093386;Schleswigstraße;21;1;Wiesbaden
+way/39093585;BTZ I Karl-Schöppler-Haus;8.259128;50.065181;Brunhildenstraße;108-110;0;Wiesbaden
+way/113811843;Bertha-von-Suttner-Schule;8.273222;50.020676;;;0;
+relation/1970622;Blücherschule;8.226610;50.080967;;;0;
+way/145799104;Blücherschule;8.226610;50.080967;Blücherplatz;1;1;Wiesbaden
+way/38982197;Brückenschule;8.261280;50.059485;Brunhildenstraße;2;0;Wiesbaden
+node/255129749;Brüder-Grimm-Schule;8.297631;50.005321;Schiersteiner Straße;34;1;Wiesbaden
+way/1001538639;Carl-von-Ossietzky-Schule;8.203790;50.081488;Carl-von-Ossietzky-Straße;2a;0;Wiesbaden
+node/3222629220;Carlo-Mierendorff-Schule;8.306424;50.002979;;;0;
+way/369717269;Carlo-Mierendorff-Schule;8.307798;50.003285;Herrenstraße;70;0;Wiesbaden
+way/160588263;Comeniusschule;8.227166;50.088624;Schaperstraße;23;0;Wiesbaden
+way/382076349;Diesterwegschule;8.229067;50.062799;Waldstraße;52;1;Wiesbaden
+way/32647876;Diltheyschule;8.220612;50.083808;Georg-August-Straße;16;0;Wiesbaden
+way/436629943;EVIM Campus Klarenthal;8.195819;50.096809;Am Kloster Klarenthal;7a;0;Wiesbaden
+way/102427237;Elisabeth-Selbert-Schule;8.197500;50.068294;;;0;
+way/145343175;Elly-Heuss-Schule;8.235392;50.079472;Platz der Deutschen Einheit;2;0;Wiesbaden
+relation/1945075;Erich-Kästner-Schule;8.191942;50.043029;Zehntenhofstraße;20;0;Wiesbaden
+way/144450797;Erich-Kästner-Schule;8.191942;50.043029;Zehntenhofstraße;20;0;Wiesbaden
+way/1149832696;Ernst-Göbel-Schule;8.303593;50.096162;;;1;
+way/447166627;Europa-Schule Dr. Obermayr e.V.;8.283131;50.061662;Berliner Straße;150;0;Wiesbaden
+way/1062930504;Frankfurt International School;8.310791;50.134646;Rudolf-Dietz-Straße;14;0;Wiesbaden
+way/118469749;Freie Christliche Schule Wiesbaden;8.181723;50.092543;Finkenweg;2;0;Wiesbaden
+way/373514221;Freie Waldorfschule Wiesbaden;8.225556;50.043602;Albert-Schweitzer-Allee;40;0;Wiesbaden
+way/624258322;Freiherr-vom-Stein-Schule Wiesbaden;8.244692;50.042662;Ludwig-Beck-Straße;1;0;Wiesbaden
+way/1228959970;Friedrich-List-Schule;8.256987;50.066916;;;0;
+way/35781446;Friedrich-Ludwig-Jahn-Schule;8.234741;50.076223;Karlstraße;21-25;1;Wiesbaden
+way/25704148;Friedrich-von-Bodelschwingh-Schule;8.220548;50.058044;Pörtschacher Straße;12;0;Wiesbaden
+way/254962445;Friedrich-von-Schiller-Schule;8.220000;50.074206;Lorcher Straße;10;1;Wiesbaden
+way/1189620441;Fritz-Gansberg-Schule;8.259629;50.079883;Moltkering;15a;1;Wiesbaden
+relation/1948822;Gerhart-Hauptmann-Schule;8.220669;50.078676;Manteuffelstraße;12;0;Wiesbaden
+way/143855831;Gerhart-Hauptmann-Schule;8.220669;50.078676;;;0;
+way/143890988;Geschwister-Scholl Schule;8.204061;50.088257;;;0;
+relation/1949188;Geschwister-Scholl-Schule;8.204061;50.088257;Geschwister-Scholl-Straße;2;1;Wiesbaden
+way/1189913744;Goetheschule;8.240751;50.037309;Goethestraße;6;1;Wiesbaden
+way/234338185;Grundschule Bierstadt;8.279270;50.082671;Poststraße;37;1;Wiesbaden
+way/1300171861;Grundschule Breckenheim;8.364279;50.084248;;;1;
+way/561785714;Grundschule Nordenstadt;8.341017;50.062736;;;1;
+relation/17815058;Grundschule Sauerland;8.209251;50.063210;Föhrer Straße;78;1;Wiesbaden
+way/700106050;Grundschule Schelmengraben;8.192394;50.070064;Karl-Arnold-Straße;14;1;Wiesbaden
+way/35867376;Grundschule und Kita;8.217491;50.072349;;;1;
+way/113792907;Gustav-Stresemann-Schule;8.281011;50.012232;Ludwigsplatz;14;1;Wiesbaden
+way/760489545;Gustav-Stresemann-Schule, Außenstelle Pavillon;8.289159;50.008855;In der Witz;10a;0;Mainz-Kastel
+way/57402556;Gutenbergschule;8.236627;50.070089;Mosbacher Straße;1;0;Wiesbaden
+way/111609491;Gymnasium am Mosbacher Berg | GMB;8.239359;50.062389;Mosbacher Straße;57-59;0;Wiesbaden
+relation/6667965;Hafenschule;8.197541;50.044251;;;1;
+way/102542568;Hafenschule;8.194759;50.043106;Zehntenhofstraße;6;1;Wiesbaden
+way/442563267;Hafenschule, Außenstelle;8.200703;50.045663;;;0;
+node/3363549600;Haupteingang Freie Waldorfschule Wiesbaden;8.228458;50.043133;;;0;
+node/560780723;Helen-Keller-Schule;8.200146;50.076448;Landgrabenstraße;9;0;Wiesbaden
+way/144464521;Helene-Lange-Schule;8.257367;50.075304;Langenbeckstraße;6-18;0;Wiesbaden
+way/519144358;Hermann-Ehlers-Schule;8.296752;50.061266;Tempelhofer Straße;57;0;Wiesbaden
+way/1081846499;Hessenkolleg Wiesbaden;8.238707;50.068471;Alexandrastraße;6-8;0;Wiesbaden
+way/1221719752;Humboldt-Schule;8.239261;50.066319;Mosbacher Straße;36;0;Wiesbaden
+way/254962459;IGS Rheingauviertel | Integrierte Gesamtschule Rheingauviertel | Heinrich-von-Kleist-Schule;8.220379;50.073591;Lorcher Straße;12;0;Wiesbaden
+way/257680568;IGS Rheingauviertel;8.220819;50.073957;;;0;
+way/160581880;Integrierte Gesamtschule Kastellstraße | IGS Kastellstraße;8.233299;50.087563;Kastellstraße;11;0;Wiesbaden
+way/985437212;Johann-Hinrich-Wichern-Schule;8.260077;50.029597;Dyckerhoffstraße;22;0;Wiesbaden
+way/361891204;Johannes-Maaß-Schule;8.232941;50.090633;Johannes-Maaß-Straße;1;1;Wiesbaden
+way/25859114;Joseph-von-Eichendorff-Schule;8.197850;50.058838;Otto-Reutter-Straße;5;1;Wiesbaden
+way/39177240;Justus-von-Liebig-Schule;8.306225;50.056849;Lilienthalstraße;11;1;Wiesbaden
+relation/2163127;Karl-Gärtner-Schule;8.366110;50.048338;;;0;
+way/161491041;Karl-Gärtner-Schule;8.366110;50.048338;;;1;
+way/1001773030;Kellerskopfschule;8.309940;50.135605;Rudolf-Dietz-Straße;12;0;Wiesbaden
+way/1228959973;Kerschensteinerschule;8.255248;50.068670;;;0;
+relation/1976041;Kohlheckschule;8.193668;50.082731;Kohlheckstraße;43;1;Wiesbaden
+way/146385835;Kohlheckschule;8.193668;50.082731;Kohlheckstraße;43;0;Wiesbaden
+way/166260730;Konrad-Duden-Schule;8.266865;50.103214;Am Schlossberg;22;1;Wiesbaden
+way/143698259;Kooperative Gesamtschule Helene Weber;8.217544;50.086405;;;0;
+node/1728068001;Krautgartenschule im Sampel;8.302204;50.015324;Steinern Straße;54;1;Wiesbaden
+relation/14068982;Leibnizschule;8.223042;50.083830;;;0;
+way/32647882;Leibnizschule;8.224160;50.083816;Zietenring;9;0;Wiesbaden
+way/629626748;Leibnizschule;8.221881;50.084031;;;0;
+way/1228959972;Louise-Schroeder-Schule;8.258043;50.067798;;;0;
+way/25704151;Ludwig-Beck-Schule;8.217590;50.055034;Wörther-See-Straße;8;1;Wiesbaden
+relation/1991818;Martin-Niemöller-Schule;8.261351;50.081403;;;0;
+way/386536520;Martin-Niemöller-Schule | MNS | Niemöllerschule;8.261677;50.081713;;;0;
+way/99571024;Montessorischule Wiesbaden;8.184109;50.065940;Butterblumenweg;5;1;Wiesbaden
+way/28051481;Oranienschule;8.236073;50.076729;Oranienstraße;5-7;0;Wiesbaden
+relation/2100358;Otto-Stückrath-Schule;8.227274;50.042944;Albert-Schweitzer-Allee;40;1;Wiesbaden
+way/373514222;Otto-Stückrath-Schule;8.227138;50.042514;Albert-Schweitzer-Allee;40;0;Wiesbaden
+way/298011602;Pestalozzischule;8.235757;50.051143;Hubertusstraße;1-5;1;Wiesbaden
+relation/2163994;Peter-Rosegger-Schule;8.329083;50.079724;;;0;
+way/161573188;Peter-Rosegger-Schule;8.329083;50.079724;;;1;
+way/365188285;Philipp-Reis-Schule;8.194116;50.074807;Mühlborngasse;17;1;Wiesbaden
+way/180104252;Riederbergschule;8.230407;50.084854;Philippsbergstraße;26-28;1;Wiesbaden
+way/77531035;Robert-Schumann-Schule;8.248980;50.091329;Schumannstraße;18;1;Wiesbaden
+relation/1955282;Schule am Geisberg;8.244081;50.094885;;;0;
+way/39973450;Schule am Geisberg;8.244081;50.094885;Am Hof Geisberg;2;0;Wiesbaden
+way/463973612;Schulze-Delitzsch-Schule;8.255792;50.067350;;;0;
+relation/1949309;Sophie-und-Hans-Scholl-Schule;8.201926;50.088827;Geschwister-Scholl-Straße;10;0;Wiesbaden
+way/143900990;Sophie-und-Hans-Scholl-Schule;8.201926;50.088841;;;0;
+way/290892045;Spielhaus;8.222922;50.044352;;;0;
+way/515338006;Städtische Kindertagesstätte Breckenheim;8.370635;50.081259;Klingenbachstraße;38;0;Wiesbaden
+way/1191143716;Städtische Kindertagesstätte Erbenheim;8.298417;50.058261;Am Bürgerhaus;1;0;Wiesbaden
+way/323987035;Städtische Kindertagesstätte Rosel-und-Josef-Stock;8.243422;50.074063;Geschwister-Stock-Platz;1;0;Wiesbaden
+way/480616626;Städtische Kindertagesstätte Traunsteiner Straße;8.359326;50.040341;Traunsteiner Straße;40;0;Wiesbaden
+way/1189614001;Städtische Kindertagesstätte Wallauer Straße;8.281305;50.079209;;;0;
+way/39223047;Theodor-Fliedner-Schule | TFS;8.278802;50.079289;Biegerstraße;15;0;Wiesbaden
+way/144229366;Ursula-Wölfel-Grundschule | August-Hermann-Francke-Schule;8.216620;50.078976;Hollerbornstraße;5;1;Wiesbaden
+way/59434260;VHS | Volkshochschule;8.225640;50.069592;Alcide-de-Gasperi-Straße;5;0;
+way/86258171;VHS | Volkshochschule;8.224706;50.070100;Alcide-de-Gasperi-Straße;2;0;
+way/39093557;WJW;8.256275;50.065712;Hasengartenstraße;12;0;Wiesbaden
+way/31877015;Werner-von-Siemens-Schule;8.231408;50.076991;Rheinstraße;102;0;Wiesbaden
+way/35917872;Werner-von-Siemens-Schule;8.231438;50.076804;;;0;
+way/1001764273;Wickerbach-Grundschule | Rudolf-Dietz-Schule;8.308982;50.136644;;;1;
+node/727379271;Wiesbaden Elementary School;8.268062;50.073155;;;0;
+node/5789883556;Wiesbaden High School;8.267114;50.074764;;;0;
+node/8238345216;Wiesbaden Middle School;8.270506;50.072718;;;0;
+way/156936240;Wilhelm-Heinrich-von-Riehl-Schule | Riehlschule;8.244370;50.044721;Rudolf-Dyckerhoff-Straße;10;0;Wiesbaden
+way/215837933;Wilhelm-Leuschner-Schule | WLS;8.294917;50.011076;Steinern Straße;20;0;Wiesbaden

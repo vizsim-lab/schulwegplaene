@@ -1,0 +1,399 @@
+# Schulwegpläne in Niedersachsen – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: hannover
+  ags: "03241001"
+  name: Hannover
+  lage: [9.7332, 52.3705]
+  zugang: plaene_online
+  umfang: 70
+  stand: "2026"
+  stand_aus: seite
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hannover.de/Leben-in-der-Region-Hannover/Bildung/Schulen/Allgemeinbildende-Schulen-Stadt/Schulwegpl%C3%A4ne
+  basis: https://www.hannover.de/content/download/
+  hinweis: >-
+    Copyright Geoinformation der Landeshauptstadt. Fünf Schulen haben zusätzlich einen kleineren
+    Ausschnitt. Fassung davor: 2024. Der Server liefert die PDFs als Download.
+
+- code: braunschweig
+  ags: "03101000"
+  name: Braunschweig
+  lage: [10.5267, 52.2659]
+  zugang: plaene_online
+  umfang: 51
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.braunschweig.de/leben/schule_bildung/schulweg/zu-fuss-zur-schule.php
+  basis: https://www.braunschweig.de/leben/schule_bildung/schulweg/schuelerbefoerderung/schulwegplaene/
+  hinweis: >-
+    Kein Datum auf der Seite, aber klein in der Legende: Zwei Stichproben (Bebelhof, Waggum)
+    tragen © Mai 2026. Die übrigen 48 noch nachsehen.
+
+- code: wolfsburg
+  ags: "03103000"
+  name: Wolfsburg
+  lage: [10.7815, 52.4245]
+  zugang: plaene_online
+  umfang: 31
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wolfsburg.de/rathaus/stadtverwaltung/01-buergerdienste/schulwegsicherung
+  basis: https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/
+  hinweis: >-
+    Für alle Grundschulen mit ihren Standorten, dazu Wege zu Bushaltestellen in Ortsteilen ohne
+    eigene Schule.
+
+- code: goettingen
+  ags: "03159016"
+  name: Göttingen
+  lage: [9.9323, 51.5344]
+  zugang: plaene_online
+  umfang: 18
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://serviceportal.goettingen.de/portal/seiten/schulinformationen-900000199-25480.html
+  basis: https://serviceportal.goettingen.de/downloads/datei/
+  hinweis: >-
+    Für die Grundschulen der Stadt, auf der Seite „Schulinformationen“ des Serviceportals.
+
+- code: oldenburg
+  ags: "03403000"
+  name: Oldenburg
+  lage: [8.2148, 53.1404]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.landesverkehrswacht.de/verkehrswacht-stadt-oldenburg-ev/schule/schulwegplaene/
+  mindestens: true
+  hinweis: >-
+    Laut Verkehrswacht gibt es Pläne für alle Grundschulen, ihre Seite antwortet derzeit mit 403.
+    Bisher stehen hier nur Pläne, die Schulen selbst verlinken.
+
+- code: osnabrueck
+  ags: "03404000"
+  name: Osnabrück
+  lage: [8.0498, 52.2726]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: ungeprueft
+  hinweis: >-
+    Rückert- und Elisabethschule haben laut einer Radiomeldung vom Oktober 2025 neue Pläne, weitere
+    Grundschulen sollen folgen. Im Netz sind die Pläne noch nicht gefunden: Die Webseite der Stadt
+    sperrt Claude.
+
+- code: wolfenbuettel
+  ags: "03158037"
+  name: Wolfenbüttel
+  lage: [10.5369, 52.1622]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wolfenbuettel.de/B%C3%BCrgerservice/Presse-und-%C3%96ffentlichkeitsarbeit/Pressemitteilungen/Radverkehr-Radschulwegpl%C3%A4ne.php?ModID=255&FID=3413.6309.1
+  basis: https://www.wolfenbuettel.de/loadDocument.phtml?FID=
+  hinweis: >-
+    Radschulwegpläne für zwei weiterführende Schulen. Pläne für Grundschulen nicht gefunden.
+
+- code: lk_hildesheim
+  ags: "03254"
+  name: Landkreis Hildesheim
+  lage: [9.92, 52.08]
+  zugang: plaene_online
+  umfang: 10
+  mindestens: true
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.landkreishildesheim.de/
+  hinweis: >-
+    Radschulwegpläne für weiterführende Schulen, über die Suche des Landkreises gefunden. Es kann
+    weitere geben.
+
+- code: lengede
+  ags: "03157005"
+  name: Lengede
+  lage: [10.3078, 52.2049]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.lengede.de/medien/dokumente/
+  hinweis: >-
+    Ein Plan je Ortsteil, vom Sommer 2019.
+
+- code: roetgesbuettel
+  ags: "03151023"
+  name: Rötgesbüttel
+  lage: [10.5288, 52.4140]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wasbuettel
+  ags: "03151037"
+  name: Wasbüttel
+  lage: [10.5912, 52.4087]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: seesen
+  ags: "03153012"
+  name: Seesen
+  lage: [10.1783, 51.8931]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: goslar
+  ags: "03153017"
+  name: Goslar
+  lage: [10.4292, 51.9060]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: hardegsen
+  ags: "03155005"
+  name: Hardegsen
+  lage: [9.8322, 51.6528]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: cremlingen
+  ags: "03158006"
+  name: Cremlingen
+  lage: [10.6542, 52.2489]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.xn--gs-erich-kstner-9kb.de/elterninfos/schulwegpl%C3%A4ne/
+  hinweis: >-
+    Die Erich-Kästner-Schule nennt Pläne für Weddel, Cremlingen und Klein Schöppenstedt, die Dateien
+    sind nicht mehr da.
+
+- code: garbsen
+  ags: "03241005"
+  name: Garbsen
+  lage: [9.5981, 52.4183]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lehrte
+  ags: "03241011"
+  name: Lehrte
+  lage: [9.9769, 52.3725]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wunstorf
+  ags: "03241021"
+  name: Wunstorf
+  lage: [9.4359, 52.4238]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weyhe
+  ags: "03251047"
+  name: Weyhe
+  lage: [8.8733, 52.9936]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: harsum
+  ags: "03254020"
+  name: Harsum
+  lage: [9.9600, 52.2054]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: diepenau
+  ags: "03256004"
+  name: Diepenau
+  lage: [8.7430, 52.4233]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: steimbke
+  ags: "03256029"
+  name: Steimbke
+  lage: [9.3855, 52.6568]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hagenburg
+  ags: "03257010"
+  name: Hagenburg
+  lage: [9.3269, 52.4351]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heessen
+  ags: "03257012"
+  name: Heeßen
+  lage: [9.1023, 52.2351]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obernkirchen
+  ags: "03257028"
+  name: Obernkirchen
+  lage: [9.1178, 52.2664]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bleckede
+  ags: "03355009"
+  name: Bleckede
+  lage: [10.7333, 53.3000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schwanewede
+  ags: "03356009"
+  name: Schwanewede
+  lage: [8.5957, 53.2337]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: drochtersen
+  ags: "03359013"
+  name: Drochtersen
+  lage: [9.3833, 53.7000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: geeste
+  ags: "03454014"
+  name: Geeste
+  lage: [7.2667, 52.6000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: salzbergen
+  ags: "03454045"
+  name: Salzbergen
+  lage: [7.3481, 52.3244]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: leer_ostfriesland
+  ags: "03457013"
+  name: Leer (Ostfriesland)
+  lage: [7.4528, 53.2308]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wardenburg
+  ags: "03458013"
+  name: Wardenburg
+  lage: [8.1967, 53.0617]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_rothenfelde
+  ags: "03459006"
+  name: Bad Rothenfelde
+  lage: [8.1606, 52.1117]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: aurich
+  ags: "03452001"
+  name: Aurich
+  lage: [7.4836, 53.4714]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/aurich/
+  hinweis: >-
+    Digitaler Schulwegplaner der Stadt auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule
+    vor und zeigt Hinweise zu den Wegen.
+
+- code: vechta
+  ags: "03460009"
+  name: Vechta
+  lage: [8.2886, 52.7306]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/vechta/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: sarstedt
+  ags: "03254028"
+  name: Sarstedt
+  lage: [9.8606, 52.2394]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.sarstedt.de/downloads/datei/OTEyY2I1YmUzNmVhZmY4N3RYelNYRUJKREM2SkJjZ0g1V3BpZEkyWFNYZVVvZThKRGxHZVhhNjZUeFloczZ5TVhRdHB0SHlWMTJETGxrZkRobHI5MUIxdksyVVlhV3g4Q0lDZTNFRWk1bHpFdTJrWmdhM29hZ2RRSG1La0phNUIyR0ZhWkhKSEFCTWU4a3FkSDFzaFdSTzdnUlk1eDNPbCtUNkR5Zz09
+  hinweis: >-
+    Die Stadt hat ein Faltblatt zur Radschulwegplanung im Netz. Ob ein Plan darin ist, muss noch
+    jemand nachsehen.

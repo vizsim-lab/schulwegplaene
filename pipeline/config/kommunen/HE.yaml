@@ -1,0 +1,1252 @@
+# Schulwegpläne in Hessen – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: frankfurt
+  ags: "06412000"
+  name: Frankfurt am Main
+  lage: [8.6842, 50.1155]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://frankfurt.de/themen/arbeit-bildung-und-wissenschaft/bildung/schulen-in-frankfurt-am-main/schulweg-und-schuelerbefoerderung/schulwegplaene
+  hinweis: >-
+    Im digitalen Stadtplan, nicht mehr gedruckt. Dazu gibt es Pläne auf den Webseiten einzelner
+    Schulen.
+
+- code: darmstadt
+  ags: "06411000"
+  name: Darmstadt
+  lage: [8.6503, 49.8717]
+  zugang: plaene_online
+  umfang: 21
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://netzwerk-move.de/schulwegplaene/
+  basis: https://netzwerk-move.de/wp-content/uploads/
+  hinweis: >-
+    Vom Netzwerk Schule + Mobilität, 2009 bis 2026. Die Seite der Stadt führt dieselben Pläne.
+
+- code: lk_darmstadt_dieburg
+  ags: "06432"
+  name: Landkreis Darmstadt-Dieburg
+  lage: [8.7854, 49.8605]
+  zugang: plaene_online
+  umfang: 27
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://netzwerk-move.de/schulwegplaene/
+  basis: https://netzwerk-move.de/wp-content/uploads/
+  hinweis: >-
+    Vom Netzwerk Schule + Mobilität, dazu eine Karte im Bürger-GIS des Landkreises.
+
+- code: kassel
+  ags: "06611000"
+  name: Kassel
+  lage: [9.5, 51.3167]
+  zugang: plaene_online
+  umfang: 29
+  pflege: jährlich geprüft
+  recherche: 2026-12-29
+  robots: claude_gesperrt
+  liste: https://www1.kassel.de/buerger/verkehr_und_mobilitaet/zu-fuss/schulwege.php
+  mindestens: true
+  hinweis: >-
+    Pläne für alle 29 Grundschulen. Bisher stehen hier nur Pläne, die Schulen selbst verlinken.
+
+- code: wiesbaden
+  ags: "06414000"
+  name: Wiesbaden
+  lage: [8.2444, 50.086]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.steb-wiesbaden.de/besser-zu-schule-schulwegsicherung/
+  mindestens: true
+  hinweis: >-
+    Laut Stadtelternbeirat steht der Plan auf der Seite jeder Grundschule. Bisher stehen hier nur
+    Pläne, die Schulen selbst verlinken.
+
+- code: offenbach
+  ags: "06413000"
+  name: Offenbach am Main
+  lage: [8.7665, 50.1006]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: claude_gesperrt
+  liste: https://www.offenbach.de/buerger_innen/bildung/schulen/grundschulen/index.php
+  mindestens: true
+  hinweis: >-
+    Ein PDF je Schule, ein Plan für die drei Schulen in Bieber. Bisher stehen hier nur Pläne, die
+    Schulen selbst verlinken.
+
+- code: lk_limburg_weilburg
+  ags: "06533"
+  name: Landkreis Limburg-Weilburg
+  lage: [8.0595, 50.3869]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.landkreis-limburg-weilburg.de/klimaschutz/besser-zur-schule-schulwegplaene
+  basis: https://www.landkreis-limburg-weilburg.de/fileadmin/landkreis/Klimaschutz/downloads/Schulmobilitaetsplaene/
+  hinweis: >-
+    Mit Schulmobilitätsplänen entstanden, für weiterführende und Grundschulen. Der Landkreis stellt
+    Vorlagen und Anleitungen bereit.
+
+- code: giessen
+  ags: "06531005"
+  name: Gießen
+  lage: [8.6667, 50.5833]
+  zugang: plaene_online
+  umfang: 13
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.giessen.de/Leben/Bildung/Schulen/Schulwegpl%C3%A4ne/
+  basis: https://www.giessen.de/media/custom/
+  hinweis: >-
+    Für alle Grundschulen, Fassung 2026.
+
+- code: hanau
+  ags: "06415000"
+  name: Hanau
+  lage: [8.9169, 50.1328]
+  zugang: plaene_online
+  umfang: 17
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.hanau.de/mam/vfl/bildung/schulen/2026/
+  hinweis: >-
+    Für alle Grundschulen, Fassung 2026.
+
+- code: oberursel
+  ags: "06434008"
+  name: Oberursel (Taunus)
+  lage: [8.577, 50.2028]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oberursel.de/de/leben-wohnen/verkehr-mobilitaet/fussverkehr/schulwegplanung/
+  basis: https://www.oberursel.de/pdf-pool/schulwegplaene/
+  hinweis: >-
+    Für die Grundschulen und drei weitere Schulen, von 2019 bis 2024.
+
+- code: rodgau
+  ags: "06438011"
+  name: Rodgau
+  lage: [8.8841, 50.0256]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.rodgau.de/de/medien-stadt/pdf-stadt/pdf-rathaus-service/pdf-service/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: neu_isenburg
+  ags: "06438009"
+  name: Neu-Isenburg
+  lage: [8.6971, 50.0558]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.neu-isenburg.de/leben_und_wohnen/menschen-und-soziales/kinder___jugend/schulen/schulwegplaene
+  basis: https://www.neu-isenburg.de/medien/downloads/leben-und-wohnen/schulen/
+  hinweis: >-
+    Ein Plan je Grundschule, erneuert wird nach Bedarf.
+
+- code: maintal
+  ags: "06435019"
+  name: Maintal
+  lage: [8.8371, 50.1439]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://daten2.verwaltungsportal.de/dateien/seitengenerator/
+  hinweis: >-
+    Ein Plan je Stadtteil, von 2008 bis 2016.
+
+- code: moerfelden_walldorf
+  ags: "06433008"
+  name: Mörfelden-Walldorf
+  lage: [8.5661, 49.9896]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.moerfelden-walldorf.de/de/leben/bildung/schulwegeplan/
+  basis: https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/
+  hinweis: >-
+    Für die vier Grundschulen, Fassung 2026.
+
+- code: eschborn
+  ags: "06436003"
+  name: Eschborn
+  lage: [8.569, 50.1437]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.eschborn.de/fileadmin/eschborn/Bilder/Leben-in-Eschborn/Schulen_und_Bildung/
+  hinweis: >-
+    Ein Plan je Stadtteil von 2021.
+
+- code: viernheim
+  ags: "06431020"
+  name: Viernheim
+  lage: [8.5792, 49.538]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.viernheim.de/fileadmin/content/02-Leben_Bauen_Bildung/03-Bildungsst%C3%A4tten/03-Schulen%20in%20Viernheim/Schulen/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: bad_soden
+  ags: "06436001"
+  name: Bad Soden am Taunus
+  lage: [8.4997, 50.1424]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bad-soden.de/stadt/kinder-senioren/kinder/schulen/schulwegeplan/
+  basis: https://www.bad-soden.de/pdfs/flyer-broschueren/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: lk_gross_gerau
+  ags: "06433"
+  name: Kreis Groß-Gerau
+  lage: [8.4783, 49.9126]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.kreisgg.de/fileadmin/Jugend_und_Schule/Schulverwaltung/
+  hinweis: >-
+    Bisher nur ein Plan gefunden, für eine Schule des Landkreises in Gernsheim.
+
+- code: limburg
+  ags: "06533009"
+  name: Limburg an der Lahn
+  lage: [8.0667, 50.3833]
+  zugang: plaene_online
+  umfang: 12
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.limburg.de/Mobilit%C3%A4t-Verkehr/Schulwegsicherung/
+  basis: https://www.limburg.de/media/custom/
+  hinweis: >-
+    Heißen hier Schulwegsicherungsplan, einer je Schule oder Stadtteil.
+
+- code: gelnhausen
+  ags: "06435010"
+  name: Gelnhausen
+  lage: [9.1905, 50.2027]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.gelnhausen.de/leben-wohnen/kinder-und-jugendbetreuung/schulen/
+  hinweis: >-
+    Bisher nur der Plan der Philipp-Reis-Schule gefunden.
+
+- code: gross_zimmern
+  ags: "06432011"
+  name: Groß-Zimmern
+  lage: [8.8343, 49.8726]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gross-zimmern.de/rathaus-politik/aktuelles/pressemitteilungen/2025-q3-4/schulwegplaene/
+  basis: https://www.gross-zimmern.de/leben-wohnen/kinder-jugend-senioren/schulen/
+  hinweis: >-
+    Neu von 2025, für die Grundschulen auch in Leichter Sprache.
+
+- code: neu_anspach
+  ags: "06434007"
+  name: Neu-Anspach
+  lage: [8.5072, 50.3003]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.neu-anspach.de/rathaus-politik/verwaltung/sicherheit-ordnung/strassenverkehr/schulweg/
+  basis: https://www.neu-anspach.de/dokumente/rathaus-politik/verwaltung/sicherheit-ordnung/strassenverkehr/
+  hinweis: >-
+    Zwei Pläne für die Stadt. Die Seite verlinkt auch die Pläne von Usingen und Grävenwiesbach.
+
+- code: usingen
+  ags: "06434011"
+  name: Usingen
+  lage: [8.5372, 50.334]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.usingen.de/leben-wohnen/familie/schulen/
+  hinweis: >-
+    Ein Plan je Schulbezirk.
+
+- code: eppstein
+  ags: "06436002"
+  name: Eppstein
+  lage: [8.392, 50.1401]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.eppstein.de/dokumente/schulen/
+  hinweis: >-
+    Ein Plan je Stadtteil.
+
+- code: steinbach
+  ags: "06434010"
+  name: Steinbach (Taunus)
+  lage: [8.5719, 50.1678]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/
+  basis: https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/
+  hinweis: >-
+    Ein Plan für die Stadt mit den Haltestellen des Laufbusses. Die alten Markierungen auf den
+    Gehwegen gelten nicht mehr.
+
+- code: schoeneck
+  ags: "06435026"
+  name: Schöneck (Hessen)
+  lage: [8.8542, 50.2014]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.schoeneck.de/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: kelsterbach
+  ags: "06433007"
+  name: Kelsterbach
+  lage: [8.5301, 50.0688]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://kelsterbach.de/
+  hinweis: >-
+    Ein Plan je Schule.
+
+- code: gernsheim
+  ags: "06433004"
+  name: Gernsheim
+  lage: [8.485, 49.7517]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.gernsheim.de/bildung-soziales/schulen-bildungseinrichtungen/schulen/schulwegeleitplan/
+  basis: https://www.gernsheim.de/bildung-soziales/schulen-bildungseinrichtungen/schulen/schulwegeleitplan/
+  hinweis: >-
+    Heißt hier Schulwegeleitplan, ein Bild für die ganze Stadt.
+
+- code: kriftel
+  ags: "06436009"
+  name: Kriftel
+  lage: [8.4667, 50.0828]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.kriftel.de/pdf-pool-formulare-etc/kinderbetreuung/schule/
+  hinweis: >-
+    Ein Plan für die Gemeinde.
+
+- code: egelsbach
+  ags: "06438003"
+  name: Egelsbach
+  lage: [8.6667, 49.9694]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://gemegelsbach.maps.arcgis.com/apps/webappviewer/index.html?id=af6105c8abb74f95b7b7f541b3f95c4b
+  hinweis: >-
+    Eine Karte der Gemeinde im Netz. Das PDF, auf das sie verweist, gibt es nicht mehr.
+
+- code: muenster_hessen
+  ags: "06432015"
+  name: Münster (Hessen)
+  lage: [8.8592, 49.9253]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.muenster-hessen.de/fileadmin/Website/Dateien/Schulen/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: solms
+  ags: "06532021"
+  name: Solms
+  lage: [8.4072, 50.5397]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.solms.de/pdf/pdf-zu-artikeln/
+  hinweis: >-
+    Ein Plan für die Stadt.
+
+- code: hungen
+  ags: "06531008"
+  name: Hungen
+  lage: [8.8996, 50.4731]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.hungen.de/dokumente/
+  hinweis: >-
+    Heißt hier Schulwegsicherungsplan.
+
+- code: stockstadt_rhein
+  ags: "06433013"
+  name: Stockstadt am Rhein
+  lage: [8.4669, 49.8092]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://stockstadt.de/familie/schulwegplan-fuer-die-iks-stockstadt-am-rhein/
+  basis: https://stockstadt.de/wp-content/uploads/2026/10/
+  hinweis: >-
+    Vom Kreis Groß-Gerau für die Grundschule erstellt.
+
+- code: schmitten
+  ags: "06434009"
+  name: Schmitten im Taunus
+  lage: [8.4443, 50.2697]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.schmitten.de/leben-wohnen/familie-kinder-jugendliche/schulen/
+  hinweis: >-
+    Bisher nur der Plan für Reifenberg gefunden.
+
+- code: graevenwiesbach
+  ags: "06434004"
+  name: Grävenwiesbach
+  lage: [8.457, 50.3857]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.graevenwiesbach.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Freizeit/Familie_%26_Senioren/Kinder_%26_Jugend/Schulwegsicherungsplan/
+  hinweis: >-
+    Heißt hier Schulwegsicherungsplan, für das Schuljahr 2025/26.
+
+- code: rodenbach
+  ags: "06435023"
+  name: Rodenbach (Main-Kinzig-Kreis)
+  lage: [9.0333, 50.15]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rodenbach.de/Rathaus-Politik/B%C3%BCrgerdienste/A-Z-mein-Anliegen/Schulwegeplan.php?ModID=10&FID=610.250.1
+  basis: https://www.rodenbach.de/output/
+  hinweis: >-
+    Ein Plan je Ortsteil, als Bild. Eltern von Erstklässlern bekommen ihn auch zugeschickt.
+
+- code: lk_marburg_biedenkopf
+  ags: "06534"
+  name: Landkreis Marburg-Biedenkopf
+  lage: [8.7719, 50.7862]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  liste: https://www.marburg-biedenkopf.de/dienste_und_leistungen/geoportal/Schulwegplaene.php
+  hinweis: >-
+    Eine digitale Karte „Sicherer Schulweg“ im Geoportal des Kreises. Automatische Abrufe weist sie
+    ab.
+
+- code: bensheim
+  ags: "06431002"
+  name: Bensheim
+  lage: [8.6228, 49.6811]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: birkenau
+  ags: "06431004"
+  name: Birkenau
+  lage: [8.7061, 49.5607]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: babenhausen
+  ags: "06432002"
+  name: Babenhausen
+  lage: [8.9533, 49.9624]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: pfungstadt
+  ags: "06432018"
+  name: Pfungstadt
+  lage: [8.6044, 49.8056]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gross_gerau
+  ags: "06433006"
+  name: Groß-Gerau
+  lage: [8.4818, 49.9214]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: nauheim
+  ags: "06433009"
+  name: Nauheim
+  lage: [8.4548, 49.9447]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: riedstadt
+  ags: "06433011"
+  name: Riedstadt
+  lage: [8.4975, 49.8358]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ruesselsheim_am_main
+  ags: "06433012"
+  name: Rüsselsheim am Main
+  lage: [8.4119, 49.9950]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: trebur
+  ags: "06433014"
+  name: Trebur
+  lage: [8.4092, 49.9242]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_homburg_vor_der_hoehe
+  ags: "06434001"
+  name: Bad Homburg vor der Höhe
+  lage: [8.6105, 50.2292]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: friedrichsdorf
+  ags: "06434002"
+  name: Friedrichsdorf
+  lage: [8.6418, 50.2569]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: glashuetten
+  ags: "06434003"
+  name: Glashütten
+  lage: [8.4000, 50.2167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: koenigstein_im_taunus
+  ags: "06434005"
+  name: Königstein im Taunus
+  lage: [8.4635, 50.1831]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kronberg_im_taunus
+  ags: "06434006"
+  name: Kronberg im Taunus
+  lage: [8.5085, 50.1797]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weilrod
+  ags: "06434013"
+  name: Weilrod
+  lage: [8.3827, 50.3456]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_soden_salmuenster
+  ags: "06435002"
+  name: Bad Soden-Salmünster
+  lage: [9.3667, 50.2833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: biebergemuend
+  ags: "06435003"
+  name: Biebergemünd
+  lage: [9.2833, 50.1667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: grosskrotzenburg
+  ags: "06435011"
+  name: Großkrotzenburg
+  lage: [8.9833, 50.0833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gruendau
+  ags: "06435012"
+  name: Gründau
+  lage: [9.1500, 50.2167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: nidderau
+  ags: "06435021"
+  name: Nidderau
+  lage: [8.9000, 50.2500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: floersheim
+  ags: "06436004"
+  name: Flörsheim
+  lage: [8.4281, 50.0117]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: hofheim_am_taunus
+  ags: "06436007"
+  name: Hofheim am Taunus
+  lage: [8.4447, 50.0876]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kelkheim_taunus
+  ags: "06436008"
+  name: Kelkheim (Taunus)
+  lage: [8.4525, 50.1380]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: mossautal
+  ags: "06437012"
+  name: Mossautal
+  lage: [8.9370, 49.6207]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dreieich
+  ags: "06438002"
+  name: Dreieich
+  lage: [8.6961, 50.0189]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: hainburg
+  ags: "06438004"
+  name: Hainburg
+  lage: [8.9530, 50.0767]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obertshausen
+  ags: "06438010"
+  name: Obertshausen
+  lage: [8.8482, 50.0715]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: seligenstadt
+  ags: "06438013"
+  name: Seligenstadt
+  lage: [8.9754, 50.0441]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eltville_am_rhein
+  ags: "06439003"
+  name: Eltville am Rhein
+  lage: [8.1201, 50.0250]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: idstein
+  ags: "06439008"
+  name: Idstein
+  lage: [8.2692, 50.2206]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: walluf
+  ags: "06439017"
+  name: Walluf
+  lage: [8.1542, 50.0371]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_nauheim
+  ags: "06440002"
+  name: Bad Nauheim
+  lage: [8.7500, 50.3667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_vilbel
+  ags: "06440003"
+  name: Bad Vilbel
+  lage: [8.7361, 50.1781]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: buedingen
+  ags: "06440004"
+  name: Büdingen
+  lage: [9.1125, 50.2908]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: butzbach
+  ags: "06440005"
+  name: Butzbach
+  lage: [8.6622, 50.4367]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gruenberg
+  ags: "06531006"
+  name: Grünberg
+  lage: [8.9500, 50.6000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: langgoens
+  ags: "06531009"
+  name: Langgöns
+  lage: [8.6667, 50.5000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: laubach
+  ags: "06531010"
+  name: Laubach
+  lage: [8.9891, 50.5426]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lich
+  ags: "06531011"
+  name: Lich
+  lage: [8.8208, 50.5217]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: pohlheim
+  ags: "06531014"
+  name: Pohlheim
+  lage: [8.7333, 50.5250]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: asslar
+  ags: "06532001"
+  name: Aßlar
+  lage: [8.4667, 50.5833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: haiger
+  ags: "06532011"
+  name: Haiger
+  lage: [8.2039, 50.7422]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: herborn
+  ags: "06532012"
+  name: Herborn
+  lage: [8.3061, 50.6825]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: wetzlar
+  ags: "06532023"
+  name: Wetzlar
+  lage: [8.5000, 50.5667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen und auf schulwege.de.
+
+- code: loehnberg
+  ags: "06533010"
+  name: Löhnberg
+  lage: [8.2663, 50.5077]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weilmuenster
+  ags: "06533018"
+  name: Weilmünster
+  lage: [8.3667, 50.4333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: amoeneburg
+  ags: "06534001"
+  name: Amöneburg
+  lage: [8.9163, 50.7667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_endbach
+  ags: "06534003"
+  name: Bad Endbach
+  lage: [8.5000, 50.7500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: gladenbach
+  ags: "06534010"
+  name: Gladenbach
+  lage: [8.5828, 50.7681]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kirchhain
+  ags: "06534011"
+  name: Kirchhain
+  lage: [8.9167, 50.8167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lohra
+  ags: "06534013"
+  name: Lohra
+  lage: [8.6333, 50.7333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: marburg
+  ags: "06534014"
+  name: Marburg
+  lage: [8.7667, 50.8167]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  umfang: 16
+  liste: https://www.marburg.de/portal/seiten/schulwegplaene-900004115-23001.html?rubrik=900000048
+  basis: https://www.marburg.de/downloads/datei/
+  hinweis: >-
+    Die Stadt zeigt Pläne für die meisten ihrer Schulen, zwei weitere stehen auf den Webseiten der
+    Schulen.
+
+- code: wetter_hessen
+  ags: "06534021"
+  name: Wetter (Hessen)
+  lage: [8.7167, 50.8833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schlitz
+  ags: "06535015"
+  name: Schlitz
+  lage: [9.5593, 50.6759]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eichenzell
+  ags: "06631006"
+  name: Eichenzell
+  lage: [9.6961, 50.4934]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: fulda
+  ags: "06631009"
+  name: Fulda
+  lage: [9.6775, 50.5528]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: hilders
+  ags: "06631012"
+  name: Hilders
+  lage: [10.0003, 50.5756]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hofbieber
+  ags: "06631013"
+  name: Hofbieber
+  lage: [9.8353, 50.5863]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: huenfeld
+  ags: "06631015"
+  name: Hünfeld
+  lage: [9.7667, 50.6667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kalbach
+  ags: "06631016"
+  name: Kalbach
+  lage: [9.6839, 50.4036]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ahnatal
+  ags: "06633001"
+  name: Ahnatal
+  lage: [9.3908, 51.3650]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_karlshafen
+  ags: "06633002"
+  name: Bad Karlshafen
+  lage: [9.4542, 51.6398]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: breuna
+  ags: "06633004"
+  name: Breuna
+  lage: [9.1866, 51.4196]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_emstal
+  ags: "06633006"
+  name: Bad Emstal
+  lage: [9.2500, 51.2333]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Die Grundschule Balhorn führt einen „Schulwegeplan mit Überwegen“, die Datei ist nicht mehr da.
+
+- code: fuldatal
+  ags: "06633009"
+  name: Fuldatal
+  lage: [9.5256, 51.3484]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: immenhausen
+  ags: "06633014"
+  name: Immenhausen
+  lage: [9.5000, 51.4167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: naumburg
+  ags: "06633018"
+  name: Naumburg
+  lage: [9.1720, 51.2448]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: soehrewald
+  ags: "06633024"
+  name: Söhrewald
+  lage: [9.5700, 51.2381]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: guxhagen
+  ags: "06634008"
+  name: Guxhagen
+  lage: [9.4833, 51.2000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: voehl
+  ags: "06635019"
+  name: Vöhl
+  lage: [8.9333, 51.2000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: waldeck
+  ags: "06635021"
+  name: Waldeck
+  lage: [9.0667, 51.2000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lorsch
+  ags: "06431016"
+  name: Lorsch
+  lage: [8.5675, 49.6539]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de für drei Schulen. Er schlägt für eine Adresse Wege zur
+    Schule vor.
+
+- code: heppenheim
+  ags: "06431011"
+  name: Heppenheim
+  lage: [8.6450, 49.6415]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de für die Schloss-Schule. Er schlägt für eine Adresse
+    Wege zur Schule vor.
+
+- code: wald_michelbach
+  ags: "06431021"
+  name: Wald-Michelbach
+  lage: [8.8243, 49.5724]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de für zwei Schulen. Er schlägt für eine Adresse Wege zur
+    Schule vor.
+
+- code: bad_orb
+  ags: "06435001"
+  name: Bad Orb
+  lage: [9.3500, 50.2167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://stadt-bad-orb.de/Rathaus-Politik/%C3%84mterinfos/Ordnungsamt/Stra%C3%9Fen-und-Wege/Schulwegsicherheit/
+  hinweis: >-
+    Ein Plan für die ganze Stadt, als Bild auf der Seite der Stadt.
+
+- code: huenstetten
+  ags: "06439007"
+  name: Hünstetten
+  lage: [8.1953, 50.2494]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: fronhausen
+  ags: "06534009"
+  name: Fronhausen
+  lage: [8.6947, 50.7039]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://barrierefrei.fronhausen.de/2026/08/umsetzung-des-schulwegeplans/
+  hinweis: >-
+    Die Gemeinde setzt ihren Schulwegeplan seit August 2026 um, etwa mit gelben Füßen auf dem
+    Gehweg. Der Plan selbst ist noch nicht gefunden.

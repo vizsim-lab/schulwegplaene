@@ -1,0 +1,138 @@
+# Schulwegpläne in Brandenburg – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: brandenburg_havel
+  ags: "12051000"
+  name: Brandenburg an der Havel
+  lage: [12.55, 52.4167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-brandenburg.de/leben/verkehrssicherheit/schulwegsicherheit
+  basis: https://umap.openstreetmap.de/de/map/
+  hinweis: >-
+    Geplant ist ein Plan für jede Schule der Stadt. Der erste erschien zum Schulstart im August
+    2026, als Karte im Netz (uMap).
+
+- code: potsdam
+  ags: "12054000"
+  name: Potsdam
+  lage: [13.0657, 52.3989]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.potsdam.de/system/files/documents/schulwegsicherungskonzept_2018_endfassung.pdf
+  hinweis: >-
+    Schulwegsicherungskonzept 2018; ob es Pläne je Schule enthält, ist offen.
+
+- code: schoeneiche
+  ags: "12067440"
+  name: Schöneiche bei Berlin
+  lage: [13.6923, 52.4729]
+  zugang: geodaten
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.geoportal-schoeneiche-bei-berlin.de/katalog.php?view=show&id=115
+  hinweis: >-
+    Ein Plan für zwei Grundschulen, als Faltblatt und als Geodienst (WMS).
+
+- code: lk_oberhavel
+  ags: "12065"
+  name: Landkreis Oberhavel
+  lage: [13.25, 52.8833]
+  zugang: plaene_online
+  umfang: 16
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.oberhavel.de/Landkreis/Schulwegpl%C3%A4ne.php?object=tx,2244.111851.1
+  basis: https://www.oberhavel.de/media/custom/
+  hinweis: >-
+    Der Landkreis sammelt Beispiele aus seinen Städten und Gemeinden und hilft bei neuen Plänen.
+
+- code: bernau
+  ags: "12060020"
+  name: Bernau bei Berlin
+  lage: [13.5831, 52.6667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.bernau.de/visioncontent/mediendatenbank/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: senftenberg
+  ags: "12066304"
+  name: Senftenberg
+  lage: [14.0167, 51.5167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.senftenberg.de/schulwegplan/
+  basis: https://www.senftenberg.de/schulwegplan/
+  hinweis: >-
+    Ein Plan als Bild auf der Seite der Stadt.
+
+- code: koenigs_wusterhausen
+  ags: "12061260"
+  name: Königs Wusterhausen
+  lage: [13.625, 52.2917]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.koenigs-wusterhausen.de/digitaler-schulweg-planer-9b44e0efa0b35bdf
+  hinweis: >-
+    Die Stadt verweist auf den digitalen Schulwegplaner von gefahrenstellen.de und sammelt darüber
+    auch Gefahrenstellen.
+
+- code: neuenhagen
+  ags: "12064336"
+  name: Neuenhagen bei Berlin
+  lage: [13.683, 52.5331]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.neuenhagen-bei-berlin.de/startseite-de/aktuelles/2025/september-2025/neuer-schulwegplan-veroeffentlicht/
+  basis: https://www.neuenhagen-bei-berlin.de/startseite-de/familie-soziales/schulen/
+  hinweis: >-
+    Im September 2025 neu, eine zweite Fassung vom Dezember.
+
+- code: bestensee
+  ags: "12061020"
+  name: Bestensee
+  lage: [13.6307, 52.2340]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hennigsdorf
+  ags: "12065136"
+  name: Hennigsdorf
+  lage: [13.2036, 52.6378]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: prenzlau
+  ags: "12073452"
+  name: Prenzlau
+  lage: [13.8627, 53.3098]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kleinmachnow
+  ags: "12069304"
+  name: Kleinmachnow
+  lage: [13.2203, 52.4036]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kleinmachnow.de/Kleinmachnow/Aktuelles/Neue-Elternhaltestellen-an-der-Eigenherd-Schule-Mehr-Sicherheit-auf-dem-Schulweg.php?ModID=255&FID=3692.46831.1
+  hinweis: >-
+    Laut Gemeinde kamen 2024 überarbeitete Pläne heraus. Im Netz sind sie nicht zu finden.

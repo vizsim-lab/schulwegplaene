@@ -1,0 +1,18 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/6208526431;Akademie Steinwald - Fichtelgebirge für Wirtschaft, Technik und Kultur, Kommunikationszentrum des Mittelstandes e.V.;12.084492;50.003861;Scherdelstraße;1;0;Marktredwitz
+node/6208526432;Akademie für Pflege Soziales Gesundheit;12.103136;50.004213;Wölsauer Straße;20;0;Marktredwitz
+way/232650128;Alexander-von-Humboldt-Mittelschule;12.089788;50.006363;Schulstraße;1;0;Marktredwitz
+way/224142477;Berufsfachschule für Altenpflege und Altenpflegehilfe;12.103828;50.004658;Wölsauer Straße;24;0;Marktredwitz
+way/229282970;Bildungsinstitut Pscherer;12.089762;50.004963;Oskar-Loew-Straße;12;0;Marktredwitz
+way/671103455;Fachschule für Heilerziehungspflege;12.081881;50.018874;Thölauer Straße;30;0;Marktredwitz
+way/232650642;Fichtelgebirgsrealschule Marktredwitz;12.089660;50.007159;Schulstraße;3;0;Marktredwitz
+way/663307057;Grundschule Brand;12.146977;50.016365;Fridauer Straße;36;1;Marktredwitz
+way/224142493;Grundschule Marktredwitz;12.086516;50.002634;Bauerstraße;4-6;1;Marktredwitz
+way/228641721;Grundschule Marktredwitz | Volksschule Marktredwitz;12.086840;50.002689;;;1;
+way/232652857;Otto-Hahn-Gymnasium Marktredwitz;12.091853;50.007219;Schulstraße;10;0;Marktredwitz
+way/47047363;Privates Förderzentrum Förderschwerpunkt geistige Entwicklung Marktredwitz;12.059957;50.007039;;;0;
+way/228641708;Privates Sonderpädagogisches Förderzentrum Marktredwitz - Erich Kästner-Schule;12.085156;50.002993;Bauerstraße;2;0;Marktredwitz
+relation/3124378;Staatliche Berufsschule Marktredwitz-Wunsiedel;12.091036;50.007454;Schulstraße;12;0;Marktredwitz
+node/6208526433;Staatliche Berufsschule für Metalltechnik;12.091437;50.007390;Schulstraße;12;0;Marktredwitz
+node/6208526434;Staatliche Fach- und Berufsoberschule Marktredwitz;12.091051;50.007368;Schulstraße;12;0;Marktredwitz
+way/147429107;bfz Berufliches Fortbildungszentrum Marktredwitz;12.103846;50.004153;Wölsauer Straße;20;0;Marktredwitz

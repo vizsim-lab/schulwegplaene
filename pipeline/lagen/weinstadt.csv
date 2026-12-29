@@ -1,0 +1,8 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Schulwege in Beutelsbach;;9.388542;48.806215;name;0.82;way/1315707922;Grundschule Beutelsbach
+Schulwege in Endersbach;;9.366819;48.810306;fest;1.00;way/674132631;Silcherschule Endersbach
+Schulwege in Großheppach;;9.388498;48.820843;fest;1.00;node/12419499991;Friedrich-Schiller-Schule
+Schulwege in Schnait;;9.403489;48.788777;name;0.82;way/544967264;Grundschule Schnait
+Schulwege in Strümpfelbach;;9.369249;48.780494;name;0.82;way/617008074;Grundschule Strümpfelbach
+Bildungszentrum Weinstadt;von Beutelsbach, Endersbach und Großheppach;9.373055;48.808746;fest;1.00;way/114657924;Remstal-Gymnasium-Hauptgebäude
+Bildungszentrum Weinstadt;von Schnait und Strümpfelbach;9.373055;48.808746;fest;1.00;way/114657924;Remstal-Gymnasium-Hauptgebäude

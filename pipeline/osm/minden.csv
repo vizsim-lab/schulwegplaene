@@ -1,0 +1,33 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/14320769047;Akademie für Gesundheitsberufe;8.914617;52.282749;Johansenstraße;6;0;Minden
+way/46139532;Alte Grundschule Meißen;8.955250;52.267357;;;1;
+way/36269489;Besselgymnasium | Besselgymnasium der Stadt Minden | Bessel;8.884905;52.298437;Hahler Straße;134;0;Minden
+node/1013765657;ESO;8.909621;52.281789;;;0;
+way/48788425;Eine-Welt-Schule;8.911195;52.285880;Fröbelstraße;5;0;Minden
+way/48795444;FES Grundschule Haddenhausen;8.824654;52.269180;;;1;
+way/41153419;FES Grundschule Minderheide;8.884758;52.316505;;;1;
+way/48795749;FES Minden Gesamtschule und Gymnasium;8.881397;52.311472;;;0;
+node/13527277207;Freie Waldorfschule Minden;8.829769;52.269791;Haberbreede;37;0;
+way/32822796;Freie Waldorfschule Minden;8.829797;52.269688;Haberbreede;37;0;Minden
+way/48792187;Freiherr-von-Vincke-Realschule;8.880529;52.301692;;;0;
+way/40988489;Grundschule Bierpohlschule;8.903163;52.308227;;;1;
+way/48788357;Grundschule Dankersen-Leteln;8.968549;52.296888;;;1;
+way/40933285;Grundschule Domschule;8.914748;52.292761;;;1;
+way/41154475;Grundschule Kutenhausen;8.897287;52.335427;Kutenhauser Dorfstraße;32;1;Minden
+way/41154486;Grundschule Stemmer;8.873912;52.336558;;;1;
+way/48788187;Grundschule am Wiehen;8.876892;52.263175;Schülerweg;14;1;Minden
+way/1598143364;Grundschule an der Bastau;8.881981;52.282288;;;1;
+way/444400458;HBZ Minden;8.891199;52.295503;;;0;
+way/32726222;Herder-Gymnasium;8.909570;52.291144;Brüningstraße;2;0;Minden
+way/25157772;Hohenstaufenschule;8.891379;52.284452;Kuhlenstraße;70;1;Minden
+way/41057358;Kuhlenkamp Schule;8.891826;52.313281;;;0;
+way/40912338;Kurt-Tucholsky-Gesamtschule | KTG;8.909894;52.288762;Königswall;10;0;Minden
+way/165714632;Leo-Sympher-Berufskolleg;8.894626;52.297372;Habsburgerring;53a;0;
+way/142057887;Michael-Ende-Schule;8.856142;52.305148;Königstraße;336;0;Minden
+way/24700579;Mosaik-Schule Minden;8.886393;52.306038;;;0;
+way/48794850;Primus Schule Minden | PRIMUS-Schule der Stadt Minden;8.962317;52.289466;Olafstraße;5;0;Minden
+way/36269490;Ratsgymnasium;8.907137;52.285861;;;0;
+way/468851036;Schule Rodenbeck | Förderschule Rodenbeck;8.873675;52.287256;;;0;
+way/34174056;Sekundarschule am Wiehen | Käthe-Kollwitz-Realschule;8.875029;52.263993;Schülerweg;11;0;Minden
+way/48796368;Sonderschule Wichernschule;8.921123;52.295160;;;0;
+node/4959941602;Weser-Kolleg;8.915451;52.288570;Martinikirchhof;6a;0;Minden

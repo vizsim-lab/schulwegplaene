@@ -1,0 +1,38 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/165435127;August-Hermann-Francke-Grundschule Detmold;8.896086;51.946685;Richthofenstraße;106;1;Detmold
+way/111343832;August-Hermann-Francke-Hauptschule Detmold;8.894697;51.946763;Moritz-Rülf-Straße;5;0;Detmold
+way/60097315;August-Hermann-Francke-Schulen;8.876741;51.950961;;;0;
+way/83337978;Bachschule Detmold;8.866584;51.937371;Emilienstraße;37-41;1;Detmold
+way/111343748;Christian Morgenstern Schule;8.893059;51.947956;;;0;
+way/28218949;Dietrich Bonhoeffer Berufskolleg;8.862610;51.941416;Elisabethstraße;86;0;
+way/103743661;Dietrich-Bonhoeffer-Berufskolleg;8.862635;51.941433;Elisabethstraße;86;0;Detmold
+way/89693027;Freie Waldorfschule Lippe-Detmold;8.897957;51.932254;;;0;
+way/32761444;Freiligrathschule des Grundschulverbunds Freiligrathschule/Werretalschule | Freiligrathschule;8.880854;51.924689;Berliner Allee;50;1;Detmold
+node/12912800340;Förderzentrum Detmold;8.843740;51.926827;Vorbruch;;0;Detmold
+way/1486207595;Fürstin-Pauline-Schule;8.893072;51.947132;;;0;
+node/12345948081;Geschwister-Scholl Gesamtschule;8.854721;51.939605;Sprottauer Straße;9;0;Detmold
+way/642142441;Grabbe-Gymnasium | Christian-Dietrich-Grabbe-Gymnasium;8.885035;51.934147;Küster-Meyer-Platz;2;0;Detmold
+way/30690759;"Grundschule ""Schule am Leistruper Wald""";8.949432;51.929975;Leistruper-Wald-Straße;13;1;Detmold
+way/32887432;Grundschule Bildungshaus Weerth-Schule Standort Richthofenstraße;8.896384;51.944368;Richthofenstraße;93;1;Detmold
+way/34150757;Grundschule Bildungshaus Weerth-Schule Standort Siegfriedstraße;8.883343;51.938701;Siegfriedstraße;4;1;Detmold
+way/94028225;Grundschule Hasselbachschule;8.806674;51.951046;Stifterstraße;2;1;Detmold
+way/92169265;Grundschule Heidenoldendorf;8.832863;51.944901;Adolf-Meier-Straße;40;1;Detmold
+way/111040661;Grundschule Heiligenkirchen;8.877145;51.906058;Hohler Weg;10;1;Detmold
+way/233619593;Grundschule Kusselberg-Schule;8.786271;51.942820;Am Zwiebelkamp;8;1;Detmold
+way/118294669;Grundschule Oetternbachschule Standort Jerxen-Orbke;8.861273;51.954716;Lagesche Str.;191;1;Detmold
+way/87322155;Grundschule Oetternbachschule Standort Klüt;8.885123;51.960423;Schmiedestraße;5;1;Detmold
+node/13953767467;Gustav-Heinemann-Schule;8.855065;51.940835;Heidenoldendorfer Straße;80;1;Detmold
+way/35860374;Gymnasium Leopoldinum;8.883380;51.931449;Hornsche Straße;48;0;Detmold
+way/91608385;Hauptschule Heidenoldendorf;8.841484;51.947181;;;0;
+node/13953767466;Heinrich-Drake-Realschule | Realschule II | HDR;8.856367;51.939984;Sprottauer Straße;7;0;Detmold
+way/996665031;Institut St. Bonifatius;8.812940;51.935491;Auf dem Kupferberg;1;0;
+node/4173427890;"NABU Umweltbildungsstätte ""Rolfscher Hof""";8.869360;51.895632;Hahnbruchweg;5;0;Detmold
+way/1448675234;Peter Gläsel Schule;8.854361;51.946176;Klingenbergstraße;12;1;Detmold
+way/940415500;Peter Gläsel Schule;8.854409;51.946103;Klingenbergstraße;12;0;Detmold
+relation/11880854;Realschule 1 | R1;8.885052;51.930595;Hornsche Straße;50;0;Detmold
+way/155274852;Seminargebäude Klinikum;8.881946;51.939740;Robert-Koch-Straße;7;0;Detmold
+way/155281267;Sozialseminar Detmold;8.892657;51.936416;;;0;
+way/288630320;Sporthalle Dietrich-Bonhoeffer-Berufskolleg;8.863642;51.942312;Wittekindstraße;1;0;Detmold
+way/36946897;Stadtgymnasium Detmold;8.859853;51.934410;Martin-Luther-Straße;4;0;Detmold
+way/109624144;Städtische Grundschule Hiddesen;8.843993;51.927078;Jahnstraße;15a;1;Detmold
+way/111472083;Werretalschule des Grundschulverbunds Freiligrathschule/Werretalschule | Werretalschule;8.910005;51.914727;In der Fried;13;1;Detmold

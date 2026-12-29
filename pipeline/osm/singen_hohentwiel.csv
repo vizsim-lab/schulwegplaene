@@ -1,0 +1,22 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/121619919;BVE Singen | Berufsvorbereitende Einrichtung Singen;8.872744;47.758350;Byk-Gulden-Straße;8;0;Singen (Hohentwiel)
+node/5787753054;Beethovenschule | Gemeinschaftsschule;8.842280;47.771601;;;0;
+way/25761249;Berufsschulen Singen;8.834836;47.768885;;;0;
+node/4118411394;Bruderhofschule | Grundschule;8.854852;47.777282;;;0;
+way/119023162;Ekkehard-Realschule | Realschule;8.836545;47.761743;Ekkehardstraße;1;0;Singen (Hohentwiel)
+way/87970625;Friedrich-Wöhler-Gymnasium | Gymnasium;8.836408;47.753800;;;0;
+way/604671479;Grundschule Beuren an der Aach;8.872302;47.798212;;;1;
+way/87974065;Haldenwangschule;8.838397;47.751588;Münchriedstraße;10;0;Singen (Hohentwiel)
+way/118717992;Hardtschule | Grundschule;8.860466;47.749885;Freiburger Straße;8;0;Singen (Hohentwiel)
+way/25761971;Hegau-Gymnasium;8.837667;47.765197;Alemannenstraße;21;0;Singen (Hohentwiel)
+way/700188223;Johann-Peter-Hebel-Schule;8.853015;47.745344;Masurenstraße;2;0;Singen (Hohentwiel)
+node/5787733653;Johann-Peter-Hebelschule | Grund- und Werkrealschule;8.852669;47.745480;;;0;
+node/11432856615;Pestalozzischule Singen;8.834900;47.754660;Münchriedstraße;2;0;Singen (Hohentwiel)
+way/700187133;Schillerschule | Grund- und Werkrealschule;8.847096;47.750439;;;1;
+way/25761974;Schule am Tittisbühl;8.840457;47.765825;;;0;
+node/5787797753;Technisches Gynasium | Gymnasium;8.835289;47.768752;;;0;
+node/2126011549;VHS Singen;8.840009;47.763928;;;0;
+way/25763348;Waldeck Schule | Grund- und Werkrealschule;8.845698;47.765345;;;0;
+way/118717997;Wessenbergschule;8.857325;47.750085;Freiburger Straße;4;0;Singen (Hohentwiel)
+node/5787802953;Wirtschaftsgymnasium | Gymnasium;8.833873;47.769109;;;0;
+way/88426978;Zeppelin-Realschule;8.841959;47.753238;Rielasinger Straße;37;0;Singen (Hohentwiel)

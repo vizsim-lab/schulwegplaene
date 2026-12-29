@@ -1,0 +1,7 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/146627326;Flattichschule Münchingen;9.089938;48.851948;;;0;
+node/14178688289;Freie Evangelische Schule Strohgäu;9.120752;48.831362;Münchinger Straße;1;0;
+way/1448248986;Gymnasium Korntal-Münchingen;9.115190;48.830150;Charlottenstraße;53;0;Korntal-Münchingen
+way/13264699;Johannes-Kullen-Schule;9.125951;48.828718;Zuffenhauser Straße;24;0;Korntal-Münchingen
+way/13264696;Realschule Korntal-Münchingen;9.125001;48.830287;Goerdelerstraße;15;0;Korntal-Münchingen
+relation/1562763;Teichwiesenschule;9.123073;48.830112;Feuerseeweg;3;0;Korntal-Münchingen

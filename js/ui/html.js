@@ -1,0 +1,12 @@
+// html.js — was Legende, Seitenleisten und Kärtchen gemeinsam ins HTML schreiben.
+const REPO = "https://github.com/vizsim-lab/schulwegplaene/issues/new?template=";
+export const MELDEN = `${REPO}plan-melden.yml`;
+export const ENTFERNEN = `${REPO}link-entfernen.yml`;
+
+const ZEICHEN = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+/** Fremder Text (Namen, Hinweise, Links aus den Daten) nur so ins HTML. */
+export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ZEICHEN[c]);
+
+/** Punkt wie in der Karte (ZEICHEN in js/data/modell.js). */
+export const punktHtml = ({ fuellung, rand, breite }, klasse = "") =>
+  `<span class="punkt${klasse}" style="background:${fuellung};border:${breite}px solid ${rand}" aria-hidden="true"></span>`;

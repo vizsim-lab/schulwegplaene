@@ -1,0 +1,22 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Grundschule Balg;;8.225221;48.789056;name;1.00;way/999524909;Grundschule Balg
+Grundschule Cité;;;;;0.42;;unsicher: Louis-Lepoix-Schule Außenstelle Cité (node/11183054423)
+Grundschule Ebersteinburg;;8.269818;48.780134;name;1.00;node/377036801;Grundschule Ebersteinburg
+Grundschule Haueneberstein;;;;;0.00;;
+Grundschule Lichtental;;;;;0.50;;unsicher: Werkrealschule Lichtental (node/33122058)
+Grundschule Baden-Oos;;8.194777;48.791521;name;1.00;way/999596883;Grundschule Oos
+Grundschule Sandweier;;8.190870;48.809903;name;1.00;way/1111814214;Grundschule Sandweier
+Grundschule Steinbach;;8.165100;48.730367;fest;1.00;way/360115234;Grund- und Hauptschule mit Werkrealschule Steinbach
+Grundschule Varnhalt;;;;;0.00;;nicht in OpenStreetMap
+Grundschule Neuweier;;8.182775;48.720000;name;1.00;way/929601517;Grundschule Neuweier
+Grundschule Theodor Heuss;;8.220396;48.776687;name;1.00;node/33731160;Grund- und Hauptschule Theodor-Heuss
+Grundschule Vincenti;;8.244571;48.762427;name;1.00;node/3981005885;Vincenti Grundschule
+Gymnasium Hohenbaden;;8.245616;48.763079;name;1.00;node/142050250;Gymnasium Hohenbaden
+Markgraf-Ludwig-Gymnasium;;8.243756;48.759066;name;1.00;way/932524479;Markgraf-Ludwig-Gymnasium
+Richard-Wagner-Gymnasium;;;;;0.37;;unsicher: Gymnasium Hohenbaden (node/142050250)
+Realschule Baden-Baden;;8.242429;48.760640;name;1.00;way/999512492;Realschule Baden-Baden
+Werkrealschule Lichtental;;8.258433;48.747216;name;1.00;node/33122058;Werkrealschule Lichtental
+Theodor-Heuss-Schule;;;;;0.00;;nicht in OpenStreetMap
+Stulz-von-Ortenberg-Schule;;;;;0.00;;
+Pädagogium Baden-Baden;;8.239716;48.763449;name;1.00;way/1572018736;Pädagogium Baden-Baden
+Louis-Lepoix-Schule;;8.209100;48.784632;name;1.00;node/523754002;Louis-Lepoix-Schule

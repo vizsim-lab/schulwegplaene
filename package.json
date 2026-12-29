@@ -1,0 +1,25 @@
+{
+  "name": "schulwegplaene-web",
+  "private": true,
+  "description": "Karte der Schulwegpläne: Vite (Dev-Server und Build nach dist/) und die Tests (node --test, Playwright gegen den Build).",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:web": "playwright test"
+  },
+  "dependencies": {
+    "maplibre-gl": "6.23.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "vite": "^8.4.6"
+  }
+}

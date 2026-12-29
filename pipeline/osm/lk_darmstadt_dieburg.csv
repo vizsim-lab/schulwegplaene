@@ -1,0 +1,109 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/1375094430;Albert-Einstein-Schule;8.819654;49.803065;;;0;
+way/28369728;Albert-Schweitzer-Schule | ASS;8.577269;49.864518;Hebbelstraße;1;0;Griesheim
+way/350572432;Albert-Schweitzer-Schule;8.821114;49.876441;Dresdener Straße;1;0;Groß-Zimmern
+way/174492044;Albrecht-Dürer-Schule;8.574314;49.906111;;;0;
+way/367325240;Alfred-Delp-Schule;8.831198;49.897753;Auf der Leer;10;0;Dieburg
+way/161176454;Anna-Freud-Schule;8.574246;49.905322;Büttelborner Weg;3;0;Weiterstadt
+relation/2024282;Anne-Frank-Schule;8.834098;49.899554;Am Wall;34;0;Dieburg
+way/625050354;Astrid-Lindgren-Schule;8.568308;49.913196;Lindenstraße;2;1;Weiterstadt
+way/42496059;BTZ (Berufsbildungs- und Technologiezentrum);8.613725;49.901131;Rudolf-Diesel-Straße;30;0;Weiterstadt
+node/1726443934;Bachgauschule;8.956762;49.962819;Martin-Luther-Straße;13;0;Babenhausen
+way/211626044;Bachwiesenschule;8.913314;49.940899;Bürgerhausstraße;1;0;Babenhausen
+way/359859179;Bischof-Ketteler-Schule;8.846009;49.867536;Burgstraße;5;0;Groß-Zimmern
+way/888883229;Carl-Ulrich Schule;8.573296;49.906604;;;0;
+way/52006209;Carl-Ulrich-Schule;8.583973;49.906904;Carl-Ulrich-Straße;2;1;Weiterstadt
+way/102811136;Carlo-Mierendorff-Schule | CMS;8.585274;49.861562;Am Schwimmbad;10;1;Griesheim
+way/51739338;Christophorus-Schule;8.674089;49.815110;Rheinstraße;46;0;Mühltal
+node/1732753497;Dahrsbergschule;8.632772;49.761115;;;0;
+way/1317990305;Dilsbachschule;8.825738;49.841639;Pestalozzistraße;7;1;Reinheim
+way/25109529;Dr.-Kurt-Schumacher-Schule;8.836439;49.832110;;;0;
+way/1154052424;Edward-Flanagan-Schule;8.959833;49.965082;Bürgermeister-Willand-Straße;3;0;Babenhausen
+relation/274478;Eiche-Schule;8.745116;49.834297;;;0;
+way/40870386;Eiche-Schule | Grundschule;8.745020;49.834349;Erfurter Straße;30;1;Ober-Ramstadt
+way/1297665754;Eichwaldschule;8.998836;49.922332;;;0;
+way/799153607;Eichwaldschule Grundschule;9.005162;49.922233;Lindenstraße;32;1;Schaafheim
+way/41387895;Erich-Kästner-Schule;8.605068;49.811562;;;1;
+way/529059695;Erich-Kästner-Schule;8.605214;49.811162;Christian-Meid-Straße;20;0;Pfungstadt
+way/160617902;Ernst-Reuter-Schule;8.921245;49.881803;Dresdener Straße;7;1;Groß-Umstadt
+way/433051995;Frankensteinschule;8.677766;49.790218;Untergasse;10;1;Mühltal
+node/3563225062;Freiluftklassenzimmer;8.819941;49.875900;;;0;
+way/309526298;Friedensschule;8.829526;49.874065;Ludwigstraße;3;1;Groß-Zimmern
+way/649721258;Friedrich-Aereboe-Schule;8.548495;49.865329;Pfützenstraße;67;0;Griesheim
+way/30774734;Friedrich-Ebert-Schule;8.593470;49.807687;Ringstraße;51-61;0;Pfungstadt
+way/440087526;Friedrich-Ebert-Schule Griesheim | FES;8.562110;49.861497;Friedrich-Ebert-Straße;49;0;Griesheim
+way/160625061;Geiersbergschule;8.934801;49.870194;Karolinger Straße;2;1;Groß-Umstadt
+way/396565314;Geißbergschule;8.849631;49.867077;;;0;
+relation/274476;Georg Christoph Lichtenberg-Schule;8.753462;49.828105;;;0;
+way/40870527;Georg-Christoph-Lichtenberg-Schule;8.753661;49.828066;Steinrehweg;5;0;Ober-Ramstadt
+way/195102599;Gerhart-Hauptmann-Schule;8.578875;49.865268;Goethestraße;99;0;Griesheim
+way/195102602;Gerhart-Hauptmann-Schule | GHS;8.577869;49.865458;Goethestraße;99;0;Griesheim
+way/375082997;Gerhart-Hauptmann-Schule;8.578655;49.865809;Goethestraße;99;0;Griesheim
+way/427644884;Gersprenzschule;8.835628;49.828496;Friedrichstraße;22-24;1;Reinheim
+way/149678200;Goetheschule;8.840372;49.894052;Goethestraße;10-14;0;Dieburg
+way/329651357;Goetheschule;8.601379;49.802217;Kirchstraße;37;1;Pfungstadt
+node/875688094;Grundschule Heubach;8.966364;49.842008;Erzbergerstraße;10;1;Groß-Umstadt
+way/258084364;Grundschule Wiebelsbach;8.942610;49.821713;Die Ettern;1;1;Groß-Umstadt
+node/1726719530;Grundschule im Grünen;8.888733;49.875547;Groß-Umstädter Straße;30;1;Groß-Umstadt
+node/4199282373;Gundernhäuser Schule;8.789296;49.870630;Gabelsbergerstraße;21;1;Roßdorf
+way/1086540950;Gustav-Heinemann-Schule;8.832328;49.899996;;;0;
+way/150191314;Gutenbergschule;8.834214;49.898848;Am Wall;18;0;Dieburg
+way/578710445;Gutenbergschule;8.563858;49.810823;Freitagsgasse;19;1;Pfungstadt
+way/88489390;Hahner Schule;8.555004;49.798219;Wilhelm-Weingärtner-Straße;6;1;Pfungstadt
+relation/274477;Hans-Gustav-Röhr-Schule;8.751177;49.828062;;;0;
+way/377627397;Hans-Gustav-Röhr-Schule;8.752225;49.828187;Steinrehweg;5;1;Ober-Ramstadt
+way/1142126846;Hans-Quick-Schule;8.617473;49.756964;Am Hintergraben;28;0;Bickenbach
+way/1141752299;Haslochbergschule;8.825830;49.797711;Gartenstraße;31;0;Groß-Bieberau
+node/1726729842;Hasselbachschule;8.882150;49.850516;Langgasse;17;1;Otzberg
+way/1435908026;Helene-Weber-Schule;8.605823;49.810755;Christian-Meid-Straße;20a;1;Pfungstadt
+way/5629481;Hessenwaldschule | HWS;8.630350;49.937751;Wolfsgartenallee;8;0;Weiterstadt
+way/254523809;Heuneburgschule;8.813864;49.770758;Darmstädter Straße;8;0;Fischbachtal
+way/19076554;Hirschbachschule;8.797454;49.843420;Zeilharder Straße;18;1;Reinheim
+way/118054409;Hähnleiner Schule;8.567783;49.738991;Schulstraße;18-22;1;Alsbach-Hähnlein
+way/361295128;Internationaler Schulzweig SISS Primary | 40;8.634747;49.763942;;40;0;Seeheim-Jugenheim
+way/39581972;Joachim-Schumann-Schule;8.959036;49.964430;Bürgermeister-Willand-Straße;1;0;Babenhausen
+way/27031383;John-F.-Kennedy-Schule | JFK;8.857229;49.916830;Sandstraße;44;1;Münster (Hessen)
+relation/271534;Justin-Wagner-Schule;8.754718;49.860946;;;0;
+way/161278948;Justin-Wagner-Schule;8.754866;49.860946;;;0;
+relation/14464165;Landrat-Gruber-Schule;8.833108;49.898142;Auf der Leer;11;0;Dieburg
+relation/10297004;Lessingschule;8.631865;49.952355;Lessingstraße;1;1;Erzhausen
+way/1480117201;Lessingschule;8.600158;49.802838;;;0;
+way/498614982;Lessingschule;8.631879;49.952373;;;0;
+way/1088619322;Lindenfeldschule;9.031240;49.889407;Sterbachstraße;6;0;Schaafheim
+way/1085576024;Ludwig-Glock-Schule;8.742210;49.937797;Seegartenstraße;18;1;Messel
+node/12752846389;Lukas-Schule;8.673543;49.814773;Rheinstraße;48a;0;Mühltal
+way/149963262;Marienschule;8.843946;49.899904;Marienstraße;16-18;1;Dieburg
+way/384973956;Markwaldschule;8.953660;49.921901;Forsthausstraße;4;1;Babenhausen
+way/38581868;Max-Planck-Gymnasium;8.926870;49.869131;Realschulstraße;9;0;Groß-Umstadt
+way/349861863;Melibokusschule;8.616274;49.740145;;;0;
+node/1790080905;Mira-Lobe-Schule;8.847927;49.947398;Im Niederfeld;20;0;Eppertshausen
+way/81946887;Modautalschule;8.738497;49.769539;Darmstädter Straße;46;1;Modautal
+way/194662732;Offene Schule Babenhausen, Joachim-Schumann-Schule;8.958800;49.963861;;;0;
+way/408662912;Otzbergschule;8.895386;49.834760;Am Schafbuckel;29A;1;Otzberg
+way/1101935350;PTID;8.859720;49.904855;;;0;
+node/1726481414;Private Tagesheim- und Internatsschule;8.859393;49.904682;Altheimer Straße;50;0;Dieburg
+way/1187932136;Regenbogenschule;8.884617;49.913725;Am Sportplatz;3;1;Münster (Hessen)
+way/161280435;Rehbergschule;8.751573;49.855695;Ringstraße;59;1;Roßdorf
+way/37339728;Schiessberg-Grundschule;8.749650;49.828042;Schulstraße;13;1;Ober-Ramstadt
+way/314560682;Schillerschule;8.608867;49.801520;;;0;
+way/440087525;Schillerschule Griesheim;8.565843;49.854605;Odenwaldstraße;30;0;Griesheim
+relation/13793427;Schloßschule;8.602344;49.928586;Schloßgasse;13;1;Weiterstadt
+way/361303598;Schuldorf Bergstraße;8.634465;49.762405;;;0;
+node/1726443949;Schule Im Kirchgarten;8.955319;49.962177;Martin-Luther-Straße;9-11;1;Babenhausen
+way/349861864;Schule am Hinkelstein;8.614811;49.740147;;;1;
+way/106080108;Schule am Kiefernwäldchen;8.585452;49.860893;Am Kiefernwäldchen;2;0;Griesheim
+way/359945686;Schule am Pfaffenberg;8.696150;49.828137;;;0;
+way/27031223;Schule auf der Aue;8.861709;49.929668;Heinrich-Heine-Straße;14;0;Münster (Hessen)
+way/350572483;Schule im Angelgarten;8.819781;49.876491;Dresdener Straße;1a;1;Groß-Zimmern
+node/3909055560;Senio Altenpflegeschule;8.832774;49.834990;Darmstädter Straße;72-78;0;Reinheim
+way/45863325;Steinrehschule;8.700339;49.826835;Bahnhofstraße;16;0;Mühltal
+way/35037731;Stephan-Gruber-Schule;8.847263;49.947540;Im Niederfeld;20;1;Eppertshausen
+way/361346984;Tannenbergschule;8.643511;49.770375;;;0;
+node/3909143657;Tastenfux;8.838931;49.835591;Im Eichgrund;24;0;Reinheim
+way/110467907;Traisaer Schule;8.700553;49.840741;Darmstädter Straße;38;1;Mühltal
+way/34948646;Ueberauer Schule;8.846273;49.824121;Wilhelm-Leuschner-Straße;19;1;Reinheim
+node/451173376;Waldschule;8.810477;49.883620;;;0;
+way/292511335;Wendelinusschule;8.943696;49.895222;Weidweg;12;1;Groß-Umstadt
+way/26793686;Wichernschule;8.693329;49.825306;Wichernstraße;32;0;Mühltal
+way/30703786;Wilhelm-Leuschner-Schule;8.607848;49.801011;;;1;
+way/625769844;Wilhem-Busch-Schule;8.579170;49.927667;;;0;

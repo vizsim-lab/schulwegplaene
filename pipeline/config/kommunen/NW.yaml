@@ -1,0 +1,1142 @@
+# Schulwegpläne in Nordrhein-Westfalen – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: aachen
+  ags: "05334002"
+  name: Aachen
+  lage: [6.0834, 50.7766]
+  zugang: plaene_online
+  pflege: bei Bedarf
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  liste: https://www.aachen.de/in-aachen-leben/bildung-schule/schule-in-aachen/schulwege-der-grundschulen/
+  mindestens: true
+  hinweis: >-
+    Pläne für Grund- und Förderschulen, nur noch online. Bisher stehen hier nur Pläne, die Schulen
+    selbst verlinken.
+
+- code: bielefeld
+  ags: "05711000"
+  name: Bielefeld
+  lage: [8.5333, 52.0333]
+  zugang: geodaten
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://open.nrw/dataset/schulwegplane-bi
+  hinweis: >-
+    Offene Daten: WMS und WFS für die Grundschulen, Metadaten geändert am 27.06.2023. Lizenz noch
+    prüfen. Dazu gibt es Pläne auf den Webseiten einzelner Schulen.
+
+- code: bochum
+  ags: "05911000"
+  name: Bochum
+  lage: [7.2165, 51.4817]
+  zugang: einzeln
+  stand_aus: seite
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hochschule-bochum.de/studentische-projekte/entwicklung-von-schulwegplaenen/
+  hinweis: >-
+    Projekte der Hochschule Bochum für zwei Schulen.
+
+- code: bonn
+  ags: "05314000"
+  name: Bonn
+  lage: [7.0955, 50.7344]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: bot_pruefung
+  liste: https://www.bonn.de/pressemitteilungen/juni/erste-schulwegplaene-fuer-bonner-schulkinder-sind-fertig.php
+  hinweis: >-
+    Erste Pläne fertig, darunter der für Holzlar. Wann die Stadt das gemeldet hat, ist offen.
+
+- code: dortmund
+  ags: "05913000"
+  name: Dortmund
+  lage: [7.466, 51.5149]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: ungeprueft
+  mindestens: true
+  hinweis: >-
+    Eine Sammelseite der Stadt ist nicht gefunden. Bisher stehen hier nur Pläne, die Schulen selbst
+    verlinken.
+
+- code: duesseldorf
+  ags: "05111000"
+  name: Düsseldorf
+  lage: [6.7793, 51.2232]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://maps.duesseldorf.de/schulweg/ggs_flurstrasse
+  hinweis: >-
+    Je Grundschule eine Kartenansicht in Düsseldorf Maps, Ebenen mit Wegen und Querungen. Dazu gibt
+    es Pläne auf den Webseiten einzelner Schulen.
+
+- code: wuppertal
+  ags: "05124000"
+  name: Wuppertal
+  lage: [7.1482, 51.2563]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: bot_pruefung
+  liste: https://www.wuppertal.de/kultur-bildung/schule/schuelerservice/schulwegkarten-der-empfohlenen-schulwege.php
+  mindestens: true
+  hinweis: >-
+    Ein PDF je Grund- und Förderschule. Bisher stehen hier nur Pläne, die Schulen selbst verlinken.
+
+- code: selm
+  ags: "05978032"
+  name: Selm
+  lage: [7.4681, 51.6969]
+  zugang: plaene_online
+  umfang: 4
+  stand: "2024-07"
+  stand_aus: seite
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.selm.de/bildung-soziales/bildung/schulwegplaene-grundschulen.html
+  basis: https://www.selm.de/bildung-soziales/bildung/schulwegplaene-grundschulen.html?file=files/Selm/media/FamilieBildungSoziales/Bildung-Schule/Schulwegpl%C3%A4ne/Schulwegplan%20
+  hinweis: >-
+    Alle Grundschulstandorte.
+
+- code: kreis_lippe
+  ags: "05766"
+  name: Kreis Lippe
+  lage: [8.9758, 51.9923]
+  zugang: plaene_online
+  umfang: 52
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://lippe.polizei.nrw/artikel/schulwegplaene
+  basis: https://lippe.polizei.nrw/sites/default/files/
+  hinweis: >-
+    Die Polizei sammelt die Pläne der Städte und Gemeinden. Änderungen kommen nicht immer sofort an.
+    Bad Salzuflen hat eigene, neuere Pläne.
+
+- code: bad_salzuflen
+  ags: "05766008"
+  name: Bad Salzuflen
+  lage: [8.7443, 52.0862]
+  zugang: plaene_online
+  umfang: 11
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-bad-salzuflen.de/stadt-und-rathaus/klima-umweltschutz/schulwegeplanung
+  basis: https://www.stadt-bad-salzuflen.de/action/download?id=
+  hinweis: >-
+    Sechs Grundschulen 2025 und zwei Schulzentren 2026 neu, laut Meldungen der Stadt. Für Elkenbrede
+    und Knetterheide gibt es nur die Pläne der Polizei.
+
+- code: moenchengladbach
+  ags: "05116000"
+  name: Mönchengladbach
+  lage: [6.4333, 51.2]
+  zugang: plaene_online
+  umfang: 47
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.moenchengladbach.de/rathaus/buergerinfo-a-z/bildung-kultur-sport-dezernat-iv/fachbereich-schule-und-sport-40/regionales-bildungsbuero/handlungsfelder/schulwegplaene-1
+  basis: https://www.moenchengladbach.de/fileadmin/user_upload/FB40/Regionales_Bildungsb%C3%BCro/ElePri/Schulwegpl%C3%A4ne_2026/
+  hinweis: >-
+    Für alle Grundschulen mit ihren Teilstandorten und drei Förderschulen, Fassung 2026.
+
+- code: rheinisch_bergischer_kreis
+  ags: "05378"
+  name: Rheinisch-Bergischer Kreis
+  lage: [7.2, 51.0167]
+  zugang: plaene_online
+  umfang: 14
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rbk-direkt.de/dienstleistung/246/schulwegplaene---fuer-burscheid-kuerten-odenthal
+  basis: https://www.rbk-direkt.de/download/
+  hinweis: >-
+    Der Kreis hat Pläne für Burscheid, Kürten und Odenthal, die übrigen Städte führen eigene.
+
+- code: bergisch_gladbach
+  ags: "05378004"
+  name: Bergisch Gladbach
+  lage: [7.1367, 50.9917]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.bergischgladbach.de/schulwegplaene.aspx
+  hinweis: >-
+    Karte im Netz (ArcGIS) statt einzelner Pläne, von der Seite „Schulwegpläne“ der Stadt verlinkt.
+    Dazu gibt es Pläne auf den Webseiten einzelner Schulen.
+
+- code: menden
+  ags: "05962040"
+  name: Menden (Sauerland)
+  lage: [7.8, 51.4333]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.menden.de/leben-in-menden/kultur-bildung/schulen/schuelerbefoerderung/schulwegplaene
+  basis: https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/
+  hinweis: >-
+    Vier Pläne als PDF, dazu eine digitale Karte (StoryMap) für die Grundschulen der Stadt.
+
+- code: paderborn
+  ags: "05774032"
+  name: Paderborn
+  lage: [8.7667, 51.7167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.paderborn.de/microsite/gs_thune/
+  basis: https://www.paderborn.de/microsite/gs_thune/elterninfos/materialien-zum-download.php.media/308714/
+  hinweis: >-
+    Bisher nur der Plan der Grundschule Thune gefunden. Zum „Walking Bus“ der Schule gibt es einen
+    zweiten von 2023.
+
+- code: luedenscheid
+  ags: "05962032"
+  name: Lüdenscheid
+  lage: [7.6273, 51.2198]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.luedenscheid.de/rathaus-und-buerger/buergerportal/dienstleistungen-der-stadtverwaltung/detailseite/dienstleistung/show/schulwegsicherung
+  basis: https://www.google.com/maps/d/viewer?mid=
+  hinweis: >-
+    Zwei Grundschulen, als Karte bei Google Maps, von der Stadt verlinkt.
+
+- code: hennef
+  ags: "05382020"
+  name: Hennef (Sieg)
+  lage: [7.2833, 50.7833]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hennef.de/kinder-und-familie/schulen/schulweg/
+  hinweis: >-
+    Ein Plan je Schule, dazu einer für Bröl und einer für Allner. Ältere Fassungen liegen noch im
+    Netz, verlinkt sind die von der Übersicht der Stadt.
+
+- code: siegburg
+  ags: "05382060"
+  name: Siegburg
+  lage: [7.2044, 50.8014]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://siegburg.de/medien/dokumente/
+  hinweis: >-
+    Für Grundschulen und weiterführende Schulen.
+
+- code: schwerte
+  ags: "05978028"
+  name: Schwerte
+  lage: [7.5653, 51.4458]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schwerte.de/familie-bildung-soziales/bildung/schulen/schulwegeplaene
+  basis: https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/
+  hinweis: >-
+    Alle Grundschulen, Fassung 2026.
+
+- code: nettetal
+  ags: "05166016"
+  name: Nettetal
+  lage: [6.2833, 51.3167]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.nettetal.de/leben-nettetal/schulen-bildung/schulen/schulweg
+  basis: https://www.nettetal.de/system/files/
+  hinweis: >-
+    Für alle Grundschulen, die meisten hochgeladen Ende 2024 oder 2025, zwei neu von 2026.
+
+- code: meschede
+  ags: "05958032"
+  name: Meschede
+  lage: [8.2836, 51.3503]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  basis: https://www.meschede.de/fileadmin/Mediendatenbank/Downloads/Ordnung/
+  hinweis: >-
+    Heißen hier „Sicherer Schulweg“, ein Blatt je Grundschulstandort.
+
+- code: hemer
+  ags: "05962016"
+  name: Hemer
+  lage: [7.7667, 51.3833]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/
+  hinweis: >-
+    Ein Plan je Grundschule, der für Deilinghofen von 2024 auch mit Hol- und Bringzonen.
+
+- code: oelde
+  ags: "05570028"
+  name: Oelde
+  lage: [8.1436, 51.8258]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.oelde.de/de/familie-bildung-soziales/schule-und-bildung/schulen/grundschulen/
+  hinweis: >-
+    Alle Grundschulen, im Frühjahr 2026 neu.
+
+- code: senden
+  ags: "05558044"
+  name: Senden (Westfalen)
+  lage: [7.4828, 51.8572]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.senden-westfalen.de/fileadmin/Dateien/Bilder/3_Leben_in_Senden/Schulen/
+  hinweis: >-
+    Alle Grundschulen, Fassung 2026.
+
+- code: kempen
+  ags: "05166012"
+  name: Kempen
+  lage: [6.4194, 51.3658]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kempen.de/familie-soziales-gesellschaft/schulen/schulweg
+  basis: https://www.kempen.de/system/files/
+  hinweis: >-
+    Ein Plan je Schulbezirk mit Beschreibung, von 2023.
+
+- code: hamminkeln
+  ags: "05170012"
+  name: Hamminkeln
+  lage: [6.5908, 51.7319]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hamminkeln.de/dienstleistungen/schulbus-schulweg
+  basis: https://www.hamminkeln.de/system/files/2026-06/
+  hinweis: >-
+    Ein Plan je Ortsteil, Fassung 2026.
+
+- code: lohmar
+  ags: "05382028"
+  name: Lohmar
+  lage: [7.2166, 50.8415]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.lohmar.de/fileadmin/redaktion/2_Familienfreundlichkeit/4_Schulen/3_Informationen/Schulwegplaene/
+  hinweis: >-
+    Drei Grundschulen, vom September 2025.
+
+- code: neunkirchen_seelscheid
+  ags: "05382040"
+  name: Neunkirchen-Seelscheid
+  lage: [7.3333, 50.8667]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.nk-se.de/bildung-soziales/schulen/schulwegplaene
+  basis: https://www.nk-se.de/fileadmin/redaktion/downloads/rathaus-service/bildung-soziales/schulen/schulwegplaene/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: luedinghausen
+  ags: "05558024"
+  name: Lüdinghausen
+  lage: [7.4444, 51.7681]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.luedinghausen.de/familie-kultur-soziales/einrichtungen/schulen-in-luedinghausen/schulwegsicherungsplaene-der-grundschulen.html
+  basis: https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/
+  hinweis: >-
+    Alle drei Grundschulen, vom Juni 2021.
+
+- code: wiehl
+  ags: "05374048"
+  name: Wiehl
+  lage: [7.5333, 50.95]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.wiehl.de/buerger/mobilitaet/sichere-schulwege/
+  basis: https://www.wiehl.de/dateien/2026/
+  hinweis: >-
+    Drei Grundschulen, von einem Verkehrsbüro im Auftrag der Stadt.
+
+- code: toenisvorst
+  ags: "05166028"
+  name: Tönisvorst
+  lage: [6.4931, 51.3208]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.toenisvorst.de/system/files/2026-07/
+  hinweis: >-
+    Ein Plan je Stadtteil, hochgeladen im Juli 2026.
+
+- code: radevormwald
+  ags: "05374036"
+  name: Radevormwald
+  lage: [7.35, 51.2]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/radevormwald/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor und
+    zeigt Ampeln, Querungen und gemeldete Gefahrenstellen.
+
+- code: coesfeld
+  ags: "05558012"
+  name: Coesfeld
+  lage: [7.1675, 51.9458]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.coesfeld.de/leben/mobilitaet/schulwege/schulwegplaner
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor und
+    zeigt Ampeln, Querungen und gemeldete Gefahrenstellen.
+
+- code: monschau
+  ags: "05334020"
+  name: Monschau
+  lage: [6.25, 50.55]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.monschau.de/pdf/schulwegplaene/
+  hinweis: >-
+    Ein Plan je Ort, die meisten mit Stand 2022.
+
+- code: marienheide
+  ags: "05374024"
+  name: Marienheide
+  lage: [7.5333, 51.0833]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.marienheide.de/de/gemeinde/Mobilitaet/Schulisches-Mobilitaetsmanagement.php
+  basis: https://www.marienheide.de/de-wAssets/docs/gemeinde/mobilitaet/smm/
+  hinweis: >-
+    Aus dem Schulischen Mobilitätsmanagement von 2026, die Schulen verteilen sie an die Kinder.
+
+- code: balve
+  ags: "05962008"
+  name: Balve
+  lage: [7.8667, 51.3333]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.balve.de/leben-in-balve/erziehung-und-bildung/schulen/schulwegplan
+  basis: https://www.balve.de/fileadmin/Dateien/Dateien/Leben_in_Balve/PDF-Dateien_2022/
+  hinweis: >-
+    Ein Plan je Grundschule für das Schuljahr 2022/23.
+
+- code: straelen
+  ags: "05154052"
+  name: Straelen
+  lage: [6.2667, 51.45]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.straelen.de/bildung-soziales/bildung/schulen/
+  hinweis: >-
+    Ein Plan je Ortsteil.
+
+- code: velen
+  ags: "05554064"
+  name: Velen
+  lage: [6.9897, 51.8939]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.velen.de/bildung-soziales/schulen-kitas/schulwege-busfahrplaene/
+  basis: https://www.velen.de/medien/dokumente/
+  hinweis: >-
+    Als PDF und als Karte bei Google Maps, auch mit Blick auf die Unfallzahlen.
+
+- code: weeze
+  ags: "05154064"
+  name: Weeze
+  lage: [6.1967, 51.6267]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.weeze.de/system/files/2024-10/
+  hinweis: >-
+    Bisher nur ein Plan gefunden.
+
+- code: kaarst
+  ags: "05162016"
+  name: Kaarst
+  lage: [6.6273, 51.2278]
+  zugang: plaene_online
+  umfang: 6
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.kaarst.de/schule-bildung-und-sport/schule/schulwegsicherung
+  basis: https://www.kaarst.de/fileadmin/06_Schule_Bildung_Sport/Schule/Schulwegsicherung/
+  hinweis: >-
+    Heißen hier „Schulwegsicherung“, ein Blatt je Grundschule.
+
+- code: minden
+  ags: "05770024"
+  name: Minden
+  lage: [8.9167, 52.2883]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.minden.de/dokumente/Flyer_Plakate/
+  hinweis: >-
+    Bisher nur ein Faltblatt gefunden.
+
+- code: wettringen
+  ags: "05566096"
+  name: Wettringen
+  lage: [7.3167, 52.2083]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.wettringen.de/wohnen-leben/schulen/
+  hinweis: >-
+    Jedes Jahr ein neuer Plan. Auch die von 2021 und 2024 liegen noch im Netz.
+
+- code: herscheid
+  ags: "05962020"
+  name: Herscheid
+  lage: [7.7458, 51.1772]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.herscheid.de/fileadmin/user_upload/
+  hinweis: >-
+    Ein Plan für die Grundschule.
+
+- code: suedlohn
+  ags: "05554060"
+  name: Südlohn
+  lage: [6.8664, 51.9436]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.suedlohn.de/fileadmin/user_upload/von_galen_schule/pdf/schulwegplan/
+  hinweis: >-
+    Ein Plan je Grundschule: für Oeding als PDF, für Südlohn auf der Seite der Schule.
+
+- code: essen
+  ags: "05113000"
+  name: Essen
+  lage: [7.0130, 51.4508]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: oberhausen
+  ags: "05119000"
+  name: Oberhausen
+  lage: [6.8514, 51.4699]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  umfang: 30
+  basis: https://www.oberhausen.de/bilder/reddot/download/
+  liste: https://www.oberhausen.de/de/index/rathaus/verwaltung/familie-schule-integration-und-sport/schule_schulamt_fuer_die_stadt_oberhausen/schulen.php
+  hinweis: >-
+    Die Stadt verlinkt in ihrer Schulliste einen Plan je Grundschule. Die Dateien sind alle von Juli
+    2009.
+
+- code: solingen
+  ags: "05122000"
+  name: Solingen
+  lage: [7.0847, 51.1719]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Das Gymnasium Schwertstraße hatte 2019 eine „ökologische Schulwegkarte“ im Netz, die Datei ist
+    nicht mehr da.
+
+- code: emmerich_am_rhein
+  ags: "05154008"
+  name: Emmerich am Rhein
+  lage: [6.2453, 51.8350]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kleve
+  ags: "05154036"
+  name: Kleve
+  lage: [6.1400, 51.7900]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: haan
+  ags: "05158008"
+  name: Haan
+  lage: [7.0085, 51.1955]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: langenfeld_rheinland
+  ags: "05158020"
+  name: Langenfeld (Rheinland)
+  lage: [6.9500, 51.1167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: claude_gesperrt
+  hinweis: >-
+    Die Stadt hat Pläne für die Grundschulen erarbeitet, ihre Webseite sperrt aber Claude. Hier
+    steht darum bisher nur der Plan, den eine Schule selbst zeigt.
+
+- code: mettmann
+  ags: "05158024"
+  name: Mettmann
+  lage: [6.9667, 51.2500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ratingen
+  ags: "05158028"
+  name: Ratingen
+  lage: [6.8500, 51.3000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: velbert
+  ags: "05158032"
+  name: Velbert
+  lage: [7.0416, 51.3400]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: willich
+  ags: "05166036"
+  name: Willich
+  lage: [6.5492, 51.2631]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-willich.de/service/dienstleistungen/schulwegplaene
+  hinweis: >-
+    Ein Plan je Schulstandort, im November 2026 neu für die Einschulung 2027.
+
+- code: wesel
+  ags: "05170048"
+  name: Wesel
+  lage: [6.6178, 51.6586]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: leverkusen
+  ags: "05316000"
+  name: Leverkusen
+  lage: [6.9833, 51.0333]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: herzogenrath
+  ags: "05334016"
+  name: Herzogenrath
+  lage: [6.1000, 50.8667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: erftstadt
+  ags: "05362020"
+  name: Erftstadt
+  lage: [6.7667, 50.8167]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/erftstadt/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de. Er schlägt für eine Adresse Wege zur Schule vor.
+
+- code: kerpen
+  ags: "05362032"
+  name: Kerpen
+  lage: [6.6961, 50.8719]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weilerswist
+  ags: "05366040"
+  name: Weilerswist
+  lage: [6.8378, 50.7525]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hueckelhoven
+  ags: "05370020"
+  name: Hückelhoven
+  lage: [6.2197, 51.0608]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: alfter
+  ags: "05382004"
+  name: Alfter
+  lage: [7.0092, 50.7356]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: raesfeld
+  ags: "05554040"
+  name: Raesfeld
+  lage: [6.8333, 51.7667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ascheberg
+  ags: "05558004"
+  name: Ascheberg
+  lage: [7.6200, 51.7889]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: duelmen
+  ags: "05558016"
+  name: Dülmen
+  lage: [7.2783, 51.8308]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: castrop_rauxel
+  ags: "05562004"
+  name: Castrop-Rauxel
+  lage: [7.3167, 51.5500]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: emsdetten
+  ags: "05566008"
+  name: Emsdetten
+  lage: [7.5344, 52.1728]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: greven
+  ags: "05566012"
+  name: Greven
+  lage: [7.6083, 52.0917]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: steinfurt
+  ags: "05566084"
+  name: Steinfurt
+  lage: [7.3366, 52.1504]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: guetersloh
+  ags: "05754008"
+  name: Gütersloh
+  lage: [8.3833, 51.9000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: detmold
+  ags: "05766020"
+  name: Detmold
+  lage: [8.8833, 51.9378]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: horn_bad_meinberg
+  ags: "05766032"
+  name: Horn-Bad Meinberg
+  lage: [8.9667, 51.8833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lemgo
+  ags: "05766044"
+  name: Lemgo
+  lage: [8.9043, 52.0277]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rahden
+  ags: "05770040"
+  name: Rahden
+  lage: [8.6133, 52.4328]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: delbrueck
+  ags: "05774020"
+  name: Delbrück
+  lage: [8.5667, 51.7667]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schwelm
+  ags: "05954024"
+  name: Schwelm
+  lage: [7.2972, 51.2904]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sprockhoevel
+  ags: "05954028"
+  name: Sprockhövel
+  lage: [7.2440, 51.3614]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: arnsberg
+  ags: "05958004"
+  name: Arnsberg
+  lage: [8.0644, 51.3967]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: iserlohn
+  ags: "05962024"
+  name: Iserlohn
+  lage: [7.6667, 51.3833]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: lennestadt
+  ags: "05966020"
+  name: Lennestadt
+  lage: [8.0681, 51.1236]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: siegen
+  ags: "05970040"
+  name: Siegen
+  lage: [8.0167, 50.8756]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: moehnesee
+  ags: "05974032"
+  name: Möhnesee
+  lage: [8.1306, 51.4958]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bergkamen
+  ags: "05978004"
+  name: Bergkamen
+  lage: [7.6333, 51.6167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: holzwickede
+  ags: "05978016"
+  name: Holzwickede
+  lage: [7.6167, 51.5000]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: luenen
+  ags: "05978024"
+  name: Lünen
+  lage: [7.5167, 51.6167]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/luenen/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor. Dazu gibt es einen Plan auf der Webseite einer Schule.
+
+- code: unna
+  ags: "05978036"
+  name: Unna
+  lage: [7.6889, 51.5347]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: witten
+  ags: "05954036"
+  name: Witten
+  lage: [7.3333, 51.4333]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/witten/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: herford
+  ags: "05758012"
+  name: Herford
+  lage: [8.6734, 52.1146]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/herford/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: warendorf
+  ags: "05570052"
+  name: Warendorf
+  lage: [7.9933, 51.9539]
+  zugang: karte
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.schulwege.de/orte/warendorf/
+  hinweis: >-
+    Digitaler Schulwegplaner auf schulwege.de, dort als teilnehmende Kommune geführt. Er schlägt für
+    eine Adresse Wege zur Schule vor.
+
+- code: troisdorf
+  ags: "05382068"
+  name: Troisdorf
+  lage: [7.1555, 50.8161]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.troisdorf.de/de/bildung-wirtschaft/schulen/grundschulen/
+  hinweis: >-
+    „Mein sicherer Schulweg“ für die Grundschulen, Teil des schulischen Mobilitätsmanagements der
+    Stadt. Bisher ist hier erst ein Plan einzeln erfasst.
+
+- code: leichlingen
+  ags: "05378016"
+  name: Leichlingen
+  lage: [7.0167, 51.1167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Über die Websuche gefunden. Eine Übersicht der Stadt mit weiteren Plänen ist noch nicht
+    gefunden.
+
+- code: remscheid
+  ags: "05120000"
+  name: Remscheid
+  lage: [7.1944, 51.1799]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: nicht_erreichbar
+  liste: https://geoportal.remscheid.de/schulwege.php
+  hinweis: >-
+    Die Stadt zeigt Pläne für die Grundschulen in ihrem Geoportal. Es weist automatische Abrufe ab,
+    darum stehen sie hier nicht einzeln.
+
+- code: herne
+  ags: "05916000"
+  name: Herne
+  lage: [7.2190, 51.5426]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.hochschule-bochum.de/studentische-projekte/entwicklung-von-schulwegplaenen/
+  hinweis: >-
+    Projekt der Hochschule Bochum für eine Schule.
+
+- code: froendenberg_ruhr
+  ags: "05978012"
+  name: Fröndenberg/Ruhr
+  lage: [7.7658, 51.4719]
+  zugang: plaene_online
+  umfang: 3
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.froendenberg.de/rathaus-politik/service/dienstleistungen-a-z/schulwegsicherung
+  hinweis: >-
+    Ein Plan je Grundschule, als Bild auf der Seite der Stadt.
+
+- code: ennigerloh
+  ags: "05570020"
+  name: Ennigerloh
+  lage: [8.0256, 51.8367]
+  zugang: auf_anfrage
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.ennigerloh.de/buergerservice/dienstleistungen/schulwegsicherung-900000167-0.html
+  hinweis: >-
+    Laut Stadt kann der Plan in der jeweiligen Schule eingesehen werden.
+
+- code: issum
+  ags: "05154020"
+  name: Issum
+  lage: [6.4236, 51.5389]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.issum.de/jugend-bildung/grundschulen/schulwegsicherung
+  hinweis: >-
+    Die Gemeinde erwähnt einen Schulwegplan, den sie mit Schule, Kreis und Polizei erarbeitet. Im
+    Netz ist er nicht zu finden.
+
+- code: rommerskirchen
+  ags: "05162028"
+  name: Rommerskirchen
+  lage: [6.6914, 51.0347]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.rommerskirchen.de/keinerlei-beschwerden-in-sachen-schulwegsicherung/
+  hinweis: >-
+    Eine Meldung der Gemeinde nennt Pläne für die Grundschulen. Im Netz sind sie nicht zu finden.
+
+- code: ahaus
+  ags: "05554004"
+  name: Ahaus
+  lage: [7.0134, 52.0794]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: marl
+  ags: "05562024"
+  name: Marl
+  lage: [7.1167, 51.6667]
+  zugang: plaene_online
+  umfang: 8
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.marl.de/leben-wohnen/klima-verkehr/kinderstadtplaene
+  basis: https://marl.de/fileadmin/dokumente/Kinderstadtpl-ae-ne/
+  hinweis: >-
+    Die Stadt nennt sie Kinderstadtpläne: einer je Stadtteil, mit Begleitheft. Laut Stadt ersetzen
+    sie die üblichen Schulwegpläne.

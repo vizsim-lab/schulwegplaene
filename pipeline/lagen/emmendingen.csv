@@ -1,0 +1,13 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Grundschule Kollmarsreute;;7.879315;48.102295;name;1.00;way/111553400;Grundschule Kollmarsreute
+Grundschule Wasser;;7.858118;48.097724;name;1.00;node/292380609;Grundschule Wasser
+Grundschule Windenreute;;7.878289;48.116205;name;1.00;way/263823442;Grundschule Windenreute
+Markgrafenschule;;7.855708;48.116901;fest;1.00;way/338411398;Markgrafen-Grund- und Realschule Emmendingen
+Grundschule Mundingen;;7.835475;48.136370;name;1.00;node/187271029;Grundschule Mundingen
+Meerwein-Grundschule;;7.845100;48.123493;name;1.00;way/102569765;Meerwein-Schule
+Goethe-Gymnasium;;7.862983;48.114632;name;1.00;relation/20574513;Goethe-Gymnasium
+Karl-Friedrich-Schule;;7.846091;48.122747;name;0.87;way/48241724;ehem. Karl-Friedrich-Schule
+Fritz-Boehle-Schule;;7.860321;48.106846;name;1.00;way/338069754;Fritz-Boehle-Grundschule
+Markgrafenschule;Radschulwegplan;7.855708;48.116901;fest;1.00;way/338411398;Markgrafen-Grund- und Realschule Emmendingen
+Fritz-Boehle-Schule;Radschulwegplan;7.860321;48.106846;name;1.00;way/338069754;Fritz-Boehle-Grundschule
+Goethe-Gymnasium;Radschulwegplan;7.862983;48.114632;name;1.00;relation/20574513;Goethe-Gymnasium

@@ -1,0 +1,38 @@
+name: "Link entfernen lassen"
+description: "Sie sind für einen verlinkten Schulwegplan zuständig und möchten nicht, dass die Karte darauf verweist."
+title: "[Entfernen] <Kommune oder Schule>"
+labels: ["entfernen"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Die Karte zeigt keine Pläne, sie verlinkt sie nur auf Ihrer Seite. Wenn Sie das nicht möchten oder ein Plan veraltet ist, nennen Sie ihn hier; wir nehmen den Link umgehend heraus.
+        Dieses Formular ist öffentlich; bitte keine persönlichen Daten eintragen.
+  - type: input
+    id: plan
+    attributes:
+      label: Welcher Plan?
+      placeholder: "z. B. Musterstadt, Grundschule Nord"
+    validations:
+      required: true
+  - type: dropdown
+    id: wunsch
+    attributes:
+      label: Was sollen wir tun?
+      options:
+        - "Link entfernen"
+        - "Auf eine andere Seite verlinken (Adresse unten)"
+    validations:
+      required: true
+  - type: input
+    id: stelle
+    attributes:
+      label: Für welche Stelle sprechen Sie?
+      description: Amt, Schule oder Büro – kein Name einer Person nötig.
+      placeholder: "z. B. Stadt Musterstadt, Straßenverkehrsamt"
+    validations:
+      required: true
+  - type: textarea
+    id: mehr
+    attributes:
+      label: Sonst noch was? (optional)

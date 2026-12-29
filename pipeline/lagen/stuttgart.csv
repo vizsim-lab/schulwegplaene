@@ -1,0 +1,20 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Radschulwegplan Möhringen;;;;;0.00;;
+Eschbach-Gymnasium;je Stadtteil;9.211218;48.839654;fest;1.00;node/313063427;Eschbach Gymnasium
+Riedseeschule;;9.148398;48.728635;fest;1.00;relation/23093649;Riedseeschule
+Mühlbachhofschule;;9.171834;48.795544;fest;1.00;way/1139021662;Mühlbachhofschule
+Schwabschule;;9.156535;48.774715;fest;1.00;way/1140357702;Schwabschule
+Johannes-Kepler-Gymnasium;;9.217874;48.807322;fest;1.00;way/122387060;Johannes-Kepler-Gymnasium
+Eichendorffschule;;9.237048;48.804663;fest;1.00;way/123201421;Eichendorffschule
+Eichendorffschule;Radschulwegplan;9.237048;48.804663;fest;1.00;way/123201421;Eichendorffschule
+Grundschule Zazenhausen;;9.192883;48.841963;fest;1.00;way/146862803;Grundschule Zazenhausen
+Reisachschule;;9.122085;48.817115;fest;1.00;way/212106903;Reisachschule
+Hegel-Gymnasium;Radschulwegplan;9.102877;48.723436;fest;1.00;way/23034551;Hegel-Gymnasium
+Lehenschule;;9.176398;48.761680;name;1.00;way/84595096;Lehenschule
+Vogelsangschule;;9.151133;48.773273;fest;1.00;way/278820743;Vogelsangschule
+Fuchsrainschule;;9.202780;48.769914;fest;1.00;way/32906270;Fuchsrainschule
+Altenburgschule;;9.207827;48.811024;fest;1.00;way/333901627;Altenburgschule
+Altenburgschule;Radschulwegplan;9.207827;48.811024;fest;1.00;way/333901627;Altenburgschule
+Grundschule Heumaden;;9.232344;48.741554;fest;1.00;way/67342143;Grundschule Heumaden
+Fasanenhofschule;;9.156223;48.711596;fest;1.00;way/91615115;Fasanenhofschule
+Tiefenbachschule;;9.221585;48.756241;fest;1.00;way/94162985;Tiefenbachschule

@@ -1,0 +1,70 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1380341497;Akademie für Gesundheitsberufe am Universitätsklinikum Ulm;9.992245;48.361944;Schloßstraße;38-42;0;Ulm
+node/1641514598;Albert-Einstein-Gymnasium;9.975649;48.353253;;;0;
+node/1641514606;Albert-Einstein-Realschule;9.975639;48.353860;Buchauer Straße;9;0;Ulm
+node/1295376400;Albrecht-Berblinger-Grundschule;9.973292;48.390102;;;1;
+way/25906919;Anna-Essinger-Gymnasium & Anna-Essinger-Realschule;9.954557;48.384411;;;0;
+node/11011089144;Bernd-Blindow-Schulen (Pharmazie);9.939660;48.364033;;;0;
+node/3471330920;Donau-Iller-Werkstätten;10.006111;48.405061;;;0;
+way/430756222;Eduard-Mörike-Grundschule Ulm | Eduard-Mörike-Grund- und Werkrealschule Ulm;10.018001;48.425252;;;1;
+way/25906841;Elly-Heuss-Realschule;9.975527;48.395226;;;0;
+relation/18651955;Ferdinand-von-Steinbeis-Schule;9.957000;48.385002;;;0;
+relation/19255947;Ferdinand-von-Steinbeis-Schule | FSS;9.957244;48.385159;;;0;
+way/189127811;Freie Evangelische Schule Ulm;9.972354;48.397875;Lindenstraße;31/1;0;Ulm
+way/113883048;Freie Waldorfschule;9.970753;48.386999;Römerstraße;97;0;Ulm
+way/222611417;Freie Waldorfschule Am Illerblick;9.970589;48.383974;;;0;
+node/1237321398;Friedrich-List-Schule;9.995408;48.400502;;;0;
+node/1237856952;Friedrich-List-Schule;9.994557;48.400583;Kornhausplatz;7;0;Ulm
+way/50562376;Friedrich-von-Bodelschwingh Schule;10.014001;48.424544;;;0;
+node/1527268910;Friedrichsau-Grundschule;10.004660;48.404249;;;1;
+node/1911376874;Grundschule;9.976633;48.386140;;;1;
+way/98194662;Grundschule Eggingen;9.874444;48.361459;Am Vogelsang;4;1;
+way/681859342;Grundschule Eichenplatz;10.001048;48.417712;;;1;
+way/184870238;Grundschule Einsingen;9.900902;48.354418;Am Bürgele;10/1;1;Ulm
+node/1633213010;Grundschule Ermingen;9.894680;48.382109;;;1;
+way/441608328;Grundschule Grimmelfingen;9.936852;48.371769;;;1;
+way/233533461;Grundschule Michelsberg;9.984039;48.410358;Säntisstraße;21;1;
+node/2313505998;Grundschule St. Hildegard;9.978395;48.391267;;;1;
+way/147548594;Grundschule Unterweiler;9.966295;48.331643;Dorfplatz;2;1;Ulm
+way/38619178;Grundschule am Tannenplatz;9.973508;48.353124;;;1;
+node/1069552737;Grundschule am Tannenplatz, Außenstelle Erenlauh;9.977697;48.358067;;;1;
+node/14453541205;Gustav-Werner-Schule;9.989104;48.425920;;;0;
+way/1427679697;Gustav-Werner-Schule;10.020133;48.426939;Böfinger Weg;28;0;Ulm
+way/760307291;Gutenberg-Grundschule;9.986841;48.446231;;;1;
+node/1455729457;Gymnasium St. Hildegard;9.978325;48.390874;Zinglerstraße;90;0;Ulm
+node/1854767281;Hans-Lebrecht-Schule;10.003844;48.410634;;;0;
+way/384135595;Hans-Lebrecht-Schule;10.003178;48.410488;;;0;
+node/13070677198;Hans-Multscher-Grundschule;9.968428;48.409047;Am Eselsberg;2;1;Ulm
+node/2436909019;Hans-Zulliger-Schule;9.967882;48.409422;Am Eselsberg;2;0;Ulm
+way/106950261;Hans-und-Sophie-Scholl-Gymnasium | Wagnerschule;9.979826;48.393297;Wagnerstraße;1;0;Ulm
+node/536792588;Humboldt-Gymnasium | HGU;9.992674;48.403494;Karl-Schefold-Straße;18;0;Ulm
+node/2442367292;Katholische Fachschule für Sozialpädagogik | Kafaso;9.991720;48.404196;Karl-Schefold-Straße;22;0;Ulm
+node/536792589;Kepler-Gymnasium | KGU;9.992921;48.402924;Karl-Schefold-Straße;16;0;Ulm
+node/977308435;Kombrecht-Engel-Schule;9.989518;48.402371;;;0;
+way/25841865;Maria-Sibylla-Merian-Schule;9.946103;48.413794;Eselsbergsteige;153;0;Ulm
+way/1356771638;Martin-Schaffner-Schule | MSS;9.994895;48.404191;Frauenstraße;99;0;Ulm
+way/28252566;Meinloh-Grundschule | Meinloh HWRS;9.953950;48.398170;Klosterhof;23 C;1;
+way/112738489;Pestalozzischule;9.960946;48.385762;;;0;
+node/2679311251;Poligenius Private Schule;10.007449;48.424634;Eberhard-Finckh-Straße;39;0;
+way/1558495910;Poligenius Private Schule;10.007291;48.424538;;;0;
+node/1984039202;Private Berufliche Schulen Dr.Engel;9.980738;48.400217;;;0;
+node/2313505987;Realschule St. Hildegard;9.977763;48.391384;Zinglerstraße;90;0;Ulm
+node/473612142;Regenbogen-Grundschule;9.977091;48.349197;;;1;
+way/728701206;Riedlen-Grundschule;9.936098;48.334038;;;1;
+relation/18651954;Robert-Bosch-Schule;9.955816;48.384805;;;0;
+way/25906920;Robert-Bosch-Schule | RBS;9.955714;48.385052;;;0;
+node/1549495011;Robert-Bosch-Schule, Abteilung Fertigungstechnik;10.004955;48.400984;;;0;
+way/52379352;Schubart-Gymnasium;9.978213;48.398971;Innere Wallstraße;30;0;Ulm
+way/1449340367;Schulgelände / Friedrichsauschule;10.004781;48.404319;;;0;
+way/457085506;Schulzentrum St. Hildegard | Katholische Freie Mädchenschule St. Hildegard;9.977803;48.391174;Zinglerstraße;90;0;Ulm
+way/135585401;Schönenberg-Grundschule;9.966426;48.433399;;;1;
+way/562977050;Spitalhof-Gemeinschaft.Schule | Spitalhofschule;9.998696;48.398093;Sammlungsgasse;10;0;Ulm
+node/1379397472;Stiftung Liebenau, Regionales Ausbildungszentrum;9.981592;48.394218;;;0;
+node/1911376879;Städtische Tageseinrichtung für Kinder;9.976341;48.385900;;;0;
+node/324049053;Sägefeldschule;9.986799;48.362865;;;0;
+way/98512293;Tagesstätte FortSchritt;10.012170;48.406657;Friedrichsau;2;0;Ulm
+node/1527268918;Ulrich-von-Ensingen Realschule - Außenstelle Friedrichsau;10.004500;48.404832;;;0;
+way/1356771636;Ulrich-von-Ensingen-Gemeinschaftsschule | UvE;9.994150;48.404949;Frauenstraße;101;0;Ulm
+way/280308571;Valckenburgschule;10.006639;48.401087;Valckenburgufer;21;0;
+node/2738330480;Wilhelm-Busch-Schule;9.986166;48.362594;Stiefenhoferweg;1;1;Ulm
+node/1379401811;Zentrum für Gestaltung | Akademie für Kommunikation;9.985140;48.391000;;;0;

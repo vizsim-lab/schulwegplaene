@@ -1,0 +1,9 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/47303232;Breitwiesenschule;9.078672;48.800739;;;0;
+way/24536847;Brückentorhalle;9.059629;48.795838;Beim Brückentor;21;0;Gerlingen
+way/45389121;Jugendmusikschule;9.079876;48.800829;Zedernweg;1g;0;Gerlingen
+node/5867362785;Pestalozzi-Schule;9.061188;48.797142;Hasenbergstraße;16;0;Gerlingen
+way/42466949;Realschule Gerlingen;9.059907;48.796344;Beim Brückentor;19;0;Gerlingen
+relation/1502807;Robert-Bosch-Gymnasium;9.061318;48.796721;Hasenbergstraße;16/2;0;Gerlingen
+way/1102378682;Schulzentrum Gerlingen;9.060745;48.796549;;;0;
+way/37561486;VHS;9.063669;48.799808;Schulstraße;19;0;Gerlingen

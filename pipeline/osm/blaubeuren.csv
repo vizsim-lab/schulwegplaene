@@ -1,0 +1,10 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/5217592540;Blautopf-Schule Gemeinschaftsschule;9.789765;48.414440;Eduard-von-Lang-Straße;39;1;Blaubeuren
+node/1744313054;Evangelisch-theologisches Seminar;9.786244;48.415252;;;0;
+node/1744313058;Evangelisch-theologisches Seminar;9.784819;48.415243;;;0;
+way/1386627322;Grundschule Blaubeuren;9.786394;48.411729;Alberstraße;3;1;Blaubeuren
+node/2936135358;Grundschule Gerhausen;9.800115;48.399360;;;1;
+node/2936135365;Grundschule Gerhausen;9.799722;48.399220;;;1;
+node/713206948;Grundschule Seißen;9.745443;48.415565;;;1;
+node/1576505398;Joachim-Hahn-Gymnasium;9.789588;48.414050;;;0;
+node/2936129140;Karl-Spohn-Realschule | KSR;9.806742;48.398265;Helfensteinerstraße;10-14;0;Blaubeuren

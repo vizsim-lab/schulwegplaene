@@ -1,0 +1,17 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1237199880;Berufschulzentrum;10.119942;48.968716;;;0;
+node/313718956;Buchenbergschule;10.133862;48.957936;;;0;
+node/9610988227;DRK Landesschule BW gGmbH, Bildungseinrichtung Ellwangen;10.134528;48.955678;;;0;
+node/9610851887;Eichenfeldschule;10.157306;48.952166;;;0;
+node/473104082;Eugen-Bolz Realschule;10.117570;48.968052;;;0;
+way/255718194;Grund- und Hauptschule Mittelhof;10.134467;48.972500;;;0;
+way/466664539;Grundschule Rindelbach;10.122715;48.984740;;;1;
+way/33702072;Hariolf Gymnasium;10.118591;48.968467;;;0;
+node/473104079;Hariolf-Gymnasium;10.118045;48.968230;;;0;
+way/139996004;Kastellschule;10.260297;48.966228;Kastellstraße;32;0;Ellwangen (Jagst)
+node/1237199881;Klosterfeld-Grundschule;10.115717;48.968317;;;1;
+way/288696403;Peutinger-Gymnasium;10.134633;48.965455;Peutingerstraße;16;0;Ellwangen (Jagst)
+node/313719040;Sankt Gertrudis;10.135353;48.958302;Schönbornweg;8;0;Ellwangen (Jagst)
+node/610332572;Schöner-Graben-Schule;10.134047;48.959933;;;0;
+node/283234454;St. Georg Grundschule;10.108714;48.952773;;;1;
+way/1216595848;St. Georg Grundschule;10.108617;48.952793;;;1;

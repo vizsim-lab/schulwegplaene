@@ -1,0 +1,24 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/149172572;Albert-Einstein-Gymnasium | AEG;8.359641;49.532500;;;0;
+relation/2102920;Andreas-Albert-Schule;8.346037;49.531719;;;0;
+way/157164608;Andreas-Albert-Schule;8.346037;49.531719;;;0;
+way/623040827;Carl-Bosch-Schule;8.346369;49.523570;Carl-Bosch-Ring;29;0;Frankenthal (Pfalz)
+way/158968562;Erkenbert-Grundschule;8.340032;49.538802;Lilienstraße;10;1;Frankenthal (Pfalz)
+way/229775433;Freie Waldorfschule;8.353440;49.521456;;;0;
+way/233127856;Friedrich-Ebert-Schule;8.359560;49.523486;;;0;
+way/164875071;Friedrich-Schiller-Realschule Plus;8.356994;49.540281;;;0;
+node/2415424905;Grundschule;8.359004;49.523820;;;1;
+way/235114225;Grundschule Eppstein-Flomersheim;8.333091;49.514188;;;1;
+way/235835124;Grundschule Eppstein-Flomersheim;8.333359;49.509704;;;1;
+way/236978324;Grundschule Mörsch;8.377806;49.551491;;;1;
+way/34964782;Grundschule Studernheim;8.362545;49.507721;;;1;
+node/2415428290;Integrative Realschule Plus;8.359384;49.523270;Jakobsplatz;3;0;Frankenthal (Pfalz)
+way/230604275;Internatsdorf des Pfalzinstituts für Hören und Kommunikation;8.364029;49.531513;;;0;
+way/184005422;Karolinen-Gymnasium;8.357755;49.532560;;;0;
+relation/2175828;Lessingschule Grundschule;8.358530;49.548338;;;1;
+way/162794387;Lessingschule Grundschule;8.358530;49.548338;;;1;
+way/155783046;Neumayerschule;8.351307;49.531696;;;0;
+way/638186862;Pestalozzischule;8.352862;49.540548;;;0;
+way/227888403;Pfalzinstitut für Hören und Kommunikation, Augustin-Violet-Schule;8.357612;49.531812;;;0;
+relation/20020669;Robert-Schumann-Integrierte Gesamtschule und Realschule Plus;8.369547;49.541242;Ziegelhofweg;16;0;Frankenthal (Pfalz)
+way/228459916;Tom-Mutters-Schule;8.353597;49.531297;;;1;

@@ -1,0 +1,25 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.vite/
+
+# Pipeline: Zwischenstände
+pipeline/data/
+# Funde zum Durchsehen: liegen auf den Branches daten/…, nicht auf main
+pipeline/suche/funde/
+pipeline/suche/schulen/
+pipeline/suche/seiten.json
+pipeline/suche/daten.json
+pipeline/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets (keine im Projekt nötig – nur für den Fall)
+.env
+.env.*
+!.env.example
+
+.DS_Store

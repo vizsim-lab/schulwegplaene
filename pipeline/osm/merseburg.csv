@@ -1,0 +1,15 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/1392182120;Domgymnasium Merseburg;11.999376;51.358752;;;0;
+way/150812326;Domgymnasium Merseburg;11.982570;51.354702;Albrecht-Dürer-Straße;2;0;Merseburg
+way/150812330;Dürerschule Merseburg;11.982242;51.355631;Albrecht-Dürer-Straße;6;1;Merseburg
+way/166894143;Goethe-Schule Merseburg Haus 2;11.997492;51.360118;Unteraltenburg;12;0;Merseburg
+node/12922096175;"Grundschule ""Albrecht Dürer"" Merseburg";11.982324;51.355464;;;1;
+way/697776879;"Grundschule ""Am Geiseltaltor""";11.985586;51.333476;;;1;
+way/978332104;Grundschule Geusa;11.941462;51.335354;Lange Gasse;73;1;Merseburg
+node/3781168957;Grundschule Joliot Curie;11.985589;51.365197;Von-Harnack-Straße;73;1;Merseburg
+way/1323992768;Grundschule Joliot Curie;11.986288;51.364999;;;1;
+way/150542296;Grundschule im Rosental;11.996273;51.362663;Rosental;12;1;Merseburg
+node/14402374501;HoMe- Akademie;11.975100;51.344911;;;0;
+way/989906932;Johann Wolfgang von Goethe | Goetheschule;11.997314;51.357783;Bahnhofstraße;7;1;Merseburg
+way/978337950;Johannes-Schule Merseburg;11.996883;51.342457;Lessingstraße;5;1;Merseburg
+node/12922096176;"Sekundarschule ""Albrecht Dürer"" Merseburg | GTS Sekundarschule „Albrecht Dürer“";11.982196;51.355771;;;0;

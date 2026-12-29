@@ -1,0 +1,37 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/636022306;Albert-Schweitzer-Mittelschule | ASS;11.601726;49.941779;Äußere Badstraße;30;0;Bayreuth
+way/30109332;Alexander-von-Humboldt-Realschule | Realschule I | R1;11.580971;49.962913;An der Bürgerreuth;14;0;Bayreuth
+way/30127376;Altstadtschule | Mittelschule Bayreuth-Altstadt;11.551310;49.937108;Fantaisiestraße;11;0;Bayreuth
+way/636022296;Berufliche Oberschule (FOS / BOS) | FOS BOS;11.600607;49.941066;Körnerstraße;6;0;Bayreuth
+way/636022286;Berufsbildungs- und Technologiezentrum;11.599555;49.941933;Kerschensteinerstraße;8;0;Bayreuth
+way/638241214;Berufsfachschulen für Altenpflege und Altenpflegehilfe;11.562351;49.945795;Dr.-Franz-Straße;3;0;Bayreuth
+way/40459034;Berufsschule III;11.549281;49.934167;Adolf-Wächter-Straße;3;0;Bayreuth
+way/391152594;Birkenschule | Luitpold-Grundschule Schulhaus Birken;11.584661;49.932164;Emil-Warburg-Weg;15;0;Bayreuth
+way/30126973;Dietrich-Bonhoeffer-Schule;11.536808;49.939641;Bodenseering;59;0;Bayreuth
+way/256758441;Dr.-Kurt-Blaser-Schule;11.551984;49.947790;Geschwister-Scholl-Platz;2;0;Bayreuth
+way/24699103;Graf-Münster-Gymnasium | GMG;11.587120;49.937383;;;0;
+way/30115788;Graser-Grundschule | Graserschule;11.574841;49.946297;Schulstraße;4;1;Bayreuth
+way/256409250;Grundschule Bayreuth-Laineck;11.619385;49.960570;;;1;
+way/30126876;Grundschule Bayreuth-Meyernberg;11.538320;49.939199;;;1;
+way/180353113;Grundschule Bayreuth-St. Johannis;11.615140;49.944481;Ziegelleite;15;1;Bayreuth
+relation/17500624;Grundschule Herzoghöhe;11.549895;49.946614;Preuschwitzer Straße;34;1;Bayreuth
+relation/8831672;Grundschule Lerchenbühl;11.558870;49.926286;Lerchenbühl;11;1;Bayreuth
+way/29844728;Gymnasium Christian Ernestinum | GCE;11.585169;49.946225;;;0;
+way/41280465;Janusz-Korczak-Schule;11.587609;49.934845;Hans-Sachs-Straße;2;0;Bayreuth
+way/635556442;Jean-Paul-Grundschule;11.593870;49.940364;Königsallee;19;1;Bayreuth
+way/29484377;Johannes-Kepler-Realschule | Realschule II;11.547074;49.935059;Adolf-Wächter-Straße;8;0;Bayreuth
+way/30126474;Luitpold-Grundschule;11.566571;49.941240;Oswald-Merz-Straße;19;1;Bayreuth
+way/102136668;Markgrafenschule;11.587158;49.952984;Markgrafenallee;33;0;Bayreuth
+way/38892407;Markgräfin-Wilhelmine-Gymnasium | MWG;11.592602;49.940518;Königsallee;17;0;Bayreuth
+way/637879165;Montessori-Schule | Private Montessori-Schule Bayreuth;11.581121;49.953925;Wilhelm-Pitz-Straße;1;0;Bayreuth
+way/256411294;Pavillons der Graserschule | Pavillonschule;11.579799;49.962226;;;0;
+way/205499183;Priv. Grundschule Schloss Thiergarten Bayreuth;11.596857;49.900156;;;1;
+way/137090955;Private Wirtschaftsschule Bayreuth;11.577488;49.954803;;;0;
+node/11809034554;Rettcampus;11.598728;49.961891;;;0;
+way/29846814;Richard-Wagner-Gymnasium | RWG;11.571518;49.942466;Wittelsbacherring;9;0;Bayreuth
+way/30127450;Schule St. Georgen;11.594036;49.951156;;;0;
+way/29240758;Schulzentrum Ost;11.600241;49.941324;;;0;
+way/636022291;Staatliche Berufsschule I;11.598595;49.940692;Kerschensteinerstraße;6;0;Bayreuth
+way/636022301;Staatliche Berufsschule II;11.601782;49.940865;Äußere Badstraße;32;0;Bayreuth
+way/30116329;Städtische Wirtschaftsschule Bayreuth;11.585159;49.950460;Brandenburger Straße;12;0;Bayreuth
+way/27664978;Wirtschaftswissenschaftliches Gymnasium | WWG;11.586687;49.943638;Am Sportpark;1;0;Bayreuth

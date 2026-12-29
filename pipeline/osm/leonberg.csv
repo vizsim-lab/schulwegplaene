@@ -1,0 +1,19 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/38215367;Albert-Schweitzer-Gymnasium;9.010279;48.797422;;;0;
+way/13252499;Berufliches Schulzentrum Leonberg;9.004053;48.803930;;;0;
+node/6870625324;Berufsvorbereitende Einrichtung Karl-Georg-Haldenwang-Schule;9.003362;48.802157;;;0;
+node/576576988;Familienbildungsstätte;9.015972;48.798605;;;0;
+way/38215364;Gerhart-Hauptmann-Realschule;9.011083;48.797888;;;0;
+way/328443822;Grundschule;8.997563;48.764128;;;1;
+way/303693732;Grundschule Gebersheim;8.977776;48.815896;Heimerdinger Straße;39;1;Leonberg
+way/680370617;Grundschule Höfingen;9.016502;48.818655;;;1;
+way/38209156;Johannes-Kepler-Gymnasium;9.011116;48.799771;Lindenstraße;4;0;Leonberg
+way/38301854;Karl-Georg-Haldenwang-Schule;9.013730;48.792125;Ostertagstraße;24;0;Leonberg
+way/38505001;Marie-Curie-Schule;9.025962;48.789372;;;0;
+way/674216665;Mörike-Schule;9.006402;48.791694;;;0;
+way/13033645;Ostertag-Realschule;9.014673;48.791125;Tiroler Straße;30;0;Leonberg
+way/47388054;Pestalozzi-Schule;9.007316;48.800030;;;0;
+way/38207815;Schellingschule;9.011797;48.798225;;;0;
+way/680328420;Sophie-Scholl-Grundschule;8.997180;48.791140;Wiesensteiger Straße;12;1;Leonberg
+way/15028454;Spitalschule;9.013335;48.802550;;;1;
+node/6369837518;VHS;9.012398;48.795254;Neuköllner Straße;3-5;0;Leonberg

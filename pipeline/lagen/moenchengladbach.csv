@@ -1,0 +1,48 @@
+schule;zusatz;lon;lat;aus;guete;osm;name_osm
+Grundschule Am Ringerberg;;;;;0.00;;
+Annaschule;;6.411367;51.204372;fest;1.00;way/23809255;Kath. Grundschule Windberg
+GGS Anton Heinen;;6.435783;51.187284;name;1.00;way/23913230;Anton-Heinen-Grundschule
+Astrid-Lindgren-Schule;;6.451804;51.131155;name;1.00;way/23895278;GGS Astrid-Lindgren-Schule
+GGS Beckrath;;6.378014;51.107328;name;0.82;way/23706755;Gemeinschaftsgrundschule Beckrath
+KGS Bell;;6.457720;51.143587;name;1.00;way/23899180;KGS Bell
+Brückenschule;Hauptstandort;6.447661;51.222792;fest;1.00;way/147190587;Brückenschule - Hauptstandort Bettrath-Hoven
+Brückenschule;Teilstandort Damm;6.472448;51.225686;name;1.00;way/146881299;Brückenschule - Teilstandort Damm
+Clara-Grunwald-Schule;;6.424227;51.166984;name;1.00;way/23896440;GGS Clara-Grunwald-Schule
+Carl-Sonnenschein-Schule;;6.424947;51.190403;name;1.00;way/23895385;GGS Carl-Sonnenschein-Schule
+GGS Eicken;;6.439142;51.200146;name;1.00;way/23897312;GGS Eicken
+Erich-Kästner-Schule;;6.465763;51.175556;name;1.00;way/23899441;GGS Erich-Kästner-Schule
+GGS Franz Wamich;;6.442135;51.185431;name;1.00;way/23895598;GGS Franz-Wamich-Schule
+KGS Giesenkirchen;;6.486203;51.157201;name;1.00;node/259130048;Grundschule Giesenkirchen
+GGS Hardt;;6.348963;51.198419;name;0.82;way/1421982782;Gemeinschaftsgrundschule Hardt
+GGS Heyden;;6.445884;51.154941;name;1.00;way/30993751;GGS Heyden
+GGS Hockstein;;6.418395;51.152227;name;0.82;way/23745328;Gemeinschaftsgrundschule Hockstein
+KGS Holt;Hauptstandort;6.407106;51.179151;name;1.00;way/23904202;Katholische Grundschule Holt
+KGS Holt;Teilstandort Günhoven;6.386322;51.150588;name;1.00;way/23902370;Katholische Grundschule Holt Teilstandort Günhoven
+Schule Im Burgbongert;;6.448334;51.129314;name;1.00;way/23896993;GGS Im Burgbongert
+Martinschule;Hauptstandort Venn;6.395318;51.201184;fest;1.00;way/39585328;Katholische Grundschule Venn
+Martinschule;Teilstandort Hehn;6.371663;51.181837;name;1.00;way/23903559;Katholische Grundschule Venn Teilstandort Hehn
+KGS Meerkamp;;6.486592;51.165725;name;1.00;way/23905177;Kath. Grundschule Meerkamp
+Montessori-Grundschule;Hauptstandort;6.427401;51.193184;name;1.00;way/783369880;Montessori Grundschule
+Montessori-Grundschule;Teilstandort;;;;0.00;;Nebenstelle ohne eigenen Eintrag
+GGS Mülfort-Dohr;;6.462635;51.149385;name;0.82;way/23897164;Gemeinschaftsgrundschule Mülfort-Dohr
+GGS Neuwerk;;6.469058;51.220452;name;1.00;way/23845275;GGS Neuwerk
+KGS Nordstraße;;6.442430;51.173134;name;1.00;way/23905212;Kath. Grundschule Nordstraße
+KGS Ohler;;6.423654;51.175414;name;1.00;way/23905275;Katholische Grundschule Ohler
+EGS Pahlkestraße;;6.445726;51.172478;name;0.92;way/23894736;Ev. Grundschule Pahlkestraße
+GGS Pesch;;6.453956;51.193378;name;0.82;way/23897235;Gemeinschaftsgrundschule Pesch
+Rudolf-Steiner-Schule;;6.478165;51.208201;name;0.80;node/258218776;Rudolf-Steiner Freie Waldorfschule
+GGS Schulstraße;;6.455273;51.188098;name;1.00;way/30997214;GGS Schulstraße
+GGS Steinsstraße;;6.440020;51.149544;name;1.00;way/23810934;GGS Steinsstraße
+KGS Uedding;;6.480013;51.207933;name;1.00;node/258224855;Kath. Grundschule Uedding
+KGS Untereicken;;6.446788;51.211007;name;1.00;way/23846972;Katholische Grundschule Untereicken
+Vitusschule;Hauptstandort;6.421463;51.202957;name;0.90;way/23811018;GGS Vitusschule
+GGS Waisenhausstraße;;6.445492;51.165485;name;1.00;way/23905604;Kath. Grundschule Waisenhausstraße
+GGS Wickrath;;6.411702;51.130593;name;0.82;way/23647285;Gemeinschaftsgrundschule Wickrath
+Grundschule Wilhelm-Strauß-Straße;;6.453777;51.167787;name;1.00;way/23913094;GGS Wilhelm-Strauß-Straße
+Will-Sommer-Schule;Hauptstandort;6.367092;51.148430;name;1.00;way/19861522;Will-Sommer Grundschule
+Will-Sommer-Schule;Teilstandort Broich;6.332715;51.158550;name;1.00;way/23899235;Will-Sommer Grundschule Teilstandort Broich
+Grundschule Zeppelinstraße;;6.472519;51.205720;name;1.00;way/23905755;Kath. Grundschule Zeppelinstraße
+Karl-Barthold-Schule;Hauptstandort;6.435323;51.185220;name;1.00;way/23912923;Karl-Barthold-Förderschule
+Karl-Barthold-Schule;Teilstandort;;;;0.00;;Nebenstelle ohne eigenen Eintrag
+LVR-Förderschule Mönchengladbach;;6.364760;51.149110;name;1.00;way/19877281;LVR-Hilde-Wulff-Schule
+Schule am Rheydter Bach;;6.431065;51.166641;name;1.00;way/23912657;Förderschule Schule am Rheydter Bach

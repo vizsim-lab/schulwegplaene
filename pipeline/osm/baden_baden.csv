@@ -1,0 +1,23 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1035871036;Grund- und Hauptschule Baden-Oos;8.194434;48.791341;Ooser Hauptstraße;30;0;Baden-Baden
+node/33731160;Grund- und Hauptschule Theodor-Heuss | Theodor-Heuss-Schule;8.220396;48.776687;;;0;
+way/360115234;Grund- und Hauptschule mit Werkrealschule Steinbach;8.165100;48.730367;;;0;
+way/999524909;Grundschule Balg;8.225221;48.789056;;;1;
+node/377036801;Grundschule Ebersteinburg;8.269818;48.780134;Ebersteinburger Straße;54;1;Baden-Baden
+way/929601517;Grundschule Neuweier | Grundschule Varnhalt/Neuweier;8.182775;48.720000;Weinstraße;16;1;Baden-Baden
+way/999596883;Grundschule Oos;8.194777;48.791521;;;1;
+way/1111814214;Grundschule Sandweier;8.190870;48.809903;;;1;
+node/142050250;Gymnasium Hohenbaden;8.245616;48.763079;;;0;
+node/8880986388;Klosterschule vom Heiligen Grab | Klosterschule vom Hl. Grab;8.243340;48.763664;Römerplatz;9;0;
+node/523754002;Louis-Lepoix-Schule | Gewerbeschule Baden-Baden;8.209100;48.784632;Balger Straße;15;0;Baden-Baden
+node/11183054423;Louis-Lepoix-Schule Außenstelle Cité;8.198238;48.778926;Jägerweg;6;0;Baden-Baden
+way/932524479;Markgraf-Ludwig-Gymnasium | MLG;8.243756;48.759066;Hardstraße;2;0;Baden-Baden
+way/1572018736;Pädagogium Baden-Baden;8.239716;48.763449;Burgstraße;2;0;Baden-Baden
+way/999512492;Realschule Baden-Baden;8.242429;48.760640;;;0;
+node/519659033;Robert-Schuman-Schule;8.207874;48.784371;Rheinstraße;150;0;Baden-Baden
+way/717477176;Schulzentrum West;8.207677;48.784309;Rheinstraße;152;0;Baden-Baden
+node/6372753994;VHS Baden-Baden;8.196752;48.779128;Jägerweg;10;0;Baden-Baden
+node/3981005885;Vincenti Grundschule | Vincentischule;8.244571;48.762427;;;1;Baden-Baden
+relation/5933158;Vincenti Grundschule | Vincentischule;8.244919;48.762265;;;1;
+way/999523492;Vincentigrundschule;8.245035;48.762268;;;1;
+node/33122058;Werkrealschule Lichtental;8.258433;48.747216;Maximilianstraße;57;0;Baden-Baden

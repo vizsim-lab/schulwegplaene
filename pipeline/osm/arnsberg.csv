@@ -1,0 +1,34 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/1778864863;Adolf-Sauer-Schule;8.076004;51.394514;;;0;
+way/70799931;Berufskolleg Technisch-gewerbliche Schulen des Hochsauerlandkreises in Arnsberg;7.965686;51.438601;Berliner Platz;10;0;Arnsberg
+way/302289273;Forstliches Bildungszentrum für Waldarbeit und Forsttechnik;7.983891;51.455545;;;0;
+relation/3328801;Franz-Stock-Gymnasium;7.965466;51.437496;;;0;
+way/1293454891;Fröbelschule;8.061839;51.408501;;;0;
+way/110891938;Gemeinschafts-Lehrwerkstatt Neheim-Hüsten | GLW;7.963936;51.432193;Wiebelsheidestraße;44;0;Arnsberg
+way/173091267;Gemeinschaftsgrundschule Moosfelde;7.987303;51.461574;Eschenstraße;4;1;Arnsberg
+node/487072372;Grundschule;7.917205;51.417573;;;1;
+way/244457348;Gymnasium Laurentianum;8.065472;51.391588;Klosterstraße;26;0;Arnsberg
+node/446044343;Heinrich-Knoche-Grundschule;7.962385;51.421057;;;1;
+node/2721058214;Johannes-Schule;8.076448;51.393352;;;0;
+way/157383220;Katholische Bekenntnisgrundschule St. Josef-Bergheim;7.940858;51.454498;Marienstraße;1;1;Arnsberg
+way/934237165;Kolping-Forum;7.969741;51.437353;Kleinbahnstraße;33;0;Arnsberg
+way/266571430;Kreisberufsschule;8.069017;51.392600;;;0;
+way/246702017;Mariengymnasium | Mariengymnasium des Erzbistums Paderborn;8.061683;51.393459;Königstraße;36a;0;Arnsberg
+way/266571431;Mühlenberg Grundschule;7.984567;51.429876;;;1;
+way/155568893;Norbertus-Schule;8.064068;51.393199;;;0;
+way/266571432;Petri Hauptschule;7.997738;51.427587;;;0;
+way/27043371;Realschule Vogelbruch;8.001659;51.432096;;;0;
+way/1293454897;Regenbogenschule;8.063240;51.410860;;;0;
+way/124785089;Rote Schule | Städt. Bekenntnisgrundschule St. Michael;7.968480;51.449811;Schulstraße;14;1;Arnsberg
+way/133501253;Ruth-Cohn-Schule;7.978379;51.448477;Apothekerstraße;150;0;Arnsberg
+node/310095528;Röhrschule;7.990088;51.430620;;;0;
+way/29571946;St.-Ursula-Gymnasium | SUG;7.971468;51.448219;Engelbertstraße;43;0;Arnsberg
+way/124785122;"Städt. Bekenntnishauptschule ""Grimmeschule"" | Gelbe Schule";7.968158;51.450909;Schwester-Aicharda-Straße;14;0;Arnsberg
+way/222307038;"Städt. Gemeinschaftsgrundschule ""Graf-Gottfried-Schule""";7.956868;51.455437;Mendener Straße;38;1;Arnsberg
+way/97710799;Städt. Kath. Bekenntnisgrundschule Müschede;8.000999;51.403070;;;1;
+way/43998750;Städt. Katholische Bekenntnisgrundschule Dinschede;8.137034;51.399328;;;1;
+way/189765090;"Städt. Sekundarschule Neheim-Hüsten ""Agnes-Wenke-Schule""";7.958671;51.447106;Graf-Galen-Straße;6;0;Arnsberg
+way/231791975;Städtische Gemeinschaftsgrundschule Müggenberg-Rusch;7.979635;51.444838;Königsbergstraße;1;1;Arnsberg
+way/266571407;Städtische Sekundarschule Arnsberg;8.069637;51.391444;Féauxweg;26-28;0;Arnsberg
+node/311151135;Urbanusschule Voßwinkel;7.905571;51.463915;;;0;
+node/1510740531;Wannetalschule | Gemeinschaftsgrundschule Niedereimer;8.047010;51.420899;Zur Friedrichshöhe;28;0;Arnsberg

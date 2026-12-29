@@ -1,0 +1,22 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+way/91841927;Albert-Schweitzer-Schule;7.662721;47.622752;;;0;
+way/93689028;Astrid-Lindgren-Schule;7.695019;47.642272;;;0;
+way/90683394;Eichendorffschule;7.675944;47.617955;Hangstraße;55;0;Lörrach
+way/90683396;Eichendorffschule;7.675271;47.617849;;;0;
+way/490362985;Freie Evangelische Schule Lörrach;7.653618;47.601914;Austraße;19;0;Lörrach
+way/93040583;Freie Waldorfschule Lörrach;7.663018;47.597262;Inzlinger Straße;51;0;Lörrach
+way/95995731;Fridolinschule;7.662188;47.602320;;;0;
+way/1236038870;Grundschule Salzert;7.685698;47.602734;Röttelnblick;2;1;Lörrach
+way/92837491;Hans-Thoma-Gymnasium;7.663705;47.607548;;;0;
+way/92837490;Hebel Gymnasium;7.664949;47.607549;Baumgartnerstraße;28;0;Lörrach
+way/87540636;Hebelschule;7.663523;47.612164;Bahnhofstraße;3;0;Lörrach
+way/89639613;Hebelschule;7.663206;47.612265;;;0;
+way/93647843;Hellbergschule;7.691017;47.632003;;;0;
+way/290955212;Karl-Rolfus-Schule;7.668605;47.609566;Wallbrunnstraße;80;0;Lörrach
+node/305436637;Mathilde-Planck-Schule Lörrach;7.661989;47.621058;;;0;
+node/365397948;Neumattschule;7.654635;47.599790;Käppelestraße;20;0;Lörrach
+node/1103226722;Schlossberg-Schule;7.672795;47.636869;;;0;
+way/151043270;Schule Tumringen;7.657546;47.626529;;;0;
+way/1596679395;Schöpflin Schule;7.692143;47.636240;;;0;
+way/89640748;Theodor-Heuss-Realschule;7.664541;47.608768;;;0;
+node/1970499375;phænovum;7.663083;47.607869;Baumgartnerstraße;26a;0;Lörrach

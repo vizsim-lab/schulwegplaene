@@ -1,0 +1,11 @@
+# HB – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: bremen
+  ags: "04011000"
+  name: Bremen
+  lage: [8.8072, 53.0758]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

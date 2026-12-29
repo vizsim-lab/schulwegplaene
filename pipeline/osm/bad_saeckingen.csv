@@ -1,0 +1,17 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/4006901913;Akademie zur medizinischen Fort- und Weiterbildung e.V.;7.942388;47.562839;;;0;
+way/92046219;Anton-Leo-Schule | Hindenburgschule;7.944386;47.552972;Werderstraße;18;0;Bad Säckingen
+node/4006901915;Gemeinnützige Physiotherapieschule Bad Säckingen GmbH;7.942362;47.562899;;;0;
+way/1126774254;Gewerbeschule Bad Säckingen;7.946507;47.558618;;;0;
+way/374123869;Grundschule Obersäckingen;7.968421;47.560254;;;1;
+way/162340406;Grundschule Wallbach;7.914868;47.566639;Hauptstraße;64;1;Bad Säckingen
+way/331086957;Hans-Thoma-Schule;7.937357;47.555494;Zähringerstraße;30;0;Bad Säckingen
+node/3760569342;Hauswirtschaftliche Schulen;7.945374;47.559372;Rippolinger Straße;1;0;Bad Säckingen
+way/374199423;Josef-Anton-Sickinger-Grundschule;7.990885;47.575775;;;1;
+node/4006901914;Massageschule Bad Säckingen GmbH;7.942357;47.562964;;;0;
+way/1126774253;Rudolf-Eberle-Schule;7.945946;47.559528;;;0;
+way/122910407;Rudolf-Graber-Schule;7.944180;47.552748;Werderstraße;20;0;Bad Säckingen
+way/330238858;Scheffelgymnasium;7.944652;47.555162;;;0;
+node/4006899376;Staatlich anerkannte Schule für Erziehungshilfe St. Fridolin;7.957237;47.562330;;;0;
+way/370385471;Weihermattenschule;7.933668;47.558481;;;1;
+way/851610088;Werner-Kirchhofer-Realschule;7.938253;47.555570;Zähringerstraße;28;0;Bad Säckingen

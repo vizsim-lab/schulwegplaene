@@ -1,0 +1,33 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/11166452246;Adalbert-Stifter-Realschule;10.139179;48.685786;Heckentalstraße;55;0;Heidenheim an der Brenz
+way/296370673;Arthur-Hartmann-Schule (Sprachheilschule);10.130597;48.688861;Nibelungenstraße;41;0;Heidenheim an der Brenz
+way/255696652;Bergschule;10.148261;48.680219;Bergstraße;17;0;Heidenheim an der Brenz
+way/303475134;Berufliches Schulzentrum;10.141231;48.687094;;;0;
+node/11166452239;Christophorus-Schule;10.138045;48.682884;Heckentalstraße;25;0;Heidenheim an der Brenz
+way/26248901;Eugen-Gaus-Realschule;10.155370;48.679147;Bahnhofstraße;4;0;Heidenheim an der Brenz
+way/26343985;Freie Evangelische Schule;10.158491;48.680554;Kurze Straße;9;1;Heidenheim an der Brenz
+way/475575754;Freie Evangelische Schule;10.129605;48.689716;Richard-Wagner-Straße;66;0;Heidenheim an der Brenz
+way/132300161;Freie Michaelschule | Michaelsschule;10.132070;48.672680;;;0;
+way/113972695;Freie Waldorfschule Heidenheim;10.150860;48.689700;Ziegelstraße;50;0;Heidenheim an der Brenz
+way/1421988060;Friedrich-Voith-Schule;10.162936;48.667828;;;0;
+way/506781989;Gemeinschaftsschule am Brenzpark, Rote Halle;10.158324;48.685916;Leibniz-Campus;12;0;Heidenheim an der Brenz
+node/11166452244;Grundschule;10.138748;48.683334;Heckentalstraße;27;1;Heidenheim an der Brenz
+way/211748061;Grundschule;10.230441;48.751361;Rathausplatz;6;1;Heidenheim an der Brenz
+node/674363888;Grundschule Oggenhausen;10.239254;48.671762;;;1;
+way/343686661;Grundschule Reutenen;10.140390;48.660900;Böblinger Straße;4;1;Heidenheim an der Brenz
+way/26343982;Hellenstein-Gymnasium;10.154718;48.680132;;;0;
+way/62126674;Hellenstein-Gymnasium;10.155141;48.680265;Bahnhofplatz;8;0;Heidenheim an der Brenz
+way/70186359;Hirscheckschule;10.160566;48.707613;;;0;
+way/451567462;Kombrecht-Engel-Schule;10.148222;48.680914;Bergstraße;34;0;Heidenheim an der Brenz
+node/307056694;Königin-Olga-Schule | Nikolauspflege;10.127565;48.689776;;;0;
+way/303471942;Max-Planck-Gymnasium;10.147925;48.687680;;;0;
+way/51047095;Mittelrainschule;10.141626;48.698385;Carl-Spitzweg-Straße;57;0;Heidenheim an der Brenz
+way/26233442;Ostschule;10.163639;48.678207;;;0;
+way/119385243;Rauhbuchschule;10.129911;48.689034;Richard-Wagner-Straße;56;0;Heidenheim an der Brenz
+way/26233139;Schiller-Gymnasium;10.161709;48.675197;Friedrich-Ebert-Straße;8;0;Heidenheim an der Brenz
+way/132544391;Schulverbund im Heckental;10.138829;48.684717;;;0;
+way/115751762;Silcher-Schule;10.158737;48.656223;Zoeppritzstraße;29;1;Heidenheim an der Brenz
+way/527320801;Silcher-Schule;10.158906;48.656632;Zoeppritzstraße;25;1;Heidenheim an der Brenz
+way/216509339;Technische Schule;10.138131;48.678322;;;0;
+way/89948787;Werkgymnasium Heidenheim;10.177845;48.676286;Römerstraße;101;0;Heidenheim an der Brenz
+node/11166452243;Werkrealschule | Westschule;10.138137;48.683517;Lortzingstraße;20;0;Heidenheim an der Brenz

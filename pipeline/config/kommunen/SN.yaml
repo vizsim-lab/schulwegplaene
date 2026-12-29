@@ -1,0 +1,165 @@
+# Schulwegpläne in Sachsen – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: leipzig
+  ags: "14713000"
+  name: Leipzig
+  lage: [12.3713, 51.3396]
+  zugang: plaene_online
+  umfang: 37
+  stand: "2025-06"
+  stand_aus: seite
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.leipzig.de/leben-in-leipzig/bildung/schulen/grundschulen/schulbezirke-und-schulwegplaene
+  basis: https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/02.5_Dez5_Jugend_Soziales_Gesundheit_Schule/40_Amt_fuer_Schule/Schulwegpl%C3%A4ne/
+  hinweis: >-
+    Ein Plan je Schulbezirk, oft für mehrere Schulen. Neue Fassung für 2027/28 ab Sommer 2027.
+    robots.txt: 5 Sekunden Abstand.
+
+- code: dresden
+  ags: "14612000"
+  name: Dresden
+  lage: [13.7383, 51.0509]
+  zugang: plaene_online
+  umfang: 72
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://verkehrswacht-dresden.de/schulwege
+  basis: https://verkehrswacht-dresden.de?download=schulwege&id=
+  hinweis: >-
+    Für alle Grundschulen, auf der Seite der Verkehrswacht Dresden, zu der die Stadt verlinkt.
+
+- code: chemnitz
+  ags: "14511000"
+  name: Chemnitz
+  lage: [12.9292, 50.8357]
+  zugang: karte
+  pflege: laufend
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.chemnitz.de/de/leben-in-chemnitz/bildung/schulen/wichtiges-fuer-eltern/schulwegplaene
+  hinweis: >-
+    Im interaktiven Stadtplan, fortlaufend aktualisiert.
+
+- code: freital
+  ags: "14628110"
+  name: Freital
+  lage: [13.65, 51.0167]
+  zugang: plaene_online
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.freital.de/media/custom/
+  hinweis: >-
+    Ein Dokument mit Wegbeschreibungen für alle Grundschulen, hochgeladen 2013.
+
+- code: kamenz
+  ags: "14625250"
+  name: Kamenz
+  lage: [14.0953, 51.27]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.kamenz.de/files/pdf/Schulen/
+  hinweis: >-
+    Ein Plan je Grundschule vom Mai 2024.
+
+- code: ebersbach_neugersdorf
+  ags: "14626085"
+  name: Ebersbach-Neugersdorf
+  lage: [14.6, 51.0]
+  zugang: plaene_online
+  umfang: 2
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.ebersbach-neugersdorf.de/fileadmin/user_upload_stadt/allgemein/Familie/Bildung/
+  hinweis: >-
+    Ein Plan je Grundschule.
+
+- code: klingenthal
+  ags: "14523160"
+  name: Klingenthal
+  lage: [12.4686, 50.3669]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.klingenthal.de/DE/Buerger-und-Rathaus/Familie_Bildung_Soziales/Bildungseinrichtungen/Schulwegplan_der_Stadt_Klingenthal.html
+  basis: https://www.klingenthal.de/media/Sonstige/
+  hinweis: >-
+    Ein Faltblatt für die Stadt von 2018.
+
+- code: pegau
+  ags: "14729350"
+  name: Pegau
+  lage: [12.25, 51.1667]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.stadt-pegau.de/verzeichnis/schulwegplan-schulzentrum-pegau/
+  hinweis: >-
+    Ein Plan für das Schulzentrum.
+
+- code: radeberg
+  ags: "14625480"
+  name: Radeberg
+  lage: [13.9167, 51.1167]
+  zugang: plaene_online
+  umfang: 5
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.radeberg.de/inhalte/radeberg/_inhalt/bildung_soziales/schulen/schulweg
+  basis: https://www.radeberg.de/inhalte/radeberg/_inhalt/bildung_soziales/schulen/schulweg/
+  hinweis: >-
+    Ein Plan je Grundschule, dazu eine Schulwegfibel.
+
+- code: oelsnitz_vogtland
+  ags: "14523300"
+  name: Oelsnitz/Vogtland
+  lage: [12.1667, 50.4167]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hoyerswerda
+  ags: "14625240"
+  name: Hoyerswerda
+  lage: [14.2500, 51.4331]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obergurig
+  ags: "14625390"
+  name: Obergurig
+  lage: [14.4089, 51.1309]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: altenberg
+  ags: "14628010"
+  name: Altenberg
+  lage: [13.7578, 50.7644]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: pirna
+  ags: "14628270"
+  name: Pirna
+  lage: [13.9403, 50.9622]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

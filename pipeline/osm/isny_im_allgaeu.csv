@@ -1,0 +1,9 @@
+osm;namen;lon;lat;strasse;nummer;grundschule;ort
+node/6987507294;Grundschule Am Rain;10.029763;47.684956;Spitalhofweg;30/4;1;Isny im Allgäu
+way/191985234;Grundschule Neutrauchburg;10.035774;47.707481;Schulstraße;11;1;Isny im Allgäu
+node/8913678174;Grundschule Neutrauchburg - Ast. Beuren;10.011910;47.742725;;;1;
+node/1216154474;Grundschule Rohrdorf;10.079268;47.725553;;;1;
+way/957597604;Gymnasium Isny;10.033974;47.692326;Rainstraße;27;0;Isny im Allgäu
+way/1064640869;Josia Schule;10.053710;47.690956;;;0;
+way/220360791;Realschule Isny;10.031971;47.692238;Rainstraße;38;0;Isny im Allgäu
+way/957597605;Wirtschaftsschule;10.034375;47.692653;;;0;

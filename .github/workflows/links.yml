@@ -1,0 +1,46 @@
+# Links prüfen: Gehen die Links der Karte noch (pipeline/src/schulwegplaene/links.py)? Jeder Link wird
+# einmal geöffnet, gelesen werden nur Status und Anfang der Antwort. Der Bericht steht in der
+# Zusammenfassung des Laufs und ändert nichts: Was tot ist, sieht jemand an und trägt den neuen Link
+# in pipeline/config/ ein oder nimmt den Plan heraus.
+#
+# Je Webseite nacheinander mit Pause, nur was robots.txt erlaubt. Läuft nur von Hand.
+name: Links prüfen
+
+on:
+  workflow_dispatch:
+    inputs:
+      kommunen:
+        description: "nur diese Codes, durch Leerzeichen getrennt (leer: alle)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: links
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: pipeline/uv.lock
+      - name: Links öffnen
+        working-directory: pipeline
+        env:
+          KOMMUNEN: ${{ inputs.kommunen }}
+        run: |
+          uv sync --locked
+          nur=()
+          for k in $KOMMUNEN; do nur+=(--kommune "$k"); done
+          uv run schulwegplaene links "${nur[@]}" | tee "$RUNNER_TEMP/bericht.txt"
+          { echo '```'; cat "$RUNNER_TEMP/bericht.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

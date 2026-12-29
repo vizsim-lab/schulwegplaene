@@ -1,0 +1,44 @@
+# Schulwegpläne in Mecklenburg-Vorpommern – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
+
+- code: rostock
+  ags: "13003000"
+  name: Rostock
+  lage: [12.1405, 54.0887]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: ungeprueft
+  liste: https://www.nordkurier.de/regional/rostock/32-kinder-pruefen-ihren-schulweg-und-bringen-die-stadt-zum-handeln-4610284
+  hinweis: >-
+    Der Plan steht auf der Webseite der Schule. Pläne für fünf Schulen waren im Juni 2026 in Arbeit.
+
+- code: stralsund
+  ags: "13073088"
+  name: Stralsund
+  lage: [13.0819, 54.3092]
+  zugang: plaene_online
+  umfang: 7
+  recherche: 2026-12-29
+  robots: erlaubt
+  basis: https://www.stralsund.de/export/sites/hst/buerger/leben_in_stralsund/bildung/Schulen/Oeffentliche_Schulen/Schulwegplaene_PDFs/
+  hinweis: >-
+    Ein Plan je Grundschule oder Stadtteil.
+
+- code: schwerin
+  ags: "13004000"
+  name: Schwerin
+  lage: [11.4150, 53.6289]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: binz
+  ags: "13073011"
+  name: Binz
+  lage: [13.6100, 54.3998]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
