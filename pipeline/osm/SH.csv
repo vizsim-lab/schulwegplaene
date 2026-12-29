@@ -1,0 +1,1101 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+010010000000;way/98714521;Altes Gymnasium;9.428902;54.788689;Selckstraße;1;0;Flensburg
+010010000000;way/752709257;Auguste-Viktoria-Schule;9.430837;54.783016;Südergraben;34;0;Flensburg
+010010000000;node/4385863963;Berufsfachschule Holzbildhauerei, Werkkunstschule Flensburg;9.430463;54.780546;Schützenkuhle;22-24;0;Flensburg
+010010000000;way/171066059;Bildungszentrum am Sandberg | Löhmannschule | Schule am Campus;9.444589;54.778046;Schulze-Delitzsch-Straße;2;0;Flensburg
+010010000000;way/98714888;Christian Paulsen-Skolen;9.429863;54.782293;Südergraben;36;0;Flensburg
+010010000000;way/27109076;Comenius-Schule;9.413491;54.801879;Drosselweg;12;0;Flensburg
+010010000000;way/194759865;Cornelius Hansen-Skolen;9.418723;54.804293;Alter Kupfermühlenweg;15;0;Flensburg
+010010000000;node/7119247856;DAA Flensburg;9.399384;54.767689;Lilienthalstraße;45;0;Flensburg
+010010000000;way/137962596;Duborg-Skolen;9.429217;54.793266;Ritterstraße;27;0;Flensburg
+010010000000;node/573326684;Eckener-Schule;9.416391;54.776439;Friesische Lücke;15;0;Flensburg
+010010000000;way/167978582;Fachschule für Technik und Gestaltung;9.431252;54.780293;Schützenkuhle;20;0;Flensburg
+010010000000;way/167313688;Falkenbergschule;9.409664;54.782437;Emil-Nolde-Straße;31;0;Flensburg
+010010000000;way/194760712;Freie Waldorfschule Flensburg;9.443935;54.770518;Valentinerallee;1;0;Flensburg
+010010000000;way/99319669;Fridtjof-Nansen-Schule | FNS;9.462055;54.804119;Elbestraße;20;0;Flensburg
+010010000000;way/348324340;Friholtschule;9.465572;54.801054;Elbestraße;8;0;Flensburg
+010010000000;way/28911217;Fördegymnasium Flensburg;9.465092;54.802666;Elbestraße;10;0;Flensburg
+010010000000;way/99319672;Gemeinschaftsschule West;9.421515;54.776460;Friesische Lücke;7;0;Flensburg
+010010000000;relation/5877857;Goethe-Schule;9.444058;54.786800;Bismarckstraße;41;0;Flensburg
+010010000000;way/95221448;Grundschule Adelby;9.467220;54.781500;Ringstraße;1;1;Flensburg
+010010000000;way/125156124;Grundschule Engelsby;9.474515;54.791535;Brahmsstraße;2-4;1;Flensburg
+010010000000;way/194602931;Grundschule Flensburg-Weiche | Unesco-Projekt-Schule Flensburg-Weiche;9.402459;54.758602;Bahnstraße;20;1;Flensburg
+010010000000;way/29256895;Grundschule Friedheim;9.478408;54.811870;Marrenshof;1;1;Flensburg
+010010000000;way/165068460;Gustav Johannsen-Skolen;9.418602;54.794203;Eckenerstraße;9;0;Flensburg
+010010000000;way/207769837;HLA - Die Flensburger Wirtschaftsschule;9.428653;54.791913;Am Schloßwall;3;0;Flensburg
+010010000000;way/376345294;HLA - Die Flensburger Wirtschaftsschule | HLA | Städtische Handelslehranstalt;9.420367;54.782846;Marienallee;5;0;Flensburg
+010010000000;node/11915062107;Hannah-Arendt-Schule;9.423257;54.810031;Apenrader Straße;164;0;Flensburg
+010010000000;way/169981655;Hohlwegschule;9.448513;54.784272;Glücksburger Straße;38a;0;Flensburg
+010010000000;way/548980000;Jens Jessen-Skolen;9.457905;54.806448;Mürwiker Straße;155a;0;Flensburg
+010010000000;way/165283479;Jugendaufbauwerk;9.422899;54.796080;Eckenerstraße;28;0;Flensburg
+010010000000;way/169989913;Jørgensby-Skolen;9.447048;54.783824;Schulgang;2-6;0;Flensburg
+010010000000;way/177125043;Kurt-Tucholsky-Schule | Kooperative Gesamtschule Flensburg-Adelby;9.469924;54.786323;Richard-Wagner-Straße;41;0;Flensburg
+010010000000;way/98715427;Käte-Lassen-Schule;9.449836;54.788179;Mommsenstraße;45;0;Flensburg
+010010000000;way/155269752;Oksevejens Skole;9.394713;54.760848;Alter Husumer Weg;207;0;Flensburg
+010010000000;way/100985084;Ostseeschule;9.465205;54.810123;Klosterholzweg;30;0;Flensburg
+010010000000;way/440229001;Paulus-Paulsen-Schule | Förderschule der Stadt Flensburg;9.443987;54.778006;Schulze-Delitzsch-Straße;2;0;Flensburg
+010010000000;node/12207669009;Sanitätsschule Nord;9.431356;54.789408;;;0;
+010010000000;way/172369071;Schule Fruerlund Flensburg;9.458064;54.793307;Bohlberg;56-58;1;Flensburg
+010010000000;way/1103246617;Schule Ramsharde;9.412920;54.802730;Am Katharinenhof;29;0;Flensburg
+010010000000;way/96597625;Schule auf der Rude;9.428065;54.772441;Lundweg;30;0;Flensburg
+010010000000;way/165068482;Waldschule;9.416934;54.794059;Waldstraße;44;0;Flensburg
+010020000000;way/545871000;Adolf-Reichwein-Schule;10.186459;54.332822;Tiefe Allee;45;1;Kiel
+010020000000;node/14337041423;Akademie der Feuerwehr Kiel;10.147428;54.286341;Wellseedamm;21;0;Kiel
+010020000000;node/5275543096;Andreas-Gayk-Schule;10.187057;54.332551;Tiefe Allee;45;0;Kiel
+010020000000;way/118050310;Berufsbildungsstätte Kiel;10.064439;54.319757;Russeer Weg;167;0;Kiel
+010020000000;way/26149945;Bildungszentrum Mettenhof | BMZ;10.048142;54.324308;;;0;
+010020000000;way/209180181;Christliche Schule Kiel;10.112848;54.301640;Diesterwegstraße;20;0;Kiel
+010020000000;node/3789652722;DEKRA Akademie;10.116064;54.335292;Grasweg;23;0;Kiel
+010020000000;way/28013933;Ellerbeker Schule;10.170060;54.319261;Klausdorfer Weg;62;1;Kiel
+010020000000;way/37886043;Ernst-Barlach-Gymnasium;10.105484;54.359088;Charles-Roß-Ring;53;0;Kiel
+010020000000;way/25859853;Freie Waldorfschule Kiel;10.088971;54.321411;Hofholzallee;20;1;Kiel
+010020000000;way/961280534;Friedrich-Junge-Grundschule | Ludwig-Richter-Schule;10.113715;54.317982;;;1;
+010020000000;way/29167079;Friedrich-Junge-Schule;10.105760;54.322661;Langenbeckstraße;65;0;Kiel
+010020000000;way/414029069;Fritz-Reuter-Schule;10.167427;54.395554;Fritz-Reuter-Straße;79-85;1;Kiel
+010020000000;node/13064888501;GFN Kiel;10.126899;54.313469;Hopfenstraße;1b;0;
+010020000000;way/749897925;Gemeinschaftsschule Am Brook;10.144334;54.305850;Iltisstraße;82;0;Kiel
+010020000000;way/28845441;Gemeinschaftsschule Friedrichsort | Intergrierte Gesamtschule Friedrichsort;10.166951;54.391921;Steenbarg;10;0;Kiel
+010020000000;way/27162807;Gemeinschaftsschule Hassee | IGS;10.104069;54.302581;Rendsburger Landstraße;115;0;Kiel
+010020000000;way/1446552092;Gemeinschaftsschule Kiel-Gaarden;10.160677;54.307395;Geschwister-Scholl-Straße;15;0;Kiel
+010020000000;way/31062176;Gerhart-Hauptmann-Schule;10.164237;54.312105;Große Ziegelstraße;62;1;Kiel
+010020000000;way/18617579;Goethe-Gemeinschaftsschule Kiel;10.124851;54.335110;Westring;358;0;Kiel
+010020000000;way/749922606;Goethe-Grundschule;10.124647;54.334182;Hansastraße;25;1;Kiel
+010020000000;way/30495767;Gorch-Fock-Schule;10.074401;54.314600;Melsdorfer Straße;53;1;Kiel
+010020000000;way/27079369;Grund- und Gemeinschaftsschule Wik | Timm-Kröger-Schule;10.125579;54.355366;Elendsredder;26;1;Kiel
+010020000000;way/136007107;Grundschule Holtenau;10.141612;54.373134;Richthofenstraße;14-16;1;Kiel
+010020000000;way/112707534;Grundschule Kronsburg;10.142750;54.285297;Kuhlacker;30;1;Kiel
+010020000000;way/30630335;Grundschule Russee;10.066545;54.303520;Russeer Weg;11-13;1;Kiel
+010020000000;way/407595599;Grundschule Schilksee;10.167847;54.413976;Schilkseer Straße;94;1;Kiel
+010020000000;way/27027930;Grundschule Suchsdorf;10.077490;54.354642;Nienbrügger Weg;50;1;Kiel
+010020000000;way/32644583;Grundschule Suchsdorf;10.082420;54.356150;Schulweg;5;1;Kiel
+010020000000;way/90141523;Grundschule Wellsee;10.165713;54.287996;Schoolkamp;14;1;Kiel
+010020000000;way/25695550;Gutenbergschule;10.117776;54.331969;Gutenbergstraße;61-65;0;Kiel
+010020000000;way/24948327;Gymnasium Elmschenhagen;10.193816;54.291873;Allgäuer Straße;30;0;Kiel
+010020000000;way/31315929;Gymnasium Wellingdorf;10.179915;54.324725;Schönberger Straße;67;0;Kiel
+010020000000;way/545194992;Hans-Christian-Andersen-Schule;10.151260;54.310008;Stoschstraße;24-26;1;Kiel
+010020000000;way/33630422;Hans-Geiger-Gymnasium;10.161263;54.308337;Poppenrade;53;0;Kiel
+010020000000;way/18616835;Hardenbergschule;10.135092;54.342140;Hardenbergstraße;9;1;Kiel
+010020000000;way/449254587;Haus der Familie | Haus der Familie Kiel;10.140787;54.334608;Lornsenstraße;14;0;Kiel
+010020000000;way/18616471;Hebbelschule;10.137674;54.349034;Feldstraße;177-179;0;Kiel
+010020000000;way/25126089;Hermann-Löns-Schule;10.182195;54.301846;Tiroler Ring;289;1;Kiel
+010020000000;way/25923197;Humboldt-Schule | Humboldt-Schule Kiel;10.126722;54.326488;Knooper Weg;63;0;Kiel
+010020000000;way/95334208;Johanna-Mestorf-Schule;10.121523;54.282235;Lütt Steenbusch;41-45;1;Kiel
+010020000000;way/18616769;Kieler Gelehrtenschule | KGS;10.137873;54.331131;Feldstraße;19;0;Kiel
+010020000000;way/123190627;Klaus-Groth-Gemeinschaftsschule;10.115995;54.310035;Winterbeker Weg;45;1;Kiel
+010020000000;node/2960136993;Kleemannschulen;10.128426;54.362005;Flintkampsredder;11;0;Kiel
+010020000000;way/61982603;Käthe-Kollwitz-Schule;10.116591;54.318928;Paul-Fleming-Straße;1;0;Kiel
+010020000000;node/8324217708;Lehranstalt für Kosmetik;10.133715;54.332919;Schauenburgerstraße;36;0;Kiel
+010020000000;node/1667036993;Leif-Eriksson-Gemeinschaftsschule | Gemeinschaftsschule im BZM | Gemeinschaftsschule im Bildungszentrum Mettenhof;10.048832;54.323813;Vaasastraße;43;0;Kiel
+010020000000;way/153649722;Lernwerft;10.176027;54.390603;Skagerrakufer;5;0;Kiel
+010020000000;way/153649724;Lernwerft;10.176876;54.393294;An der Schanze;32;1;Kiel
+010020000000;way/328247822;Lilli-Martius-Schule;10.193160;54.292318;Allgäuer Straße;30;1;Kiel
+010020000000;node/1351495986;Lilli-Nielsen-Schule;10.048037;54.324384;Vaasastraße;43;0;Kiel
+010020000000;way/30661467;Matthias-Claudius-Schule;10.173538;54.295437;Dorfstraße;4-6;1;Kiel
+010020000000;way/26108024;Max-Planck-Schule;10.118367;54.311320;Winterbeker Weg;1;0;Kiel
+010020000000;way/47094034;Max-Tau-Schule;10.052657;54.316078;Odensestraße;6;1;Kiel
+010020000000;way/749921013;Muhliusschule;10.131595;54.326262;Legienstraße;21;1;Kiel
+010020000000;node/2414192034;Photo+Medienforum Kiel;10.138784;54.330034;Feldstraße;9-11;0;Kiel
+010020000000;way/440459699;Privatschule Düsternbrook;10.154164;54.343899;Kiellinie;93;0;Kiel
+010020000000;way/33217307;RBZ Technik | Regionales Berufsbildungszentrum Technik der Landeshauptstadt Kiel;10.161196;54.306413;Geschwister-Scholl-Straße;9;0;Kiel
+010020000000;way/129921983;Regionales Berufsbildungszentrum - Außenstelle Steenbek | RBZ;10.099591;54.356789;Steenbeker Weg;153;0;Kiel
+010020000000;relation/20989099;Regionales Berufsbildungszentrum Königsweg | RBZ Königsweg;10.124148;54.310208;;;0;
+010020000000;way/18617791;Regionales Berufsbildungszentrum Wirtschaft;10.127645;54.341353;Westring;444;0;Kiel
+010020000000;way/25910226;Regionales Berufsbildungszentrum am Schützenpark | RBZ am Schützenpark;10.112907;54.318799;Westring;100;0;Kiel
+010020000000;way/375125550;Reventlouschule | Grundschule Reventlou;10.136654;54.335872;Beselerallee;45-53;1;Kiel
+010020000000;way/18617526;Ricarda-Huch-Schule;10.125666;54.336713;Hansastraße;69a;0;Kiel
+010020000000;way/37405764;Rudolf-Steiner-Schule;10.101174;54.300977;Rendsburger Landstraße;129;0;Kiel
+010020000000;way/118062736;Schule am Göteborgring;10.062789;54.322633;Gotlandwinkel;16;0;Kiel
+010020000000;way/120431290;Schule am Heidenberger Teich;10.047229;54.321062;Skagenweg;25;1;Kiel
+010020000000;way/596140934;Schule am Sonderburger Platz;10.129639;54.359068;Sonderburger Platz;1;1;Kiel
+010020000000;way/25091592;Schulzentrum Elmschenhagen;10.194763;54.291818;Allgäuer Straße;30;0;Kiel
+010020000000;way/135872961;Technische Akademie Nord;10.129989;54.361312;Schleusenstraße;1;0;Kiel
+010020000000;way/749903232;Theodor-Heuss-Schule;10.102178;54.301840;Rendsburger Landstraße;127d;1;Kiel
+010020000000;way/32214581;Theodor-Storm-Schule | Theodor-Storm-Gemeinschaftsschule;10.175317;54.322287;Danziger Straße;31;1;Kiel
+010020000000;node/618791190;Thor-Heyerdahl-Gymnasium;10.049619;54.323630;Vaasastraße;43;0;Kiel
+010020000000;way/103426220;Toni-Jensen-Gemeinschaftsschule;10.193664;54.335910;Masurenring;6;0;Kiel
+010020000000;way/27802497;Uwe-Jens-Lornsen-Schule;10.084225;54.292304;Speckenbeker Weg;71;1;Kiel
+010020000000;node/12960056101;VHS / Sporthalle;10.142588;54.312943;Pastor-Gosch-Weg;1;0;Kiel
+010030000000;node/567300623;Albert-Schweitzer-Schule;10.728571;53.868925;;;0;
+010030000000;way/1315931987;Albert-Schweitzer-Schule;10.728408;53.868629;;;0;
+010030000000;node/537659234;Astrid-Lindgren-Schule - Standort Moisling | Hans-Christian-Andersen-Schule;10.624263;53.845100;Brüder-Grimm-Ring;6-8;0;Lübeck
+010030000000;node/296040571;Baltic Schule Lübeck;10.648467;53.856742;Karavellenstraße;2-4;0;Lübeck
+010030000000;node/90503136;Baltic-Schule | Otto-Passarge-Schule;10.650087;53.856478;Briggstraße;11;0;Lübeck
+010030000000;way/860324603;Berend-Schröder-Förderschule;10.691442;53.870310;;;0;
+010030000000;node/3716598525;Berufliche Bildung;10.680111;53.893763;Triftstraße;139;0;
+010030000000;node/1354932428;Berufsausbildungs-und Qualifizierungsagentur Lübeck GmbH - Kindertagespflege;10.688815;53.867700;Doktor-Julius-Leber-Straße;26-30;0;Lübeck
+010030000000;node/1388254860;Bildungszentrum Mortzfeld (BZM);10.653449;53.868300;Beethovenstraße;20;0;Lübeck
+010030000000;way/150588336;Bugenhagen Schule;10.672511;53.860879;Moislinger Allee;32;0;Lübeck
+010030000000;way/279102599;Bugenhagen Schule;10.672204;53.860920;;;0;
+010030000000;way/160372628;Campus Hörakustik | Landesberufsschule für Hörakustiker und Hörakustikerinnen;10.696039;53.837221;;;0;
+010030000000;node/1531492736;Carl-Friedrich-von-Rumohr Hotelfachschule;10.688996;53.863295;;;0;
+010030000000;way/1310993918;Carl-Jacob-Burckhardt-Gymnasium;10.654346;53.866001;Ziegelstraße;38;0;Lübeck
+010030000000;node/12598168374;Davit-Anlage;10.887250;53.950228;;;0;
+010030000000;node/1689197364;Domschule;10.686648;53.861528;;;0;
+010030000000;way/1174055560;Domschule;10.686887;53.861572;;;0;
+010030000000;node/2203240293;Dorothea-Schlözer-Kindergarten;10.696843;53.861605;;;0;
+010030000000;way/152553219;Dorothea-Schlözer-Schule;10.694017;53.879247;Jerusalemsberg;1-3;0;Lübeck
+010030000000;way/147447216;Elisabeth-Haseloff-Grundschule | Brockes-Schule;10.673324;53.877789;Brockesstraße;59-61;1;Lübeck
+010030000000;way/860324596;Emanuel-Geibel-Schule;10.691417;53.869629;Glockengießerstraße;;0;Lübeck
+010030000000;way/1369578718;Ernestinenschule;10.687937;53.872484;Kleine Burgstraße;24-26;0;Lübeck
+010030000000;node/3054903410;Ernestinenschule (Oberstufe);10.690238;53.873125;;;0;
+010030000000;way/136162233;Familienbildungsstätte / Lübecker Mütterschule;10.710137;53.865966;Jürgen-Wullenwever-Straße;1;0;Lübeck
+010030000000;node/404518557;Freie Waldorfschule Lübeck;10.741396;53.856222;Dieselstraße;18;0;Lübeck
+010030000000;way/1307647776;Freie Waldorfschule Lübeck;10.741889;53.856009;;;0;
+010030000000;way/118181000;Friedrich-List-Schule Nebengebäude;10.675691;53.883470;Georg-Kerschensteiner-Straße;30;0;Lübeck
+010030000000;way/151953215;Geschwister-Prenski-Schule;10.693366;53.877430;Travemünder Allee;5a;0;Lübeck
+010030000000;node/316977845;Gewerbeschule II Nahrung und Gastronomie;10.684707;53.863033;;;0;
+010030000000;node/358846326;Gewerbeschule Lübeck;10.688163;53.863980;Schildstraße;6-8;0;Lübeck
+010030000000;node/289702380;Gotthard-Kühl-Schule;10.651262;53.867396;Lortzingstraße;27;0;Lübeck
+010030000000;node/4124066421;Grone-Bildungszentren;10.705686;53.796549;;;0;
+010030000000;node/950985535;Grone-Bildungszentren;10.705095;53.796830;Am Flugplatz;17;0;Lübeck
+010030000000;node/3361878659;Grone-Schule;10.707880;53.796441;;;0;
+010030000000;way/865007189;Grund- und Gemeinschaftsschule St. Jürgen;10.700640;53.847154;Mönkhofer Weg;95;0;Lübeck
+010030000000;node/1787656544;Grundschule Eichholz;10.747253;53.843692;;;1;
+010030000000;way/167368088;Grundschule Eichholz;10.747717;53.844483;Bohlkamp;25;1;Lübeck
+010030000000;node/563821495;Grundschule Falkenfeld;10.681797;53.886607;;;1;
+010030000000;node/13423771322;Grundschule Lauerholz;10.713365;53.891879;Holzvogtweg;18;1;Lübeck
+010030000000;way/28777245;Grundschule Niendorf;10.610368;53.832417;;;1;
+010030000000;way/1372284114;Grundschule Schönböcken;10.624105;53.866926;;;1;
+010030000000;node/298071279;Grundschule am Koggenweg;10.640500;53.853548;;;1;
+010030000000;node/333957170;Grundschule der Gotthard-Kühl-Schule | Strakerjahn-Schule;10.657588;53.865971;Am Neuhof;1a;1;Lübeck
+010030000000;node/1348602220;Hanse-Schule für Wirtschaft und Verwaltung;10.683069;53.863764;;;0;
+010030000000;way/159708583;Heinrich Mann Grund- und Gemeinschaftsschule;10.626200;53.845677;Brüder-Grimm-Ring;6;0;Lübeck
+010030000000;way/379391054;Holstentor-Gemeinschaftsschule;10.661156;53.857718;;;0;
+010030000000;way/1524810329;Interimsschule für Ober- und Mittelstufe;10.695072;53.871315;;;0;
+010030000000;way/1364682940;Johannes-Prassek-Schule;10.680800;53.853757;;;0;
+010030000000;way/1171589769;Johanneum zu Lübeck;10.697782;53.865752;;;0;
+010030000000;way/1465802223;Johanneum zu Lübeck;10.692989;53.866549;;;0;
+010030000000;way/146382858;Julius-Leber-Schule | Julius-Leber-Schule, Grund- und Gemeinschaftsschule;10.670817;53.871195;Marquardplatz;7;0;Lübeck
+010030000000;way/965536894;Kahlhorst-Schule;10.688341;53.850119;;;0;
+010030000000;way/1154581525;Kaland-Schule;10.697434;53.861452;;;0;
+010030000000;node/1667967813;Kalandschule;10.697472;53.861449;;;0;
+010030000000;way/1318193426;Katharineum zu Lübeck;10.689638;53.868830;Königstraße;27-31;0;Lübeck
+010030000000;way/28617230;Kleine Pestalozzi Schule;10.654772;53.881084;Dornbreite;12;0;Lübeck
+010030000000;node/2806460992;Landesberufsschule für das Dachdeckerhandwerk;10.703881;53.794742;;;0;
+010030000000;way/31665386;Lauerholz Grundschule;10.737647;53.897814;Waldstraße;31a;1;Lübeck
+010030000000;way/251276073;Luther Schule;10.667207;53.856259;;;0;
+010030000000;way/92926116;Maria-Montessori-Schule;10.720614;53.873192;;;0;
+010030000000;way/153612664;Marien-Schule;10.692113;53.870923;Langer Lohberg;6-8;0;Lübeck
+010030000000;way/235272159;Matthias-Leithoff-Schule;10.810727;53.911120;;;0;
+010030000000;way/1314110357;Mühlenweg-Schule;10.634743;53.839516;;;0;
+010030000000;node/1689197369;Oberschule zum Dom;10.687043;53.861074;;;0;
+010030000000;way/1174055559;Oberschule zum Dom;10.687495;53.861209;;;0;
+010030000000;node/13423771323;Offene Ganztagsschule;10.712097;53.892377;;;0;
+010030000000;node/2467880145;Paul-Burwick-Schule;10.684263;53.894044;Triftstraße;139-143;0;Lübeck
+010030000000;way/240530840;Paul-Gerhardt-Schule;10.659387;53.888163;;;0;
+010030000000;node/269602908;Paul-Klee-Schule;10.691667;53.832575;;;0;
+010030000000;node/295611304;Paul-Klee-Schule;10.691725;53.832320;;;0;
+010030000000;node/313693012;Paul-Klee-Schule, Außenstelle Wulfsdorf;10.682542;53.809314;Krog;30;0;Lübeck
+010030000000;way/28605013;Pestalozzi Schule;10.661893;53.876760;Fackenburger Allee;71-73;0;Lübeck
+010030000000;way/370018172;Rangenberg Schule;10.788603;53.906400;Rangenberg;68;0;Lübeck
+010030000000;node/773270108;RockPop Schule Lübeck;10.681504;53.867076;Braunstraße;;0;Lübeck
+010030000000;relation/18738056;Schleswig-Holsteinische Seemannsschule;10.886003;53.950706;Wiekstraße;3a;0;Lübeck
+010030000000;way/230462209;Schule Grönauer Baum;10.717103;53.838158;Reetweg;5-7;0;Lübeck
+010030000000;way/169235923;Schule Marli | Astrid-Lindgren-Schuke(?), Anton Schilling Schule;10.713984;53.871927;Heinrichstraße;19-21;0;Lübeck
+010030000000;node/779088319;Schule Niederbüssau;10.636156;53.806843;Krummesser Landstraße;7;0;Lübeck
+010030000000;node/1406042717;Schule Roter Hahn;10.819441;53.918711;Schneidemühlstraße;1;0;Lübeck
+010030000000;node/435081111;Schule Tremser Teich | Schule Vorwerk;10.677972;53.894329;Am Behnckenhof;37;0;Lübeck
+010030000000;node/333628295;Schule Wilhelmshöhe;10.680547;53.883115;Schwartauer Allee;132-134;0;Lübeck
+010030000000;way/976582245;Schule am Meer;10.871562;53.969454;;;0;
+010030000000;node/404518560;Schule an der Wakenitz | Anna-Siemsen-Schule;10.738044;53.855625;Dieselstraße;16;0;Lübeck
+010030000000;way/1307646723;Schule an der Wakenitz | Anna-Siemsen-Schule;10.738578;53.855157;;;0;
+010030000000;way/28602309;Schulzentrum Georg-Kerschensteiner-Straße;10.674346;53.882528;Georg-Kerschensteiner-Straße;27;0;Lübeck
+010030000000;node/318887479;Stadtpark Schule;10.700304;53.877879;;;0;
+010030000000;way/976605811;Stadtschule Travemünde (Grundschule);10.865075;53.957761;;;1;
+010030000000;way/50429866;Thomas-Mann-Schule | TMS;10.713432;53.860441;Thomas-Mann-Straße;14;0;Lübeck
+010030000000;node/2444100106;Trave-Grund- und Gemeinschaftsschule;10.806176;53.912764;;;0;
+010030000000;way/28866785;Trave-Schulzentrum;10.800930;53.908310;;;0;
+010030000000;way/230965816;Utkiek Schule;10.801991;53.907099;Utkiek;22;0;Lübeck
+010030000000;node/1350284750;Volkshochschule Lübeck | vhs Lübeck;10.692459;53.864830;Hüxstraße;118-120;0;Lübeck
+010030000000;node/1625036319;Volkshochschule Lübeck | vhs Lübeck;10.698735;53.865607;Falkenplatz;10;0;Lübeck
+010030000000;way/166395141;Willy-Brandt-Schule;10.792403;53.888737;Beim Meilenstein;2;0;Lübeck
+010030000000;way/166395142;Willy-Brandt-Schule;10.800160;53.889342;Schlutuper Kirchstraße;10;0;Lübeck
+010030000000;way/166399958;Willy-Brandt-Schule;10.792997;53.889410;Krümmling;36a;0;Lübeck
+010040000000;way/45016017;Alexander-von-Humboldt-Schule;9.988822;54.127125;;11;0;
+010040000000;way/430149158;Berufsbildungswerk Neumünster;9.975450;54.097492;Am Hohrkamp;54;0;Neumünster
+010040000000;way/351121311;Elly-Heuss-Knapp-Schule (Hauptstelle);9.972774;54.081710;;;0;
+010040000000;way/117765997;Elly-Heuss-Knapp-Schule (Nebenstelle Bachstr.);9.966686;54.079470;;;0;
+010040000000;way/419119431;Elly-Heuss-Knapp-Schule (Nebenstelle Riemenschneiderstr.);9.995667;54.068722;;;0;
+010040000000;way/59062384;Freie Waldorfschule Neumünster;9.982404;54.112093;Roschdohler Weg;144;0;Neumünster
+010040000000;way/157629262;Freiherr-vom-Stein-Schule;9.997444;54.081335;;;0;
+010040000000;way/117766026;Gartenstadtschule Neumünster;9.967433;54.090345;Nachtredder;69;0;Neumünster
+010040000000;way/415206784;Gemeinschaftsschule Faldera;9.962732;54.065273;Franz-Wieman-Straße;8;0;Neumünster
+010040000000;way/87443484;Gemeinschaftsschule Neumünster-Brachenfeld;10.008854;54.073886;Pestalozziweg;5;0;Neumünster
+010040000000;relation/337031;Grund- und Gemeinschaftsschule Einfeld;9.990984;54.126538;;;0;
+010040000000;way/87465863;Grund- und Hauptschule Wittorf;9.967081;54.057422;Lindenstraße;1;0;Neumünster
+010040000000;way/133231550;Grundschule Gadeland;10.021679;54.053380;Norderstraße;1;1;Neumünster
+010040000000;way/291593042;Grundschule an der Schwale;9.949238;54.058206;Uker Platz;1;1;Neumünster
+010040000000;way/166077722;Gustav-Hansen-Schule;9.994422;54.061804;Dithmarscher Straße;6;0;Neumünster
+010040000000;way/49846089;Gymnasium Holstenschule;9.986044;54.066667;Altonaer Straße;40;0;Neumünster
+010040000000;way/49846151;Gymnasium Holstenschule (Oberstufenzentrum);9.984070;54.067061;Gartenstraße;9;0;Neumünster
+010040000000;way/188397623;Hans-Böckler-Schule;9.952098;54.077819;Elchweg;1-3;0;Neumünster
+010040000000;way/287215687;Immanuel-Kant-Schule | IKS;9.964184;54.078674;;;0;
+010040000000;way/188395045;Johann-Hinrich-Fehrs-Schule;9.975306;54.072618;Wilhelmstraße;8-16;0;Neumünster
+010040000000;way/27497344;Klaus-Groth-Schule;9.990609;54.074315;;;0;
+010040000000;way/1314658229;Klaus-Groth-Schule (Nebenstelle);9.991543;54.072607;;;0;
+010040000000;way/49979198;Mühlenhofschule;9.981340;54.069344;Mühlenhof;22;0;Neumünster
+010040000000;way/367166432;Pestalozzischule;9.996727;54.100269;;;0;
+010040000000;way/838328048;Rudolf-Tonner-Schule;9.994415;54.090582;;;1;
+010040000000;relation/8656934;Theodor-Litt-Schule;9.991290;54.073457;Parkstraße;12-18;0;Neumünster
+010040000000;way/27497367;Theodor-Litt-Schule;9.991497;54.073489;;;0;
+010040000000;way/27497821;Theodor-Litt-Schule;9.989220;54.075674;Parkstraße;12 - 18;0;
+010040000000;way/127675830;Timm-Kröger-Schule;10.007042;54.076120;;;0;
+010040000000;way/477176758;Vicelinschule;9.985856;54.080645;;;0;
+010040000000;way/175568102;Walther-Lehmkuhl-Schule;9.964991;54.074805;Roonstraße;90;0;Neumünster
+010040000000;way/175570516;Walther-Lehmkuhl-Schule;9.964867;54.072906;Roonstraße;100;0;Neumünster
+010040000000;way/449647369;Wichernschule;9.964596;54.068852;Meisenweg;45;0;Neumünster
+010040000000;way/175574373;Wilhelm-Tanck-Schule;9.974896;54.076754;Färberstraße;25;0;Neumünster
+010510011011;way/163061798;Boy-Lornsen-Grundschule;9.133885;53.893720;Schulstraße;2-4;1;Brunsbüttel
+010510011011;node/9987364985;Grundschule West;9.138179;53.899158;Bojestraße;30;1;Brunsbüttel
+010510011011;way/144922192;Gymnasium Brunsbüttel | Bildungszentrum;9.126630;53.901202;Kopernikusstraße;1;0;Brunsbüttel
+010510011011;way/507029087;Schleusen-Gemeinschaftsschule | Schleusen-Gemeinschaftsschule der Stadt Brunsbüttel in Brunsbüttel;9.125912;53.901879;Kopernikusstraße;5-7;0;Brunsbüttel
+010510044044;way/362357092;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.103985;54.202384;;;0;
+010510044044;way/760579543;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.102007;54.203740;;;0;
+010510044044;way/18360195;Förderzentrum Friedrich-Elvers-Schule;9.117414;54.200078;Friedrich-Elvers-Straße;14;0;Heide
+010510044044;node/3666827692;Gemeinschaftsschule Heide-Ost;9.114792;54.199445;Friedrich-Elvers-Straße;7;0;Heide
+010510044044;way/18456490;Grundschule Lüttenheid | GS Lüttenheid;9.096970;54.192882;Lüttenheid;32;1;Heide
+010510044044;node/3666827693;Gymnasium Heide-Ost | GHO;9.114602;54.198918;Friedrich-Elvers-Straße;7;0;Heide
+010510044044;relation/5388258;Klaus-Groth-Schule;9.089073;54.191754;;;0;
+010510044044;way/18456283;Klaus-Groth-Schule | Grund- und Hauptschule Blumenstraße;9.085501;54.192621;Blumenstraße;18;0;Heide
+010510044044;way/362002837;Klaus-Groth-Schule;9.092632;54.190643;Klaus-Groth-Straße;18-20;0;Heide
+010510044044;way/167173412;Sankt Georg Schule | St.-Georg-Schule;9.102450;54.200878;Bürgermeister-Vehrs-Straße;13-15;0;Heide
+010510044044;way/282851172;Schulen am Moor | Grundschule Süderholm;9.156461;54.202943;Süderholmer Straße;65;0;Heide
+010510044044;way/18456202;Werner-Heisenberg-Gymnasium | WHG Heide | Gymnasium Rosenstraße / Gymnasium Heide;9.091950;54.198379;Rosenstraße;41;0;Heide
+010510044044;node/4355186439;Westküstenklinikum Bildungszentrum;9.077107;54.200097;Esmarchstraße;50;0;Heide
+010515163012;way/165331369;Grundschule am Klev | Grundschule Buchholz-Kuden;9.226201;53.985690;Hopfenhof;9;1;Buchholz
+010515163016;way/132826395;Gemeinschaftsschule am Hamberg;9.251467;54.002362;Am Sportplatz;21;0;Burg (Dithmarschen)
+010515163024;way/160620874;Grundschule am Klev | Grundschule Eddelak | Kampschule;9.151519;53.958876;Schulstraße;20;1;Eddelak
+010515163037;relation/10685827;Geestdörfer Grundschule;9.235283;54.024621;;;1;
+010515163064;relation/10685792;Grundschule am Klev;9.188754;53.972128;;;1;
+010515163097;relation/5390338;Grund- und Gemeinschaftsschule Sankt Michaelisdonn | Grund- und Regionalschule St. Michaelisdonn;9.121456;53.993435;;;0;
+010515163097;way/156600038;Grund- und Gemeinschaftsschule St. Michaelisdonn | Gemeinschaftsschule;9.123168;53.993670;Hoper Straße;6;0;Sankt Michaelisdonn
+010515163097;way/123727962;Grund- und Gemeinschaftsschule St. Michaelisdonn - Grundschule;9.119534;53.992893;Birkenstraße;9;1;Sankt Michaelisdonn
+010515166034;relation/5390298;Marschenschool an´t Wattenmeer;8.944738;53.987442;;;0;
+010515166034;way/157515864;Marschenschool an´t Wattenmeer | Schule am Wattenmeer | Grundschule Friedrichskoog;8.878065;54.003435;Altfelder Weg;9;1;Friedrichskoog
+010515166046;way/156338750;Marschenschool an´t Wattenmeer | Marschenschool;9.011810;53.973968;Alte Landstraße;12;0;Helse
+010515166072;way/162953996;Gymnasium Marne-Europaschule;9.005608;53.955451;Bürgermeister-Plambeck-Straße;9;0;Marne
+010515166072;way/162953998;Reimer-Bull-Schule | Grund- und Gemeinschaftsschule Marne | Grund- und Regionalschule Marne;9.006858;53.949825;Hafenstraße;12;0;Marne
+010515169019;way/303354694;Eiderschule;9.373833;54.234799;Schulstraße;18;0;Dellstedt
+010515169023;relation/5392159;Eiderschule;9.336986;54.249342;;;0;
+010515169049;way/537610122;Eider-Nordsee-Schule | ENS | Eiderlandschule;9.163666;54.287915;Schulstraße;29-31;0;Hennstedt
+010515169071;node/1605191240;Friedrich-Elvers-Schule;9.027640;54.326413;Am Gehölz;12;0;Lunden
+010515169071;node/1605191232;Schule am Gehölz;9.027990;54.326463;Am Gehölz;12;0;Lunden
+010515169088;way/303354695;Eiderschule;9.300084;54.263484;Mühlenberg;49;0;Pahlen
+010515169114;way/87785280;Grund- und Gemeinschaftsschule Tellingstedt | GGS Tellingstedt;9.280310;54.218494;Schulweg;1-4;0;Tellingstedt
+010515172048;relation/5390497;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.087133;54.142487;;;0;
+010515172048;way/141509437;Grundschule Hemmingstedt;9.083951;54.151456;Bahnhofstraße;47;1;Hemmingstedt
+010515172069;relation/5390637;Grundschule Hemmingstedt;9.078185;54.169532;;;1;
+010515172069;way/226079613;Grundschule Lohe-Rickelshof;9.071396;54.188364;Kirchenallee;3;1;Lohe-Rickelshof
+010515172075;way/322476000;Watt'n Meer School | Grundschule Neuenkirchen;8.996770;54.236446;Hauptstraße;24;1;Neuenkirchen
+010515172082;way/616651843;Maria-Jessen-Schule | Grundschule Nordhastedt;9.185557;54.172186;Hauptstraße;25;0;Nordhastedt
+010515172087;relation/5388259;Schulen am Moor;9.142095;54.208649;;;0;
+010515172087;way/113398228;Schulen am Moor;9.127475;54.213994;Spanngrund;9;0;Ostrohe
+010515172107;relation/8014378;Eider-Nordsee-Schule;9.043831;54.251941;;;0;
+010515172113;relation/17579981;Freie Waldorfschule Wöhrden;8.995251;54.166586;;;0;
+010515172122;way/323774926;Grundschule Weddingstedt;9.088997;54.235970;Alter Landweg;2;1;Weddingstedt
+010515172130;way/109114008;Grundschule Wesseln;9.073461;54.209362;Holstenstraße;43;1;Wesseln
+010515175001;node/295241331;Carsten-Niebuhr-Schule | Förderzentrum Meldorf - Außenstelle Albersdorf;9.288382;54.142958;;;0;
+010515175001;relation/2382251;Gemeinschaftsschule am Brutkamp;9.289117;54.141936;Brutkamp;14;0;Albersdorf
+010515175001;way/156606505;Wulf-Isebrand-Schule;9.288358;54.143438;Wulf-Isebrand-Straße;2;0;Albersdorf
+010515175004;way/195984128;Grundschule Bargenstedt;9.153317;54.096080;Klintweg;7;1;Bargenstedt
+010515175015;node/3665789575;Grundschule Bunsoh;9.326422;54.170522;Schulstraße;10;1;Bunsoh
+010515175015;relation/5390638;Wulf-Isebrand-Schule;9.307153;54.156849;;;0;
+010515175027;way/124180123;Grundschule Elperbüttel-Barlt;9.047466;54.072018;Donnstraße;1;1;Elpersbüttel
+010515175063;relation/10685906;Grundschule Bargenstedt/Schafstedt;9.227043;54.086363;;;1;
+010515175074;relation/5390296;Astrid-Lindgren-Schule;9.086367;54.085694;;;0;
+010515175074;way/129910094;Astrid-Lindgren-Schule (Hauptgebäude);9.099380;54.091202;Eescher Weg;69;0;Meldorf
+010515175074;way/129774752;Astrid-Lindgren-Schule (Neubau);9.073006;54.079830;Bruhnstraße;25;0;Meldorf
+010515175074;way/129210330;Ausbildungszentrum Meldorf;9.067424;54.081750;Bojestraße;3;0;Meldorf
+010515175074;way/129774753;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.069273;54.083125;;;0;
+010515175074;way/129774754;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.071616;54.082182;Friedrichshöferstraße;31;0;Meldorf
+010515175074;way/129774755;BerufsBildungsZentrum Dithmarschen | BBZ Dithmarschen;9.071989;54.081431;;;0;
+010515175074;way/129095287;Christian-Bütje-Schule | Förderzentrum Meldorf;9.068368;54.095793;Büttelsweg;2;0;Meldorf
+010515175074;way/129105216;Gemeinschaftsschule Meldorf;9.075085;54.095392;Weiderbaum;4;0;Meldorf
+010515175074;way/129827207;Grundschule Meldorf;9.075829;54.088347;Rosenstraße;36-38;1;Meldorf
+010515175074;way/129105217;Meldorfer Gelehrtenschule;9.072377;54.095037;An den Anlagen;16;0;Meldorf
+010515175098;relation/5390636;Christian-Bütje-Schule | Förderzentrum Meldorf;9.178005;54.119146;;;0;
+010515175099;way/142400317;Grundschule Schafstedt;9.300227;54.077004;Judenstraße;46;1;Schafstedt
+010515178013;node/6958796388;Blinkfuer Offene Ganztagsschule;8.865163;54.134846;An der Mühle;7;1;Büsum
+010515178013;way/31620313;Schule am Meer - Grundschulteil;8.864061;54.134461;Neuer Weg;4;1;Büsum
+010515178013;way/355416957;Schule am Meer - Gymnasialteil und Regionalschulteil;8.854530;54.133517;Otto-Johannsen-Straße;17;0;Büsum
+010515178127;way/172272521;Eider-Nordsee-Schule | ENS | Friedrich-Hebbel-Schule;8.923949;54.215860;Dohrnstraße;1;0;Wesselburen
+010515178127;way/172273347;Watt'n Meer School | Grundschule Wesselburen;8.916459;54.212033;Ekenesch;15;0;Wesselburen
+010515178140;relation/5390822;Watt'n Meer School | Grundschule Wesselburen;8.956122;54.224025;;;0;
+010530032032;way/173750992;Alfred-Nobel-Schule;10.365788;53.436871;Neuer Krug;37-39;0;Geesthacht
+010530032032;node/6286344411;Bertha-von-Suttner Gemeinschaftsschule;10.380430;53.443056;;;0;
+010530032032;way/217127103;Buntenskampschule;10.374483;53.434717;;;0;
+010530032032;node/6286344412;Grundschule in der Oberstadt;10.380230;53.441507;;;1;
+010530032032;way/210942564;Hachede-Schule;10.381672;53.443554;Dialogweg;2;0;Geesthacht
+010530032032;way/210942567;Kreisberufsschule;10.384380;53.444007;;;0;
+010530032032;way/170205827;Otto-Hahn-Gymnasium Geesthacht;10.361342;53.438884;Neuer Krug;5;0;Geesthacht
+010530032032;way/237816680;Schulzentrum;10.380643;53.442185;;;0;
+010530032032;way/383982997;Silberbergschule;10.367119;53.442259;;;0;
+010530032032;way/24670299;Waldschule;10.428411;53.410768;;;0;
+010530083083;way/361254361;Albinus-Gemeinschaftsschule | AGL;10.559841;53.378939;;;0;
+010530083083;node/3289988981;Schule am Weingarten;10.555008;53.374934;;;0;
+010530083083;way/403601733;Weingartenschule;10.554723;53.374695;Weingarten;10;0;Lauenburg/Elbe
+010530090090;way/180084473;BBZ Mölln;10.685250;53.620548;;;0;
+010530090090;node/7303907785;Freie Schule Mölln;10.694898;53.623457;Hindenburgstraße;13a;0;Mölln
+010530090090;way/289773207;Schule Steinfeld Förderzentrum GE;10.681586;53.605574;Bürgermeister-Oetken-Straße;3;0;Mölln
+010530090090;node/13248167443;educare Institut;10.689388;53.625167;Gudower Weg;10a;0;Mölln
+010530100100;node/12726848405;Büro der Volkshochschule Ratzeburg und Umland e.V.;10.770031;53.698150;Seminarweg;1;0;Ratzeburg
+010530100100;node/3935887397;Ev. Familienbildungsstätte;10.772932;53.696975;;;0;
+010530100100;node/8080872051;Freie Schule Ratzeburg | Ernst-Barlach-Schule;10.769803;53.698113;;;0;
+010530100100;way/67743826;Grund- und Hauptschule Ratzeburg Standort Vorstadt;10.791435;53.699841;;;0;
+010530100100;way/1495616441;Grundschule Georgsberg;10.749755;53.697020;;;1;
+010530100100;node/3923321658;Grundschule Ratzeburg Vorstadt;10.790838;53.700124;Mechower Straße;44;1;Ratzeburg
+010530100100;way/143065699;Lauenburgische Gelehrtenschule;10.747896;53.701574;Bahnhofsallee;22;0;Ratzeburg
+010530100100;node/3166629620;Malschule;10.774426;53.697568;;;0;
+010530100100;node/12726848407;Schulungsraum der VHS Ratzeburg und Umland e.V.;10.774654;53.698563;Schrangenstraße;5;0;Ratzeburg
+010530116116;way/367192748;Berufliche Förderzentrum Schwarzenbek;10.498950;53.513888;;;0;
+010530116116;way/117047161;Compeschule;10.473846;53.499462;;;0;
+010530116116;node/298841639;Europaschule;10.486621;53.506277;;;0;
+010530116116;way/117047158;Grund- und Gemeinschaftsschule Schwarzenbek;10.477643;53.500521;;;0;
+010530116116;way/181581978;Gymnasium Europaschule;10.487336;53.506944;Buschkoppel;7;0;Schwarzenbek
+010530116116;way/121552419;Verbandsschule Nordost;10.493411;53.507267;;;0;
+010530129129;relation/6692495;Gemeinschaftsschule Wentorf;10.257990;53.495401;Achtern Höben;3;0;Wentorf bei Hamburg
+010530129129;way/451562082;Grundschule Wentorf;10.258664;53.496568;Wohltorfer Weg;6;1;Wentorf bei Hamburg
+010530129129;way/281935346;Gymnasium Wentorf;10.246616;53.499822;Hohler Weg;16;0;Wentorf bei Hamburg
+010535308009;way/252310279;Grund- und Gemeinschaftsschule Stecknitz;10.639953;53.730880;Berliner Straße;20;0;Berkenthin
+010535308075;way/224460085;Grund- und Hauptschule Krummesse;10.643380;53.778686;Schulweg;3;0;Krummesse
+010535313014;way/1012112935;Grundschule Breitenfelde;10.639666;53.606920;;;1;
+010535318020;way/262422145;Grund- und Gemeinschaftsschule Büchen;10.612638;53.479952;;;0;
+010535318046;way/962853847;Montessorischule Gudow;10.771763;53.556145;Schulstraße;1a;0;Gudow
+010535318119;node/444857662;Grundschule Siebeneichen;10.619456;53.513035;Schulstraße;3a;1;Siebeneichen
+010535323003;node/9737052672;AStA Akademie;10.315293;53.526372;Im Winkel;2;0;Aumühle
+010535323003;way/178496239;Fürstin-Ann-Mari-von-Bismarck-Schule;10.316022;53.521624;Ernst-Anton-Straße;27;0;Aumühle
+010535323012;way/33621625;Dalbek-Schule;10.288220;53.474634;Hamfelderedder;17;0;
+010535323028;way/1320727248;Grüppental-Schule-Escheburg;10.311904;53.471096;;;0;
+010535323133;way/1320752651;Grundschule Wohltorf;10.286255;53.523532;;;1;
+010535343087;way/115027654;Grundschule Lütau;10.556034;53.438087;Alte Salzstraße;48;1;Lütau
+010535358041;way/897536014;Waldschule;10.745269;53.812812;Tannenredder;2;0;Groß Grönau
+010535358123;way/305887741;Grundschule Sterley;10.823936;53.620706;Schulstraße;5;1;Sterley
+010535373047;way/237812980;Evangelische Schule Gülzow;10.491390;53.440576;;;0;
+010535373076;way/235818347;Grundschule Kuddewörde;10.396204;53.580402;;;1;
+010535391044;node/13463779756;Lerndorf mona;10.577454;53.796580;Hauptstraße;33;0;Groß Schenkenberg
+010535391096;way/280514576;Grundschule des Amtes Sandesneben-Nusse;10.579565;53.655215;Poggenseer Straße;11;1;Nusse
+010535391108;way/478954501;Grund- und Gemeinschaftsschule mit Oberstufe Sandesneben;10.482841;53.687758;;;0;
+010535391122;way/1292485030;Infinita Demokratische Schule;10.484440;53.718865;Hauptstraße;4;0;Steinhorst
+010540033033;way/122857749;Gemeinschaftsschule Tönning, Außenstelle Friedrichstadt;9.103446;54.375055;;;0;
+010540033033;way/129764967;Hans Helgesen-Skolen;9.097853;54.376759;;;0;
+010540033033;way/129764970;Hans Helgesen-Skolen;9.098078;54.376542;Schleswiger Straße;23;0;Friedrichstadt
+010540056056;node/7780031653;Außenstelle Gemeinschaftsschule Husum Nord Flex-Klassen;9.037052;54.490560;;;0;
+010540056056;way/198506919;Berufliche Schule des Kreises Nordfriesland;9.055521;54.486472;Hermann-Tast-Straße;10;0;Husum
+010540056056;way/111107880;Berufliche Schulen des Kreises Nordfriesland;9.057337;54.473147;;;0;
+010540056056;way/336337331;Bornschool, Schulgelände;9.017631;54.504582;;;0;
+010540056056;way/199127351;Bürgerschule;9.052451;54.480083;Asmussenstraße;1;0;Husum
+010540056056;way/110922309;Ferdinand-Tönnies-Schule;9.070581;54.484337;Flensburger Chaussee;32;0;Husum
+010540056056;way/26668626;Gemeinschaftsschule Husum Nord;9.053926;54.482826;;;0;
+010540056056;way/111105577;Hermann-Tast-Schule | Gelehrtenschule;9.060676;54.473105;Am Bahndamm;1;0;Husum
+010540056056;way/111089503;Husum Danske Skole;9.064459;54.482866;Klaus-Groth-Straße;45;0;Husum
+010540056056;way/199167429;Iven-Agßen-Schule;9.072505;54.468319;Otto-Backens-Weg;3;0;Husum
+010540056056;way/27031403;Klaus-Groth-Schule;9.063424;54.488746;Richard-von-Hagn-Straße;40;0;Husum
+010540056056;node/2647889079;Kreismusikschule;9.050097;54.480109;;;0;
+010540056056;node/7780031654;Pestalozzi Schule Husum;9.037105;54.490540;;;0;
+010540056056;way/270806003;Rungholtschule;9.056509;54.487243;Hermann-Tast-Straße;62;0;Husum
+010540056056;way/110670579;Theodor-Schäfer-Berufsbildungswerk;9.049538;54.488019;;;0;
+010540056056;way/26008007;Theodor-Storm-Schule;9.063021;54.475278;Ludwig-Nissen-Straße;62;0;Husum
+010540056056;way/110922307;Wirtschaftsakademie Schleswig-Holstein;9.069931;54.483264;Flensburger Chaussee;26;0;Husum
+010540138138;way/174664008;Dänische Schule Tönning;8.939707;54.321035;;;0;
+010540138138;way/174621897;Eider-Treene-Schule;8.934909;54.312284;Badallee;14;0;Tönning
+010540138138;way/174664009;Schule am Ostertor;8.945374;54.319170;;;0;
+010540168168;way/398991437;Dänische Schule Keitum;8.367409;54.890341;Keitumer Süderstraße;38;0;Sylt
+010540168168;way/116860836;Gemeinschaftsschule;8.313799;54.918071;Sonderburger Straße;10;0;Sylt
+010540168168;way/445106596;Gymnasium Sylt;8.314496;54.917195;Tonderner Straße;12;0;Sylt
+010540168168;way/441945943;Nordkamp-Schule;8.310449;54.916766;Nordkamp;1;0;Sylt
+010540168168;way/461549949;Sankt Nicolai Schule;8.308857;54.906253;;;0;
+010545417036;relation/2632089;Theodor-Mommsen-Schule;8.782371;54.330932;Marienstraße;14;0;Garding
+010545417095;way/705709677;Privatschule Oldenswort;8.942973;54.369010;;;0;
+010545417113;node/5365322198;Creativ Centrum;8.651450;54.291749;;;0;
+010545417113;way/295622227;Nordsee-Internat;8.649332;54.293465;;;0;
+010545417113;way/661041314;Nordseeschule Gymnasium mit Gemeinschaftsschulteil;8.634169;54.307458;Fasanenweg;5;0;Sankt Peter-Ording
+010545417113;node/421343476;Utholm Schule;8.629463;54.308186;;;0;
+010545417135;way/173237399;Grundschule Theodor-Mommsen - Außenstelle Tetenbüll;8.832141;54.354183;Kirchdeich;1;1;Tetenbüll
+010545439149;way/128855108;Norddörfer Schule;8.334814;54.942101;Norderweg;2;0;Wenningstedt-Braderup (Sylt)
+010545453101;way/186935177;Grund- und Gemeinschaftsschule Ohrstedt | Grund- und Gemeinschaftsschule Viöl-Ohrstedt-Haselund;9.207864;54.514390;Schule;1;0;
+010545453144;way/198414939;Grund- und Gemeinschaftsschule Viöl-Ohrstedt-Haselund;9.178846;54.570560;Gartenstraße;4-8;0;Viöl
+010545459050;way/148441400;Grund- und Hauptschule Hallig Hooge;8.536261;54.569153;;1a;0;Hallig Hooge
+010545459074;node/9331610251;Halligschule Langeneß Eugen-Träger-Schule;8.617717;54.641075;;1;0;Langeneß
+010545459103;way/594567035;Hermann-Neuton-Paulsen-Schule;8.642706;54.522936;;;0;
+010545488083;way/135301698;Grundschule Föhr-Land (Midlum) | Grundschule Föhr Ost;8.521584;54.712299;Schulweg;20;1;Midlum
+010545488085;way/326916865;Öömrang Skuul;8.359995;54.644607;Uasterstigh;49;0;Nebel
+010545488129;way/371954432;Grundschule Föhr West;8.433314;54.719325;;;1;
+010545488164;way/135310439;Eilun-Feer-Skuul;8.556520;54.692050;Rebbelstieg;59;0;Wyk auf Föhr
+010545488164;way/1178762341;Rüm-Hart-Schule | Grundschule;8.567359;54.689471;Süderstraße;24;1;Wyk auf Föhr
+010545488164;way/182048399;Vyk Danske Skole;8.561503;54.689097;Feldstraße;38;0;Wyk auf Föhr
+010545489001;node/1459142863;Grundschule Achtrup;9.028011;54.787805;Schulstraße;3;1;Achtrup
+010545489055;node/1611523674;Dänische Schule Bavnehoj;8.881520;54.867110;;;0;
+010545489073;way/238530954;Ladelund Ungdomsskole;9.009742;54.840417;Karlumer Straße;1;0;Ladelund
+010545489076;node/573400871;Gemeinschaftsschule an der Lecker Au;8.981933;54.768495;Am Süderholz;13;0;Leck
+010545489076;way/116391701;Grundschule an der Linde;8.971762;54.775742;Eesackerstraße;7;1;Leck
+010545489076;way/191904085;Læck Danske Skole;8.982692;54.775521;Propst-Nissen-Weg;55;0;Leck
+010545489086;way/337540441;Emil-Nolde Schule;8.735429;54.868000;Otzhusumweg;6;0;Neukirchen
+010545489086;way/337540440;Vidingherreds Danske Skole;8.734369;54.873848;Beim Siel;5;0;Neukirchen
+010545489088;way/220229508;Alwin Lensch Schule;8.821387;54.785015;;;0;
+010545489088;way/238922158;Carl-Ludwig-Jessen-Schule;8.819157;54.776622;;;0;
+010545489088;way/145472773;Friedrich-Paulsen-Schule | FPS;8.823060;54.787069;Friedrich-Paulsen-Straße;5;0;Niebüll
+010545489088;way/255625548;Nibøl Danske Skole;8.825596;54.781456;Osterweg;67;0;
+010545489088;way/488190051;Schulzentrum Niebüll;8.826769;54.794786;;;0;
+010545489109;way/329085750;Nis-Albrecht-Johannsen-Schule;8.879689;54.767068;Dorfstraße;260;0;Risum-Lindholm
+010545489109;way/329085751;Risum Skole / Risem Schölj;8.846607;54.751546;Dorfstraße;91;0;Risum-Lindholm
+010545489125;way/253495639;Grundschule Stadum | Schulzentrum Schafflund Außenstelle Stadum;9.052644;54.739512;Dorflücken;18;1;Stadum
+010545489131;way/52349730;Grundschule Süderlügum;8.905627;54.873446;Schulstraße;15;1;Süderlügum
+010545489167;way/96139168;Grundschule Enge-Sande;8.970299;54.730080;Schulstraße;1;1;Enge-Sande
+010545492042;way/255435287;Jens-Iwersen-Schule Hattstedt;9.017862;54.525276;;;0;
+010545492052;way/696913350;Grundschule Horstedt;9.068102;54.521087;Hauptstraße;8;1;Horstedt
+010545492084;way/230083152;Gemeinschaftsschule Mildstedt;9.099156;54.460797;Kirchenweg;6;0;Mildstedt
+010545492091;node/298695962;Alte Schule 1933 - 1938;8.929644;54.497859;;;0;
+010545492091;node/2837703407;Halligschule;8.810232;54.551177;;3;0;Nordstrandischmoor
+010545492091;node/5929144840;Herrendeichsschule;8.871740;54.478661;Schulweg;4;0;Nordstrand
+010545492099;way/231467698;Otto-Thiesen-Schule;9.240977;54.459921;Süderweg;35;0;Ostenfeld (Husum)
+010545492106;way/324650619;Grundschule Rantrum;9.127344;54.441475;;;1;
+010545492161;node/4469647853;Grundschule Witzwort;8.986151;54.398761;Kirchenweg;2;1;Witzwort
+010545494014;way/448868377;Grundschule Bordelum;8.920796;54.637479;An der Schule;2;1;Bordelum
+010545494019;way/227956133;Bredsted Danske Skole;8.965848;54.619676;;;1;
+010545494019;way/676207736;Grundschule Bredstedt;8.967386;54.616907;;;1;
+010545494020;way/242487813;Grundschule Breklum | Schule am Osterbach Breklum;8.989962;54.607365;Kirchenstraße;20;1;Breklum
+010545494024;way/251618449;Lüttschool Drelsdorf-Joldelund | Grundschule Drelsdorf;9.039011;54.604049;Karkenweg;22;1;Drelsdorf
+010545494059;way/283510266;Lüttschool Drelsdorf - Außenstelle Joldelund;9.133894;54.653734;Schulstraße;4;1;Joldelund
+010545494075;way/489606475;Grundschule Langenhorn Friedrich-Paulsen-Schule;8.933392;54.679811;;;1;
+010550001001;way/1243674307;Arnesboken-Schule;10.567266;54.010199;Gartenweg;8a;1;Ahrensbök
+010550004004;relation/2047739;Berufliche Schule des Kreises Ostholstein in Eutin;10.687475;53.919349;;;0;
+010550004004;node/11820227844;Elisabeth-Selbert-Gemeinschaftsschule;10.695393;53.920687;;;0;
+010550004004;relation/17006547;Elisabeth-Selbert-Gemeinschaftsschule;10.694795;53.920945;;;0;
+010550004004;node/11820302060;Grundschule Bad Schwartau;10.681195;53.921223;Mittelstraße;16;1;Bad Schwartau
+010550004004;way/1272917207;Grundschule Bad Schwartau;10.681383;53.920413;;;1;
+010550004004;way/25596719;Grundschule Cleverbrück;10.679230;53.910164;;;1;
+010550004004;way/96148673;Grundschule Cleverbrück;10.678689;53.910200;Cleverhofer Weg;118;1;Bad Schwartau
+010550004004;relation/2047740;Gymnasium am Mühlenberg;10.686497;53.918269;;;0;
+010550004004;way/107290008;Leibniz-Gymnasium | Leibnizgymnasium;10.693837;53.910955;;;0;
+010550004004;way/1560217124;Pädagogium;10.694101;53.913580;Lübecker Straße;70;0;Bad Schwartau
+010550004004;node/11820227845;Schule am Hochkamp Förderzentrum;10.693960;53.920703;;;0;
+010550004004;way/1546314047;Schule am Papenmoor;10.680411;53.923780;Am Kirchhof;10;0;Bad Schwartau
+010550007007;node/448137437;Heinrich-Harms-Grundschule;10.473950;54.089256;Roggenkamp;1;1;Bosau
+010550012012;way/135869187;Albert-Mahlstedt-Schule;10.613048;54.134840;Bahnhofstraße;7a;0;Eutin
+010550012012;way/243095110;Berufliche Schule des Kreises Ostholstein in Eutin;10.611560;54.140931;Wilhelmstraße;6;0;Eutin
+010550012012;way/1337190387;Berufliche Schule des Kreises Ostholstein in Eutin, Außenstelle Holstenweg;10.606886;54.141308;;;0;
+010550012012;way/83101647;Campus Schützenweg;10.597025;54.139884;;;0;
+010550012012;way/289749121;Carl-Maria-von-Weber-Gymnasium;10.613490;54.137896;;;0;
+010550012012;node/748006726;Fissau Grundschule;10.626129;54.153545;;;1;
+010550012012;way/416251014;Grundschule Gustav-Peters-Schule, Außenstelle Am kleinen See;10.609767;54.130603;Lübsche Koppel;7;1;Eutin
+010550012012;way/107914236;Gustav-Peters-Schule;10.596946;54.137529;Blaue Lehmkuhle;12;0;Eutin
+010550012012;way/289749124;Johann-Heinrich-Voß-Schule;10.611266;54.139012;Bismarckstraße;14;0;Eutin
+010550012012;way/360115301;Wilhelm-Wisser-Schule;10.615754;54.131819;Elisabethstraße;59;0;Eutin
+010550012012;way/416251016;Wilhelm-Wisser-Schule;10.609836;54.131375;;;0;
+010550016016;way/949609503;Gemeinschaftsschule Grömitz;10.950984;54.145314;Gildestraße;12;0;Grömitz
+010550016016;way/210263805;Grundschule Grömitz;10.954689;54.149047;Christian-Westphal-Straße;13a;1;Grömitz
+010550018018;way/257326739;Grundschule Grube;11.039234;54.233767;;;1;
+010550021021;way/219411609;Theodor-Storm-Schule;10.967385;54.372194;Friedrich-Ebert-Straße;37;0;Heiligenhafen
+010550021021;way/384337670;Warderschule;11.001036;54.364420;;;0;
+010550028028;way/107283892;Bildungszentrum der Steuerverwaltung | BiZ Steuer;10.593292;54.185106;;;0;
+010550028028;way/377130403;Grundschule;10.558349;54.173965;Marktstraße;2;1;Malente
+010550028028;way/84526900;Grundschule Sieversdorf;10.577082;54.204754;;;1;
+010550028028;node/327161135;Lehr- und Versuchsanstalt Bad Malente;10.554162;54.168237;Luisenstraße;4;0;Malente
+010550028028;way/108122877;Schule an den Auewiesen | Haupt- und Realschule Malente;10.555161;54.176917;;;0;
+010550032032;way/668423788;Berufliche Schule Oldenburg - Außenstelle Neustadt;10.807120;54.104969;Reiferbahn;2;0;Neustadt in Holstein
+010550032032;node/1640410365;Grundschule Neustädter Bucht;10.825562;54.102478;Steinkamp;5;1;Neustadt in Holstein
+010550032032;way/627596266;Grundschule Neustädter Bucht;10.825714;54.102733;Steinkamp;5;1;Neustadt in Holstein
+010550032032;node/14275112605;Jacob-Lienau-Schule;10.822276;54.106647;Schulstraße;2;0;
+010550032032;way/113560259;Küstengymnasium Neustadt | Städtisches Gymnasium Neustadt in Holstein | KGN;10.817687;54.094628;Butzhorn;85;0;Neustadt in Holstein
+010550032032;way/613145259;Schule am Rosengarten;10.819302;54.107635;Rosengarten;20;0;Neustadt in Holstein
+010550033033;way/303366507;Berufliche Schulen des Kreises Ostholstein;10.898176;54.293633;;;0;
+010550033033;way/487045843;Grundschule am Wasserquell | Papenbusch-Schule;10.894579;54.295925;Breslauer Straße;15;1;Oldenburg in Holstein
+010550033033;node/10570857873;Jugendaufbauwerk JobB;10.901253;54.295796;;;0;
+010550033033;way/303366501;Schulcampus Oldenburg in Holstein | Freiherr-vom-Stein-Gymnasium;10.895036;54.291675;;;0;
+010550033033;way/362379462;Wagrienschule;10.879852;54.291859;;;0;
+010550035035;relation/3819128;Achim-Bröger-Schule;10.738677;53.923016;Schulstraße;6;0;Ratekau
+010550035035;way/273500119;César-Klein-Schule | CKS;10.725715;53.943739;;;0;
+010550040040;way/129220076;Erich-Kästner Schule;10.640769;53.898782;Dorfstraße;22;0;Stockelsdorf
+010550040040;way/120726197;Gemeinschaftsschule Stockelsdorf;10.647959;53.898679;Rensefelder Weg;2g;0;Stockelsdorf
+010550040040;way/1268318339;Gerhart-Hauptmann-Schule;10.662583;53.897955;;;0;
+010550040040;node/1781208878;Grundschule Ravensbusch;10.640706;53.888330;;;1;
+010550041041;way/26700915;Grundschule Süsel;10.710185;54.077810;;;1;
+010550042042;node/479277302;Bugenhagen Berufsbildungswerk Bereich GaLa;10.762773;53.999221;Fockenrader Redder;2;0;Timmendorfer Strand
+010550042042;way/136538721;Grund- und Regionalschule Strand;10.785466;53.994668;;;0;
+010550042042;way/112568785;Grundschule Niendorf;10.826146;53.987998;Störtebekerweg;22;1;Timmendorfer Strand
+010550042042;way/243329401;Ostsee-Gymnasium Timmendorfer Strand;10.769490;54.007316;Am Kuhlbrook;1;0;Timmendorfer Strand
+010550042042;way/170098402;Verwaltungsschule BA;10.810868;53.991551;;;0;
+010550044044;way/170097549;Bugenhagen Berufsbildungswerk;10.769579;54.009056;;;0;
+010550044044;way/717323808;Emmi-Bonhoeffer-Schule | Grund- und Gemeinschaftsschule Pönitz;10.675678;54.046181;Wiesenweg;1;0;Scharbeutz
+010550044044;way/359856096;Jugend- und Bildungsstätte Klingberg;10.712887;54.020672;Fahrenkampsweg;7;0;Scharbeutz
+010550044044;way/1102593014;Ostsee Grundschule;10.752088;54.021107;;;1;
+010550046046;way/385148105;Grundschule Burg auf Fehmarn;11.195137;54.437478;Ohrtstraße;31-33;1;Fehmarn
+010550046046;way/896262995;Grundschule Landkirchen;11.144150;54.448781;Hauptstraße;21;1;Fehmarn
+010550046046;way/51229879;Inselschule Fehmarn;11.202329;54.438671;;;0;
+010550046046;way/668627989;Montessori-Schule Fehmarn;11.195359;54.442812;Klaus-Groth-Straße;1;0;Fehmarn
+010550046046;way/385148107;Offene Ganztagsschule Betreute Grundschule;11.194626;54.437274;;;1;
+010555543014;node/10684088491;Grundschule;10.939988;54.286387;;;1;
+010555543015;way/455492488;Grundschule Gremersdorf;10.928344;54.333508;Bankendorfer Weg;10;1;Gremersdorf
+010555543017;way/154972382;Grundschule Großenbrode;11.085487;54.367106;Am Süderfeld;2;1;Großenbrode
+010555543031;way/122943689;Grundschule Neukirchen;11.012287;54.325390;Schulstraße;3;1;
+010555543043;node/7512052141;Grundschule Hansühn;10.756637;54.253467;Ostseestraße;23;1;
+010555546027;node/3034353865;Berufliche Schule des Kreises Ostholstein - Außenstelle Lensahn -;10.877557;54.214725;Dr.-Julius-Stinde-Straße;4;0;Lensahn
+010555546027;way/299442819;Grund- und Gemeinschaftsschule Lensahn;10.879517;54.216111;Schulstraße;8;0;Lensahn
+010555546027;way/257027850;Waldorfschule Ostholstein;10.874014;54.222781;Rudolf-Steiner-Weg;1;0;Lensahn
+010555591038;way/119759259;Friedrich-Hiller-Schule;10.752197;54.188476;Am Ruhsal;;0;Schönwalde am Bungsberg
+010560002002;node/544839063;Albert-Schweitzer-Schule;9.772706;53.780831;;;0;
+010560002002;way/43339015;Carl-Friedrich-von-Weizsäcker-Gymnasium;9.768478;53.781197;Ede-Menzler-Weg;6;0;Barmstedt
+010560002002;way/292056271;Grund- und Gemeinschaftsschule Barmstedt;9.776696;53.791483;;;0;
+010560002002;node/2617897260;James-Krüss-Schule;9.772529;53.780975;;;0;
+010560005005;way/334456575;Gemeinschaftsschule Rugenbergen | Schule Rugenbergen;9.901503;53.662076;Ellerbeker Straße;25;0;Bönningstedt
+010560005005;way/606400569;Grundschule Bönningstedt;9.904482;53.667654;;;1;
+010560005005;node/8564440441;Werktstatt 119;9.903474;53.666450;Kieler Straße;119;0;Bönningstedt
+010560015015;way/31905663;Anne-Frank-Gemeinschaftsschule | AFG;9.671354;53.751553;Binsenweg;1;0;Elmshorn
+010560015015;way/27158095;Astrid-Lindgren-Schule;9.673770;53.752852;;;0;
+010560015015;way/190168715;Berufliche Schule Elmshorn, Europaschule | Meinert-Johannsen-Schule;9.667905;53.752630;Langelohe;4;0;Elmshorn
+010560015015;way/203010329;Berufliche Schule Elmshorn, Europaschule;9.668410;53.751305;;;0;
+010560015015;way/97476188;Berufsbildungsstätte Elmshorn;9.681895;53.741302;;;0;
+010560015015;way/114394132;Bismarckschule;9.653968;53.755967;Bismarckstraße;2;0;Elmshorn
+010560015015;way/27137327;Boje-C.-Steffen-Gemeinschaftsschule Elmshorn;9.666651;53.767500;Koppeldamm;50;0;Elmshorn
+010560015015;way/25955952;Elsa-Brändström-Schule;9.673532;53.757703;Zum Krückaupark;7;0;
+010560015015;way/66697249;Erich-Kästner-Gemeinschaftsschule Elmshorn;9.673286;53.742568;Hainholzer Damm;15;0;Elmshorn
+010560015015;way/150963562;Freie Waldorfschule Elmshorn;9.679547;53.740865;Adenauerdamm;2;0;Elmshorn
+010560015015;way/117107536;Friedrich-Ebert-Schule;9.642756;53.756134;;;0;
+010560015015;way/225037006;Grundschule Hafenstraße;9.651981;53.748086;Hafenstraße;1-3;1;Elmshorn
+010560015015;way/128732878;Grundschule Hainholz;9.676553;53.743733;Hainholzer Schulstraße;41;1;
+010560015015;way/26192122;Grundschule Kaltenweide;9.668763;53.761950;Amandastraße;42;1;Elmshorn
+010560015015;way/176620426;KGSE Außenstelle Ramskamp;9.678116;53.743201;Ramskamp;1a;0;Elmshorn
+010560015015;way/265838983;Leibniz Privatschule;9.697612;53.739543;Ramskamp;64b;0;Elmshorn
+010560015015;way/205407747;Paul-Dohrmann-Schule;9.664215;53.747496;Dohrmannweg;3;0;Elmshorn
+010560015015;way/152212101;Raboisenschule;9.651520;53.740832;Raboisenstraße;43;0;Elmshorn
+010560015015;way/45076170;Timm-Kröger-Schule;9.658447;53.737804;;;0;
+010560015015;way/97476193;Wirtschaftsakademie Schleswig-Holstein;9.683459;53.741258;;;0;
+010560018018;way/26739656;Grund- und Gemeinschaftsschule an der Bek;9.839527;53.632050;Hartkirchener Chaussee;8a;0;Halstenbek
+010560018018;way/198117588;Grundschule Bickbargen;9.866138;53.619317;Bickbargen;115;1;Halstenbek
+010560018018;way/26826867;Japanische Schule Halstenbek;9.832972;53.625868;Dockenhudener Chaussee;77-79;0;Halstenbek
+010560018018;way/198117584;Wolfgang-Borchert-Gymnasium;9.865385;53.620660;;;0;
+010560021021;way/227034612;Peter-Lunding-Schule;9.916247;53.691675;Schulstraße;21;1;Hasloh
+010560025025;way/166996714;James-Krüss-Schule;7.882930;54.183402;;;0;
+010560039039;way/805333904;Berufliche Schule Pinneberg;9.802153;53.658355;An der Berufsschule;1;0;Pinneberg
+010560039039;way/51986421;Grund- und Gemeinschaftsschule im Quellental;9.794857;53.646542;;;0;
+010560039039;way/25463102;Grundschule Rübekamp | Rübekampschule;9.794089;53.660246;Rübekamp;13-15;1;Pinneberg
+010560039039;way/24964136;Grundschule Thesdorf;9.813689;53.642186;Pestalozzistraße;7;1;Pinneberg
+010560039039;way/37041899;Grundschule Waldenau;9.792246;53.620379;Nieland;1;1;Pinneberg
+010560039039;way/34021893;Hans-Claussen-Schule;9.795095;53.668152;Elmshorner Straße;52;0;Pinneberg
+010560039039;way/1375267680;Heinrich-Hanselmann-Schule;9.786677;53.657628;;;0;
+010560039039;way/61645989;Heinrich-Hanselmann-Schule;9.786826;53.658085;Saarlandstraße;4;0;Pinneberg
+010560039039;relation/957485;Helene Lange Schule;9.785804;53.657701;Kirchhofsweg;5;1;Pinneberg
+010560039039;way/1375267679;Helene Lange Schule;9.785526;53.657583;;;0;
+010560039039;node/4241696100;IBB | Institut für Berufliche Bildung AG;9.802727;53.660877;Damm;21;0;Pinneberg
+010560039039;way/1372491855;International School Campus;9.789373;53.643888;;;0;
+010560039039;way/24952646;Johan-Comenius-Schule Thesdorf;9.815054;53.640408;Horn;5;0;Pinneberg
+010560039039;way/25507058;Johannes-Brahms-Gymnasium;9.804856;53.658044;Fahltskamp;36;0;Pinneberg
+010560039039;way/1290070850;Johannes-Brahms-Gymnasium (Außenstelle Lindenstraße);9.799447;53.659693;Lindenstraße;14;0;Pinneberg
+010560039039;way/34011646;Schulzentrum Nord;9.784166;53.672137;Schulenhörn;40;0;Pinneberg
+010560039039;way/232468459;Schülerschule Waldenau;9.794566;53.620204;Waldenauer Marktplatz;14;0;Pinneberg
+010560039039;way/51949249;Theodor-Heuss-Schule;9.797303;53.643670;Datumer Chaussee;2;0;Pinneberg
+010560041041;way/950225057;Campus Region-Hamburg;9.909831;53.732714;;;0;
+010560041041;way/757054474;Comenius-Schule Quickborn | CSQ;9.899233;53.732665;Am Freibad;3-11;0;Quickborn
+010560041041;way/286139950;Dietrich-Bonhoeffer-Gymnasium;9.900804;53.737326;Ziegenweg;5;0;Quickborn
+010560041041;relation/13113793;Elsensee-Gymnasium | ESG;9.905992;53.721594;Heidkampstraße;10;0;Quickborn
+010560041041;way/326459416;Ernst-Barlach-Förderschule;9.897248;53.732547;Am Freibad;1;0;Quickborn
+010560041041;node/7080923645;Freie Gesamtschule Quickborn;9.909453;53.732641;Feldbehnstraße;55;0;Quickborn
+010560041041;node/6416594767;Freie Grundschule Quickborn;9.909505;53.732446;Feldbehnstraße;55;1;Quickborn
+010560041041;way/263235173;Goethe-Schule;9.914699;53.723951;Goethestraße;52;0;
+010560041041;way/286139949;Grundschule Mühlenberg;9.899261;53.737018;;;1;
+010560041041;way/25466530;Waldschule;9.962242;53.754509;Kampmoorstraße;1-7;0;Quickborn
+010560043043;way/25038929;Brüder-Grimm-Schule;9.833868;53.651566;Schmiedestraße;38;0;Rellingen
+010560043043;way/24975122;Caspar-Voght-Schule | Schulzentrum Egenbüttel;9.856510;53.647840;Schulweg;2-4;0;Rellingen
+010560044044;node/12082462206;Gemeinschaftsschule Achter de Weiden;9.831267;53.605439;;;0;
+010560044044;way/35604362;Gorch-Fock-Schule;9.852776;53.604645;Gorch-Fock-Straße;51;0;Schenefeld
+010560044044;way/57728297;Grundschule Altgemeinde Schenefeld;9.823452;53.599664;Blankeneser Chaussee;5;1;Schenefeld
+010560044044;node/12082462218;Gymnasium Schenefeld;9.831237;53.605991;Achter de Weiden;30;0;Schenefeld
+010560048048;way/470185503;Grundschule Fritz-Reuter-Schule;9.717790;53.702956;Königsberger Straße;7;1;Tornesch
+010560048048;way/244684458;Johannes Schwennesen Grundschule;9.723061;53.689857;;;1;
+010560048048;way/348164853;Klaus-Groth-Schule;9.710294;53.690429;Klaus-Groth-Straße;11;0;Tornesch
+010560048048;node/7396700196;Schulgelände KGST 1;9.709566;53.690429;Klaus-Groth-Straße;;0;
+010560048048;node/7396700199;Schulgelände KGST 2;9.710420;53.689710;Klaus-Groth-Straße;;0;
+010560049049;node/249745398;Birkenallee-Schule;9.683810;53.687487;;;0;
+010560049049;way/362139545;Friedrich-Ebert-Schule;9.673124;53.685367;Berliner Straße;19;0;Uetersen
+010560049049;node/291358158;Geschwister-Scholl-Schule;9.682314;53.687493;;;0;
+010560049049;way/198334456;Ludwig-Meyn-Gymnasium | LGM;9.655782;53.685796;Seminarstraße;10;0;Uetersen
+010560049049;way/272243509;Rosenstadtschule Uetersen | Schule am Roggenfeld;9.658839;53.685759;Seminarstraße;10b-12;0;Uetersen
+010560050050;way/30171087;Albert-Schweitzer-Schule;9.723039;53.572157;Pulverstraße;67a;1;Wedel
+010560050050;node/331473972;Berufsfachschule PTL Wedel;9.728939;53.578444;;;0;
+010560050050;node/13324023252;Elbschule Wedel;9.708175;53.580502;;;0;
+010560050050;way/10240650;Ernst-Barlach-Gemeinschaftsschule Wedel | Regionalschule Wedel | Theodor-Storm-Schule;9.713402;53.574162;Tinsdaler Weg;44;0;Wedel
+010560050050;way/9532777;Gebrüder-Humboldt-Schule Wedel;9.708652;53.581096;Rosengarten;18;0;
+010560050050;way/147188566;Grundschule Altstadt;9.699343;53.582628;Schulstraße;12;1;Wedel
+010560050050;relation/10329999;Johann-Rist-Gymnasium;9.700271;53.585979;;;0;
+010560050050;way/25740786;Johann-Rist-Gymnasium;9.699476;53.586266;;;0;
+010560050050;way/146947871;Moorweg-Schule;9.715668;53.591958;Breiter Weg;57-67;0;Wedel
+010560050050;way/149117552;Pestalozzi-Schule;9.710049;53.587428;Autal;37;0;Wedel
+010565616029;way/60362561;Grundschule Klein Nordende;9.658434;53.726598;Schulstraße;30;1;Klein Nordende
+010565616030;way/450180640;Grundschule Wiepeldorn;9.690092;53.793354;Am Rosengarten;2;1;Klein Offenseth-Sparrieshoop
+010565616031;way/331184624;Grundschule Kölln-Reisiek;9.705893;53.756849;;;1;
+010565616033;way/36055379;Grundschule Seester;9.597876;53.718466;Dorfstraße;43;1;Seester
+010565636010;way/367097739;Grundschule Hörnerkirchen;9.707193;53.850551;Schulweg;3;1;Brande-Hörnerkirchen
+010565660014;node/2184453482;Grundschule;9.776347;53.729302;;;1;
+010565660026;way/178237150;Grundschule Hemdingen;9.835981;53.763040;Steindamm;2;1;Hemdingen
+010565660026;way/178237163;Grundschule Hemdingen-Ellerhoop;9.835392;53.763088;Steindamm;2;1;Hemdingen
+010565660035;way/334192524;Grundschule Lutzhorn;9.777601;53.825419;Schulberg;31;1;Lutzhorn
+010565687009;node/288500995;Grundschule;9.813288;53.690237;;;1;
+010565687013;way/256629479;Hermann-Löns-Schule;9.887984;53.647310;;;1;
+010565687032;way/268095200;Bilsbek-Schule;9.778888;53.687209;Prisdorfer Straße;72;0;Kummerfeld
+010565687032;way/79630196;Bilsbekschule;9.778825;53.687156;;;0;
+010565687047;way/481688967;Grundschule Tangstedt;9.848361;53.678089;;;1;
+010565690001;node/820921217;Grundschule Appen;9.737122;53.660765;Schulstraße;4;1;Appen
+010565690001;way/158025134;Grundschule Appen;9.736709;53.660932;;;1;
+010565690001;node/4710729473;Heideweg-Schule;9.758385;53.635089;;;0;
+010565690024;node/1682829895;Grundschule Heist;9.656027;53.654640;Hauptstraße;53;1;Heist
+010565690027;way/1235012671;Grundschule Haseldorfer Marsch;9.628452;53.610035;;;1;
+010565690028;way/195112261;Heinrich-Eschenburg-Grundschule;9.674547;53.622094;Schulstraße;5;1;Holm
+010565690036;way/1185770512;Gemeinschaftsschule Am Himmelsbarg Moorrege;9.664187;53.664731;;;0;
+010565690036;way/173778864;Grundschule Moorrege;9.671793;53.673297;Klinkerstraße;8;1;Moorrege
+010570001001;way/311546649;Schule Vogelsang | Grundschule Vogelsang;10.339126;54.145921;Vogelsang;12;1;Ascheberg
+010570057057;way/112986571;Berufsbildungszentrum Plön;10.407256;54.156960;Heinrich-Rieper-Straße;3;0;Plön
+010570057057;way/114665662;Breitenauschule;10.439107;54.156646;Breitenaustraße;1;1;Plön
+010570057057;way/112986552;Gymnasium Schloss Plön;10.405541;54.158611;Prinzenstraße;8;0;Plön
+010570057057;way/113798229;Rodomstorschule;10.417702;54.161077;Rodomstorstraße;15;1;Plön
+010570057057;way/113957432;Schule am Schiffsthal | Gemeinschaftsschule Plön;10.416615;54.165432;Am Schiffsthal;7;0;Plön
+010570062062;way/159299174;Berufsbildungszentrum Plön - Außenstelle Preetz I;10.277741;54.246032;Kieler Straße;36;0;Preetz
+010570062062;way/230955454;Berufsbildungszentrum Plön - Außenstelle Preetz II;10.276296;54.223997;Kührener Straße;83;0;Preetz
+010570062062;way/92446837;Friedrich-Ebert-Schule;10.270994;54.224857;Lohmühlenweg;34;1;Preetz
+010570062062;way/218784338;Friedrich-Schiller-Gymnasium;10.279746;54.225464;Ihlsol;10-12;0;Preetz
+010570062062;node/597119466;Förderzentrum Preetz | Johann-Heinrich-Pestalozzischule;10.278408;54.235425;Hufenweg;5;0;Preetz
+010570062062;way/208528180;Hermann-Ehlers-Schule;10.270098;54.241996;Max-Planck-Straße;1;1;Preetz
+010570062062;way/243872420;Theodor-Heuss-Gemeinschaftsschule;10.280215;54.223577;Castöhlenweg;4;0;Preetz
+010570062062;way/183404034;Theodor-Heuss-Gemeinschaftsschule Preetz - Außenstelle am Hufenweg | Wilhelminenschule;10.278222;54.235100;Hufenweg;5;0;Preetz
+010570091091;way/168569307;Albert-Schweitzer-Grund- & Gemeinschaftsschule;10.243868;54.284054;Zum See;15;1;Schwentinental
+010570091091;way/254463531;Astrid-Lindgren-Grundschule;10.216906;54.304049;Dorfstraße;99-101;1;Schwentinental
+010570091091;way/209328356;Bernd-Blindow-Schulen Schwentinental;10.228394;54.291608;Lise-Meitner-Straße;23;0;Schwentinental
+010570091091;way/31323148;Landesförderzentrum körperliche und motorische Entwicklung Schwentinental | Staatliche Internatsschule für Körperbehinderte Raisdorf;10.210759;54.287135;Henry-Dunant-Straße;6-10;1;Schwentinental
+010575727007;way/68999519;Grundschule Blekendorf;10.654859;54.283183;Radeberg;20;1;Blekendorf
+010575727013;way/464443997;Grundschule Dannau;10.538810;54.242976;;;1;
+010575727021;way/747303132;Grundschule Lütjenburg Außenstelle Seekrug;10.517292;54.295458;Karl-Kahl-Weg;1;1;Giekau
+010575727021;way/747401513;Grundschule Seekrug;10.518296;54.295475;Seekrug;1;1;Giekau
+010575727030;node/8606744540;Baltica;10.642453;54.315171;Haßberg;1;0;Hohwacht
+010575727048;way/53759190;Förderzentrum Plön - Außenstelle Lütjenburg | Otto-Mensing-Schule;10.583409;54.294346;Friedrich-Speck-Straße;10;0;Lütjenburg
+010575727048;way/546612418;Grundschule Lütjenburg;10.588255;54.290817;Plöner Straße;22-24;1;Lütjenburg
+010575727048;way/37690726;Gymnasium Lütjenburg;10.577527;54.292795;Kieler Straße;30;0;Lütjenburg
+010575727076;way/48963639;Grundschule Schwartbuck;10.480437;54.360923;Dorfstraße;59;1;Schwartbuck
+010575747033;way/96790229;Grundschule Barkauer Land;10.141767;54.213236;Heinz-Storm-Straße;3;1;Kirchbarkau
+010575747046;way/119437773;Grundschule Trent;10.364935;54.202284;Schulstraße;21;1;Lehmkuhlen
+010575747070;way/406079587;Grundschule Schellhorn-Trent;10.299544;54.228068;Plöner Landstraße;47;1;Schellhorn
+010575755043;way/173518521;Grundschule Laboe;10.223856;54.403311;Schulstraße;1;1;Laboe
+010575755063;way/28017394;Dörfergemeinschaftsschule Probsteierhagen;10.291834;54.359686;Wulfsdorfer Weg;6;1;Probsteierhagen
+010575755073;way/42681893;Gemeinschaftsschule Probstei;10.372875;54.398298;Friedhofsweg;6;0;Schönberg (Holstein)
+010575755073;way/756045166;Grundschule an den Salzwiesen;10.371191;54.397238;Schulweg;3;1;Schönberg (Holstein)
+010575775077;way/171775914;Albert-Schweitzer-Schule Selent;10.426096;54.286901;Schulstraße;8;1;Selent
+010575782025;way/51729288;Grund- und Gemeinschaftsschule;10.206944;54.370440;Schulredder;1-3;1;Heikendorf
+010575782025;way/751294006;Grund- und Gemeinschaftsschule Heikendorf;10.210652;54.370907;Neuheikendorfer Weg;12;0;Heikendorf
+010575782025;way/605214973;Heinrich-Heine-Schule;10.209956;54.369571;Schulredder;7/9;0;Heikendorf
+010575782025;way/605214975;Offene Ganztagsschule;10.208141;54.370131;Schulredder;3a;0;Heikendorf
+010575782051;way/82848219;Grundschule an der Bake;10.192894;54.348296;Dorfstraße;6;1;Mönkeberg
+010575782074;way/52065975;Schule im Augustental;10.217332;54.333603;Augustental;29;1;Schönkirchen
+010575785008;way/68289613;Grundschule Bönebüttel;10.049596;54.069897;Plöner Chaussee;103;1;Bönebüttel
+010575785068;way/747414960;Schule Schipphorst;10.153242;54.071592;Schipphorster Weg;4;1;Rendswühren
+010575785071;way/299233838;Grundschule Hüttenwohld;10.137566;54.112623;Ziegelhofer Weg;6;1;Schillsdorf
+010575785080;way/203084590;Grundschule Stolpe;10.224906;54.127592;;;1;
+010575785080;way/747414959;Grundschule Stolpe;10.224688;54.127609;Dorfstraße;25;1;Stolpe
+010575785085;way/120511266;Grundschule Wankendorf;10.202687;54.116905;Schulweg;6;1;Wankendorf
+010580005005;way/55874594;Claus-Rixen-Schule;10.119077;54.399038;Klausdorfer Straße;72-73;0;Altenholz
+010580005005;node/4818786346;Claus-Rixen-Schule - Außenstelle am Stifter Wald;10.128200;54.383491;Posener Straße;39;1;Altenholz
+010580005005;node/10656420832;Gemeinschaftsschule Altenholz;10.130735;54.383619;Danziger Straße;18;0;Altenholz
+010580005005;node/10656420830;Gymnasium Altenholz;10.129507;54.382946;Danziger Straße;18a;0;Altenholz
+010580034034;relation/2728632;Astrid Lindgren Schule, Standort Sportallee;9.691365;54.317447;;;0;
+010580034034;way/1556546039;Astrid-Lindgren-Schule-Büdelsdorf;9.682586;54.320282;;;0;
+010580034034;way/1502902808;Ejderskolen;9.660078;54.309547;;;0;
+010580034034;way/405329827;Heinrich-Heine-Schule;9.664462;54.319477;Neue Dorfstraße;67;0;Büdelsdorf
+010580043043;way/240287745;Berufliche Schule Eckernförde;9.836564;54.478311;Fischerkoppel;8;0;Eckernförde
+010580043043;way/186617525;Freie Waldorfschule Eckernförde;9.817878;54.481432;Schleswiger Straße;112;0;Eckernförde
+010580043043;way/150793979;Fritz-Reuter-Schule;9.833094;54.484966;Breslauer Straße;12;0;Eckernförde
+010580043043;way/30644021;Gudewerdt Gemeinschaftsschule | Grund- und Gemeinschaftsschule Eckernförde Standort Nord;9.826271;54.476896;Pferdemarkt;66;0;Eckernförde
+010580043043;way/247753667;Jes Kruse Skolen;9.828631;54.473612;Hans-Christian-Andersen-Weg;2;0;Eckernförde
+010580043043;node/2456891367;Jungmannschule;9.841194;54.447525;Sauerstraße;16;0;Eckernförde
+010580043043;node/6697472535;Pestalozzi-Schule;9.835371;54.469068;;;0;
+010580043043;way/31769470;Peter-Ustinov-Schule | Gorch-Fock-Schule;9.843552;54.447662;Sauerstraße;16;0;Eckernförde
+010580043043;way/220518387;Richard-Vosgerau-Schule;9.839939;54.477654;Bergstraße;26;0;Eckernförde
+010580043043;way/263536412;Schule am Noor;9.822555;54.462302;Stolbergring;20-22;0;Eckernförde
+010580043043;relation/3203868;Schulzentrum Süd;9.841749;54.447536;Sauerstraße;16;0;Eckernförde
+010580043043;way/24809866;Schulzentrum Süd;9.840673;54.447901;;;0;
+010580043043;way/31694626;Sprottenschule | Albert-Schweitzer-Schule;9.828915;54.455781;Wulfsteert;41-43;0;Eckernförde
+010580092092;way/26901878;Brüder-Grimm-Schule;10.086340;54.337067;Kopperpahler Allee;59;0;Kronshagen
+010580092092;relation/3161201;Eichendorff-Schule Kronshagen;10.085592;54.337497;;;0;
+010580092092;way/229747559;Gemeinschaftsschule Kronshagen;10.078390;54.340661;Suchsdorfer Weg;33;0;Kronshagen
+010580092092;way/229747563;Gymnasium Kronshagen;10.078797;54.341245;Suchsdorfer Weg;35;0;Kronshagen
+010580092092;node/12797427434;Lehrküche;10.078009;54.340213;;;0;
+010580092092;way/26732773;Schulzentrum Kronshagen;10.078921;54.340615;Suchsdorfer Weg;33-35;0;Kronshagen
+010580135135;node/6147007377;BBZ NOK;9.685472;54.306837;;;0;
+010580135135;way/130353283;Berufsbildungszentrum Rendsburg-Eckernförde;9.678174;54.298647;;;0;
+010580135135;way/151097349;Berufsbildungszentrum Rendsburg-Eckernförde | BBZ Rendsburg-Eckernförde;9.678331;54.303893;Kieler Straße;30;0;Rendsburg
+010580135135;way/173588253;Berufsbildungszentrum am Nord-Ostsee-Kanal | BBZ am Nord-Ostsee-Kanal;9.671858;54.299760;Herrenstraße;30-32;0;Rendsburg
+010580135135;way/244396892;Christian-Timm-Schule;9.675652;54.305259;Kieler Straße;27;0;Rendsburg
+010580135135;way/59538233;DEULA;9.672008;54.287212;;;0;
+010580135135;node/564864051;Ejderskolen;9.659081;54.309780;;;0;
+010580135135;way/407266172;Grundschule Mastbrook;9.642961;54.320075;Ostlandstraße;44;1;Rendsburg
+010580135135;way/407183894;Grundschule Neuwerk;9.665377;54.295404;Moltkestraße;22-24;1;Rendsburg
+010580135135;way/244396910;Grundschule Obereider;9.683125;54.306041;Pastor-Schröder-Straße;66-68;1;Rendsburg
+010580135135;way/258644898;Gymnasium Herderschule;9.660564;54.301900;Am Stadtsee;11;0;Rendsburg
+010580135135;way/353922825;Gymnasium Kronwerk;9.654362;54.313731;Eckernförder Straße;58b-d;0;Rendsburg
+010580135135;way/206227383;Helene-Lange-Gymnasium;9.660044;54.298073;;;0;
+010580135135;node/1066597066;IBAF Gehörlosenschule für Pflege/Erziehung;9.662037;54.300691;;;0;
+010580135135;way/283883303;Neue Waldorfschule Rendsburg;9.687081;54.304665;Nobiskrüger Allee;75-77;0;Rendsburg
+010580135135;node/4872994882;Privatschule Mittelholstein;9.640043;54.316443;;;0;
+010580135135;way/852295279;Schule Altstadt;9.658404;54.304993;An der Bleiche;1;0;Rendsburg
+010580135135;way/720473242;Schule Hochfeld;9.706080;54.307467;Aalborgstraße;78-84;0;Rendsburg
+010580135135;way/283883553;Schule Nobiskrug;9.694360;54.305441;;;0;
+010580135135;node/705084908;Schule Rotenhof, Grundschule;9.637261;54.312378;;;1;
+010580169169;way/1058408328;Hermann-Claudius-Schule;9.900450;54.074921;;;0;
+010585803028;node/728555951;Grundschule Bredenbek;9.868323;54.325193;Wakendorfer Weg;2;1;Bredenbek
+010585803050;node/728603965;Schulzentrum Felde;9.930984;54.298436;Dorfstraße;93;0;Felde
+010585803104;way/789281954;Grundschule Melsdorf;10.030886;54.317270;Dorfstraße;13;1;Melsdorf
+010585803130;way/28175593;Regenbogenschule | Grundschule Strohbrück;9.992221;54.340363;Mönkbergseck;27;0;Quarnbek
+010585822037;node/711711310;Grundschule;10.125465;54.425298;;;1;
+010585822037;way/194896572;Jernved Danske Skole;10.121304;54.428336;Schulstraße;50;0;Dänischenhagen
+010585822150;way/257521110;Grundschule Surendorf;10.073695;54.472090;An der Schule;11;1;Schwedeneck
+010585822157;way/220697435;Grundschule Strande;10.172015;54.442154;Dänischenhagener Straße;31;1;Strande
+010585824051;node/303786904;Grundschule Felm;10.066206;54.409834;;;1;
+010585824058;way/25704686;Isarnwohld-Schule;9.967488;54.397459;;;0;
+010585824058;way/25859146;Parkschule;9.982856;54.405237;Tüttendorfer Weg;2;0;Gettorf
+010585824110;way/247727174;Privatschule Mittelholstein-Neudorf | Grundschule Neudorf-Bornstein;9.941961;54.434958;Dorfstraße;6;0;Neudorf-Bornstein
+010585824112;way/89618464;Grundschule am Nord-Ostsee-Kanal Neuwittenbek;10.020735;54.367107;Hauptstraße;24;1;Neuwittenbek
+010585824121;node/483707484;Grundschule Osdorf;10.017251;54.432644;Zur Schule;8;1;Osdorf
+010585824142;way/273549050;Grundschule am Nord-Ostsee-Kanal Schinkel;9.949656;54.357641;Hauptstraße;46;1;Schinkel
+010585833003;node/1650976948;Grundschule Alt Duvenstedt;9.643528;54.359192;Dorfstraße;13;1;Alt Duvenstedt
+010585833054;way/217786816;Bürgermeister-Schadwinkel-Halle;9.599314;54.303778;;;0;
+010585833054;node/447934091;Grund- und Gemeinschaftsschule Fockbek;9.598895;54.304786;Friedhofsweg;3;0;Fockbek
+010585833118;way/239987548;Grundschule Nübbel;9.613938;54.271623;;;1;
+010585847047;node/784544980;Dänische Schule;9.505899;54.259391;;;0;
+010585847047;node/866629774;Grundschule Elsdorf;9.522177;54.261455;;;1;
+010585847070;way/121609273;Grundschule Hamdorf;9.518220;54.224544;;;1;
+010585847078;way/1025561516;Theodor-Storm-Schule Hohn, Grund- und Gemeinschaftsschule;9.509272;54.300027;;;0;
+010585853086;way/685313450;Grund- und Gemeinschaftsschule des Amtes Jevenstedt | Grund- und Gemeinschaftsschule;9.657652;54.231317;Neue Schulstraße;13;0;Jevenstedt
+010585853172;way/239201997;Gemeinschaftsschule Westerrönfeld;9.652633;54.284916;;;0;
+010585864049;node/469208892;Grundschule Kleinvollstedt;9.833756;54.253849;;;1;
+010585864065;way/252597749;Grundschule Groß Vollstedt;9.867907;54.231249;;;1;
+010585864094;way/384575312;Grundschule Langwedel;9.931276;54.212131;Hörn;2;1;Langwedel
+010585864117;way/215404564;Gemeinschaftsschule Nortorf;9.843344;54.165658;Marienburger Straße;47-49;0;Nortorf
+010585864117;way/211285217;Grundschule Nortorf;9.859495;54.170335;Jahnstraße;2-6;1;Nortorf
+010585864117;way/215405027;Schule an den Eichen;9.845134;54.164914;Heinkenborsteler Weg;12;0;Nortorf
+010585864117;node/11323016799;Volkshochschule Nortorf;9.857287;54.164502;Schülper Weg;3;0;Nortorf
+010585864163;way/126075774;Grundschule Timmaspe;9.892139;54.143535;;;1;
+010585888124;way/1237359617;Aukamp Schule;9.696152;54.286146;;;0;
+010585888140;way/1316075823;Grund- und Gemeinschaftsschule Schacht-Audorf;9.719383;54.306864;Dorfstraße;;0;Schacht-Audorf
+010585889022;way/25415288;Hans-Brüggemann-Schule | Hans-Brüggemann-Realschule;10.033153;54.171839;Langenheisch;27–29;0;Bordesholm
+010585889022;way/25415298;Lindenschule;10.027712;54.174672;Schulstraße;6;0;Bordesholm
+010585889022;way/201424642;Verwaltungsschule;10.017172;54.178032;;;0;
+010585889170;way/44735223;Grundschule Wattenbek;10.054133;54.167934;;;1;
+010585890008;node/364274305;Askfelt Danske Skole;9.699505;54.430257;;;0;
+010585890024;way/293146016;Grundschule Borgstedt;9.709670;54.334940;Rendsburger Straße;51;1;Borgstedt
+010585890066;way/200522788;Schule am Wittensee;9.767645;54.403317;;;0;
+010585890127;relation/9345609;Grundschule Owschlag;9.599476;54.392887;An der Schule;1;1;Owschlag
+010585893004;way/206530839;Jordanschule;9.883628;54.444685;;;0;
+010585893012;way/237963011;Grundschule Barkelsby;9.838446;54.501796;Dorfstraße;13;1;Barkelsby
+010585893040;way/99082770;Internat der Helen-Keller-Schule;10.019410;54.579879;Passatring;4;0;Damp
+010585893040;node/9996830136;Physiotherapieschule;10.021271;54.588398;;;0;
+010585893052;way/365952356;Grundschule Fleckeby;9.704163;54.483556;Am Holm;2;1;Fleckeby
+010585893067;way/220086261;Grundschule Louisenlund;9.677389;54.487134;Hof Louisenlund;7;1;Güby
+010585893067;relation/6706273;Louisenlund;9.682236;54.491165;Louisenlund;9;0;Güby
+010585893087;way/155327293;Grundschule Karby;9.977571;54.622239;;;1;
+010585893137;way/222795188;Schleischule;9.815309;54.542649;Dorfstraße;29;0;Rieseby
+010585893166;way/295982877;Schule Mittelschwansen;9.987115;54.533249;;;0;
+010585895009;way/129093710;Aukrugschule;9.779717;54.079558;Ziegeleiweg;15;0;Aukrug
+010585895072;way/208522672;Theodor-Storm-Dörfergemeinschaftsschule;9.406794;54.128364;Hafenstraße;20;0;Hanerau-Hademarschen
+010585895077;way/189867769;Schule Hohe Geest;9.660032;54.090020;Rektor-Wurr-Straße;4-10;0;Hohenwestedt
+010585895077;way/189804809;Schule am Park;9.663615;54.088732;Am Park;1-3;0;Hohenwestedt
+010585896053;way/30631376;Schule am Eiderwald;10.056506;54.242034;;;0;
+010585896105;node/738096445;Grundschule Mielkendorf;10.036954;54.284565;;;1;
+010585896107;way/31427787;Grundschule Eidertal Molfsee;10.076162;54.280511;;;1;
+010590045045;way/376272570;Berufsbildungszentrum Schleswig Außenstelle Kappeln;9.932680;54.663461;Kirchstraße;7;0;Kappeln
+010590045045;way/256140905;Gemeinschaftsschule Kappeln;9.924517;54.661882;Hindenburgstraße;2;0;Kappeln
+010590045045;way/255073760;Gorch-Fock-Schule;9.943003;54.663236;Mürwiker Straße;7;0;Kappeln
+010590045045;way/252650602;Kaj-Munk-Skolen;9.923985;54.665271;Hans-Christian-Andersen-Weg;14;0;Kappeln
+010590045045;way/137929127;Klaus-Harms-Schule | Klaus-Harms-Gymnasium | Gymnasium Kappeln;9.919656;54.656313;Hüholz;16;0;Kappeln
+010590075075;way/62095293;A. P. Møller Skolen;9.584164;54.514698;Fjordallee;1;0;Schleswig
+010590075075;way/101187144;Berufsbildungszentrum Schleswig, Altbau;9.543498;54.521699;Flensburger Straße;19b;0;Schleswig
+010590075075;way/101187149;Berufsbildungszentrum Schleswig, Neubau;9.539421;54.522081;;;0;
+010590075075;way/261441301;Bruno-Lorenzen-Schule;9.550992;54.517059;Spielkoppel;6;0;Schleswig
+010590075075;way/87290224;Bugenhagenschule;9.546406;54.501338;Friedrichstraße;103;0;Schleswig
+010590075075;way/159659684;Dannewerkschule;9.526303;54.497646;Erikstraße;50;0;Schleswig
+010590075075;way/222493722;Domschule Schleswig;9.557776;54.513897;Königstraße;37;0;Schleswig
+010590075075;way/343250905;Förderzentrum Schleswig-Kropp;9.539324;54.526812;Flensburger Straße;120;0;Schleswig
+010590075075;relation/20201606;Georg-Wilhelm-Pfingsten-Schule;9.560871;54.518479;;;0;
+010590075075;way/87521202;Gottorp Skolen;9.535731;54.503840;Erdbeerenberg;32;0;Schleswig
+010590075075;way/225207388;Hiord-Lorenzen Skole;9.557503;54.525183;Königsberger Straße;3;0;Schleswig
+010590075075;way/88375364;Landesförderzentrum Hören;9.560951;54.518178;Lutherstraße;14;0;Schleswig
+010590075075;way/135000169;Landesförderzentrum Sehen;9.560293;54.518033;Lutherstraße;14;0;Schleswig
+010590075075;way/482992189;Lornsenschul-Orientierungsstufen-Zentrum | LOZ;9.561904;54.517384;Lutherstraße;9;0;Schleswig
+010590075075;way/249584574;Lornsenschule;9.557153;54.516584;Michaelisallee;1;0;Schleswig
+010590075075;way/87823252;Peter-Härtling-Schule;9.524836;54.498784;Holzredder;12;0;Schleswig
+010590075075;way/188083467;Sankt-Jürgen-Schule;9.576866;54.522197;Erlenweg;2;0;Schleswig
+010590075075;way/211701353;Schule Hesterberg;9.546650;54.520474;Friedrich-Ebert-Straße;5;0;Schleswig
+010590075075;way/386188100;Schule Nord;9.545424;54.525910;Schützenredder;16;0;Schleswig
+010590075075;way/204244346;Wilhelminenschule;9.561206;54.517181;Lutherstraße;11;0;Schleswig
+010590113113;way/396537637;Grundschule am Kegelberg;9.547547;54.836264;Schulweg;1;1;Glücksburg
+010590113113;node/6611296485;Hanseatische Yachtschule Glücksburg (HYS) des DHH;9.528783;54.838366;Philosophenweg;1;0;Glücksburg
+010590113113;way/301434277;Lyksborg Danske Skole;9.554509;54.833493;Gorch-Fock-Straße;1c;0;Glücksburg
+010590120120;way/34203586;Harreslev Danske Skole;9.394442;54.801519;;;0;
+010590120120;way/392595594;Kobbermølle Danske Skole;9.415970;54.830593;Wassersleben;32;0;Harrislee
+010590120120;way/26365888;Zentralschule Harrislee;9.393350;54.805099;Alt Frösleer Weg;39;0;Harrislee
+010590183183;way/222770030;Hanved Danske Skole;9.330550;54.771043;Alter Kirchenweg;40;0;Handewitt
+010590183183;way/774925841;Jaruplund Danske Skole;9.437904;54.739509;Jarplunder Weg;14;0;Handewitt
+010590183183;way/315723888;Jaruplund Højskole;9.410910;54.739817;Lundweg;2;0;Handewitt
+010590183183;way/207562271;Siegfried-Lenz-Schule - Grundschule Weding;9.388767;54.741943;Schulstraße;16;1;Handewitt
+010590183183;way/377701829;Siegfried-Lenz-Schule Handewitt;9.330668;54.768666;Alter Kirchenweg;38;0;Handewitt
+010595912107;way/255923815;Eichenbachschule;9.370703;54.618481;Hauptstraße;34;0;Eggebek
+010595912132;way/315442103;Grundschule Kleinjörl;9.313609;54.601028;Schulstraße;4;1;Jörl
+010595912174;way/294917189;Grundschule Wanderup;9.338123;54.688602;Tarper Straße;19-21;1;Wanderup
+010595915018;way/101954554;Grundschule Busdorf | Schule am Margarethenwall;9.554709;54.491013;Schulstraße;19;1;Busdorf
+010595915026;way/29318586;Grundschule Fahrdorf;9.608047;54.504798;Dorfstraße;97;1;Fahrdorf
+010595919116;way/240634866;Grund- und Regionalschule Großsolt;9.516371;54.701812;Zur Schule;3;0;Großsolt
+010595919127;way/313656880;Grundschule Husby;9.581587;54.766389;Schulstraße;16;1;Husby
+010595919127;way/313656842;Husby Danske Skole;9.574868;54.760085;Lerchenweg;2;0;Husby
+010595920034;way/151832294;Gorch-Fock-Schule;9.901452;54.630875;Habertwedt;6;1;Grödersby
+010595937137;way/357240784;Bildungscampus Langballig;9.639140;54.804736;Hauptstraße;15a;0;Langballig
+010595937137;node/11323155279;Grundschule Langballig;9.638965;54.804322;Hauptstraße;15a;1;Langballig
+010595937176;way/238535627;Grundschule Munkbrarup;9.556564;54.806428;;;1;
+010595940159;way/1108481795;Schule im Autal;9.470461;54.641806;Sieverstedter Straße;9;1;Sieverstedt
+010595940171;way/319989338;Alexander-Behm-Schule | Grund- und Gemeinschaftsschule Tarp;9.401998;54.667865;Klaus-Groth-Straße;29;0;Tarp
+010595940171;way/448922888;Trene Skolen Grundschule mit Gemeinschaftsschulteil;9.395897;54.658687;Stapelholmer Weg;45;1;Tarp
+010595940184;way/121327804;Akademie Sankelmark | Europäische Akademie Schleswig-Holstein | Academia Baltica;9.438826;54.717392;Akademieweg;6;0;Oeversee
+010595940184;way/238490088;Grundschule Oeversee;9.430476;54.699158;Stapelholmer Weg;39;1;Oeversee
+010595949161;way/89584048;Förderzentrum Angeln | Astrid-Lindgren-Schule;9.666140;54.716901;Schulstraße;4a;0;Sörup
+010595949161;way/263375836;Sørup Danske Skole;9.673016;54.718963;Neue Straße;14;0;Sörup
+010595949161;way/89584053;Südensee-Schule Sörup;9.667046;54.716376;Schulstraße;4;0;Sörup
+010595949185;way/161896757;Bernstorff-Gymnasium;9.597732;54.695073;;;0;
+010595949185;way/237506081;Regenbogenschule;9.604604;54.689062;Schleswiger Straße;16-18;0;Mittelangeln
+010595949185;way/238861470;Satrup Danske Skole;9.589291;54.695065;Wolleshuus;2;0;Mittelangeln
+010595949185;way/87616810;Struensee Gemeinschaftsschule;9.598624;54.694597;;;0;
+010595952115;way/266419808;Grundschule Großenwiehe-Lindewitt | Peter-Petersen-Schule;9.247239;54.701247;Hauptstraße;23a;1;Großenwiehe
+010595952115;way/1150230661;Store Vi-Vanderup Danske Skole;9.244835;54.697815;;;1;
+010595952143;way/264721087;Grundschule Medelby;9.164694;54.813177;Hauptstraße;4;1;Medelby
+010595952143;way/264721082;Medelby Danske Skole;9.158024;54.815880;Abroer Weg;2;0;Medelby
+010595952158;way/1301742225;Schule zwischen den Meeren;9.196866;54.758228;;;0;
+010595952158;way/313602628;Skovlund-Valsbøl Danske Skole;9.178315;54.757446;Buchauweg;28;0;Schafflund
+010595952179;way/240230407;Grundschule Großenwiehe-Lindewitt - Außenstelle Lindewitt | Schule am Wald;9.211119;54.700069;Flensburger Straße;2;1;Lindewitt
+010595974063;node/11217131898;Freie Schule Angeln;9.768280;54.655829;Knüttelallee;1;0;Norderbrarup
+010595974083;way/37135839;Nordlichtschule;9.782742;54.638460;Kappelner Straße;27b;0;Süderbrarup
+010595974083;way/195541417;Schule am Markt;9.780620;54.636088;Holmer Straße;2;0;Süderbrarup
+010595974083;way/195541416;Schule am Thorsberger Moor;9.785981;54.638993;Kappelner Straße;47b;0;Süderbrarup
+010595974083;way/178267630;Sønder Brarup Danske Skole;9.765702;54.638606;Raiffeisenstraße;25;0;Süderbrarup
+010595987008;way/87987562;Auenwaldschule;9.574737;54.603529;;;0;
+010595987073;way/296018642;Boy-Lornsen-Schule Südangeln;9.626317;54.547446;Schulstraße;8;0;Schaalby
+010595987090;way/88102552;Boy-Lornsen-Schule Südangeln - Standort Tolk | Grund- und Hauptschule Tolk;9.646361;54.577025;Eckernförder Straße;37;0;Tolk
+010595987098;way/257753719;Grundschule Nübel;9.583410;54.564261;Schulstraße;2;1;Nübel
+010595990112;way/383447870;Georg-Asmussen-Schule;9.899907;54.750692;Norderholm;38;0;Gelting
+010595990121;way/302018278;Grundschule Kieholm;9.946540;54.710542;Raiffeisenstraße;14;1;Hasselberg
+010595990167;way/316219136;Grundschule Sterup;9.741003;54.729023;Schulstraße;3;1;Sterup
+010595990167;way/316205618;Heinrich-Andresen-Schule | Gemeinschaftsschule Sterup;9.744887;54.730193;Am Schulzentrum;5;0;Sterup
+010595990186;way/89551214;Grundschule Steinbergkirche;9.753729;54.752801;Hattlundmoor;15;1;Steinbergkirche
+010595990186;node/2104100517;Hatlund-Langballe Danske Skole;9.732442;54.767383;Hattlund;9;0;Steinbergkirche
+010595993044;way/245057584;Grundschule Jübek;9.392828;54.557186;Große Straße;64;1;Jübek
+010595993077;way/303634065;Grund- und Hauptschule Schuby;9.478415;54.516994;Bahnhofstraße;18;0;Schuby
+010595993079;way/295643211;Erich-Kästner-Schule;9.372605;54.515921;Malerweg;17;0;Silberstedt
+010595993092;way/279579142;Grundschule Treia;9.315103;54.513993;Treenestraße;53;1;Treia
+010595993092;way/392573521;Treja danske Skole;9.312300;54.517216;Geilwanger Straße;21;0;Treia
+010595996024;way/248901094;Stapelholm-Schule;9.321140;54.308274;;;0;
+010595996053;way/539016958;Geestlandschule Kropp;9.513098;54.414288;Schulstraße;15-17;0;Kropp
+010595996188;way/299240360;Grundschule Stapel;9.229192;54.354117;;;1;
+010600004004;way/45408967;Bramauschule;9.879153;53.920074;;;0;
+010600004004;way/69590518;Gemeinschaftsschule Auenland | Haupt- und Realschule Bad Bramstedt;9.873790;53.925659;Schäferberg;28;0;Bad Bramstedt
+010600004004;way/45408966;Grundschule Maienbeeck;9.878891;53.920508;;;1;
+010600004004;way/240565664;Grundschule Maienbeek;9.879282;53.920281;;;1;
+010600004004;way/44908296;Grundschule Storchennest;9.868076;53.911599;;;1;
+010600004004;node/719613246;Grundschule am Bahnhof;9.889070;53.919268;Am Bahnhof;16;1;Bad Bramstedt
+010600004004;way/878132157;Grundschule am Bahnhof;9.888748;53.919434;Am Bahnhof;16;1;Bad Bramstedt
+010600004004;way/57941001;Jürgen-Fuhlendorf-Schule;9.895128;53.925411;;;0;
+010600005005;way/103485566;Berufsbildungszentrum Bad Segeberg | Berufsschule Bad Segeberg | Berufliche Schule des Kreises Segeberg;10.304478;53.932359;Theodor-Storm-Straße;9-11;0;Bad Segeberg
+010600005005;way/627179057;Berufsbildungszentrum Bad Segeberg | Berufliche Schule des Kreises Segeberg;10.304892;53.930018;Burgfeldstraße;39;0;Bad Segeberg
+010600005005;way/98964920;Dahlmannschule | Lehrerseminar;10.308126;53.935337;Am Markt;4;0;Bad Segeberg
+010600005005;way/627184274;Franz-Claudius-Schule;10.296376;53.929744;;;0;
+010600005005;way/116638422;Gemeinschaftsschule am Seminarweg | Realschule am Seminarweg;10.306692;53.935646;Seminarweg;5;0;
+010600005005;way/630349093;Heinrich-Rantzau-Schule;10.302301;53.944520;;;0;
+010600005005;node/3595696082;Imkerschule;10.287313;53.933254;;;0;
+010600005005;way/367764661;Schule am Burgfeld;10.294367;53.928722;Falkenburger Straße;97a;0;Bad Segeberg
+010600005005;way/103345639;Städtisches Gymnasium;10.301169;53.938994;Hamburger Straße;29a;0;Bad Segeberg
+010600005005;way/627624598;Theodor-Storm-Schule Grundschule;10.305431;53.934170;;;1;
+010600005005;way/367687076;Trave-Schule;10.290189;53.926007;Burgfeldstraße;104;0;
+010600019019;node/1128117545;Grundschule Ellerau;9.920655;53.758744;;;1;
+010600039039;relation/2097699;Alstergymnasium Henstedt-Ulzburg;9.989984;53.791295;Maurepasstraße;67;0;Henstedt-Ulzburg
+010600039039;way/204180123;Gemeinschaftsschule Rhen;9.992479;53.763905;Schäferkampsweg;34;0;Henstedt-Ulzburg
+010600039039;way/1534164480;Grundschule Rhen;9.995241;53.757598;;;1;
+010600039039;way/156659608;Grundschule Ulzburg;9.975859;53.789667;Schulstraße;9;1;Henstedt-Ulzburg
+010600039039;way/204026212;Lütte School;9.980529;53.776067;Abschiedskoppel;6;1;Henstedt-Ulzburg
+010600039039;way/156659616;Olzeborchschule;9.996795;53.790990;Beckersbergstraße;95;1;Henstedt-Ulzburg
+010600039039;way/156659618;Schulzentrum Henstedt-Ulzburg;9.992993;53.791324;Maurepasstraße;67;0;Henstedt-Ulzburg
+010600044044;way/28017459;Dietrich-Bonhoeffer-Schule | DBS;9.960795;53.833468;;;0;
+010600044044;node/1234651113;Gemeinschaftsschule am Marschweg;9.959553;53.835539;Marschweg;12;0;Kaltenkirchen
+010600044044;way/28262791;Gemeinschaftsschule am Marschweg;9.958287;53.834878;Marschweg;16-20;0;Kaltenkirchen
+010600044044;way/1014953341;Grundschule Alter Landweg;9.969628;53.831869;Hamburger Straße;70-72;1;Kaltenkirchen
+010600044044;way/28942603;Grundschule Flottkamp;9.957514;53.824351;Hohenmoorweg;;1;Kaltenkirchen
+010600044044;node/11573734639;Grundschule am Lakweg;9.975948;53.838378;Lakweg;2-4;1;
+010600044044;way/28021723;Gymnasium Kaltenkirchen;9.957619;53.832651;Flottkamp;34;0;Kaltenkirchen
+010600044044;way/332370699;Janusz-Korzcak-Schule;9.964066;53.830876;;;0;
+010600044044;way/28697591;Leibniz Privatschule Kaltenkirchen;9.974312;53.823730;Werner-von-Siemens-Straße;14;0;Kaltenkirchen
+010600044044;node/11306729478;Musikschule KSK;9.963855;53.837616;;;0;
+010600044044;way/25462205;Schulzentrum II;9.977445;53.838639;Lakweg;;0;Kaltenkirchen
+010600044044;way/224983382;Waldorfschule Kaltenkirchen;9.973746;53.832370;;;1;
+010600063063;way/502916148;Berufsbildungszentrum Norderstedt | Regionales Berufsbildungszentrum des Kreises Segeberg in Norderstedt | BBZ Norderstedt;9.994589;53.716604;Moorbekstraße;17;0;Norderstedt
+010600063063;way/26986780;Coppernicus-Gymnasium;9.987530;53.687892;Coppernicusstraße;1;0;Norderstedt
+010600063063;way/1124247292;Förderzentrum Erich-Kästner-Schule;10.009727;53.700511;Am Exerzierplatz;24;0;Norderstedt
+010600063063;node/2849937732;Gemeinschaftsschule Friedrichsgabe | Regionalschule Friedrichsgabe;9.995021;53.715440;Moorbekstraße;15;0;Norderstedt
+010600063063;way/1124247293;Gemeinschaftsschule Harksheide;10.006457;53.702098;Fadens Tannen;30;0;Norderstedt
+010600063063;way/1349933557;Gemeinschaftsschule Harksheide;10.009953;53.701080;Am Exerzierplatz;20;0;Norderstedt
+010600063063;node/2850106231;Gemeinschaftsschule Ossenmoorpark;10.027505;53.689594;Poppenbütteler Straße;230;0;Norderstedt
+010600063063;way/233223769;Grundschule Falkenberg;10.009333;53.700086;Am Exerzierplatz;26;1;Norderstedt
+010600063063;way/1384735345;Grundschule Friedrichsgabe;9.994768;53.730907;Pestalozzistraße;5;1;Norderstedt
+010600063063;way/154150411;Grundschule Gottfried Keller Straße;9.982430;53.673211;Sandweg;39b;1;Norderstedt
+010600063063;way/152650373;Grundschule Gottfried-Keller-Straße;9.982560;53.673323;;;1;
+010600063063;way/154459932;Grundschule Harksheide Nord;10.003238;53.717280;Weg am Denkmal;9a;1;Norderstedt
+010600063063;way/244630549;Grundschule Harkshörn;9.998825;53.733317;Harkshörner Weg;12;1;Norderstedt
+010600063063;way/276356328;Grundschule Heidberg;9.990726;53.706055;Heidbergstraße;89;1;Norderstedt
+010600063063;way/180606042;Grundschule Immenhorst;10.009159;53.688538;Glashütter Damm;53b;1;Norderstedt
+010600063063;node/599186804;Grundschule Lütjenmoor;9.990724;53.683816;Lütjenmoor;11;1;Norderstedt
+010600063063;way/152637396;Grundschule Niendorfer Straße;9.969426;53.677407;;;1;
+010600063063;way/47658777;Grundschule Pellwormstraße;9.982701;53.711123;;;1;
+010600063063;way/150069507;Gymnasium Harksheide;10.005467;53.707458;Falkenbergstraße;25;0;Norderstedt
+010600063063;node/2850106232;Lessing-Gymnasium Norderstedt;9.993799;53.715277;Moorbekstraße;15;0;Norderstedt
+010600063063;node/2850106233;Lise-Meitner-Gymnasium;10.027684;53.689206;Poppenbütteler Straße;230;0;Norderstedt
+010600063063;way/316054736;Offene Ganztagsgrundschule Glashütte | OGGS Glashütte;10.036205;53.692362;Müllerstraße;32;1;Norderstedt
+010600063063;node/4462444088;Rackow SBH Nord GmbH;9.987172;53.682261;;;0;
+010600063063;way/502916150;Schule am Hasenstieg | Moorbek-Schule;9.994313;53.714204;;;0;
+010600063063;way/305566925;Schule am Rodelberg;9.992427;53.686084;;;0;
+010600063063;way/1127827915;Schulzentrum Süd;10.026800;53.689864;Poppenbütteler Straße;230;0;Norderstedt
+010600063063;node/835455517;Willy-Brandt-Schule;9.990736;53.683574;Lütjenmoor;7;0;Norderstedt
+010600092092;way/307998467;Grundschule Wahlstedt;10.206493;53.957977;Scharnhorststraße;6;1;Wahlstedt
+010600092092;way/307998475;Poul-Due-Jensen-Schule;10.206463;53.954884;Neumünsterstraße;22;0;Wahlstedt
+010605005027;way/69808354;Grundschule Großenaspe;9.973411;53.973472;;;1;
+010605005040;way/265317184;Grundschule Hitzhusen-Weddelbrook;9.850954;53.918807;Schulstraße;3;1;
+010605005095;way/260167502;Grundschule Weddelbrook;9.828599;53.902172;Schulstraße;2;1;Weddelbrook
+010605024012;way/222357302;Sventana-Schule | Grund- und Gemeinschaftsschule Bornhöved;10.221529;54.072115;Jahnweg;6;0;Bornhöved
+010605024089;node/3980585109;Dr.-Gerlich-Schule;10.217356;54.036924;;;0;
+010605034058;way/77694239;Schule im Alsterland;10.133804;53.789220;Lüttmoor;5;1;Nahe
+010605034065;way/84955011;LEnya Freie Schule;10.150169;53.824244;Hauptstraße;47;0;Oering
+010605034076;way/332296716;Grundschule Seth;10.176841;53.850612;Schulstraße;4;1;
+010605034085;way/29384068;Schule im Alsterland;10.234275;53.800928;Oldesloer Straße;9;0;Sülfeld
+010605043002;way/28017040;Grundschule Alveslohe;9.913548;53.790412;;;1;
+010605043034;node/440702098;Grundschule Hartenholm;10.060103;53.899574;;;1;
+010605043054;way/459752694;Grundschule Lentföhrden;9.879598;53.868616;Schulstraße;63;1;Lentföhrden
+010605043073;way/29465291;Grundschule Schmalfeld-Hasenmoor;9.981751;53.876582;;;1;
+010605048047;way/27079871;Schule Kisdorf;10.010627;53.808833;;;1;
+010605048077;way/710075100;Grundschule am Wald;10.118425;53.846628;;;1;
+010605048082;node/2621552771;Grundschule am Wald;10.060693;53.861840;;;1;
+010605048094;node/309868148;Grundschule Wakendorf II;10.082466;53.783067;Naher Straße;1;1;Wakendorf II
+010605053053;way/25982043;Schulzentrum Leezen;10.258218;53.869698;;;0;
+010605063011;way/126087192;Grund- und Gemeinschaftschule Boostedt;10.017363;54.009957;Twiete;46;0;Boostedt
+010605063028;node/851846738;Grundschule Groß Kummerfeld;10.080611;54.047901;;;1;
+010605063068;node/5853282988;Grundschule Rickling;10.166965;54.004834;;;1;
+010605086025;way/206303311;Grundschule;10.525038;54.054273;;;1;
+010605086061;way/1498438284;Grundschule Neuengörs;10.385386;53.897660;;;1;
+010605086067;way/431094423;Grundschule Goldenbek;10.489352;53.939039;Pronstorfer Straße;19;1;Pronstorf
+010605086069;way/399453141;Grundschule Warderfelde;10.382746;53.963933;Warderfelder Weg;36;1;Rohlstorf
+010605086069;way/113525105;Internat Schloss Rohlstorf;10.405931;53.972977;;;0;
+010605086075;way/117656381;Grundschule Schlamersdorf;10.391238;54.042819;Schulstraße;1;1;Seedorf
+010605086075;way/120813452;Grundschule Schlamersdorf;10.391409;54.043454;Schulstraße;1;1;Seedorf
+010610029029;relation/3127324;Bürgerschule Glückstadt | Fortuna Realschule Glückstadt;9.420708;53.792586;Carl-Legien-Straße;1;0;Glückstadt
+010610029029;way/34299218;Detlefsengymnasium Glückstadt;9.433612;53.791617;Dänenkamp;5;0;Glückstadt
+010610029029;way/244563781;Elbschule | König-Christian-Schule;9.421703;53.796889;Königsberger Straße;6-8;0;Glückstadt
+010610046046;way/46648675;Auguste Viktoria Schule;9.524323;53.919584;Große Paaschburg;68;0;Itzehoe
+010610046046;node/3110643498;DAA Deutsche Angestellten-Akademie GmbH;9.513064;53.926284;;;0;
+010610046046;way/129358087;Fehrs-Schule Itzehoe;9.527177;53.924935;;;0;
+010610046046;way/37916016;Freie Waldorfschule Itzehoe;9.480823;53.908889;Am Kählerhof;4;0;Itzehoe
+010610046046;node/319052381;Gemeinschaftsschule am Lehmwohld;9.510625;53.936660;Am Lehmwohld;43;0;Itzehoe
+010610046046;way/35819561;Grundschule Edendorf;9.498553;53.951320;;;1;
+010610046046;way/137137941;Grundschule Sude-West;9.491447;53.937340;;;1;
+010610046046;way/44184128;Grundschule Wellenkamp;9.486373;53.907897;Kamper Weg;105-107;1;Itzehoe
+010610046046;way/150916562;Grundschule an der Schäferkoppel | Grundschule an der Schäferkoppel der Stadt Itzehoe | Ernst-Moritz-Arndt-Schule;9.520890;53.941707;Schäferkoppel;2;1;Itzehoe
+010610046046;way/130403440;Kaiser-Karl-Schule;9.521943;53.925729;Hinter dem Sandberg;1-3;0;Itzehoe
+010610046046;way/531054511;Klinikum Itzehoe Akademie;9.501505;53.942328;Robert-Koch-Straße;2;0;Itzehoe
+010610046046;way/130403441;Klosterhof-Schule;9.521380;53.925019;Hinter dem Klosterhof;35;0;Itzehoe
+010610046046;way/161788229;Regionales Berufsbildungszentrum des Kreises Steinburg;9.516061;53.932180;Juliengardeweg;9-13;0;Itzehoe
+010610046046;way/43549864;Regionales Berufsbildungszentrum des Kreises Steinburg Außenstelle Lübscher Kamp | Gemeinschaftsschule Lübscher Kamp;9.484521;53.908929;Kamper Weg;100;0;Itzehoe
+010610046046;node/319052379;Sophie-Scholl-Gymnasium;9.510446;53.937191;Am Lehmwohld;41;0;Itzehoe
+010610046046;way/137137951;Steinburg-Schule;9.488877;53.935868;;;0;
+010610046046;node/5150493922;Wirtschaftakademie Schleswig-Holstein;9.528880;53.931220;;;0;
+010610046046;way/143622090;Wolfgang-Borchert-Regionalschule;9.501294;53.928725;Schulstraße;18;0;Itzehoe
+010610046046;way/149749637;Wolfgang-Borchert-Schule | WBS;9.512816;53.934120;Gorch-Fock-Straße;17;0;Itzehoe
+010610113113;way/30212447;Gemeinschaftsschule Wilster;9.368463;53.923544;;;0;
+010610113113;way/183176356;Nebengebäude;9.368659;53.922163;;;0;
+010610113113;way/1321666512;Wolfgang-Radke-Grundschule;9.369596;53.922444;;;1;
+010610113113;way/30212459;Wolfgang-Ratke-Grundschule;9.369290;53.922034;;;1;
+010615104061;relation/1215186;Liliencronschule Lägerdorf;9.572981;53.889007;;;0;
+010615104072;way/360455995;Grundschule auf der Geestinsel;9.542130;53.902498;Kirchenstraße;7;1;Münsterdorf
+010615104079;way/284652491;Grundschule am Störtal Oelixdorf;9.571021;53.925484;Unterstraße;23;1;Oelixdorf
+010615134037;way/47431093;Schule Am Deich;9.485686;53.787501;;;0;
+010615134044;way/39170236;Grundschule Op de Host;9.615182;53.810880;Birkenweg;19;1;Horst
+010615134044;way/197777916;Jacob-Struve-Schule;9.622129;53.816218;Heisterender Weg;19;0;Horst
+010615134118;way/29204375;Grundschule Kollmar;9.474994;53.730397;;;1;
+010615138034;way/250504863;Julianka-Schule;9.468997;53.942664;;;0;
+010615138040;node/963511398;Betreute Grundschule Hohenaspe;9.527160;53.989641;Schulstraße;1;1;Hohenaspe
+010615153055;way/234907916;Schulzentrum Krempermarsch;9.494167;53.835742;Am Burggraben;10;0;Krempe
+010615153056;way/52251508;Grundschule Kremperheide;9.479057;53.883411;Dorfstraße;24;1;Kremperheide
+010615153092;way/236049936;Grundschule Rethwisch;9.577104;53.865302;Schinkeler Weg;2;1;Rethwisch
+010615168107;way/94077514;Grundschule Wacken;9.374886;54.027578;Bokelrehmer Straße;51;1;Wacken
+010615179095;way/338814607;Grundschule;9.255900;53.892091;Hauptstraße;12;1;Sankt Margarethen
+010615179110;way/80998104;Grundschule Wewelsfleth;9.398876;53.844179;;;1;
+010615189019;way/966807680;Grund- und Hauptschule Brokstedt;9.825982;53.993187;;;0;
+010615189036;way/424478295;Grundschule Hennstedt;9.712945;54.030271;Schulstraße;17;1;Hennstedt
+010615189042;way/248058333;Gemeinschaftsschule Wilhelm-Käber-Schule;9.621856;53.966729;;;0;
+010615189042;way/30335311;Grundschule Hohenlockstedt;9.619750;53.967305;;;1;
+010615189049;way/85273586;Gemeinschaftsschule Kellinghusen;9.714245;53.956605;;;0;
+010615189049;way/83945183;Grundschule Kellinghusen;9.724801;53.951236;;;1;
+010615189049;way/85271105;Ulmenhofschule;9.722518;53.950968;;;0;
+010615189116;way/560062649;Grundschule Wrist;9.753661;53.932278;;;1;
+010620001001;way/32857998;Berufsbildungszentrum Ahrensburg | Berufliche Schule des Kreises Stormarn;10.230013;53.679065;Hermann-Löns-Straße;38;0;Ahrensburg
+010620001001;way/405915668;Cafeteria der Grundschule Reesenbüttel;10.216655;53.675112;;;1;
+010620001001;way/135183905;Fritz-Reuter-Schule;10.228429;53.673809;;;0;
+010620001001;way/33720600;Grundschule Am Aalfang;10.244698;53.662503;;;1;
+010620001001;way/1367266457;Grundschule Am Hagen;10.227650;53.644789;Hagener Allee;117a;1;
+010620001001;way/33899406;Grundschule Am Hagen;10.216935;53.641969;Dänenweg;13;1;Ahrensburg
+010620001001;way/129663409;Grundschule am Reesenbüttel;10.216537;53.675410;Schimmelmannstraße;46;1;Ahrensburg
+010620001001;way/135210334;Grundschule am Schloss;10.238013;53.678886;Schulstraße;4;1;Ahrensburg
+010620001001;way/33435661;Schulzentrum am Heimgarten;10.218664;53.679981;Reesenbüttler Redder;4-10;0;Ahrensburg
+010620001001;way/79935599;Selma-Lagerlöf-Schule;10.223812;53.671861;;;0;
+010620001001;way/33721206;Stormarnschule;10.240391;53.668629;Waldstraße;14;0;Ahrensburg
+010620001001;way/129194300;Woldenhorn-Schule;10.237287;53.677306;Schulstraße;13;0;
+010620001001;way/382024842;Woldenhornschule;10.237695;53.678787;;;0;
+010620004004;way/1163663132;Berufsschule Bad Oldesloe;10.397400;53.808080;;;0;
+010620004004;way/136097113;Grundschule West;10.350087;53.807594;Helene-Stöcker-Straße;2;1;Bad Oldesloe
+010620004004;way/26434079;Ida-Ehre-Schule;10.366739;53.808212;Olivet-Allee;4-6;0;Bad Oldesloe
+010620004004;way/29372125;Jugendaufbauwerk;10.394699;53.807748;Ratzeburger Straße;61;0;Bad Oldesloe
+010620004004;way/24964662;Klaus-Groth-Schule;10.380403;53.816837;Königsberger Straße;1;0;Bad Oldesloe
+010620004004;way/48993922;Schule am Kurpark;10.376043;53.801513;Am Kurpark;16;0;Bad Oldesloe
+010620004004;way/1163663118;Schule am Masurenweg;10.390741;53.804594;;;0;
+010620004004;way/48923850;Stadtschule;10.373423;53.807408;Salinenstraße;;0;Bad Oldesloe
+010620004004;way/26433977;Theodor-Mommsen-Schule;10.366803;53.806284;Hamburger Straße;42;0;Bad Oldesloe
+010620004004;way/26434102;Theodor-Storm-Schule;10.365405;53.806507;Olivet-Allee;15;0;Bad Oldesloe
+010620006006;relation/1847913;Anne-Frank-Schule;10.260953;53.727091;;;0;Bargteheide
+010620006006;way/106509686;Anne-Frank-Schule;10.261294;53.727199;Emil-Nolde-Straße;9;0;Bargteheide
+010620006006;way/131728964;Anne-Frank-Schule Technikunterrichtsräume;10.262361;53.726920;;;0;
+010620006006;way/30218227;Carl-Orff-Schule;10.266210;53.735596;;;0;
+010620006006;relation/2814041;Dietrich-Bonhoeffer-Schule;10.262169;53.725631;Am Schulzentrum;11;0;Bargteheide
+010620006006;way/30050762;Grundschule Brektehegel | Emil-Nolde-Schule;10.263197;53.725338;Am Schulzentrum;11a;1;Bargteheide
+010620006006;way/33835130;Gymnasium Eckhorst;10.252328;53.723470;Eckhorst;80;0;Bargteheide
+010620006006;way/30324372;Johannes-Gutenberg-Schule;10.248676;53.725449;Alte Landstraße;79;0;Bargteheide
+010620006006;way/30050343;Kopernikus-Gymnasium Bargteheide | Kreisgymnasium Bargteheide;10.261214;53.726146;Am Schulzentrum;1;0;Bargteheide
+010620006006;way/106509685;Schulzentrum Bargteheide;10.262218;53.725691;Am Schulzentrum;1;0;Bargteheide
+010620006006;way/721969871;Waldorfschule Bargteheide;10.244706;53.724233;;;0;
+010620009009;way/185845507;Erich Kästner Gemeinschaftsschule Barsbüttel;10.163733;53.574642;Soltausredder;28;0;Barsbüttel
+010620009009;way/30443648;Grundschule Willinghusen;10.208964;53.563007;;;1;
+010620009009;way/233367838;Kirsten-Boie-Schule;10.163682;53.571376;Möwenweg;1;0;Barsbüttel
+010620018018;way/43843871;Gemeinschaftsschule Wiesenfeld;10.226599;53.536615;Holstenkamp;29;0;Glinde
+010620018018;way/27864568;Grundschule Tannenweg;10.202323;53.543392;Tannenweg;10;1;Glinde
+010620018018;way/27866695;Grundschule Wiesenfeld;10.227305;53.537383;;;1;
+010620018018;node/2408266721;Gymnasium Glinde;10.221191;53.539961;Oher Weg;24;0;Glinde
+010620018018;relation/9688778;Schulzentrum Glinde;10.221730;53.540224;Oher Weg;24;0;Glinde
+010620018018;node/305921179;Sönke-Nissen-Gemeinschaftsschule;10.221155;53.540291;;;0;
+010620018018;way/43843870;Wilhelm-Busch-Schule;10.227092;53.537163;;;0;
+010620023023;way/37938303;Grundschule Wöhrendamm;10.284120;53.661187;Wöhrendamm;59;1;Großhansdorf
+010620053053;way/188446489;Helmut-Landt-Grundschule;10.169719;53.546573;Gerberstraße;36;1;Oststeinbek
+010620060060;way/1098364595;Gemeinschaftsschule mit Oberstufe im Schulzentrum Mühlenredder;10.241429;53.518882;;;0;
+010620060060;way/434321062;Gertrud-Lege-Schule;10.247400;53.549446;Querweg;4;0;Reinbek
+010620060060;way/32235704;Grundschule Klosterbergen;10.238561;53.511610;Klosterbergenstraße;77;1;Reinbek
+010620060060;way/32235592;Grundschule Mühlenredder;10.243016;53.517311;Mühlenredder;43;1;Reinbek
+010620060060;way/32235674;Sachsenwaldschule Gymnasium Reinbek | SWS | Sachsenwaldgymnasium;10.248226;53.514075;Schulstraße;19;0;Reinbek
+010620060060;way/1098364594;Schulzentrum Mühlenredder;10.241574;53.519194;Mühlenredder;30;0;Reinbek
+010620061061;node/7010664959;Erich-Kästner-Schule;10.498289;53.836291;Bischofsteicher Weg;75b;0;Reinfeld
+010620061061;node/7010664958;Immanuel-Kant-Schule | Kooperative Gesamtschule Reinfeld;10.497779;53.836867;Bischofsteicher Weg;75b;0;Reinfeld
+010620061061;way/25434332;Matthias-Claudius-Schule;10.488213;53.832903;Marktplatz;;0;Reinfeld
+010620061061;way/24854805;Schulzentrum Reinfeld;10.498206;53.836302;Bischofsteicher Weg;75b;0;Reinfeld
+010620076076;way/46274795;Grundschule Tangstedt;10.086321;53.729650;;;1;
+010620090090;way/119964649;Grundschule Bünningstedt;10.223349;53.697854;Steenhoop;32;1;Ammersbek
+010620090090;way/24755134;Grundschule Hoisbüttel;10.157155;53.681267;Teichweg;27;1;Ammersbek
+010625207091;way/28807567;Grundschule Mollhagen;10.386258;53.704676;;;1;
+010625218005;way/33936479;Grundschule Alte Alster;10.183258;53.763658;;;1;
+010625244025;node/312804726;Grundschule Hamberge;10.579936;53.841384;Schulstraße;10;1;Hamberge
+010625244087;way/41792577;Dörfergemeinschaftsschule Am Struckteich;10.514939;53.874734;Pöhlser Weg;18;0;Zarpen
+010625262035;way/308856420;Grundschule Hoisdorf;10.316529;53.662812;Waldstraße;2;1;Hoisdorf
+010625262071;way/30082775;Grundschule Stapelfeld;10.212411;53.601830;Von-Eichendorff-Weg;3;1;Stapelfeld
+010625270045;way/235331526;Grundschule Lütjensee;10.361006;53.647356;;;1;
+010625270082;way/228747320;Gymnasium Trittau;10.396475;53.618296;Heinrich-Hertz-Straße;7;0;Trittau

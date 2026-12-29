@@ -163,68 +163,27 @@ def test_adressen(text, erwartet):
     assert v.adressen(text) == erwartet
 
 
-def kommune(code, ags):
-    return Kommune(code, ags, code, "BY", (11.1, 49.5), "plaene_online", "2026-12-29", "erlaubt",
-                   "x")
-
-
-def test_abfrage_kennt_beide_schreibweisen_kreisfreier_staedte():
-    q = v.abfrage([kommune("n", "09564000"), kommune("h", "03241001")])
-    assert '"09564000"' in q and '"09564"' in q
-    assert '"03241001"' in q and '"032410"' not in q
-
-
-def test_gemeindeverbaende_haben_einen_regionalschluessel():
-    verband = kommune("vg", "071315001")
-    q = v.abfrage([verband])
-    assert 'area["de:regionalschluessel"="071315001"]' in q and '"071315001000"' in q
-    assert "amtlicher_gemeindeschluessel" not in q
-    gebiet = {"type": "area", "id": 1, "tags": {"de:regionalschluessel": "071315001",
-                                                "de:amtlicher_gemeindeschluessel": "07131"}}
-    nord = {"type": "node", "id": 7, "lat": 50.4, "lon": 7.0, "tags": {"name": "Nordschule"}}
-    assert [k.osm for k in v.lies_osm({"elements": [gebiet, nord]}, [verband])["vg"]] == ["node/7"]
-
-
-def test_lies_osm():
-    """Die Antwort nennt je Gebiet erst das Gebiet, dann seine Schulen."""
-    def gebiet(ags):
-        return {"type": "area", "id": int(ags), "tags": {"de:amtlicher_gemeindeschluessel": ags}}
-
-    nord = {"type": "way", "id": 5, "center": {"lat": 52.1, "lon": 9.1}, "tags": {
-        "name": "Grundschule Nord", "alt_name": "GS Nord;Nordschule", "addr:street": "Am Weg"}}
-    ohne_namen = {"type": "node", "id": 6, "lat": 52.2, "lon": 9.2, "tags": {"amenity": "school"}}
-    west = {"type": "node", "id": 7, "lat": 49.4, "lon": 11.0, "tags": {"name": "Westschule"}}
-    je = v.lies_osm({"elements": [gebiet("09564"), west, gebiet("09564000"), west,
-                                  gebiet("03241001"), nord, ohne_namen, gebiet("09561000")]},
-                    [kommune("n", "09564000"), kommune("h", "03241001"), kommune("a", "09561000")])
-    assert {c: [k.osm for k in ks] for c, ks in je.items()} == {"n": ["node/7"], "h": ["way/5"]}
-    (k,) = je["h"]
-    assert k.namen == ("Grundschule Nord", "GS Nord", "Nordschule")
-    assert (k.lon, k.lat, k.strasse, k.grundschule) == (9.1, 52.1, "Am Weg", True)
-
-
-def test_gemeinden_je_punkt():
-    """Je Punkt erst seine Kennung, dann Kreis und Gemeinde; kreisfreie Städte auch mit fünf."""
-    def gebiet(ags, name):
-        return {"type": "area", "id": 1, "tags": {"de:amtlicher_gemeindeschluessel": ags,
-                                                  "name": name}}
-
-    def punkt(osm):
-        return {"type": "punkt", "id": 1, "tags": {"id": osm}}
-
-    je = v.lies_gemeinden({"elements": [
-        punkt("way/1"), gebiet("08117", "Landkreis Göppingen"), gebiet("08117049", "Süßen"),
-        punkt("way/2"), gebiet("09564", "Nürnberg"), punkt("way/3")]})
-    assert je == {"way/1": ("08117049", "Süßen"), "way/2": ("09564000", "Nürnberg")}
-    q = v.abfrage_gemeinden([("way/1", 9.7, 48.6)])
-    assert 'make punkt id="way/1";out;is_in(48.6,9.7)' in q
-
-
-def test_schulen_aus_osm_schreiben_und_lesen(tmp_path):
-    k = [schule(2, "Südschule", "Schule; Süd", strasse="Weg", nummer="7a", grundschule=True),
-         schule(1, "Nordschule")]
-    v.schreibe_osm(tmp_path / "osm" / "x.csv", k)
-    assert v.lies_kandidaten(tmp_path / "osm" / "x.csv") == [k[1], k[0]]
+@pytest.mark.parametrize(("ags", "schulen"), [
+    ("08117001", ["way/1"]),  # Gemeinde
+    ("08117", ["way/1", "way/2", "way/3"]),  # Kreis
+    ("081175002", ["way/2", "way/3"]),  # Gemeindeverband
+    ("08118001", []),
+])
+def test_schulen_einer_gemeinde_eines_kreises_eines_verbands(tmp_path, ags, schulen):
+    (tmp_path / "osm").mkdir()
+    (tmp_path / "osm" / "BW.csv").write_text(
+        ";".join(v.SPALTEN_OSM) + "\n"
+        "081170001001;way/1;Nordschule;9.7;48.7;;;0;\n"
+        "081175002002;way/2;Südschule | Schule Süd;9.8;48.7;Weg;7a;1;Dorf\n"
+        "081175002003;way/3;Westschule;9.8;48.8;;;0;\n", "utf-8")
+    pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
+    k = Kommune("x", ags, "X", "BW", (9.7, 48.7), "plaene_online", "2026-12-29", "erlaubt", "x")
+    gefunden = v.schulen_in(pfade, k)
+    assert [s.osm for s in gefunden] == schulen
+    if "way/2" in schulen:
+        s = next(s for s in gefunden if s.osm == "way/2")
+        assert (s.namen, s.strasse, s.nummer, s.grundschule, s.ort) == (
+            ("Südschule", "Schule Süd"), "Weg", "7a", True, "Dorf")
 
 
 def test_verorten_schreiben_und_lesen(tmp_path):

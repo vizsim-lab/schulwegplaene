@@ -1,0 +1,623 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+130030000000;way/33642841;AFW Arbeitsförderungs- und Fortbildungswerk GmbH;12.098981;54.117769;Langenort;1a;0;Rostock
+130030000000;node/4654617492;Abendgymnasium;12.128712;54.081071;Goetheplatz;5;0;Rostock
+130030000000;way/104314320;"Berufliche Schule ""Alexander Schmorell""";12.053794;54.143936;Danziger Straße;45;0;Rostock
+130030000000;way/34111096;Berufliche Schule - Alexander Schmorell;12.055917;54.148340;Schleswiger Straße;5;0;Rostock
+130030000000;way/104314323;Berufliche Schule - Alexander Schmorell, Nebenstelle;12.053790;54.144703;Danziger Straße;45a;0;Rostock
+130030000000;way/34950281;Berufliche Schule - Dienstleistung und Gewerbe;12.161700;54.109927;Hinrichsdorfer Straße;7;0;Rostock
+130030000000;way/617454383;Berufliche Schule Bautechnik Rostock;12.087241;54.103183;Fritz-Triddelfitz-Weg;1f;0;Rostock
+130030000000;way/33894298;Berufliche Schule der Hanse- und Universitätsstadt Rostock Wirtschaft;12.068514;54.132823;Stephan-Jantzen-Ring;;0;Rostock
+130030000000;way/643172058;Berufliche Schule der Hansestadt Rostock - Dienstleistung und Gewerbe-;12.161962;54.110605;;;0;
+130030000000;way/775471958;Berufliche Schule der Hansestadt Rostock -Technik-;12.077179;54.110737;An der Jägerbäk;2a;0;Rostock
+130030000000;node/4340336003;Berufliches Trainingszentrum Rostock | BTZ Rostock;12.140667;54.074172;;;0;
+130030000000;way/468669271;Borwinschule;12.110410;54.090858;Am Kabutzenhof;8;0;Rostock
+130030000000;node/9345908909;Brandschutzschule;12.072844;54.137244;Am Schmarler Bach;2;0;Rostock
+130030000000;relation/8502703;CJD Christophorusschule;12.076975;54.086438;;;0;
+130030000000;node/14323223985;Designakademie Rostock;12.139737;54.088048;Neuer Markt;3;0;Rostock
+130030000000;way/34356374;Ecolea - Internationale Schule Rostock;12.085676;54.174582;Fritz-Reuter-Straße;10;0;Rostock
+130030000000;way/34173985;Erasmus-Gymnasium;12.050446;54.133373;Kopenhagener Straße;3;0;Rostock
+130030000000;node/679063564;FuSeC Berufskolleg Rostock;12.056392;54.138499;Warnowallee;31a;0;Rostock
+130030000000;way/115640978;Gehlsdorfer Grundschule;12.114565;54.106528;;;1;
+130030000000;way/34384215;"Grundschule ""Am Taklerring""";12.079816;54.150617;Taklerring;44;1;Rostock
+130030000000;way/831084171;"Grundschule ""Heinrich Heine""";12.083566;54.178861;;;1;
+130030000000;way/781509219;"Grundschule ""John Brinckman""";12.174959;54.082682;;;1;
+130030000000;node/7437528948;Grundschule An den Weiden;12.140738;54.115841;;;1;
+130030000000;way/34950647;Grundschule Dierkow;12.171384;54.108037;Walter-Butzek-Straße;23;1;Rostock
+130030000000;way/404711419;Grundschule Juri Gagarin;12.114650;54.074075;Joseph-Herzfeld-Straße;19;1;Rostock
+130030000000;way/243967160;Grundschule Lütt Matten;12.050813;54.144375;Turkuer Straße;59a;1;Rostock
+130030000000;way/388506121;Grundschule Nordwindkinner;12.066268;54.101511;Mathias-Thesen-Straße;17;1;Rostock
+130030000000;node/642318183;Grundschule Schmarl;12.069766;54.133014;Stephan-Jantzen-Ring;5;1;Rostock
+130030000000;node/6012401867;Grundschule am Alten Markt;12.147426;54.089532;Alter Markt;1;1;Rostock
+130030000000;way/135412667;Grundschule am Margaretenplatz;12.116734;54.087203;;;1;
+130030000000;way/33894131;Grundschule am Mühlenteich;12.053876;54.115755;Maxim-Gorki-Straße;69;1;Rostock
+130030000000;way/549348746;Gymnasium Reutershagen;12.066811;54.101713;;;0;
+130030000000;way/33842319;Hanse Produktionsschule;12.160084;54.075518;Neubrandenburger Straße;5a;0;Rostock
+130030000000;node/1960079517;Heinrich-Hoffmann-Schule | Schule für Kranke Rostock;12.130467;54.099838;Gehlsheimer Straße;20;0;Rostock
+130030000000;way/641666699;Heinrich-Schütz-Schule;12.089384;54.092960;;;0;
+130030000000;node/6056591486;Hotel- und Wirtschaftsschule Rostock;12.130731;54.089026;;;0;
+130030000000;way/611417420;Hundertwasser Gesamtschule;12.058762;54.156442;;;0;
+130030000000;way/34324555;Hundertwasser-Gesamtschule Rostock;12.058608;54.156424;Sternberger Straße;10;0;Rostock
+130030000000;node/1123344817;IBB | Institut für Berufliche Bildung AG;12.137771;54.092157;Strandstraße;25;0;Rostock
+130030000000;node/7437528949;"IGS ""Baltic Schule""";12.141387;54.115534;;;0;
+130030000000;way/402355834;Innerstädtisches Gymnasium | ISG;12.128440;54.080744;;;0;
+130030000000;way/33842748;JENAPLANSCHULE Rostock;12.143073;54.077960;Blücherstraße;42;0;Rostock
+130030000000;way/33895756;JENAPLANSCHULE Rostock;12.142850;54.084270;Lindenstraße;3a;0;Rostock
+130030000000;way/235955095;Kinderkunstakademie Rostock - Freie private Grundschule;12.142380;54.077752;Blücherstraße;42;1;Rostock
+130030000000;node/1618682782;"Konservatorium ""Rudolf Wagner-Régeny""";12.136520;54.086642;Wallstraße;1;0;Rostock
+130030000000;way/139718756;Kooperative Gesamtschule Südstadt | KGS;12.127722;54.074532;Erich-Schlesinger-Straße;37 a;0;Rostock
+130030000000;way/204802449;Kooperative Gesamtschule Südstadt | KGS;12.127483;54.073180;Mendelejewstraße;12a;0;Rostock
+130030000000;node/1737161598;Krusensternschule Rostock;12.069956;54.132654;Stephan-Jantzen-Ring;6;0;Rostock
+130030000000;way/34008975;Küstenschule;12.140246;54.116146;Pablo-Picasso-Straße;45;0;Rostock
+130030000000;way/292109320;Michaelschule;12.158703;54.096173;;;0;
+130030000000;way/1119405311;Musikgymnasium Käthe Kollwitz | MGKK;12.163425;54.103462;;;0;
+130030000000;way/34949797;Musikgymnasium Käthe Kollwitz Haus 2;12.159926;54.103982;Gutenbergstraße;79a;0;Rostock
+130030000000;node/679063567;Nordlicht Schule;12.059261;54.146915;;;0;
+130030000000;way/34956299;Paul Friedrich Scheel Schule;12.123988;54.063032;;;0;
+130030000000;way/289017378;Privatschule Universitas;12.123704;54.091138;Patriotischer Weg;120;0;Rostock
+130030000000;node/2968158250;Pädagogisches Kolleg Rostock GmbH | PKR;12.115554;54.091365;Lohmühlenweg;1;0;Rostock
+130030000000;relation/2209122;"Regionale Schule ""Otto Lilienthal""";12.142323;54.111656;Bertha-von-Suttner-Ring;1a;0;Rostock
+130030000000;node/365930098;Rock und Pop Schule;12.079358;54.109563;An der Jägerbäk;2;0;Rostock
+130030000000;way/34324482;Rudolf-Tarnow-Grundschule;12.059037;54.147247;Ratzeburger Straße;9;1;Rostock
+130030000000;way/102168059;SchulCampus Rostock Evershagen;12.056252;54.125390;;;0;
+130030000000;way/34413529;Schulcampus Haus 1 und 2;12.056605;54.125507;;;0;
+130030000000;way/34413232;Schulcampus Haus 3;12.055602;54.125149;Thomas-Morus-Straße;3;0;Rostock
+130030000000;node/7499346974;Schule am Schwanenteich;12.087190;54.095633;Kuphalstraße;78;1;Rostock
+130030000000;relation/5989077;Schule zur individuellen Lebensbewältigung Rostock;12.055084;54.136001;Helsinkier Straße;20;0;Rostock
+130030000000;node/13326961120;Schulungszentrum;12.125070;54.075020;;;0;
+130030000000;relation/2046451;Schulzentrum Semmelweisstraße | Paul-Friedrich-Scheel Schule mit Grundschulteil Tychsen;12.124423;54.063300;Semmelweisstraße;3;0;Rostock
+130030000000;way/134016553;St.-Georg-Grundschule;12.128683;54.083324;;;1;
+130030000000;way/34384187;Störtebekerschule;12.078804;54.150605;Taklerring;43;0;Rostock
+130030000000;way/586215300;Türmchenschule | Grundschule Reutershagen;12.082124;54.099243;;;0;
+130030000000;way/34070058;Waldorfschule;12.122915;54.084404;Feldstraße;48a;0;Rostock
+130030000000;way/1302527893;Werkstattschule in Rostock | WiR;12.111806;54.069415;;;0;
+130030000000;way/468669272;Werner-Lindemann-Grundschule;12.108950;54.091173;Elisabethstraße;27;1;Rostock
+130030000000;way/34384268;bunta;12.071887;54.145135;Bootsbauerweg;1;0;Rostock
+130040000000;node/7651392185;Abendgymnasium Schwerin;11.408772;53.626709;;;0;
+130040000000;relation/1348799;Albert-Schweitzer-Schule;11.469986;53.591704;;;0;
+130040000000;way/1358179639;Albert-Schweitzer-Schule;11.470064;53.593009;;;0;
+130040000000;way/92669208;Astrid-Lindgren-Schule;11.447890;53.598979;Tallinner Straße;4-6;0;Schwerin
+130040000000;relation/1350807;Bertolt-Brecht-Gesamtschule;11.431247;53.605329;Von-Stauffenberg-Straße;68;0;Schwerin
+130040000000;way/1132960957;Berufliche Schule Wirtschaft & Verwaltung | BSWV Schwerin | BSWV;11.402807;53.636190;;;0;
+130040000000;node/11189834914;Berufliche Schule der Landeshauptstadt Schwerin Gesundheit und Sozialwesen;11.408858;53.629167;Lübecker Straße;15;0;Schwerin
+130040000000;way/676629826;Designschule Schwerin;11.421296;53.634028;Bergstraße;38;0;Schwerin
+130040000000;way/1132961666;Erich-Weinert-Schule;11.399387;53.629830;;;0;
+130040000000;way/692068805;Freie Waldorfschule;11.434439;53.613034;;;0;
+130040000000;way/597923383;Friedensschule;11.403261;53.631168;;;0;
+130040000000;way/51200140;Goethe-Gymnasium;11.392435;53.637056;;;0;
+130040000000;way/1547878109;"Grundschule ""Europaschule John Brinkmann""";11.390118;53.636619;;;1;
+130040000000;way/90238424;"Grundschule ""Friedensschule"" (Ausweichquartier bis 205/26)";11.391108;53.636239;Willi-Bredel-Straße;17;1;Schwerin
+130040000000;way/1133100481;Grundschule Fritz-Reuter;11.403533;53.627506;;;1;
+130040000000;way/601999670;Grundschule Lankow;11.363827;53.650231;Rahlstedter Straße;3b;1;Schwerin
+130040000000;relation/2903942;Grundschule Lankow - V-E Klassen;11.366549;53.653853;Flensburger Straße;22;1;Schwerin
+130040000000;way/598188336;Grundschule Schweriner Nordlichter;11.422241;53.640822;;;1;
+130040000000;node/9167685181;Grundschule im Campus am Turm;11.464790;53.592032;Hamburger Allee;124;1;Schwerin
+130040000000;way/186985483;Gymnasium Fridericianum;11.408763;53.627073;;;0;
+130040000000;way/25538538;Gymnasium Fridericianum Schwerin | Lyzeum;11.408831;53.627030;Goethestraße;74;0;Schwerin
+130040000000;way/88141156;Gymnasium Neumühler Schule;11.394202;53.591399;Friedrich-Schlie-Straße;16;0;Schwerin
+130040000000;way/1133098784;Heinrich-Heine Schule;11.421063;53.631746;;;0;
+130040000000;relation/1351077;"Integrierten Gesamtschule ""Bertolt Brecht"" | IGS ""Bertolt Brecht"" | Brechtschule";11.438661;53.600099;Andrej-Sacharow-Straße;75;0;Schwerin
+130040000000;way/1568010617;Klinikschule | Schule für Kranke;11.409776;53.654123;Dr.-Georg-Benjamin-Straße;1;0;Schwerin
+130040000000;relation/21129861;Mecklenburgisches Förderzentrum für Körperbehinderte;11.361195;53.650507;Ratzeburger Straße;31;0;Schwerin
+130040000000;way/131723924;Montessorischule - Evangelische Integrative Schule;11.406880;53.620827;;;0;
+130040000000;way/90829995;Neumühler Schule Schwerin;11.374553;53.633218;Am Treppenberg;44;0;Schwerin
+130040000000;way/196845733;Niels-Stensen-Schule Grundschule;11.405873;53.623745;Feldstraße;1;1;Schwerin
+130040000000;way/93958685;Niels-Stensen-Schule Grundschule;11.405889;53.623707;Feldstraße;1;1;Schwerin
+130040000000;way/93958665;Niels-Stensen-Schule, Regionale Schule und Gymnasium;11.405385;53.623707;Feldstraße;1;0;Schwerin
+130040000000;way/827164029;Nils-Holgersson-Grundschule;11.430911;53.601988;Friedrich-Engels-Straße;35;1;Schwerin
+130040000000;way/92663894;Pädagogium;11.462541;53.596636;Mendelejewstraße;25;0;Schwerin
+130040000000;way/601999669;Regionale Schule Werner-von-Siemens;11.364436;53.649964;Rahlstedter Straße;3a;0;Schwerin
+130040000000;way/1132960118;Regionales Berufliches Bildungszentrum der Landeshauptstadt Schwerin - Gesundheit und Sozialwesen;11.410158;53.639793;;;0;
+130040000000;way/1506004115;Regionales Berufliches Bildungszentrum der Landeshauptstadt Schwerin - Technik | RBB Technik | BS Technik;11.367087;53.645412;;;0;
+130040000000;node/7077363000;Rettungsdienstschule Schwerin;11.389086;53.572831;;;0;
+130040000000;way/1362565858;Schweriner Haus des Lernens;11.422776;53.643334;;;0;
+130040000000;way/683578346;Sportgymnasium;11.390075;53.625512;;;0;
+130040000000;way/1543230584;Weinbergschule;11.372036;53.649521;;;0;
+130040000000;way/51200137;Weststadt-Campus;11.389865;53.636579;;;0;
+130040000000;way/1537204389;ecolea - Internationale Grundschule;11.351684;53.645514;;;1;
+130040000000;way/223242242;ecolea - Internationale Schule Schwerin;11.417200;53.636118;Schelfstraße;1;0;Schwerin
+130040000000;way/96680531;ecolea Schwerin;11.377611;53.644883;Lankower Straße;9;0;Schwerin
+130040000000;relation/1316088;ecolea Schwerin Grundschule;11.363473;53.651537;Ratzeburger Straße;32b;1;Schwerin
+130710027027;way/1298525007;Regionale Schule Dargun;12.852589;53.902806;;;0;
+130710029029;way/770939258;Berufliche Schulen;13.065755;53.902776;;;0;
+130710029029;way/390395641;Fritz-Reuter-Schule | Rote Schule;13.038581;53.905999;;;0;
+130710029029;way/453090176;Goethe-Gymnasium;13.054158;53.907349;An der Mühle;7;0;Demmin
+130710029029;node/7611879021;Heinrich Zille - Schule;13.033979;53.906285;Am Klinkenberg;2;0;Demmin
+130710029029;way/147238734;Heinrich-Zille-Schule (Haus II);13.031594;53.906985;;;0;
+130710029029;way/145346001;Internat;13.065098;53.902433;Saarstraße;22;0;Demmin
+130710029029;way/1038125477;Pestalozzi-Schule;13.051264;53.903828;Schützenstraße;1;0;Demmin
+130710029029;way/770939257;Schule an den Tannen;13.065788;53.904169;;;0;
+130710033033;way/158356598;Hans-Fallada-Schule Feldberg | Regionale Schule mit Grundschule Hans Fallada;13.436479;53.331492;Bahnhofstraße;5;0;Feldberger Seenlandschaft
+130710107107;way/158898956;Albert-Einstein-Gymnasium;13.268144;53.566385;Demminer Straße;42;0;Neubrandenburg
+130710107107;way/498036571;BIP Kreativitätsgrundschule und Hort;13.281032;53.561126;Johannesstraße;18;1;Neubrandenburg
+130710107107;way/471169027;Berufliche Schule MSE | Berufliche Schule des Landkreises Mecklenburgische Seenplatte | Berufsschule Neubrandenburg;13.283566;53.563194;Sponholzer Straße;18;0;Neubrandenburg
+130710107107;way/321157435;Berufliche Schule für Wirtschaft und Verwaltung;13.284333;53.579694;;;0;
+130710107107;way/469221613;Ev. Schule St. Marien | Evangelische Schule St. Marien - Christliche Gemeinschaftsschule;13.261573;53.551960;Neustrelitzer Straße;6;0;Neubrandenburg
+130710107107;way/529154153;Ev. Schule St. Marien | Evangelische Schule St. Marien - Christliche Gemeinschaftsschule;13.259654;53.554545;Schulstraße;3 a;1;Neubrandenburg
+130710107107;way/1567778422;Grundschule Datzeberg | GS Datzeberg;13.280532;53.576294;Max-Adrion-Straße;1;1;Neubrandenburg
+130710107107;way/737016101;"Grundschule Mitte ""Uns Hüsing""";13.269223;53.557023;Katharinenstraße;1;1;Neubrandenburg
+130710107107;way/573293056;Grundschule Nord | Grundschule Nord am Reitbahnsee;13.259813;53.569447;Hufeisenstraße;1;1;Neubrandenburg
+130710107107;way/314288348;"Grundschule Ost ""Hans Christian Andersen""";13.300794;53.549917;Robert-Koch-Straße;52;1;Neubrandenburg
+130710107107;way/469177408;Grundschule Süd | Grundschule Süd Neubrandenburg | 15. Grundschule;13.269299;53.546890;Seelenbinderstraße;1;1;Neubrandenburg
+130710107107;way/468364400;"Grundschule West ""Am See""";13.244590;53.555585;Dükerweg;2;1;Neubrandenburg
+130710107107;way/469181599;"IGS ""Vier Tore"" | Integrierte Gesamtschule Neubrandenburg „Vier Tore“";13.268850;53.547109;Geschwister-Scholl-Straße;14;0;Neubrandenburg
+130710107107;way/360690379;"Kooperative Gesamtschule ""Stella""";13.250947;53.562425;Robert-Blum-Straße;30;0;Neubrandenburg
+130710107107;way/215286716;Kranichschule | Kranichschule - Förderschule mit dem Schwerpunkt geistige Entwicklung | Kranichschule Neubrandenburg;13.254827;53.565132;;;0;
+130710107107;way/798091256;Kreismusikschule Kon.centus;13.269751;53.555033;Ziegelbergstraße;5a;0;Neubrandenburg
+130710107107;way/283346736;Lessing-Gymnasium | Gotthold-Ephraim-Lessing-Gymnasium Neubrandenburg;13.256451;53.553378;Lessingstraße;1;0;Neubrandenburg
+130710107107;way/469215556;Pestalozzischule | Pestalozzischule - Schule mit dem Förderschwerpunkt Lernen sowie emotionale und soziale Entwicklung;13.269534;53.555639;Ziegelbergstraße;27;0;Neubrandenburg
+130710107107;way/787298097;Regionale Schule Am Lindetal | Regionale Schule Ost;13.295668;53.550837;Kopernikusstraße;4;0;Neubrandenburg
+130710107107;way/737016178;"Regionale Schule Mitte ""Fritz Reuter""";13.269245;53.556568;Katharinenstraße;1;0;Neubrandenburg
+130710107107;way/158899030;Regionalschule Nord;13.259781;53.568950;Traberallee;18;0;Neubrandenburg
+130710107107;way/158898961;"Sonderpädagogischer Hort ""Regenbogen""";13.255942;53.568615;Hufeisenstraße;31;0;Neubrandenburg
+130710107107;way/467976633;Sportgymnasium Neubrandenburg;13.257765;53.550999;Schwedenstraße;22;0;Neubrandenburg
+130710107107;way/565532380;das andere Gymnasium;13.254651;53.564382;Bertolt-Brecht-Straße;1b;0;Neubrandenburg
+130710107107;way/360690418;Überregionales Förderzentrum | Überregionales Förderzentrum mit dem Förderschwerpunkt körperlich-motorische Entwicklung;13.248671;53.561986;Robert-Blum-Straße;36;0;
+130710110110;way/150972772;Berufliche Schule MSP | Regionales Berufliches Bildungszentrum Neustrelitz | RBB Neustrelitz;13.095170;53.334300;Hittenkoferstraße;28;0;Neustrelitz
+130710110110;way/824704953;Evangelische Grundschule Neustrelitz;13.072944;53.363796;Carlstraße;9;1;Neustrelitz
+130710110110;way/1255785332;Grundschule Daniel Sanders | GS Sanders;13.095504;53.332386;Bachstraße;9;1;Neustrelitz
+130710110110;way/459233215;Grundschule Kiefernheide | Europaschule Kiefernheide | GS Kiefernheide;13.092616;53.356532;Pestalozzistraße;6;1;Neustrelitz
+130710110110;way/589844019;Grundschule Sandberg;13.063761;53.369219;Sandberg;48;1;Neustrelitz
+130710110110;way/325468154;Gymnasium Carolinum;13.069400;53.365046;Louisenstraße;30;0;Neustrelitz
+130710110110;way/147260793;IGS Walter Karbe | Integrierte Gesamtschule Walter Karbe Neustrelitz;13.083398;53.354039;Lessingstraße;27;0;Neustrelitz
+130710110110;way/346013300;Jawaharlal-Nehru-Schule | Regionalschule Jawaharlal Nehru | Nehru Schule;13.066595;53.358484;Tiergartenstraße;32;0;Neustrelitz
+130710110110;way/1168583973;Kinder- und Jugendkunstschule Neustrelitz;13.061291;53.362057;Schloßstraße;2;0;Neustrelitz
+130710110110;way/1228949156;Tom-Mutters-Schule | Tom Mutters Schule;13.085686;53.357061;Höhenstraße;51;0;Neustrelitz
+130710156156;way/104506897;Arche Schule - Evangelische Grundschule mit Orientierungsstufe;12.687304;53.518237;Güstrower Straße;5;1;Waren (Müritz)
+130710156156;way/670980283;Berufliche Schule Müritz;12.646912;53.521690;;;0;
+130710156156;node/2931355374;Europäische Akademie;12.625870;53.515106;;;0;
+130710156156;way/1027523883;"Grundschule ""Käthe Kollwitz""";12.665484;53.521510;Geschwister-Scholl-Straße;31;1;Waren (Müritz)
+130710156156;way/673479593;Grundschule Am Papenberg;12.699328;53.511859;;;1;
+130710156156;way/671314974;Regionale Schule;12.669360;53.522015;Friedrich-Engels-Platz;10;0;Waren (Müritz)
+130710156156;way/673479578;"Regionale Schule ""Friedrich-Dethloff"" | Regionale Schule Friedrich-Dethloff";12.696716;53.510705;Kirschenweg;2;0;Waren (Müritz)
+130710156156;way/260883960;Richard-Wossidlo-Gymnasium Waren (Müritz);12.688657;53.517148;Güstrower Straße;11;0;Waren (Müritz)
+130710156156;way/672382333;"Sonderpädagogisches Förderzentrum ""Pestalozzi""";12.674535;53.517348;Karl-Liebknecht-Straße;8;0;Waren (Müritz)
+130715151128;way/1109762787;Grundchule Sarow;13.103672;53.796660;;;0;
+130715151131;node/4475892297;Grundschule Schönfeld;12.958226;53.853661;Dorfstraße;23;1;Schönfeld
+130715152035;way/220396967;"Grundschule ""Am Wall"" Friedland";13.552433;53.667400;Wollweberstraße;59;1;Friedland
+130715153092;node/3890828346;Benjamin-Schule;12.699149;53.752072;Schloßstraße;6;0;Malchin
+130715153092;way/936611068;Fritz-Greve-Gymnasium;12.751353;53.737849;;;0;
+130715153092;way/1424253102;Lindenschule | Förderzentrum Lindenschule | Förderschule Malchin;12.762255;53.736733;Lindenstraße;6;0;Malchin
+130715153092;way/586079695;Pestalozzi-Grundschule Malchin | Pestalozzi Grundschule Malchin;12.758006;53.739805;Schulplatz;3-4;1;Malchin
+130715153092;way/556142159;Regionale Schule Siegfried Marcus | Regionale Schule Siegfried Marcus Malchin | Marcus Schule;12.753685;53.739834;Fritz-Reuter-Platz;8a;0;Malchin
+130715153092;way/453488932;Regionales Berufliches Bildungszentrum;12.751304;53.733597;Basedower Straße;74;0;Malchin
+130715154093;way/388845676;Berufliche Schule zur Integration schulpflichtiger Jugendlicher;12.420877;53.506739;Teterower Chaussee;5;0;Malchow
+130715154093;way/813655397;Fleesenseeschule;12.407922;53.470987;;;0;
+130715154093;way/95978284;Goethe-Schule;12.423729;53.474563;;;0;
+130715155099;way/28140396;Grundschule Mirow;12.820384;53.276997;Leussower Weg;9a;1;Mirow
+130715155159;node/278617633;Regionale Schule mit Grundschule Wesenberg;12.969290;53.286839;;;1;
+130715155167;way/727154683;Waldorfschule Seewalde;12.932459;53.226313;;;0;
+130715156011;way/387384754;"Schule und Grundschule ""Am Kirschgarten""";13.266347;53.406059;;;1;
+130715156075;way/787767297;"Grundschule ""Naturschule MSE"" | Freie Naturschule Mecklenburgische Seenplatte | Grundschule Naturschule MSE";13.051823;53.447253;Peckatel;46;1;Klein Vielen
+130715157111;way/456168043;"Grundschule Neverin ""Zum Wasserturm""";13.333175;53.621229;Dorfstraße;30;1;Neverin
+130715158101;way/1432716933;Evangelische Grundschule Möllenhagen;12.927283;53.527311;Neue Straße;31;1;Möllenhagen
+130715158101;way/1124572788;Heinrich Schliemann;12.931584;53.528431;Am Markt;10;0;Möllenhagen
+130715158115;way/464804430;"Regionale Schule mit Grundschule ""Johann-Heinrich-Voss"" Penzlin";13.087378;53.506294;Hirtenstraße;12-14;1;Penzlin
+130715158115;way/464804938;"Regionale Schule mit Grundschule ""Johann-Heinrich-Voss"" Penzlin";13.086065;53.506186;Hirtenstraße;12-14;1;Penzlin
+130715159023;way/1477266148;Grundschule Dambeck | Freie Grundschule Dambeck;12.503193;53.360261;Bahnhofstraße;10;1;Bütow
+130715159122;way/23543281;Grundschule Rechlin;12.720026;53.332974;;;1;
+130715159122;way/974466996;Regionale Schule Rechlin;12.723578;53.329856;Neuer Markt;28;0;Rechlin
+130715159124;way/938855459;Grundschule Röbel;12.600883;53.381753;;;1;
+130715159124;way/1025818361;Schulcampus Röbel/Müritz;12.603153;53.374554;Gotthunskamp;13;0;Röbel/Müritz
+130715159137;way/57391407;Müritz-Schule Sietow;12.559060;53.445363;Neubaustraße;14;0;Sietow
+130715159175;node/890968503;Burgschule Wredenhagen;12.520009;53.289401;;;1;
+130715160071;way/760191537;"Grundschule ""Uns lütt Schaul"" Kargow";12.783974;53.506630;;;1;
+130715160103;way/159143565;Grundschule Moltzow;12.576913;53.628876;Schulstraße;22;1;Moltzow
+130715160144;way/1228337482;Internatsgymnasium Schloss Torgelow;12.774544;53.560184;;;0;
+130715160144;way/72079314;Torgelow;12.775841;53.560306;;;0;
+130715161021;way/742722151;Grundschule Kletterrose;13.319358;53.493030;Klüschenbergstraße;17;1;Burg Stargard
+130715161021;way/742722153;Regionale Schule Burg Stargard;13.318130;53.493046;Klüschenbergstraße;13;0;Burg Stargard
+130715161055;way/329185349;die andere Grundschule | Die andere Grundschule;13.222882;53.473327;Stargarder Straße;44;1;Groß Nemerow
+130715162127;way/732917658;Bildungscampus Rosenow | Grundschule Rosenow;13.033998;53.630753;Schulstraße;2;0;Rosenow
+130715162142;way/132956418;Fritz-Reuter-Grundschule;12.906681;53.699016;Goethestraße;14;1;Stavenhagen
+130715162142;way/132956429;Fritz-Reuter-Grundschule;12.906371;53.698996;;;1;
+130715162142;way/128876101;Haus II;12.899362;53.695895;Straße des Friedens;2;0;Stavenhagen
+130715162142;way/132936582;KGS Stavenhagen | Gesamtshule Stavenhagen;12.899124;53.696391;Straße am Wasserturm;1;0;Stavenhagen
+130715163004;way/1026539279;"Grundschule ""Am Klosterberg""";13.250394;53.696739;Karlsplatz;7;1;Altentreptow
+130715163004;way/1026123195;KGS Altentreptow | Kooperative Gesamtschule Altentreptow;13.246794;53.685521;Pestalozzistraße;1;0;Altentreptow
+130715163146;way/1244219884;Schule Tützpatz | Regionale Schule mit Grundschule Tützpatz;13.141991;53.725170;Waldstraße;6;0;Tützpatz
+130715164054;way/285382763;Grundschule „Pappelhain“ Holzendorf;13.571435;53.533967;Schulstraße;11;1;Groß Miltzow
+130715164164;way/561305914;"Regionalen Schule mit Grundschule ""W.Höcker"" Woldegk";13.580593;53.458210;Wollweberstraße;27;1;Woldegk
+130720006006;way/88818043;Berufliche Schule für Hauswirtschaft und Ernährung;11.893390;54.100964;Stülower Weg;2;0;Bad Doberan
+130720006006;way/69851496;Christliche Münster Schule;11.907291;54.113061;Thünenstraße;18;0;Bad Doberan
+130720006006;way/72518656;Friderico-Francisceum Gymnasium | Goetheschule;11.904299;54.104387;Alexandrinenplatz;11;0;Bad Doberan
+130720006006;way/85810860;"Förderschule ""Am Kellerswald""";11.888348;54.110086;Bollhäger Weg;2;0;Bad Doberan
+130720006006;way/88817972;"Kreismusikschule ""Friedrich von Flotow""";11.892689;54.099607;Stülower Weg;2a;0;Bad Doberan
+130720006006;way/87898968;Lessing Grundschule;11.904518;54.107511;;;1;
+130720006006;node/6952610113;Regenbogenschule;11.916735;54.104013;Ehm Welk-Straße;26;0;Bad Doberan
+130720006006;way/85810854;Regenbogenschule;11.916609;54.103956;;;0;
+130720006006;way/85810843;"Regionale Schule ""Am Kamp""";11.904309;54.107586;Beethovenstraße;1;0;Bad Doberan
+130720006006;way/85810866;Regionale Schule Buchenberg;11.917687;54.103245;Ehm Welk-Straße;25;0;Bad Doberan
+130720006006;way/85810851;"Regionalschule ""Am Kamp""";11.903809;54.107425;;;0;
+130720029029;way/713749581;Evangelische Grundschule mit Hort;12.194428;54.008316;Kreuzweg;6;1;Dummerstorf
+130720029029;way/106508179;Regionale Schule Dummerstorf;12.232683;54.014752;Am Feldrain;16;0;Dummerstorf
+130720036036;way/1289336405;Ostseegrundschule und Greenhouse School;12.247126;54.251073;;;1;
+130720043043;way/1235151924;Anne-Frank-Schule;12.176526;53.773751;;;0;
+130720043043;way/1237331320;Freie Schule;12.181323;53.782741;;;0;
+130720043043;node/7306420376;Freie Schule Güstrow;12.180753;53.782243;;;0;
+130720043043;way/167235033;Fritz-Reuter-Schule;12.191116;53.804344;;;0;
+130720043043;way/1249072777;Regionale Schule Thomas Müntzer;12.190904;53.803684;;;0;
+130720043043;way/1249112208;Regionales Beruflliches Bildungszentrum;12.223663;53.800770;;;0;
+130720043043;way/1281263002;Schule am Hasenwald;12.168647;53.798837;;;0;
+130720043043;way/46953973;Schule am Inselsee;12.180633;53.774113;;;0;
+130720043043;way/167035334;Schule an der Ahornpromenade;12.192709;53.807140;;;0;
+130720043043;way/38608427;ecolea Internationale Schule Güstrow;12.179994;53.789240;Plauer Straße;81;0;Güstrow
+130720058058;way/131892868;Grundschule Kröpelin;11.800100;54.067458;Schulstraße;1;1;Kröpelin
+130720060060;node/7423853108;Fritz-Reuter-Grundschule;11.733661;54.148851;;;1;
+130720060060;way/360632628;Schulzentrum Kühlungsborn;11.733324;54.147204;Neue Reihe;73a;0;Kühlungsborn
+130720060060;way/360632818;Schulzentrum Kühlungsborn;11.733560;54.146899;;;0;
+130720074074;way/240470314;"Regionale Schule ""Heinrich Schliemann""";11.670960;54.028695;Panzower Weg;38;0;Neubukow
+130720074074;way/1296748760;ehem. Grundschule am Hellbach;11.669675;54.026991;;;1;
+130720091091;node/1667177651;Agrobiotechnikum;12.337517;54.070066;Thünenplatz;1;0;Sanitz
+130720091091;way/157506853;Grundschule und Gymnasium Sanitz;12.371688;54.072519;Groß Lüsewitzer Weg;4;1;Sanitz
+130720091091;node/331350262;Jagdschule;12.372829;54.074733;;;0;
+130720091091;node/9034732328;Regionale Schule;12.373991;54.073534;John-Brinckman-Straße;16;0;Sanitz
+130720093093;way/98584338;Regionalschule Satow;11.892549;53.993718;;;0;
+130720106106;way/91516420;Europaschule Gymnasium Teterow;12.561940;53.776056;Constantin-Kirchhoff-Straße;6;0;Teterow
+130720106106;way/93268670;Europaschule Gymnasium Teterow;12.560651;53.775479;;;0;
+130720106106;way/91932560;Ganztagsschule;12.583521;53.773204;Straße der Freundschaft;5;0;Teterow
+130720106106;way/92530849;Grundschule Teterow;12.570056;53.773918;Schulkamp;5;1;Teterow
+130725251007;way/27443752;Grundschule;11.981963;54.077623;Rostocker Straße;22;1;Bartenshagen-Parkentin
+130725251017;way/121205379;Conventer Schule;11.939105;54.139345;;;0;
+130725252013;way/1376161380;Regionale Schule mit Grundschule Bernitt;11.894427;53.903378;;;1;
+130725252020;way/994074904;Förderschule Bützow | Schule mit dem Förderschwerpunkt Lernen;11.960387;53.843590;Dr.-Winckler-Straße;;0;Bützow
+130725252020;way/994074903;Geschwister-Scholl-Gymnasium | Gymnasium Bützow;11.958898;53.844653;Dr.-Winckler-Straße;1;0;Bützow
+130725252020;way/111762804;Grundschule und Freizeithaus am Schlossplatz;11.977513;53.846848;Schloßplatz;3;1;Bützow
+130725252020;way/942927415;Heilpädagogisches Zentrum;11.983049;53.849984;;;0;
+130725252020;way/1552903814;"Regionale Schule ""Käthe Kollwitz""";11.990904;53.834306;Vierburgweg;20;0;Bützow
+130725252020;way/1552903815;"Regionale Schule ""Käthe Kollwitz""";11.989534;53.833803;Vierburgweg;20;0;Bützow
+130725252020;way/111857848;Schule am Wasserturm;11.962992;53.845185;Karl-Marx-Straße;30;0;Bützow
+130725252114;way/951296775;Grundschule Warnow;11.878469;53.786921;;;1;
+130725253108;way/290352859;Grundschule an der Carbäk;12.297382;54.077763;An der Schule;32;1;Broderstorf
+130725254004;way/133612747;Waldorfschule Lüchow;12.698099;53.905175;;;0;
+130725254035;way/189069785;Warbel-Schule;12.702674;53.972536;Schützenplatz;10;0;
+130725255069;way/331033646;Grundschule Lüssow;12.140764;53.843501;;;1;
+130725255073;way/230532883;Regionale Schule Zehna;12.216256;53.761562;;;0;
+130725255119;way/261608077;Regionale Schule mit Grundschule;12.133198;53.716310;Dorfstraße;49;1;Zehna
+130725256056;way/26935219;Naturpark-Schule Krakow am See;12.272499;53.647238;;;0;
+130725256059;node/7273779153;Jagdschule Falkenhorst;12.348284;53.667235;Wilsener Straße;7;0;Kuchelmiß
+130725256063;way/110804390;Johann-Pogge-Schule;12.390621;53.757073;;;0;
+130725256063;way/514468841;Johannes-Schule;12.429279;53.681151;;;0;
+130725257062;way/405800436;Grundschule am Schmooksberg;12.361651;53.861179;Karl-Hawermann-Straße;12b;1;Laage
+130725257062;way/229057604;RecknitzCampus Laage;12.347916;53.921889;Schulstraße;13;0;Laage
+130725258040;node/1471212357;Linden Schule;12.494649;53.754017;;;0;
+130725258041;node/3765496660;Grundschule Matgendorf;12.500198;53.861015;;;1;
+130725258049;node/3765465728;Regionaleschule Jördenstorf;12.619382;53.876677;;;0;
+130725259085;node/540268639;Freie Schule Rerik;11.616680;54.105548;Kröpeliner Straße;5;0;Rerik
+130725259085;node/540268645;Goethe Grundschule Rerik;11.616508;54.105280;;;1;
+130725260012;way/106081458;Grundschule Bentwisch;12.202286;54.114144;Stralsunder Straße;58;1;Bentwisch
+130725260015;way/727785014;Grundschule Blankenhagen;12.342967;54.170592;;;1;
+130725260088;way/117333896;De Likedeeler;12.243659;54.176316;;;0;
+130725260088;way/117330284;Europaschule Rövershagen | Gymnasium an der Rostocker Heide;12.238989;54.178154;;;0;
+130725261095;node/4512657502;Ausbildungs- und Umschulungs-Zentrum GmbH;12.100877;53.936306;Bützower Straße;63;0;Schwaan
+130725261095;way/107280928;Prof.-Franz-Bunke-Schule Schwaan;12.105163;53.938508;Rudolf-Breitscheid-Straße;16;0;Schwaan
+130725262021;node/7805629981;Storchenschule Cammin;12.352732;53.987643;Schulstraße;4;0;Cammin
+130725262105;way/421812915;Anne-Frank Haupt- und Realschule;12.458593;54.024658;;;0;
+130725263030;way/119292366;Grundschule Lichtenhagen-Dorf;12.032014;54.141812;Dorfstraße;40;1;Elmenhorst/Lichtenhagen
+130725263057;way/177837667;Regenbogenkinder-Grundschule;12.051321;54.056253;Schulweg;1d;1;Kritzmow
+130725263077;way/566776542;Warnowschule Papendorf;12.132250;54.034027;;;0;
+130730011011;way/1040368709;Grundschule Binz;13.591679;54.416030;;;1;
+130730011011;way/659495888;Regionale Schule Binz;13.600669;54.407547;Ringstraße;5;0;Binz
+130730035035;way/188050483;Grundschule Dr. Theodor Neubauer;13.042916;54.102675;Zum Rodelberg;2;1;Grimmen
+130730035035;way/456981706;Grundschule Friedrich Wilhelm Wander;13.046543;54.114404;Norderhinterstraße;12;1;Grimmen
+130730035035;way/1285826029;Gymnasium Grimmen;13.028162;54.105405;Anemonenweg;2;0;Grimmen
+130730035035;way/383816795;"Regionale Schule ""Robert Koch"" Grimmen";13.028970;54.113534;Straße der Befreiung;73;0;Grimmen
+130730035035;way/303347839;Sportgarten;13.043015;54.101004;;;0;
+130730055055;way/467936218;Grundschule Marlower Loris;12.564510;54.153291;;;1;
+130730070070;node/7051373206;Förderschule;13.479221;54.352459;Schulstraße;6;0;Putbus
+130730070070;way/173778686;Grundschule Boddenwind;13.484816;54.348467;;;1;
+130730080080;way/284687110;Berufliche Schule Sassnitz;13.619274;54.508650;;;0;
+130730080080;way/130112764;Grundschule Sassnitz;13.636028;54.514281;Schulstraße;5;1;Sassnitz
+130730080080;way/284681912;Nationalparkschule Grundschule Ostseeblick;13.613737;54.509999;;;1;
+130730080080;way/267369503;Regionale Schule Sassnitz;13.624779;54.512755;;;0;
+130730088088;node/8608464970;Akademie für Weiterbildung im Beruf GmbH;13.067111;54.329211;Heinrich-Heine-Ring;76;0;Stralsund
+130730088088;node/6604106698;Berufliche Schule;13.043247;54.303331;;;0;
+130730088088;way/39351976;Berufsförderungswerk Stralsund | BFW Stralsund;13.074419;54.336582;Große Parower Straße;133;0;Stralsund
+130730088088;way/119027671;Berufsschule - Abteilung Wirtschaft und Verwaltung;13.055377;54.322365;Heinrich-Heine-Ring;125;0;Stralsund
+130730088088;way/120345787;Berufsschulzentrum;13.031779;54.308875;Lindenallee;63;0;Stralsund
+130730088088;node/6604106697;Ernst von Haselberg-Schule;13.040602;54.300115;;;0;
+130730088088;way/518225950;Gerhart Hauptmann Schule;13.093478;54.311027;Frankenwall;25;0;Stralsund
+130730088088;way/120139704;Grone Bildungszentren MV gGmbH;13.074572;54.311014;Friedrich-List-Straße;6;0;Stralsund
+130730088088;node/13945537916;Grundschule Andershof;13.102946;54.280786;Greifswalder Chaussee;65A;1;Stralsund
+130730088088;way/1073121547;Hansa-Gymnasium;13.090040;54.318458;Fährwall;19;0;Stralsund
+130730088088;node/8608464965;IBB Weiter Mit Bildung;13.067324;54.329379;Heinrich-Heine-Ring;76;0;Stralsund
+130730088088;way/1211924690;IGS Grünthal;13.040999;54.308029;Grünthal;12;0;Stralsund
+130730088088;node/7245193453;Jona-Grundschule;13.102489;54.306417;Gartenstraße;12;1;Stralsund
+130730088088;way/118039799;Jona-Schule;13.101516;54.305531;Fritz-Reuter-Straße;40;1;Stralsund
+130730088088;node/7846440585;Juri-Gagarin-Schule;13.067893;54.324940;Wallensteinstraße;8;1;Stralsund
+130730088088;node/12558749408;"Montessori-Grundschule ""Lambert Steinwich""";13.078061;54.319232;An den Bleichen;27;1;Stralsund
+130730088088;way/118961585;"Regionale Schule ""Marie Curie""";13.059460;54.324786;Lion-Feuchtwanger-Straße;35;0;Stralsund
+130730088088;node/7931149700;Regionale Schule „Hermann Burmeister“;13.066630;54.303499;Jaromarstraße;10;0;Stralsund
+130730088088;way/120345958;Regionales Berufliches Bildungszentrum;13.031481;54.308482;Lübecker Allee;4;0;Stralsund
+130730088088;node/9572629517;Regionales Berufliches Bildungszentrum des Landkreises Vorpommern Rügen | RBB VR;13.123797;54.307156;Vilmer Weg;1;0;Stralsund
+130730088088;node/2593876833;Regionalschule Adolph Diesterweg;13.076503;54.329861;Rudolf-Virchow-Straße;23;0;Stralsund
+130730088088;node/7892406479;Schulzentrum am Sund | Goethe Gymnasium;13.099263;54.311504;Frankenhof;8;0;Stralsund
+130730088088;node/8608464962;Seminar Center Institut für Personalentwicklung;13.067457;54.329304;Heinrich-Heine-Ring;76;0;Stralsund
+130730088088;node/8608464972;ecolea;13.067191;54.329289;Heinrich-Heine-Ring;76;0;Stralsund
+130730089089;way/379721980;Grundschule Süderholz;13.163382;54.060508;Schulstraße;6;1;Süderholz
+130730089089;way/384599437;Hort der Grundschule Süderholz;13.164052;54.060467;Schulstraße;;1;Süderholz
+130730105105;way/399695793;Regionale Schule Zingst mit Grundschule;12.686447;54.434442;;;1;
+130735351005;way/196353135;Kranich-Grundschule;12.953444;54.354760;Stralsunder Straße;27;1;Altenpleen
+130735351068;node/349332056;Regionale Schule „An der Prohner Wiek“;13.021061;54.375867;Ringstraße;10;0;Prohn
+130735352009;way/168095730;Evangelische Schule;12.727870;54.367171;Turmstraße;1;0;Barth
+130735352009;way/167964916;"Förderschule ""Jan-Amos-Komensky""";12.695298;54.370405;;;0;
+130735352009;way/168096351;"Grundschule ""Friedrich Adolf Norbert""";12.723871;54.360419;Chausseestraße;21;1;Barth
+130735352009;way/167964915;Gymnasiales Schulzentrum Barth, Gymnasialteil;12.694799;54.370519;Uhlenflucht;5;0;Barth
+130735352009;way/124345358;Gymnasiales Schulzentrum Barth, Regionalschulteil;12.720057;54.352014;;;0;
+130735352025;node/679799719;Zivildienstschule Barth/Gutglück Verwaltung;12.654515;54.368951;;;0;
+130735352053;way/168104597;Thomas Müntzer Grundschule Lüdershagen;12.607679;54.302634;Dorfstraße;4;1;Lüdershagen
+130735352069;node/679799699;Bildungzentrum Barth/Gutglück;12.652352;54.369981;;;0;
+130735353010;way/289346807;Ernst-Moritz-Arndt-Gymnasium;13.427474;54.420812;;;0;
+130735353010;way/146982439;Grundschule Altstadt;13.423580;54.416544;;;1;
+130735353010;way/142286255;"Regionale Schule ""Am Grünen Berg""";13.420492;54.414466;;;0;
+130735353010;way/384015347;"Regionale Schule ""Am Rugard""";13.431869;54.425056;;;0;
+130735353010;way/142286322;"Sonderpädagogisches Förderzentrum ""Klaus Störtebeker""";13.421159;54.412546;;;0;
+130735353027;way/268066009;Regionale Schule Am Burgwall;13.351767;54.314030;Am Burgwall;7;0;Garz/Rügen
+130735354017;way/127970291;Grundschule;12.357405;54.292664;Strandstraße;4;1;Dierhagen
+130735354067;way/156988170;Unsere Darßer Schule;12.576114;54.446411;;;1;
+130735355096;way/124263627;Berufliche Schule des Landkreises NVP (Nebenstelle);12.814507;54.270349;Neubaustraße;7;0;Velgast
+130735355096;node/1346829016;Grundschule Velgast;12.812641;54.269257;;;1;
+130735356090;node/9766939147;Regionale Schule Reinberg;13.252450;54.216336;;;0;
+130735356090;relation/17309213;Schulzentrum Sundhagen;13.193897;54.197234;Reinberger Straße;15;0;Sundhagen
+130735357031;way/37733940;"Regionalen Schule ""Tom Beyer"" | Gerhart Hauptmann Schule";13.734994;54.343570;;;0;
+130735357084;node/10096258337;CJD Christophorusschule Rügen;13.687012;54.377754;;;0;
+130735357084;node/10096258338;Grundschule Sellin;13.686395;54.377909;;;1;
+130735357107;way/266804710;Grundschule Mönchgut;13.711564;54.303819;;;1;
+130735358060;way/197248816;Prof.-Gustav-Pflugradt-Regionalschule;12.928707;54.311050;Gartenstraße;86;0;Niepars
+130735359004;way/121122128;Regionale Schule „Windland“;13.346700;54.635145;Schulstraße;1;0;Altenkirchen
+130735359030;way/744310386;Freie Grundschule Glowe;13.478386;54.567625;Am Süßling;4;1;
+130735359078;way/39821280;Grundschule Sagard;13.549663;54.528188;Schulstraße;15;1;Sagard
+130735360007;way/1305558287;Dahlien-Grundschule Bad Sülze;12.648731;54.112998;Kastanienallee;7;1;Bad Sülze
+130735360007;node/718881760;Der Jagdprofi;12.664519;54.114374;Saline;7;0;Bad Sülze
+130735360015;node/664001647;Evangelische Schule Dettmannsdorf;12.527981;54.112936;Schulstraße;8;0;Dettmannsdorf
+130735360032;way/129301413;Grundschule Grammendorf;12.875718;54.031694;Dorfstraße;65;1;Grammendorf
+130735360093;way/1560187083;"Schule ""Recknitz-Trebeltal""";12.763062;54.089534;Karl-Worm-Straße;2;1;Tribsees
+130735361075;way/106745564;"Grundschule ""Theodor Bauermeister""";12.435019;54.240440;;;1;
+130735361075;way/127641436;Löwenzahn-Schule Damgarten;12.477085;54.252758;;;1;
+130735361075;way/126786499;"Regionale Schule ""Bernsteinschule""";12.414382;54.244332;Berliner Straße;13;0;Ribnitz-Damgarten
+130735361075;way/127641439;"Regionale Schule ""Rudolf Harbig""";12.476895;54.253528;;;0;
+130735361075;way/144002459;Richard-Wossidlo-Gymnasium;12.478292;54.253526;;;0;
+130735361075;relation/1717557;Rosenhofschule;12.411722;54.242477;Georg-Adolf-Demmler-Straße;19d;0;Ribnitz-Damgarten
+130735361075;way/126808012;bernsteinSchule;12.415441;54.243184;Georg-Adolf-Demmler-Straße;4;0;Ribnitz-Damgarten
+130735361075;way/127027399;bernsteinSchule | Mühlenbergschule;12.425739;54.240825;;;0;
+130735362021;way/285297537;Freie Schule Rügen;13.306808;54.399768;;;0;
+130735362028;way/58992722;Grundschule Gingst;13.254086;54.453796;;;1;
+130735362040;way/1189560767;Inselschule Hiddensee;13.104853;54.567161;;;0;
+130740026026;way/125161363;"Allgemeine Förderschule ""An den Linden""";11.195061;53.863907;Wismarsche Straße;124;0;Grevesmühlen
+130740026026;way/124758666;"Grundschule ""Fritz Reuter""";11.187589;53.862843;Kleine Alleestraße;44;1;Grevesmühlen
+130740026026;node/5376065129;Gymnasium am Tannenberg;11.182194;53.851348;Rehnaer Straße;51;0;Grevesmühlen
+130740026026;relation/1385517;Produktives Lernen;11.195673;53.865055;Ploggenseering;64;0;Grevesmühlen
+130740026026;way/125161283;"Regionale Schule ""Am Wasserturm""";11.197259;53.864612;Ploggenseering;68;0;Grevesmühlen
+130740035035;node/7440617725;Regionale Schule mit Grundschule Insel Poel;11.439196;54.001504;Straße der Jugend;5;1;Insel Poel
+130740087087;way/329624407;Bertolt-Brecht-Schule;11.440846;53.881130;Kapitänspromenade;25;0;Wismar
+130740087087;way/91974962;Berufsschulzentrum Nord | Berufliche Schule der Hansestadt Wismar und des Landkreises Nordwestmecklenburg;11.426480;53.896445;;;0;
+130740087087;way/91882272;Berufsschulzentrum Nord Standort Mozartstraße;11.416603;53.897533;;;0;
+130740087087;way/92022704;Evangelische Schule Robert Lansemann;11.473257;53.884403;Lenensruher Weg;28;0;Wismar
+130740087087;way/91518413;Freie Schule Wismar;11.423872;53.904410;;;0;
+130740087087;way/91845302;Fritz-Reuter-Schule;11.458788;53.888365;Dahlmannstraße;14;0;Wismar
+130740087087;way/95683699;Fritz-Reuter-Schule;11.434999;53.882483;Schiffbauerpromenade;3;0;Wismar
+130740087087;node/6951376285;Gerhard-Hauptmann-Gymnasium;11.445658;53.884447;Erich-Weinert-Promenade;6;0;Wismar
+130740087087;way/1509603161;Gerhart-Hauptmann-Gymnasium;11.455433;53.891364;;;0;
+130740087087;way/91582255;Geschwister-Scholl-Gymnasium | Große Stadtschule | GSG;11.466371;53.894123;Schulstraße;9/11;0;Wismar
+130740087087;way/329624409;Grundschule am Friedenshof;11.439891;53.880749;Hanns-Rothbarth-Straße;1a;1;Wismar
+130740087087;way/597003715;Hanse-Grundschule Wismar;11.445687;53.887064;Bürgermeister-Haupt-Straße;27;1;Wismar
+130740087087;way/91845327;"Integrierte Gesamtschule ""Johann Wolfgang von Goethe""";11.465828;53.889038;Bei der Klosterkirche;8;0;Wismar
+130740087087;way/91846706;Kreisvolkshochschule;11.457896;53.890422;;;0;
+130740087087;way/91523106;Ostsee-Schule Wismar;11.417351;53.903822;Bruno-Tesch-Straße;31;0;Wismar
+130740087087;way/1219078920;Rudolf-Tarnow-Schule;11.475232;53.902210;Tallinner Straße;1;0;Wismar
+130740087087;way/1375870032;Seeblick-Grundschule Wismar;11.426015;53.904342;Anton-Saefkow-Straße;9;1;Wismar
+130745451002;way/47219807;Regionale Schule mit Grundschule 'Am Schweriner See';11.472430;53.773351;;;1;
+130745451008;node/1882915309;Grundschule Bobitz;11.359384;53.801257;Schulstraße;27;1;Bobitz
+130745451008;node/10858793058;Hundezentrum Spiering;11.355478;53.806325;;;0;
+130745451019;way/90629204;Grundschule Dorf Mecklenburg;11.463970;53.845603;Karl-Marx-Straße;13;1;Dorf Mecklenburg
+130745451019;relation/12888415;"Verbundene Regionale Schule und Gymnasium ""Tisa von der Schulenburg""";11.464771;53.845396;;;0;
+130745451019;way/47295105;Verbundene Regionale Schule und Gymnasium'Tisa von der Schulenburg';11.464545;53.844280;Ernst-Thälmann-Straße;14;0;Dorf Mecklenburg
+130745451047;way/183795953;Grundschule Lübow;11.525065;53.851549;Dorfstraße;22;1;Lübow
+130745452021;relation/3565109;"Förderschule ""Pestalozzi"" Gadebusch";11.106787;53.695729;Agnes-Karll-Straße;6-8;0;Gadebusch
+130745452021;way/265911876;Gymnasium Gadebusch;11.105052;53.694543;Agnes-Karll-Straße;20;0;Gadebusch
+130745452021;relation/3582585;Heinrich-Heine-Schule (Grundschulteil);11.119414;53.701422;;;0;
+130745452021;relation/4087620;Heinrich-Heine-Schule (Grundschulteil);11.119458;53.701447;;;0;
+130745452021;way/265915362;Heinrich-Heine-Schule Gadebusch;11.104570;53.700723;;;0;
+130745452068;node/1987801096;Bildungszentrum Nordost;11.016965;53.692863;;;0;
+130745452068;node/1987801099;Grundschule Roggendorf;11.018279;53.694735;;;1;
+130745453022;way/34341808;Regionale Schule Proseken;11.366387;53.906530;Hauptstraße;18;0;Gägelow
+130745454010;node/829604707;Grundschule Boltenhagen;11.197922;53.987102;;;1;
+130745454037;way/256157739;"Grundschule ""Adolf Diesterweg""";11.041265;53.966493;Am Sportplatz;16;1;Kalkhorst
+130745454039;way/281528822;Regionale Schule Klütz;11.167094;53.963296;;;0;
+130745454089;way/338308752;Berufsschulzentrum Nord - Abteilung 3;11.371408;53.927368;Lindenstraße;16;0;Zierow
+130745455048;way/93251807;"Schule Lübstorf ""Werner Lindemann""";11.408569;53.729403;Bahnhofstraße;18;0;Lübstorf
+130745455050;way/261211156;Regionale Schule mit Grundschule Lützow;11.170620;53.652775;Pokrenter Straße;4;1;
+130745456007;way/925183443;Grundschule Dreveskirchen;11.538966;53.994831;;;1;
+130745456056;way/46968742;Am Wallberg;11.593576;53.945005;;;0;
+130745457057;way/1498546096;Grundschule Neukloster;11.693118;53.861320;Alte Gärtnerei;1;1;Neukloster
+130745457057;way/1546801832;Gymnasium Am Sonnenkamp;11.692669;53.862306;August-Bebel-Allee;9;0;Neukloster
+130745457057;way/175154856;Überregionales Förderzentrum SEHEN | Blindenschule;11.695076;53.862098;;;0;
+130745457057;way/96080827;Überregionales Förderzentrum Sehen Mecklenburg-Vorpommern;11.695438;53.862147;August-Bebel-Allee;7;0;Neukloster
+130745457084;way/141254706;Fritz-Reuter-Grundschule;11.705162;53.803277;Geschwister-Scholl-Straße;5;1;Warin
+130745457090;way/93502619;Dorfschule Wismarer Land;11.615798;53.862689;Dorfstraße Zurow;1;0;Zurow
+130745458013;way/266416747;Grundschule Carlow;10.936616;53.758946;Schulstraße;8;1;Carlow
+130745458065;way/264186456;"Regionale Schule mit Grundschule ""Käthe Kollwitz"" Rehna";11.058809;53.777387;;;1;
+130745459017;node/1986199087;Jagdschule;11.023100;53.897794;;;0;
+130745459017;way/400004135;Regionale Schule mit Grundschule Dassow;10.972621;53.911178;;;1;
+130745459049;node/1433009067;Grundschule Herrnburg;10.758189;53.840826;Gärtnereiweg;7;1;Lüdersdorf
+130745459049;node/1707744960;Regionale Schule Lüdersdorf;10.821598;53.827932;;;0;
+130745459074;node/1407421944;Ernst-Barlach-Gymnasium;10.925343;53.844801;;;0;
+130745459074;node/1400097770;Evangelisch inklusive Schule an der Maurine;10.934770;53.849456;Amtsstraße;1;0;Schönberg
+130745459074;way/156984268;Regionale Schule Schönberg | Schule Schönberg Regionale Schule mit Grundschule | Schule Schönberg;10.928184;53.856378;Dassower Straße;10;0;Schönberg
+130745459074;node/3988378157;"Schule mit dem Förderschwerpunkt Lernen ""Anne Frank""";10.922816;53.849806;Rudolf-Hartmann-Straße;13;0;Schönberg
+130750005005;way/143255835;Cothenius-Grundschule;13.691878;53.856195;;;1;
+130750005005;way/1355379834;Grundschule „Villa Kunterbunt“;13.684339;53.849290;;;1;
+130750005005;way/143269668;Kollwitzschule;13.689496;53.854377;Baustraße;56-58;0;Anklam
+130750005005;way/757885641;Lilienthal-Gymnasium Anklam;13.681118;53.852554;Leipziger Allee;22-25;0;Anklam
+130750005005;way/272436226;"Regionale Schule ""Friedrich Schiller""";13.699525;53.845444;Eichenweg;6;0;Anklam
+130750005005;way/1184136954;Regionale Schule Käthe Kollwitz;13.699638;53.846341;Mühlenstraße;8d;0;Anklam
+130750005005;node/10996647449;Sonderpädagogisches Förderzentrum Biberburg;13.697669;53.846355;Mühlenstraße;8c;0;
+130750039039;node/7679886826;Abc Bau Ausbildungszentrum der Bauwirtschaft Mecklenburg Vorpommern GmbH;13.372989;54.072892;Herrenhufenstraße;13;0;Greifswald
+130750039039;node/1786653665;Abendgymnasium „Wolfgang Koeppen“;13.381331;54.092871;Dietrich-Bonhoeffer-Platz;1;0;Greifswald
+130750039039;way/449871395;Alexander-von-Humboldt-Gymnasium | AvH;13.420353;54.082796;;;0;
+130750039039;node/11921786925;Berufsschule | Haus S;13.416230;54.085517;;;0;
+130750039039;node/752236485;BiG-Bildungszentrum;13.389242;54.086325;;;0;
+130750039039;way/208537303;Caspar-David-Friedrich-Schule;13.431660;54.091797;;;0;
+130750039039;way/450527438;Erich-Weinert-Grundschule;13.419710;54.083232;;;1;
+130750039039;way/590060975;Evangelisches Schulzentrum Martinschule - Grundschule;13.412457;54.081734;Loissiner Wende;5;1;Greifswald
+130750039039;way/583981229;Evangelisches Schulzentrum Martinschule - Integrierte Gesamtschule;13.408668;54.081288;Max-Planck-Straße;7;0;Greifswald
+130750039039;node/4874092242;Fachgymnasium;13.374406;54.080472;Siemensallee;5;0;Greifswald
+130750039039;way/88971706;Freie Waldorfschule Greifswald;13.398080;54.079078;Hans-Beimler-Straße;79-83;0;Greifswald
+130750039039;relation/11822982;Friedrich-Ludwig-Jahn-Gymnasium | Friedrich-Ludwig-Jahn-Gymnasium Greifswald | Jahngymnasium;13.380798;54.093633;;;0;
+130750039039;way/583981228;Grundschule Greif;13.408856;54.080343;Max-Planck-Straße;8;1;Greifswald
+130750039039;node/13120160245;Haus des Arbeitens und Lernens;13.397633;54.081869;Hans-Beimler-Straße;63;0;Greifswald
+130750039039;way/499068379;"Integrierte Gesamtschule ""Erwin Fischer""";13.403242;54.080540;Einsteinstraße;6;0;Greifswald
+130750039039;way/41980533;Karl-Krull-Schule | Karl-Krull-Grundschule;13.384302;54.088473;;;0;
+130750039039;way/914802014;Kinderkunstakademie Greifswald;13.357496;54.092173;Grimmer Straße;51;1;Greifswald
+130750039039;way/665499070;Käthe-Kollwitz-Grundschule;13.382957;54.097690;Knopfstraße;25/26;1;Greifswald
+130750039039;way/622359323;Martin-Andersen-Nexö Grundschule;13.419377;54.090259;Warschauer Straße;16;1;Greifswald
+130750039039;relation/11735514;Montessori-Schule;13.435960;54.086831;Helsinkiring;5;0;Greifswald
+130750039039;node/6746004651;Ostsee-Gymnasium;13.415638;54.087258;Pappelallee;1;0;
+130750039039;way/622359321;Pestalozzi-Schule;13.417600;54.091063;Warschauer Straße;62;0;Greifswald
+130750039039;way/917112350;Regionale Schule „Ernst Moritz Arndt“;13.381673;54.091634;Arndtstraße;37;0;Greifswald
+130750049049;way/428923061;Europäische Gesamtschule Insel Usedom;14.189344;53.937190;Lindenstraße;112;0;Heringsdorf
+130750049049;way/442384481;Grundschule Heringsdorf;14.161011;53.953508;Gothener Landweg;1;1;Heringsdorf
+130750105105;way/376018000;Europaschule Arnold Zweig;14.008458;53.506739;;;0;
+130750105105;way/294293004;Grundschule Mitte Pasewalk | Grundschule Ueckertal Pasewalk;13.990781;53.503106;;;1;
+130750105105;way/376018001;Grundschule Ueckertal Pasewalk;14.010646;53.506580;;;1;
+130750105105;node/2228929689;Nikolaischule;13.986721;53.506906;;;0;
+130750105105;way/213144573;Oskar-Picht-Gymnasium Pasewalk;13.986982;53.506848;Grünstraße;63;0;Pasewalk
+130750105105;way/1379866883;Schlossbergschule Pasewalk;13.999821;53.502144;Schützenstraße;13;0;Pasewalk
+130750130130;way/515001049;Grundschule;13.740547;53.508324;;;1;
+130750130130;way/1273826582;Schule am Wasserturm;13.750362;53.508334;;;0;
+130750136136;way/463259184;Greifen-Gymnasium;14.030321;53.743732;Apfelallee;2;0;Ueckermünde
+130750136136;way/93191546;Haff-Grundschule;14.075155;53.738576;Geschwister-Scholl-Straße;40;1;Ueckermünde
+130750136136;node/575102106;Haupt- u. Realschule;14.042943;53.737195;;;0;
+130750136136;way/70828844;Regionale Schule Ehm Welk Ueckermünde;14.042829;53.737014;;;0;
+130755551074;way/318575881;Grundschule Lassan;13.852104;53.947289;;;1;
+130755551074;way/1458301218;Kleine Dorfschule Lassaner Winkel;13.816167;53.961880;;;0;
+130755551144;way/283780220;Evangelische Schule Wolgast;13.777893;54.052906;Unterwallstraße;18a;0;Wolgast
+130755551144;way/26588889;Förderschule Janusz Korczak;13.765041;54.058051;Schulstraße;5;0;
+130755551144;way/191900319;Hufeland Schule;13.762099;54.057224;Baustraße;16;0;Wolgast
+130755551144;way/130239454;Regionale Schule G. L. Th. Kosegarten;13.761964;54.057325;Baustraße;16;0;Wolgast
+130755551144;way/36871327;Regionalschule mit Grundschule „Carl Wilhelm Berthold Heberlein“;13.760308;54.044148;Heberleinstraße;32;1;Wolgast
+130755551144;way/26589346;Runge-Gymnasium Wolgast;13.766401;54.057494;Schulstraße;1;0;Wolgast
+130755551144;way/287939361;Runge-Gymnasium Wolgast;13.773467;54.054938;Lustwall;7;0;Wolgast
+130755552001;node/3079894441;Grundschule;14.189801;53.671502;Dorfstraße;9;1;Ahlbeck
+130755552031;way/74893067;Ernst Thälmann Schule;14.084297;53.683915;Luckower Straße;6a;0;Eggesin
+130755552031;way/769740000;Grundschule Eggesin;14.088698;53.672923;;;1;
+130755552031;way/1376444428;Sonderpädagogisches Förderzentrum Eggesin;14.077709;53.678140;Lindenstraße;35A;0;Eggesin
+130755552075;node/1736531776;Grundschule;13.896691;53.772662;Hinterreihe;163;1;Leopoldshagen
+130755553029;node/1523835908;Lindenschule Ducherow;13.781129;53.766550;Thomas-Müntzer-Straße;10;0;
+130755554054;node/12311724001;Regionale Schule Jarmen;13.337628;53.924100;;;0;
+130755555008;way/449190194;Förderzentrum am Park;13.386231;54.005586;Dorfstraße;21;0;Behrenhoff
+130755555027;way/159567941;"Grundschule ""Lütte Nordlichter""";13.302544;54.043570;Straße der Freundschaft;14a;1;Dersekow
+130755555102;way/225824550;Schule am Bodden;13.381088;54.119607;Wampener Straße;19;0;Neuenkirchen
+130755556079;node/3880351273;"""Randow-Schule"" Löcknitz - Förderschule mit dem Schwerpunkt ""geistige Entwicklung""";14.217219;53.450558;Am See;11;0;Löcknitz
+130755556079;way/384655029;Europaschule Deutsch-Polnisches Gymnasium;14.219956;53.450681;;;0;
+130755556079;way/666858822;Europaschule Deutsch-Polnisches Gymnasium;14.219575;53.450118;Friedrich-Engels-Straße;5-6;0;Löcknitz
+130755556079;node/3880351272;"Grundschule ""Am See"" Löcknitz";14.215654;53.450366;Am See;10;1;Löcknitz
+130755556079;node/345675209;Hort und Schulküche/Cafeteria Löcknitz;14.216677;53.448870;;;0;
+130755556079;node/3880351271;Regionale Schule Löcknitz;14.216317;53.450451;Am See;9;0;Löcknitz
+130755556107;node/2339598804;Grundschule;14.240495;53.302378;;;1;
+130755556107;way/225140773;Regionale Schule;14.242199;53.298219;Stettiner Tor;4;0;Penkun
+130755556119;node/1008119589;Grundschule Mewegem;14.248774;53.519084;;;1;
+130755556119;node/2420104513;Produktionsschule Rothenklempenow;14.200919;53.516780;;;0;
+130755557060;way/429440665;Grundschule Kemnitz;13.529842;54.073734;Schulstraße;2;1;Kemnitz
+130755557069;node/552825530;"Grundschule ""Fritz Reuter""";13.747656;54.117766;Schulstraße;1;1;Kröslin
+130755557083;way/983230870;"Regionale Schule ""Am Teufelstein""";13.621275;54.134650;Seestraße;11;0;Lubmin
+130755557146;way/483658911;"Grundschule ""Lütt Matten""";13.613973;54.114166;Greifswalder Straße;7;1;Wusterhusen
+130755558082;way/1457758395;Disterweg-Grundschule;13.125353;53.970590;Wilhelm-Irrgang-Weg;1;1;Loitz
+130755558082;way/1457479059;Regionale Schule Loitz | Erich Weinert Grundschule 2;13.145212;53.977387;Goethestraße;64;0;Loitz
+130755559033;node/3081417780;Förderschule;13.892646;53.662172;Gartenstraße;1;0;Ferdinandshof
+130755559033;node/7043652798;Grundschule;13.889472;53.662218;;;1;
+130755559033;way/155009984;Regionale Schule Ferdinandshof;13.888472;53.662436;Friedrichstraße;33;0;
+130755559131;node/3080078156;Förderschule;14.013647;53.635277;Ueckermünder Straße;17;0;Torgelow
+130755559131;node/930198288;Ganztagsschule Albert-Einstein;14.015969;53.635912;Albert-Einstein-Straße;3;0;Torgelow
+130755559131;node/3080075369;Grundschule;14.009170;53.630673;Goethestraße;2;1;Torgelow
+130755559131;way/212726754;Pestalozzi Grundschule;14.008818;53.631248;;;1;
+130755560055;node/2176484678;Grundschule;13.938701;53.576722;Ackerstraße;5;1;Jatznick
+130755561058;node/1519291393;Grundschule Karlshagen;13.838739;54.115317;Schulstraße;4;1;Karlshagen
+130755561058;node/603044366;Heinrich-Heine-Schule;13.839234;54.115579;Schulstraße;4;0;Karlshagen
+130755561151;way/1462819502;Freie Schule Zinnowitz;13.905483;54.081712;Dannweg;15;0;Zinnowitz
+130755561151;way/1463166973;Grundschule Zinnowitz;13.908467;54.081122;Dannweg;13;1;Zinnowitz
+130755562066;node/8865068195;Vineta-Grundschule Koserow;13.998447;54.047089;Fischerstraße;18;1;Koserow
+130755562135;way/279100293;Ostseeschule;14.051117;54.012433;Strandstraße;3b;0;Ückeritz
+130755562137;node/8841305709;Grundschule Stadt Usedom;13.928195;53.877608;Bäderstraße;48;1;Usedom
+130755562152;way/1419930532;"Förderschule ""Am Stettiner Haff""";14.147864;53.873561;Am Haff;7;0;Zirchow
+130755563044;way/1456940666;Peenetal-Schule Gützkow;13.414919;53.932640;Mascowstraße;12;0;Gützkow
+130755563044;way/1456935576;Schlossgymnasium Gützkow;13.401904;53.941106;Baron-von-Lepel-Platz;2;0;Gützkow
+130755563154;way/378629751;Grundschule Züssow;13.547071;53.977380;Schulweg;2;1;Züssow
+130760014014;way/1178637398;Elbe-Gymnasium Boizenburg;10.732127;53.384153;;;0;
+130760014014;way/183703342;"Grundschule ,,An den Eichen""";10.723958;53.381784;;;1;
+130760014014;way/142572938;"Regionale Schule ""Rudolf Tarnow""";10.731106;53.382620;;;0;
+130760060060;relation/1779777;DVS Schweißtechnische Kursstätte;11.209882;53.417355;;;0;
+130760060060;way/132570373;Europaschule;11.180902;53.438290;Kießender Ring;6;0;Hagenow
+130760060060;way/529250655;"Evangelische Schule ""Dr. Eckhart Schwerin""";11.196589;53.425030;;;0;
+130760060060;way/529250636;Förderschule geistige Entwicklung;11.211735;53.416592;Bahnhofstraße;132;0;Hagenow
+130760060060;node/452454557;Prof. Dr. Friedrich Heincke Regionalschule;11.202638;53.431680;;;0;
+130760060060;node/452454563;Robert Stock Gymnasium;11.201978;53.431404;;;0;
+130760060060;way/580248359;Stadtschule am Mühlenteich;11.191231;53.433162;;;0;
+130760088088;way/87354416;Lindenschule Lübtheen;11.080206;53.307697;Rudolf-Breitscheid-Straße;30a;0;Lübtheen
+130760088088;way/87354421;Regionale Schule Lübtheen;11.079726;53.308179;Rudolf-Breitscheid-Straße;30;0;Lübtheen
+130760088088;way/45098577;Schule;11.079920;53.308111;;;0;
+130760090090;relation/1834447;Edith-Stein-Schule;11.486030;53.322178;Hamburger Tor;4a;0;Ludwigslust
+130760090090;way/136071674;Goethe-Gymnasium-Ludwiglust;11.503202;53.322575;;;0;
+130760090090;way/668082949;Grundschule Kummer;11.390331;53.328851;Schulstraße;5a;1;Ludwigslust
+130760090090;way/376736468;Grundschule Techentin;11.489412;53.308694;;;1;
+130760090090;node/487096489;Kreisvolkshochschule;11.503486;53.320579;;;0;
+130760090090;way/865702142;Neubau Edith-Stein-Schule Ludwigslust;11.492055;53.327444;Friedrich-Naumann-Allee;20;0;Ludwigslust
+130760090090;way/334028879;"Regionale Schule ""Peter Joseph Lenné""";11.484317;53.332869;;;0;
+130760090090;way/136451048;Schule an der Bleiche;11.492881;53.326089;Friedrich-Naumann-Allee;37;0;Ludwigslust
+130760108108;way/114327594;Evangelische Grundschule “Paulo Freire”;11.829997;53.423434;Ziegeleiweg;24;1;Parchim
+130760108108;way/114301782;Friedrich-Franz-Gymnasium;11.827801;53.422253;Ziegendorfer Chaussee;71-74;0;Parchim
+130760108108;way/113716369;Goetheschule;11.854854;53.428561;Wallallee;1;0;Parchim
+130760108108;way/114393750;Grundschule Adolf Diesterweg;11.843998;53.426818;Mönchhof;6;1;Parchim
+130760108108;way/114301930;Grundschule West Parchim;11.822171;53.423765;Hans-Beimler-Straße;24b;1;Parchim
+130760108108;way/114327786;Kommunales Bildungszentrum;11.833716;53.426112;Ziegendorfer Chaussee;11;0;Parchim
+130760108108;way/746201016;Pestalozzischule;11.842435;53.413343;;;0;
+130760108108;way/114393795;"Regionale Schule ""Fritz Reuter""";11.844084;53.427249;Mönchhof;7;0;Parchim
+130760108108;way/112692612;Sportschule Parchim | Sportler-Motel;11.856763;53.440454;Voigtsdorfer Weg;18;0;Parchim
+130765652054;way/181728861;Grundschule Boizetal;10.745189;53.429462;;;1;
+130765654034;way/118043702;Allgemeine Förderschule Dömitz;11.265715;53.134684;;;0;
+130765654034;way/118043697;"Gymnasiales Schulzentrum ""Fritz Reuter""";11.266032;53.135911;;;0;
+130765654034;way/118043703;"Gymnasiales Schulzentrum ""Fritz Reuter""";11.268165;53.134958;;;1;
+130765654103;node/3028479682;Grundschule Viktor-Bausch;11.294988;53.167185;;;1;
+130765655051;node/12509497357;Produktionsschule Westmecklenburg;11.976133;53.484167;;;0;
+130765655089;way/1302349514;Eldenburg Gymnasium;12.038019;53.464616;;;0;
+130765655089;way/1302448503;Grundschule Lübz;12.046474;53.459513;;;1;
+130765655089;way/1302448501;Regionale Schule Lübz;12.044282;53.459939;;;0;
+130765655089;way/1303637574;Schule am neuen Teich;12.050768;53.457409;;;0;
+130765655168;way/738006447;Schule am Ruhner Berg Regionale Schule mit Grundschule;11.934009;53.324742;Moosterstraße;10;1;Ruhner Berge
+130765656048;way/145617870;John-Brinckman-Schule;12.091241;53.589871;Schützenplatz;2;0;Goldberg
+130765656048;node/8967744917;Kindertagesstätte Stiftung Rohlack;12.089744;53.594500;Güstrower Straße;11;0;
+130765656048;way/144251349;Walter-Husemann-Schule;12.086781;53.595823;John-Brinckman-Straße;39;0;Goldberg
+130765657003;way/665313778;Grundschule Balow;11.719769;53.265687;Am Wirtschaftshof;6;1;Balow
+130765657037;node/1964568190;Grundschule;11.419780;53.234170;;;1;
+130765657050;way/1266524148;Grundschule Eldekinder;11.570104;53.274634;Hufenweg;2A;1;Grabow
+130765657050;way/1266546204;Rohrschule Grabow | Regionale Schule Friedrich Rohr;11.567643;53.275467;Prislicher Straße;23;0;Grabow
+130765658041;way/239934638;Grundschule Gammelin;11.239589;53.512344;Schulstraße;5;1;Gammelin
+130765658111;way/743787840;"Regionale Schule mit Grundschule ""Theodor Körner""";11.341770;53.347022;Hagenower Straße;7a;1;Picher
+130765659118;way/960076398;Dr.-Ernst-Alban-Schule Rastow;11.426680;53.458671;Schulstraße;5;0;Rastow
+130765659118;relation/2564469;Regionale Schule Rastow;11.427529;53.458231;Schulstraße;5;0;Rastow
+130765659156;node/316547020;Grundschule Wöbbelin;11.506927;53.400966;;;1;
+130765660105;way/1284670590;"Grundschule ""Johann Wolfgang von Goethe""";11.588127;53.377488;;;1;
+130765660105;way/199077353;Grundschule Neustadt-Glewe;11.588550;53.377723;Thälmannstraße;22;1;Neustadt-Glewe
+130765660105;way/96055031;Karl-Scharfenberg-Schule Regionale Schule;11.595012;53.373312;;;0;
+130765662035;way/1121470658;Eldetalschule;11.777137;53.486578;;;0;
+130765662056;way/734493395;Grundschule Groß Godems;11.795389;53.363244;Lange Straße;15;1;Groß Godems
+130765662085;way/1431937169;Grundschule Lewitzrand Matzlow;11.707679;53.447505;Parchimer Straße;9;1;Matzlow-Garwitz
+130765663114;way/496530427;Kantor-Carl-Ehrich-Schule;12.263173;53.460683;;;0;
+130765663114;way/191497116;Schule Am Klüschenberg;12.261042;53.454534;Wittstocker Weg;10c;0;Plau am See
+130765663114;way/1339772822;Schule am Klüschenberg;12.260764;53.454589;;;0;
+130765664020;way/102394092;Grundschule Brüel;11.716049;53.731382;Vogelstangenberg;6 / 7;1;Brüel
+130765664128;way/1077675079;Grundschule Alexander Behm;11.822610;53.715840;;;1;
+130765664128;way/549030979;"Verbundene Regionale Schule und Gymnasium ""David Franck""";11.828901;53.714408;;;0;
+130765665107;way/149737281;Grundschule;11.365810;53.568768;;;1;
+130765665154;way/96397776;Grundschule Wittenförden;11.330601;53.631984;Schulstraße;4;1;Wittenförden
+130765666152;way/186380867;Schulzentrum Wittenburg;11.076798;53.514106;;;0;
+130765667142;way/320015648;Dr.-Friedrich-Chrysander-Schule;10.968872;53.397409;;;0;
+130765667159;way/996274221;Schulcampus Fritz Reuter Zarrentin;10.901709;53.554507;Zum Schulcampus;1;0;Zarrentin am Schaalsee
+130765668005;relation/3122857;Regionale Schule Banzkow;11.501714;53.524989;An der Lewitzmühle;82;0;Banzkow
+130765668024;way/246198484;"Regionale Schule ""Am Mühlenberg"" Cambs";11.528086;53.700851;Retgendorfer Weg;24;0;Cambs
+130765668025;way/1235849109;"Grundschule ""Fritz Reuter""";11.652074;53.580111;;;1;
+130765668025;way/94729618;"Grundschule ""Fritz Reuter"" Crivitz";11.651497;53.580070;Schulstraße;1;1;Crivitz
+130765668025;relation/1383493;Gymnasium am Sonnenberg;11.644854;53.581989;Am Sonnenberg;1;0;Crivitz
+130765668025;way/1235850129;Regionale Schule Crivitz;11.663760;53.573689;;;0;
+130765668082;way/1239062679;ORI Grundschule;11.494765;53.663052;;;1;
+130765668113;way/409106163;Naturgrundschule Plate;11.499057;53.552481;;;1;
+130765668133;node/600118624;Grundschule Sukow;11.562664;53.547866;;;1;

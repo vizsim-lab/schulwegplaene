@@ -64,7 +64,9 @@ export const TEXTE = {
     "quellen.klappen": "Quellen ein-/ausklappen",
     "quellen.plaene": "Die Karte verlinkt die Pläne nur. Die Rechte liegen bei den Kommunen.",
     "quellen.entfernen": "Link entfernen lassen",
-    "quellen.lagen": "Lage der Schulen: © OpenStreetMap-Mitwirkende (ODbL), über den Namen zugeordnet. Lage der Kommunen: GeoNames (CC BY 4.0) und Wikidata.",
+    "quellen.lagen": "Lage der Schulen: © OpenStreetMap-Mitwirkende (ODbL), über den Namen zugeordnet. Lage der Kommunen: GeoNames (CC BY 4.0), Wikidata und BKG.",
+    "quellen.bkg": "Gemeinden und Einwohnerzahlen: © BKG (2026) dl-de/by-2-0, Daten verändert.",
+    "quellen.bkg_liste": "Datenquellen",
     "quellen.karte": "Hintergrundkarte: © OpenStreetMap-Mitwirkende, OpenFreeMap. Relief: Mapterhorn.",
     "quellen.stand": "Stand der Sammlung: {datum}.",
 
@@ -208,7 +210,9 @@ export const TEXTE = {
     "quellen.klappen": "Expand or collapse the sources",
     "quellen.plaene": "This site only links to the school route maps. The rights belong to the towns.",
     "quellen.entfernen": "Request removal of a link",
-    "quellen.lagen": "School locations: © OpenStreetMap contributors (ODbL), matched by name. Town locations: GeoNames (CC BY 4.0) and Wikidata.",
+    "quellen.lagen": "School locations: © OpenStreetMap contributors (ODbL), matched by name. Town locations: GeoNames (CC BY 4.0), Wikidata and BKG.",
+    "quellen.bkg": "Municipalities and population: © BKG (2026) dl-de/by-2-0, data modified.",
+    "quellen.bkg_liste": "Data sources",
     "quellen.karte": "Base map: © OpenStreetMap contributors, OpenFreeMap. Relief: Mapterhorn.",
     "quellen.stand": "Collection as of {datum}.",
 

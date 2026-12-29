@@ -1,5 +1,6 @@
 """Suche auf den Webseiten der Kommunen, mit nachgestellten Seiten statt Netz."""
 
+import base64
 import json
 
 import pytest
@@ -174,6 +175,16 @@ def test_seiten_lesen_und_links_folgen(netz):
         ("/schulen", 2, False), ("/schulen/nord", 1, False), ("/schulen/sued", 0, True)]
 
 
+def test_geoportal_nur_am_link_zu_erkennen(netz):
+    netz("", {
+        STADT + "/": '<body><a href="https://gis.example/index.html">Schulwegkarte</a></body>',
+        "https://gis.example/index.html": "<title>GeoPortal</title><body>Karte</body>"})
+    f = suche.durchsuche(ziel(), pause=0)
+    assert f.ergebnis == "treffer"
+    assert [(s.titel, s.links) for s in f.seiten] == [("GeoPortal", [
+        {"text": "Schulwegkarte", "url": "https://gis.example/index.html"}])]
+
+
 def test_planliste_im_rahmen(netz):
     """Manche Portale zeigen ihre Liste nur in einem Rahmen."""
     netz("", {
@@ -198,34 +209,28 @@ def test_sitemap_lesen(netz):
 
 
 def test_wikidata():
-    def z(ags, name, ew, web="", lage="Point(10.5 52.3)"):
-        return {"ags": ags, "name": name, "einwohner": ew, "lage": lage, "web": web}
+    """Mehrere Zeilen je Schlüssel; der Name steht unter „de“ oder nur noch unter „mul“."""
+    def z(schluessel, einwohner=None, web=None, **namen):
+        return {"schluessel": schluessel, "einwohner": einwohner, "web": web, **namen}
 
-    ziele = suche.lies_wikidata([
-        z("03101000", "Musterstadt", "30000", "https://www.stadt.example/de/start"),
-        z("03101000", "Musterstadt", "31000.0", "https://www.stadt.example"),
-        z("09184", "Südkreis", "350000"), z("99999999", "Anderswo", "1"), z("031", "kaputt", "1"),
-        z("071315001", "Verbandsgemeinde West", None), z("071310007", "Stadt, neunstellig", "1"),
-    ])
-    assert [(x.ags, x.einwohner, x.webseite) for x in ziele] == [
-        ("09184", 350000, ""), ("03101000", 31000, "https://www.stadt.example"),
-        ("071315001", 0, "")]
+    assert suche.lies_wikidata([
+        z("03101000", "30000", "https://www.stadt.example/de/start", de="Musterstadt", mul="M"),
+        z("03101000", "31000.0", "https://www.stadt.example", de="Musterstadt", mul="M"),
+        z("09184", "350000", mul="Südkreis"), z("071315001", web="ftp://alt.example"),
+    ]) == {"03101000": ("Musterstadt", 31000, "https://www.stadt.example"),
+           "09184": ("Südkreis", 350000, ""), "071315001": ("", 0, "")}
 
 
-def test_liste_mit_gemeinden_kreisen_und_verbaenden(monkeypatch):
-    fragen = []
-
+def test_aus_wikidata_nach_schluessel(monkeypatch):
+    """Kreise haben fünf Ziffern, Gemeinden acht, Verbände und manche Gemeinden dort nur zwölf."""
     def sparql(abfrage):
-        fragen.append(abfrage)
-        je = [["03101000", "08136002"], ["03357", "03101"], ["033575401"]]
-        return [{"ags": a, "name": "M", "einwohner": "900", "lage": "Point(9 48)"}
-                for a in je[len(fragen) - 1]]
+        schluessel = {"P440": ["03357", "031"], "P439": ["03101000"],
+                      "P1388": ["033575401000", "031010000000", "033575401012"]}
+        eigenschaft = next(e for e in schluessel if f"wdt:{e} " in abfrage)
+        return [{"schluessel": a, "de": a} for a in schluessel[eigenschaft]]
 
     monkeypatch.setattr(suche, "_sparql", sparql)
-    # Die kreisfreie Stadt steht schon bei den Gemeinden
-    assert [z.ags for z in suche.kommunenliste(5000)] == [
-        "03101000", "08136002", "03357", "033575401"]
-    assert ">= 5000)" in fragen[0] and "P440" in fragen[1] and "P1388" in fragen[2]
+    assert set(suche.aus_wikidata()) == {"03357", "03101000", "033575401", "03357012"}
 
 
 def test_jede_webseite_nur_einmal():
@@ -242,8 +247,66 @@ def test_jede_webseite_nur_einmal():
         ("07131003", "mitgesucht", "Webseite wie 07131002")]
 
 
-def test_protokoll_waechst_und_funde_liegen_je_kommune(tmp_path):
+def seite(url, titel="", *links, text=()):
+    return suche.Seite(url, titel, [{"text": t, "url": u} for t, u in links], list(text))
+
+
+@pytest.mark.parametrize(("s", "gut", "links"), [
+    # Ergebnisseite ohne Ergebnis: Das Wort steht nur im Suchfeld und in der Adresse
+    (seite(STADT + "/en/?s=Schulwegplan", "Search Results for “Schulwegplan” – Stadt",
+           ("Kontakt", STADT + "/id=7"), ("Deutsch", STADT + "/?s=Schulwegplan"),
+           text=["Search Results for Schulwegplan. Nothing found."]), False, 0),
+    # … und mit einem
+    (seite(STADT + "/suche/?q=Schulwegplan", "Suche | Stadt",
+           ("Seite 2", STADT + "/suche/?q=Schulwegplan&seite=2"),
+           ("Mein Schulweg", STADT + "/index.php?id=12")), True, 1),
+    # Die Suche hängt ihr Wort an jede Adresse
+    (seite(STADT + "/kompostplatz?suche=Schulwegplan", "Kompostplatz"), False, 0),
+    (seite(STADT + "/bildung/schulwegeplan?suche=Schulwegplan", "Schulen"), True, 0),
+    # Teilen-Knöpfe
+    (seite("https://www.addtoany.com/add_to/x?linkurl=" + STADT + "/?s=Schulwegplan"), False, 0),
+    # Mustertexte der Länder, einer davon mit einem eigenen Plan
+    (seite(STADT + "/leistung/schulwegsicherheit-248394107", "Schulwegsicherheit",
+           ("Erlass Schulwegsicherung", "https://land.example/Downloads/erlass.pdf"),
+           text=["Anhand von Schulwegplänen sind Gefahren reduzierte Wege"]), False, 1),
+    (seite(STADT + "/bayern-260/schulwegplan-schulwegprogramm-erstellung", "Service",
+           ("Schulwegdienste; Informationen", "https://www.bayernportal.de/lei/67")), False, 0),
+    (seite(STADT + "/leistung/260", "Schulwegplan, Schulwegprogramm; Erstellung",
+           ("Schulwegplan Nord", STADT + "/nord.pdf")), True, 1),
+    # Eine Straße, die Schulweg heißt
+    (seite(STADT + "/hort", "Kinderhort", ("Karte", "https://www.google.de/maps/dir//Schulweg+4,+Ort"),
+           ("Schulweg 4, Nordstadt", STADT + "/hort?id=3")), False, 2),
+    (seite(STADT + "/hort", "Kinderhort", ("Schulweg 1.pdf", STADT + "/id=3"),
+           ("Schulweg 2022", STADT + "/id=4")), True, 2),
+    # Was von selbst vom Schulweg redet
+    (seite(STADT + "/id=5", "Sicherer Schulweg"), True, 0),
+    (seite(STADT + "/id=5", "Kinder", text=["Den Schulwegplan gibt es im Rathaus."]), True, 0),
+    (seite(STADT, "(Dateien aus Sitemap oder Suche)", ("", STADT + "/Schulweg.pdf")), True, 1),
+])
+def test_brauchbar(s, gut, links):
+    assert (suche.brauchbar(s), len(s.links)) == (gut, links)
+
+
+def test_klickzaehler_verraet_sein_ziel():
+    ziel = json.dumps({"search": "U2NodWx3ZWc=", "target": "/index.php?ModID=6&amp;FID=1.2.1"})
+    zaehler = f"{STADT}/output/vt_stats.php?query={base64.b64encode(ziel.encode()).decode()}"
+    assert suche._ohne_zaehler(zaehler) == STADT + "/index.php?ModID=6&FID=1.2.1"
+    for anders in (STADT + "/output/vt_stats.php?query=kaputt", STADT + "/a?query=eyJ9"):
+        assert suche._ohne_zaehler(anders) == anders
+
+
+@pytest.fixture
+def zwei_staedte(tmp_path):
+    """Pfade mit einer Liste aus zwei Kommunen."""
     pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
+    suche.schreibe_liste(pfade, [suche.Ziel(ags, ags, 30000, 10.5, 52.3, STADT)
+                                 for ags in ("03101000", "03102000")])
+    return pfade
+
+
+def test_protokoll_waechst_und_funde_liegen_je_kommune(zwei_staedte):
+    pfade = zwei_staedte
+    funde = pfade.suche / "funde"
     link = {"text": "Schulwegplan", "url": STADT + "/plan.pdf"}
     a = suche.Fund("03101000", "A", 30000, STADT, "treffer", "sitemap", "2026-12-29",
                    [STADT + "/x"], [suche.Seite(STADT + "/x", links=[dict(link)])])
@@ -253,7 +316,7 @@ def test_protokoll_waechst_und_funde_liegen_je_kommune(tmp_path):
     p = suche.lies_protokoll(pfade)
     assert list(p) == ["03102000", "03101000"]  # der Größe nach
     assert (p["03101000"]["links"], p["03102000"]["ergebnis"]) == ("1", "nichts")
-    fund = json.loads((tmp_path / "suche" / "funde" / "03101000.json").read_text("utf-8"))
+    fund = json.loads((funde / "03101000.json").read_text("utf-8"))
     assert fund["seiten"][0]["links"] == [link]
     a.adressen = [STADT + "/aktuelles/erika-beispiel-hoert-auf.html", STADT + "/y"]
     suche.schreibe_funde(pfade, [a])  # keine Namen, auch nicht in Adressen
@@ -261,15 +324,25 @@ def test_protokoll_waechst_und_funde_liegen_je_kommune(tmp_path):
     a.ergebnis = "nicht_erreichbar"
     suche.schreibe_funde(pfade, [a])  # keine Antwort heißt nicht, dass der Plan weg ist
     assert suche.lies_protokoll(pfade)["03101000"]["ergebnis"] == "treffer"
-    assert (tmp_path / "suche" / "funde" / "03101000.json").exists()
+    assert (funde / "03101000.json").exists()
     a.ergebnis = "nichts"
     suche.schreibe_funde(pfade, [a])  # beim nächsten Mal weg: der alte Fund verschwindet
-    assert not (tmp_path / "suche" / "funde" / "03101000.json").exists()
+    assert not (funde / "03101000.json").exists()
 
 
-def test_vor_dem_veroeffentlichen_fallen_namen_auf(tmp_path):
-    ordner = tmp_path / "suche"
-    pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
+def test_aufgeloeste_gemeinden_fallen_heraus(zwei_staedte):
+    s = suche.Seite(STADT + "/x", links=[{"text": "Schulwegplan", "url": STADT + "/plan.pdf"}])
+    suche.schreibe_funde(zwei_staedte, [suche.Fund(
+        ags, ags, 30000, STADT, "treffer", "sitemap", "2026-12-29", [STADT + "/x"], [s])
+        for ags in ("03101000", "03102000")])
+    suche.schreibe_liste(zwei_staedte, suche.lies_liste(zwei_staedte)[:1])
+    suche.schreibe_funde(zwei_staedte, [])
+    assert list(suche.lies_protokoll(zwei_staedte)) == ["03101000"]
+    assert [p.stem for p in (zwei_staedte.suche / "funde").iterdir()] == ["03101000"]
+
+
+def test_vor_dem_veroeffentlichen_fallen_namen_auf(zwei_staedte):
+    pfade, ordner = zwei_staedte, zwei_staedte.suche
     s = suche.Seite(STADT + "/x", links=[{"text": "Schulwegplan", "url": STADT + "/plan.pdf"}])
     suche.schreibe_funde(pfade, [suche.Fund(
         "03101000", "A", 30000, STADT, "treffer", "sitemap", "2026-12-29", [STADT + "/x"], [s])])
@@ -285,15 +358,15 @@ def test_vor_dem_veroeffentlichen_fallen_namen_auf(tmp_path):
     assert suche.nennt_personen(ordner) == ["schulen/NI.json", "protokoll.csv: 03101000"]
 
 
-def test_veroeffentlicht_werden_seiten_und_links_aber_keine_auszuege(tmp_path):
-    intern, oeffentlich = tmp_path / "suche", tmp_path / "oeffentlich"
+def test_veroeffentlicht_werden_seiten_und_links_aber_keine_auszuege(zwei_staedte, tmp_path):
+    intern, oeffentlich = zwei_staedte.suche, tmp_path / "oeffentlich"
     s = suche.Seite(STADT + "/x", "Schulwegplan", text=["Schulwegplan von Seltener Name."],
                     links=[{"text": "Schulwegplan", "url": STADT + "/plan.pdf", "zeile": "Name"}])
-    suche.schreibe_funde(Pfade(pipeline=tmp_path, repo=tmp_path), [suche.Fund(
+    suche.schreibe_funde(zwei_staedte, [suche.Fund(
         "03101000", "A", 30000, STADT, "treffer", "sitemap", "2026-12-29", [STADT + "/x"], [s])])
     protokoll = intern / "protokoll.csv"  # aus der Zeit vor einem strengeren Filter
     protokoll.write_text(protokoll.read_text("utf-8").replace("/x", "/foto_schulweg.jpg"), "utf-8")
-    assert suche.funde_oeffentlich(intern, oeffentlich) == 2  # Fund und Protokoll
+    assert suche.funde_oeffentlich(intern, oeffentlich) == 3  # Fund, Protokoll, Liste
     fund = json.loads((oeffentlich / "funde" / "03101000.json").read_text("utf-8"))
     assert fund["seiten"] == [{"url": STADT + "/x", "titel": "Schulwegplan", "links": [
         {"text": "Schulwegplan", "url": STADT + "/plan.pdf"}]}]

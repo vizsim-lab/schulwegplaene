@@ -6,10 +6,11 @@
   lage: [11.9795, 51.4816]
   zugang: pruefen
   recherche: 2026-12-29
-  robots: ungeprueft
-  liste: https://www.gruene-fraktion-halle.de/2011/08/26/bereitstellung-von-schulwegplaenen-auf-der-staedtischen-internetseite/
+  robots: pdf_gesperrt
+  liste: https://include-st.zfinder.de/IWFileLoader?tsaid_fileId=413196547&tsaid_oeId=193262&
   hinweis: >-
-    2011 beantragt, die Pläne ins Netz zu stellen; heutiger Stand offen.
+    Die Stadt verlinkt unter „Schulwegeplan“ eine Datei beim Land. Robots dürfen sie nicht öffnen,
+    darum ist noch offen, was sie zeigt.
 
 - code: merseburg
   ags: "15088220"

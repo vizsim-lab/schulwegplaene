@@ -1,0 +1,958 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+120510000000;way/87601471;Bertolt-Brecht-Gymnasium;12.550713;52.424060;Prignitzstraße;43;0;Brandenburg an der Havel
+120510000000;way/739162905;Berufsorientierte Schule Kirchmöser;12.405860;52.391768;Schulstraße;38;0;Brandenburg an der Havel
+120510000000;way/322373011;Evangelisches Gymnasium am Dom zu Brandenburg | Evangelisches Domgymnasium Brandenburg;12.564164;52.413175;Domkietz;5;0;Brandenburg an der Havel
+120510000000;way/302793534;Frederic-Joliot-Curie-Schule;12.561721;52.410330;Große Münzenstraße;14;0;Brandenburg an der Havel
+120510000000;way/760475106;Frederic-Joliot-Curie-Schule;12.560246;52.408646;Kurstraße;69/70;0;Brandenburg an der Havel
+120510000000;way/731913814;Georg-Klingenberg Schule;12.527013;52.406628;Klingenbergstraße;69;1;Brandenburg an der Havel
+120510000000;way/139975172;"Grundschule ""Am Krugpark""";12.508174;52.373074;Wilhelmsdorf;6M;1;Brandenburg an der Havel
+120510000000;way/321855727;Grundschule Wilhelm Busch;12.523011;52.426521;Beethovenstraße;15;1;Brandenburg an der Havel
+120510000000;way/975069178;Grundschule in der Kleinen Gartenstraße;12.564131;52.403483;Kleine Gartenstraße;42;1;Brandenburg an der Havel
+120510000000;way/304872320;Havelschule;12.510338;52.413292;Magdeburger Landstraße;124;0;Brandenburg an der Havel
+120510000000;way/390507813;Hildegard-von-Bingen-Oberschule;12.528021;52.402287;Caasmannstraße;11;0;Brandenburg an der Havel
+120510000000;way/132680964;Konrad-Sprengel-Grundschule;12.541637;52.418593;Willi-Sänger-Straße;35;1;Brandenburg an der Havel
+120510000000;way/342275828;Luckenberger Schule;12.546194;52.409529;Neuendorfer Straße;12;1;Brandenburg an der Havel
+120510000000;way/1305352824;Magnus-Hoffmann-Schule;12.438518;52.381775;;;0;
+120510000000;way/342275824;Nicolaischule - Städtische Oberschule;12.546338;52.409952;Vereinsstraße;11;0;Brandenburg an der Havel
+120510000000;way/92437653;Oberschule Brandenburg Nord;12.553431;52.417932;Brielower Straße;2;0;Brandenburg an der Havel
+120510000000;way/87916783;Oberstufenzentrum Alfred Flakowski;12.527682;52.401451;Caasmannstraße;11;0;Brandenburg an der Havel
+120510000000;way/87916816;Oberstufenzentrum Gebrüder Reichstein;12.502437;52.408683;Am Neuendorfer Sand;43;0;Brandenburg an der Havel
+120510000000;way/781566461;Otto-Tschirch-Oberschule;12.517702;52.433443;Max-Herm-Straße;8;0;Brandenburg an der Havel
+120510000000;way/182754009;"Städtische Grundschule ""Gebrüder Grimm""";12.518368;52.439526;Gertraudenstraße;55;1;Brandenburg an der Havel
+120510000000;way/334255847;Theodor-Fontane-Grundschule;12.554091;52.403450;Wredowplatz;2;1;Brandenburg an der Havel
+120510000000;node/8114924250;WIR - Grundschule;12.543493;52.397108;Maerckerstraße;11;1;Brandenburg an der Havel
+120510000000;way/87977326;von Saldern-Gymnasium;12.547931;52.403644;Franz-Ziegler-Straße;29A;0;Brandenburg an der Havel
+120520000000;way/131112849;8. Grundschule Carl Blechen / Christoph-Kolumbus-Grundschule;14.348974;51.759713;;;1;
+120520000000;node/12157282592;Akademie Lausitzer ATA-OTA Schule;14.320671;51.740057;;;0;
+120520000000;way/186164998;Bauhausschule Cottbus;14.316374;51.757696;;;0;
+120520000000;way/39889593;Berufsbildungszentrum Cottbus e.V.;14.328288;51.723412;;;0;
+120520000000;way/131702753;Bewegte Grundschule, Oberschule am Weinberg;14.331003;51.747356;;;1;
+120520000000;way/151464492;Deutsches Erwachsenen-Bildungswerk;14.340518;51.751320;Parzellenstraße;10;0;Cottbus
+120520000000;way/28529256;Erich Kästner Grundschule | Friedrich-Wilhelm-Gymnasium;14.333090;51.763231;;;1;
+120520000000;way/186013840;"Evangelische ""Gottfried-Forck""-Grundschule";14.299276;51.751561;;;1;
+120520000000;node/503861447;Evangelische Grundschule Kahren;14.411878;51.722560;;;1;
+120520000000;way/25682142;Evangelisches Gymnasium Cottbus;14.352696;51.766185;;;0;
+120520000000;way/54800445;FAA Bildungsgesellschaft;14.299704;51.788194;;;0;
+120520000000;way/131724351;Freie Waldorfschule;14.312140;51.743233;;;0;
+120520000000;way/131820346;Fröbel-Grundschule;14.319027;51.747007;;;1;
+120520000000;way/1209373288;Grundschule „Am Brunschwigpark”;14.320414;51.764213;;;1;
+120520000000;way/129650412;Humboldt Gymnasium;14.351092;51.787641;Schmellwitzer Weg;2;0;Cottbus
+120520000000;way/817896691;Kompetenzzentrum für Nachhaltiges Bauen Cottbus (KOMZET);14.388274;51.766768;;;0;
+120520000000;way/25681975;Konservatorium Cottbus/Chóśebuz;14.337017;51.763762;;;0;
+120520000000;way/128572958;Ludwig-Leichhardt-Gymnasium;14.314690;51.762822;;;0;
+120520000000;way/126243128;Lutki Grundschule Sielow;14.311343;51.800016;;;1;
+120520000000;way/129258544;Max-Steenbeck-Gymnasium;14.323775;51.765650;Universitätsstraße;18;0;Cottbus
+120520000000;node/7660545977;Medizinische Schule;14.321323;51.740857;;;0;
+120520000000;way/186923174;Medizinische Schule;14.321786;51.740966;;;0;
+120520000000;way/128937584;Niedersorbisches Gymnasium Cottbus;14.331730;51.769410;;;0;
+120520000000;way/145287184;Oberstufenzentrum Cottbus;14.330886;51.766905;;;0;
+120520000000;way/192431984;Oberstufenzentrum II Spree-Neiße Kreis;14.338407;51.727400;;;0;
+120520000000;node/4533957453;Realschule Sielow;14.310602;51.799728;;;0;
+120520000000;way/39889140;Regine-Hildebrandt-Grundschule;14.328286;51.724095;;;1;
+120520000000;way/142694821;Reinhard-Lakomy-Grundschule;14.327892;51.713609;Gallinchener Straße;4;1;Cottbus
+120520000000;way/386099145;SBH Südost;14.300358;51.787787;;;0;
+120520000000;way/136454957;Sachsendorfer Oberschule;14.324728;51.725013;;;0;
+120520000000;way/157451721;Schmellwitzer Oberschule | Oberschule Schmellwitz;14.341445;51.780637;;;0;
+120520000000;way/131271165;Schule des Zweiten Bildungsweges (Cottbus-Kolleg) / Kita Freundschaft e.V.;14.336433;51.743904;;;0;
+120520000000;way/131638259;Sportbetonte Grundschule;14.328215;51.741849;;;1;
+120520000000;way/151465231;Spreeschule;14.335593;51.763496;;;0;
+120520000000;way/815660322;Spreeschule;14.343829;51.766507;;;0;
+120520000000;way/151464679;Theodor-Fontane-Gesamtschule;14.347625;51.756950;;;0;
+120520000000;way/129650411;UNESCO Projektschule 21. Grundschule;14.347266;51.790435;;;1;
+120520000000;way/186780304;Umweltschule Dissenchen;14.392175;51.764452;;;0;
+120520000000;way/129643368;Wilhelm-Nevoigt-Grundschule;14.309682;51.758178;;;1;
+120530000000;way/1090835149;Am Mühlenfließ;14.471640;52.371620;;;0;
+120530000000;way/94969287;Astrid-Lindgren-Grundschule;14.517856;52.328845;Alexej-Leonow-Straße;4;1;Frankfurt (Oder)
+120530000000;way/1056256741;BBW Bildungszentrum;14.535479;52.339145;;;0;
+120530000000;way/94091898;Carl-Friedrich-Gauß-Gymnasium;14.514499;52.342955;Friedrich-Ebert-Straße;52;0;Frankfurt (Oder)
+120530000000;way/1030690155;Evangelische Grundschule;14.531247;52.348724;;;1;
+120530000000;way/1056412846;Freie Waldorfschule;14.526741;52.335887;;;0;
+120530000000;way/723891345;"Grundschule ""Erich Kästner""";14.516189;52.347828;;;1;
+120530000000;way/119433545;"Grundschule ""Friedensschule""";14.533051;52.332060;;;1;
+120530000000;way/86925601;Grundschule Mitte | Friedrichs-Gymnasium;14.550784;52.337327;;;1;
+120530000000;way/94969285;Grundschule „Am Botanischen Garten“;14.533876;52.350832;;;1;
+120530000000;way/94091900;Hansa-Schule;14.541086;52.333762;Spartakusring;21a;0;
+120530000000;way/1535643813;Hansa-Schule (temporärer Erweiterungsbau);14.541951;52.333239;;;0;
+120530000000;way/109722924;Karl-Liebknecht-Gymnasium;14.541329;52.348500;;;0;
+120530000000;way/93760917;Konrad Wachsmann Oberstufenzentrum;14.533681;52.338314;Potsdamer Straße;4;0;Frankfurt (Oder)
+120530000000;way/114225336;Lennéschule;14.543620;52.354683;Richtstraße;13;1;Frankfurt (Oder)
+120530000000;relation/1642970;Lessingschule;14.537315;52.322465;;;0;
+120530000000;way/766351732;"Oberschule ""Heinrich von Kleist""";14.540689;52.336271;;;0;
+120530000000;way/93908924;"Oberschule ""Ulrich von Hutten""";14.545636;52.332827;Große Müllroser Straße;16;0;Frankfurt (Oder)
+120530000000;way/1030939770;Sportschule Frankfurt (Oder);14.532257;52.355999;Kieler Straße;10;0;Frankfurt (Oder)
+120530000000;way/93908923;Städtisches Gymnasium 1, Karl-Liebknecht-Gymnasium;14.544112;52.345989;;;0;
+120530000000;way/44782813;ÜAZ Bauwirtschaft;14.496824;52.356240;;;0;
+120540000000;way/465258494;"AWO Grundschule ""Marie Juchacz""";12.981561;52.412100;In der Feldmark;28;1;Potsdam
+120540000000;node/7014964448;Aktive Schule Potsdam;13.093530;52.359317;Liefelds Grund;23-25;1;Potsdam
+120540000000;way/992401545;Bertha-von-Suttner-Gymnasium Babelsberg | Althoff-Realgymnasium;13.099452;52.389839;Kopernikusstraße;30;0;Potsdam
+120540000000;way/126063882;Campus am Stern;13.134027;52.376123;;;0;
+120540000000;way/1466270472;Clara-Immerwahr-Gymnasium;13.100340;52.362668;;;0;
+120540000000;way/395085101;Comenius-Schule;13.059739;52.385689;Brauhausberg;10;0;Potsdam
+120540000000;node/13134401621;Dalton-Gymnasium Potsdam;13.051145;52.407753;;;0;
+120540000000;way/127178307;Einstein-Gymnasium Potsdam;13.048296;52.401044;Hegelallee;30;0;Potsdam
+120540000000;way/384327699;Eisenhart Schule;13.061012;52.404700;;;0;
+120540000000;way/556543086;Erweiterungsbau der Grundschule am Humboldtring;13.078247;52.396767;;;1;
+120540000000;relation/10108100;Evangelische Grundschule Babelsberg;13.091810;52.392924;;;1;
+120540000000;way/370156022;Evangelische Grundschule Babelsberg;13.090222;52.391958;Rudolf-Breitscheid-Straße;21;1;Potsdam
+120540000000;way/85892081;Evangelische Grundschule Babelsberg - Kleines Haus;13.093575;52.394106;Karl-Liebknecht-Straße;23;1;Potsdam
+120540000000;relation/10667723;Evangelische Grundschule Potsdam;13.063867;52.415880;Große Weinmeisterstraße;18;1;Potsdam
+120540000000;way/172902193;Evangelische Grundschule Potsdam - Rotes Haus;13.063149;52.415513;Große Weinmeisterstraße;49;1;Potsdam
+120540000000;way/173586553;Evangelisches Gymnasium Hermannswerder | Kirchliches Oberseminar Hermannswerder (KOS);13.032719;52.381818;Hermannswerder;18;0;Potsdam
+120540000000;way/129000641;Freie Schule Potsdam;13.100682;52.375812;Bisamkiez;28;0;Potsdam
+120540000000;way/1371597710;Friedrich Ludwig Jahn;13.020008;52.381991;Zeppelinstraße;115;0;Potsdam
+120540000000;way/126020553;Friedrich-Wilhelm-von-Steuben Gesamtschule | Fr.-W.-v.-Steuben Gesamtschule;13.137297;52.364254;Ricarda-Huch-Straße;23-27;0;Potsdam
+120540000000;way/173160302;Gesamtschule Am Schilfhof | Polytechnische Oberschule Friedrich Engels/Polytechnische Oberschule Karl Marx;13.096125;52.378964;Schilfhof;23-25;0;Potsdam
+120540000000;way/378424523;Gesamtschule Peter Joseph Lenné;13.076660;52.395342;Humboldtring;15-17;0;Potsdam
+120540000000;way/129436072;Goethe-Grundschule;13.099407;52.390151;Stephensonstraße;1;1;Potsdam
+120540000000;way/135441230;"Grundschule 16 ""Bruno H. Bürgel""";13.094762;52.395414;Karl-Liebknecht-Straße;29;1;Potsdam
+120540000000;way/173160303;Grundschule 40 Weidenhof;13.097696;52.378192;Schilfhof;29;1;Potsdam
+120540000000;way/629214941;Grundschule Am Jungfernsee;13.056450;52.426306;Fritz-von-der-Lancken-Straße;2;1;Potsdam
+120540000000;way/161297776;Grundschule Bornim;13.003887;52.422795;Potsdamer Straße;89;1;Potsdam
+120540000000;way/118322331;Grundschule Gerhart Hauptmann;13.033955;52.394263;Carl-von-Ossietzky-Straße;37;1;Potsdam
+120540000000;way/366314829;Grundschule Hanna von Pestalozza;13.103439;52.466167;Hechtsprung;14-16;1;Potsdam
+120540000000;way/128619436;Grundschule Ludwig Renn;12.993342;52.405557;Kaiser-Friedrich-Straße;15a;1;Potsdam
+120540000000;way/127178306;Grundschule Max Dortu;13.052404;52.398134;Dortustraße;28-29;1;Potsdam
+120540000000;way/135459218;Grundschule am Humboldtring;13.076135;52.395864;Humboldtring;15-17;1;Potsdam
+120540000000;way/378424522;Grundschule am Humboldtring - UNESCO-Projektschule Potsdam;13.076001;52.395626;Humboldtring;15-17;1;Potsdam
+120540000000;way/26562615;Grundschule am Pappelhain;13.134392;52.376047;Galileistraße;6-8;1;Potsdam
+120540000000;way/283125852;Grundschule am Priesterweg;13.133123;52.366205;Oskar-Meßter-Straße;4-6;1;Potsdam
+120540000000;way/1128468329;Grundschule am Telegrafenberg;13.076955;52.384708;Hannah-Arendt-Straße;11;1;Potsdam
+120540000000;way/132105983;Grundschule im Bornstedter Feld;13.046563;52.411416;Jakob-von-Gundling-Straße;25;1;Potsdam
+120540000000;way/126018013;Grundschule im Kirchsteigfeld;13.130816;52.360937;;;1;
+120540000000;node/9397070748;Hannah-Arendt-Gymnasium;13.022642;52.388873;Haeckelstraße;72;0;Potsdam
+120540000000;way/154376510;Hermann-von-Helmholtz-Gymnasium;13.059662;52.404364;Kurfürstenstraße;53;0;Potsdam
+120540000000;way/375569558;Humboldt-Gymnasium Potsdam;13.077350;52.382440;Heinrich-Mann-Allee;104 C;0;Potsdam
+120540000000;node/6314793564;Internationale Gesamtschule Potsdam;13.079240;52.372763;;;0;
+120540000000;node/6314793565;Internationale Grundschule Potsdam;13.079312;52.372617;;;1;
+120540000000;relation/9372237;Internationale Schulen Potsdam;13.079511;52.372722;Ravensbergweg;30;0;Potsdam
+120540000000;way/188020797;Karl-Foerster-Schule;13.034262;52.415394;Kirschallee;172;1;Potsdam
+120540000000;way/629239864;Katholische Marienschule;13.115418;52.395638;Espengrund;10;0;Potsdam
+120540000000;way/1230787428;Käthe-Kollwitz-Oberschule;13.038150;52.396756;Clara-Zetkin-Straße;11;0;Potsdam
+120540000000;way/26562581;Leibniz-Gymnasium;13.132531;52.376031;Galileistraße;2-4;0;Potsdam
+120540000000;way/313453460;Leonardo-da-Vinci-Gesamtschule;13.052623;52.420419;Esplanade;3;0;Potsdam
+120540000000;way/118136234;Mensa;13.099484;52.390072;Stephensonstraße;1;0;Potsdam
+120540000000;way/1046191599;Michael-Ende-Grundschule;13.113491;52.385493;Lotte-Loebinger-Straße;1a;1;Potsdam
+120540000000;way/160614702;Montessori-Oberschule Potsdam;13.013286;52.389353;;;0;
+120540000000;way/285974820;Neue Grundschule Marquardt;12.963057;52.461031;Hauptstraße;22;1;Potsdam
+120540000000;way/172895781;Neue Grundschule Potsdam;13.137595;52.382629;Flotowstraße;10;1;Potsdam
+120540000000;way/161582194;Neues Gymnasium Potsdam - Babelsberger Filmgymnasium;13.120506;52.382764;Großbeerenstraße;189;0;Potsdam
+120540000000;way/160610394;OSZ II Wirtschaft u. Verwaltung;13.089163;52.365115;;;0;
+120540000000;node/495268803;"Oberlin Berufliche Schulen | Berufliche Schule ""Theodor Hoppe""";13.137958;52.387464;Steinstraße;80;0;Potsdam
+120540000000;way/654687542;Oberlinschule;13.087688;52.393975;Rudolf-Breitscheid-Straße;24;1;Potsdam
+120540000000;way/50683242;Oberschule Theodor Fontane mit Primarstufe;13.091612;52.361611;Zum Teufelssee;2-4;1;Potsdam
+120540000000;way/42978175;Oberstufenzentrum I - Technik Potsdam | FFM;13.049596;52.407176;Jägerallee;23a;0;Potsdam
+120540000000;way/633564761;"Oberstufenzentrum III ""Johanna Just"" | Königliche Handels- und Gewerbeschule für Mädchen zu Potsdam";13.076808;52.409845;Berliner Straße;114-115;0;Potsdam
+120540000000;way/457904958;Regenbogenschule Fahrland;13.005149;52.471753;Ketziner Straße;90;0;Potsdam
+120540000000;way/655351290;Rosa-Luxemburg-Schule;13.067657;52.397388;Burgstraße;23;1;Potsdam
+120540000000;way/415006413;Schiller Grundschule im Steinfeld;13.127417;52.364062;;;1;
+120540000000;way/126063389;Schiller Gymnasium Potsdam;13.144081;52.368141;;;0;
+120540000000;way/154374510;School International Potsdam;13.079511;52.372722;Ravensbergweg;30;0;Potsdam
+120540000000;way/629239865;Schule am Griebnitzsee;13.116451;52.395917;Domstraße;14b;0;Potsdam
+120540000000;way/1017555938;Schule am Nuthetal Potsdam;13.094398;52.373852;An der Alten Zauche;2b;0;Potsdam
+120540000000;way/450116604;Schule am Schloss;13.051229;52.420298;Esplanade;5;0;Potsdam
+120540000000;way/1230788503;Schule des Zweiten Bildungsweges »Heinrich von Kleist«;13.058194;52.401287;Friedrich-Ebert-Straße;17;0;Potsdam
+120540000000;way/154372023;Schulzentrum am Stern | Pierre de Coubertin Schule;13.124233;52.380155;Gagarinstraße;5-7;1;Potsdam
+120540000000;node/3247894515;Volkshochschule im Bildunsgforum Potsdam;13.059045;52.397123;Am Kanal;47;0;Potsdam
+120540000000;relation/9301908;Voltaireschule Potsdam;13.049808;52.397474;Lindenstraße;32-33;0;Potsdam
+120540000000;way/317850964;Voltaireschule Potsdam;13.049801;52.397474;Lindenstraße;32-33;0;Potsdam
+120540000000;way/126807527;Waldorfschule Potsdam;13.099853;52.364813;Erich-Weinert-Straße;5;1;Potsdam
+120540000000;way/205232035;Wilhelm-von-Türk-Schule;13.098983;52.372466;Bisamkiez;107-111;0;Potsdam
+120540000000;way/172205105;Zeppelin-Grundschule;13.022178;52.389655;;;1;
+120600005005;way/977363256;Docemus Campus Blumberg;13.621802;52.602873;Schlossstraße;7a;0;Ahrensfelde
+120600005005;way/842134943;Friedrich von Canitz Grundschule Blumberg;13.618287;52.601746;Schulstraße;10;1;Ahrensfelde
+120600005005;way/29404624;Grundschule Lindenberg;13.533342;52.602055;;;1;
+120600020020;way/823940661;Barnim-Gymnasium;13.542410;52.707259;Hans-Wittwer-Straße;20;0;Bernau bei Berlin
+120600020020;way/1042615818;Diakonisches Bildungszentrum Lobetal;13.595789;52.726084;;;0;
+120600020020;relation/19595594;Evangelische Grundschule Bernau;13.586807;52.685975;Ladeburger Chaussee;65-67;1;Bernau bei Berlin
+120600020020;way/343424157;Georg-Rollenhagen-Grundschule;13.594523;52.681448;;;1;
+120600020020;way/248928686;Grundschule Schönow;13.535166;52.676804;;;1;
+120600020020;node/7282070071;Grundschule am Blumenhag;13.570254;52.674892;Zepernicker Chaussee;24;1;Bernau bei Berlin
+120600020020;node/6241526739;Grundschule an der Hasenheide;13.609499;52.678111;Schönfelder Weg;42;1;Bernau bei Berlin
+120600020020;way/34170954;Johanna-Schule;13.584217;52.680052;;;0;
+120600020020;way/172597220;Montessorischule Niederbarnim;13.493095;52.726283;Niederbarnimallee;75;0;Bernau bei Berlin
+120600020020;way/823940658;Oberstufenzentrum I Barnim;13.543781;52.707186;Hans-Wittwer-Straße;7;0;Bernau bei Berlin
+120600020020;way/1124926164;Paulus-Praetorius-Gymnasium;13.582324;52.680417;Lohmühlenstraße;26;0;Bernau bei Berlin
+120600020020;node/11409566932;Private Berufsfachschule;13.625437;52.696822;Dorothea-Erxleben-Straße;4;0;
+120600020020;way/202754623;Robinsonschule Bernau;13.497664;52.730223;Mendelssohnstraße;4;0;Bernau bei Berlin
+120600020020;way/296880759;Schule am Kirschgarten | Oberschule am Rollberg;13.586388;52.684179;Neuer Schulweg;10;0;Bernau bei Berlin
+120600020020;node/6241526738;Schule im Nibelungenviertel;13.608832;52.678032;Schönfelder Weg;40;0;Bernau bei Berlin
+120600020020;node/7282070072;Tobias-Seiler-Oberschule Bernau;13.572090;52.674946;Zepernicker Chaussee;20;0;Bernau bei Berlin
+120600052052;way/635672694;Alexander von Humboldt Gymnasium;13.804028;52.830439;Werner-Seelenbinder-Straße;3;0;Eberswalde
+120600052052;way/171196843;Bruno H.-Bürgel Grundschule;13.827521;52.830584;Breite Straße;69;1;Eberswalde
+120600052052;way/635320147;Freie Gesamtschule Finow;13.761436;52.838959;Eberswalder Straße;30a;0;
+120600052052;way/635669724;Freie Montessorischule Barnim;13.806129;52.832567;Friedrich-Engels-Straße;6;0;Eberswalde
+120600052052;way/635626663;Grundschule Finow;13.734035;52.838001;Schulstraße;1;1;Eberswalde
+120600052052;way/635583349;Grundschule Schwärzesee;13.757571;52.831632;Kyritzer Straße;29;1;Eberswalde
+120600052052;way/635333989;Gymnasium Finow;13.740677;52.837553;Fritz-Weineck-Straße;36;0;Eberswalde
+120600052052;way/523709590;Johann-Wolfgang-von-Goethe-Schule;13.807973;52.832442;Friedrich-Engels-Straße;3-4;0;Eberswalde
+120600052052;way/657733556;Karl-Sellheim-Schule;13.783216;52.832053;Wildparkstraße;1;0;Eberswalde
+120600052052;way/477360413;Kinderakademie Eberswalde;13.791757;52.837824;;;0;Eberswalde
+120600052052;way/727585841;Märkische Schule;13.757667;52.832904;Rheinsberger Straße;36;0;Eberswalde
+120600052052;way/651926847;Nordend-Schule Eberswalde;13.817497;52.846903;Lärchenweg;8;0;Eberswalde
+120600052052;way/635675145;Oberbarnimschulen;13.802319;52.829746;Alfred-Dengler-Straße;9;0;Eberswalde
+120600052052;way/180369734;Oberstufenzentrum II Barnim;13.815080;52.839543;Alexander-von-Humboldt-Straße;40;0;Eberswalde
+120600181181;way/59624502;Grund- und Oberschule Schwanebeck;13.547641;52.629709;;;0;
+120600181181;way/543380092;Grundschule Elbestraße;13.536686;52.658800;;;1;
+120600181181;way/34131588;Grundschule Zepernick;13.530559;52.655175;Schönerlinder Straße;46-47;1;Panketal
+120600181181;way/856707933;Grundschule an der Panke;13.530191;52.652387;Möserstraße;20;1;Panketal
+120600181181;way/44067179;Gymnasium Panketal;13.539523;52.657605;;;0;
+120600181181;way/34131603;Wilhelm-Conrad-Röntgen-Gesamtschule;13.530208;52.656475;Schönerlinder Straße;"83;90";0;Panketal
+120600198198;way/1376463987;Freie Montessori Oberschule Barnim;13.732907;52.884256;;;0;
+120600198198;way/98964899;Grundschule Lichterfelde;13.750034;52.869596;Oderberger Straße;36;1;Schorfheide
+120600198198;way/665338281;Schule Finowfurt;13.684635;52.842069;Spechthausener Straße;1;0;Schorfheide
+120600269269;way/231094051;Grund- und Oberschule Klosterfelde;13.486962;52.794425;Ernst-Thälmann-Straße;22;0;Wandlitz
+120600269269;node/273110233;Grundschule;13.466658;52.747369;An der Sporthalle;5;1;Wandlitz
+120600269269;node/5876205468;Grundschule Klosterfelde;13.486523;52.794620;Ernst-Thälmann-Straße;22;1;Wandlitz
+120600269269;way/996985633;Grundschule Wandlitz;13.467196;52.747805;;;1;
+120600269269;way/997035067;Gymnasium Wandlitz;13.466632;52.750798;;;0;
+120600269269;node/5876205467;Oberschule Klosterfelde;13.486562;52.793917;Ernst-Thälmann-Straße;22;0;Wandlitz
+120600280280;way/266433759;Europaschule Werneuchen;13.750793;52.622518;Thälmannstraße;63a;0;Werneuchen
+120600280280;way/927720126;Grundschule am Rosenpark;13.761248;52.625512;;;1;
+120600280280;way/217002494;Jugendbildungsstätte Kurt Löwenstein;13.789192;52.660560;;;0;
+120605003024;way/923559323;Freie Naturschule Barnim;13.675451;52.753359;Bahnhofstraße;81a;1;Biesenthal
+120605003024;way/1157608764;Grundschule am Pfefferberg;13.640466;52.765810;Bahnhofstraße;"9;10;11;12";1;Biesenthal
+120605003154;way/1180257739;Grundschule Marienwerder;13.597420;52.842113;Zerpenschleuser Straße;42;1;Marienwerder
+120605003250;way/702076599;Grundschule Grüntal;13.718815;52.743028;Dorfstraße;34;1;Sydower Fließ
+120605006100;node/4555377297;Freies Joachimsthaler Gymnasium;13.749840;52.973570;Brunoldstraße;16a;0;Joachimsthal
+120605006100;node/4555355495;Georg-Büchner-Schule;13.751198;52.973994;Brunoldstraße;15b;0;Joachimsthal
+120605011036;way/401312478;Max-Kienitz-Schule;13.814430;52.875857;Am Grund;27;0;Britz
+120605011149;node/10183349767;Dorfschule Lunow e.V.;14.110680;52.922473;Schulstraße;;0;Lunow-Stolzenhagen
+120605011176;way/249675825;Grundschule Oderberg;14.043411;52.866101;Berliner Straße;87;1;Oderberg
+120610020020;way/28189362;Grundschule Bestensee;13.639855;52.240930;Goethestraße;15;1;Bestensee
+120610112112;way/24278013;Humboldt-Grundschule;13.620887;52.376889;Stubenrauchstraße;73-76;1;Eichwalde
+120610112112;way/24278072;Humboldt-Gymnasium;13.618236;52.374095;;;0;
+120610112112;way/82464529;Oberschule Villa Elisabeth;13.625299;52.375543;;;0;
+120610217217;way/35210872;Grund- und Oberschule Friedersdorf;13.788382;52.292430;Kastanienallee;9a;0;Heidesee
+120610217217;way/111304163;Grundschule Prieros | Naturparkschule Heidesee;13.773995;52.226080;Am Palagenberg;10;1;Heidesee
+120610219219;way/203129651;Grundschule Walddrehna;13.610539;51.778422;Walddrehna Pilzheide;24;1;Heideblick
+120610219219;way/203242914;Grundschule Walddrehna;13.611027;51.778942;Walddrehna Pilzheide;24;1;Heideblick
+120610260260;way/26923798;Allgemeine Förderschule;13.610171;52.289990;Heinrich-von-Kleist-Straße;16b;0;Königs Wusterhausen
+120610260260;way/26736986;Brandenburger Schule für Blinde und Sehbehinderte | Marie-und-Hermann-Schmidt-Schule - Schule mit dem sonderpädagogischen Förderschwerpunkt Sehen | Blindenschule;13.617181;52.290643;Luckenwalder Straße;64;0;Königs Wusterhausen
+120610260260;way/26738896;Dahmeland-Schule Königs Wusterhausen;13.610277;52.289912;;;0;
+120610260260;way/26738837;Erich-Kästner-Grundschule;13.623642;52.292418;;;1;
+120610260260;way/113620116;Fontane-Grundschule;13.652752;52.304751;Goethestraße;60;1;Königs Wusterhausen
+120610260260;way/38417586;Freie Montessori Grundschule Königs Wusterhausen;13.669266;52.341742;;;1;
+120610260260;way/26738729;Friedrich-Schiller-Gymnasium;13.617957;52.292891;;;0;
+120610260260;way/32494916;Friedrich-Wilhelm-Gymnasium;13.628575;52.302240;Köpenicker Straße;2b;0;Königs Wusterhausen
+120610260260;way/1228232290;Grundschule Zeesen;13.640796;52.275018;;;1;
+120610260260;way/280010122;Grundschule Zeesen;13.642527;52.275090;;;1;
+120610260260;node/263925376;Grundschule Zernsdorf;13.699249;52.303291;Alte Trift;3;1;Königs Wusterhausen
+120610260260;way/641832633;Grundschule am Krimnicksee | Grundschule am Krimnicksee Senzig;13.665336;52.289173;Lindenstraße;22;1;Königs Wusterhausen
+120610260260;way/37607731;Oberstufenzentrum Dahme-Spreewald;13.629210;52.299905;;;0;
+120610260260;way/26736835;Staatliche Gesamtschule Königs Wusterhausen;13.622338;52.287072;Erich-Weinert-Straße;9;0;Königs Wusterhausen
+120610260260;way/26737115;Wilhelm-Busch-Grundschule;13.611134;52.289180;;;1;
+120610316316;way/59661782;2. Grundschule;13.878498;51.947992;;;1;
+120610316316;way/50329974;Friedrich-Ludwig-Jahn-Grundschule | Friedrich-Ludwig-Jahn Grundschule Lübben;13.906890;51.938556;Dreilindenweg;20;1;Lübben (Spreewald)
+120610316316;node/748824991;Oberstufenzentrum;13.875339;51.950351;;;0;
+120610316316;way/59581801;Oberstufenzentrum Dahme-Spreewald;13.875579;51.950345;Beethovenweg;15;0;Lübben (Spreewald)
+120610316316;way/38363859;Paul-Gerhardt Gymnasium;13.888756;51.945377;;;0;
+120610316316;way/50421660;Spreewaldschule;13.896665;51.943186;;;0;
+120610320320;way/199793857;Bohnstedt-Gymnasium;13.714626;51.854122;Rathausstraße;7;0;Luckau
+120610320320;way/193499056;Grundschule Rosa Luxemburg;13.707022;51.855186;Matschenzstraße;12;1;Luckau
+120610320320;node/4798779921;Kreismusikschule Dahme-Spreewald, Außenstelle Luckau;13.717186;51.850453;Südpromenade;23;0;Luckau
+120610320320;way/190911067;Oberschule An der Schanze;13.696597;51.854393;An der Schanze;44;0;Luckau
+120610329329;way/50906880;Grundschule Gröditsch;13.989959;52.054346;;;1;
+120610332332;way/27516516;Grundschule Mittenwalde;13.533273;52.269589;;;1;
+120610332332;way/227021310;Kleine Grundschule Töpchin;13.576694;52.171523;Märkische Straße;2;1;Mittenwalde
+120610332332;way/857488377;sonnenhof-foerderschule.mittenwalde;13.543105;52.259794;Rathausstraße;10;0;Mittenwalde
+120610433433;way/621518185;Amy-Johnson-Gymnasium | Gymnasium Schönefeld;13.505720;52.389394;Pestalozzistraße;1;0;Schönefeld
+120610433433;way/24234229;Astrid-Lindgren-Grundschule;13.499846;52.392751;Hans-Grade-Allee;16;1;Schönefeld
+120610433433;way/454443565;Evangelische Schule Schönefeld;13.439019;52.394625;Am Pfarracker;2;0;Schönefeld
+120610433433;way/82121159;Oberschule am Airport Schönefeld;13.530368;52.395256;Am Seegraben;58-60;0;Schönefeld
+120610433433;way/240573616;Paul-Maar-Grundschule;13.444201;52.396605;;;1;
+120610444444;way/24283640;Grundschule Schulzendorf;13.592182;52.359552;;;1;
+120610540540;way/248287652;Grundschule Villa Elisabeth;13.627085;52.315823;;;1;
+120610540540;way/410941449;Grundschule Wildau;13.623912;52.322777;Fichtestraße;90;1;Wildau
+120610540540;way/36974576;Gymnasium Villa Elisabeth;13.629013;52.316120;;;0;
+120610540540;way/36850798;Ludwig-Witthöft-Oberschule;13.636823;52.321494;Karl-Marx-Straße;108;0;Wildau
+120610572572;way/159627828;Grundschule am Wald;13.619398;52.345291;Forstallee;66;1;
+120610572572;way/27023605;"Paul-Dessau-Gesamtschule | Musikbetonte Gesamtschule mit gymnasialer Oberstufe ""Paul Dessau""";13.627847;52.353261;;;0;
+120615108192;way/37737396;Grund- und Oberschule Schenkenland;13.654984;52.158876;Berliner Straße;75;0;Groß Köris
+120615108192;way/49031089;Kinder- und Jugenddorf Rankenheim;13.635050;52.164589;Sputendorfer Straße;45/49;0;Groß Köris
+120615108216;way/708204880;Elisabeth-von-Schlieben-Grundschule;13.701856;52.105136;;;1;
+120615108492;way/238257715;Grundschule Teupitz am See;13.614521;52.133624;Lindenstraße;4;1;Teupitz
+120615113308;way/215490891;COMENIUS Grundschule;14.300825;51.986179;Cottbuser Straße;12;1;
+120615113450;way/217454226;Ludwig Leichhardt-Oberschule Goyatz;14.178490;52.014186;;;0;
+120615113450;way/25342958;Ludwig Leichhardt-Oberschule Goyatz;14.178382;52.014161;Am Bahnhof;52;0;Schwielochsee
+120615113476;way/114124339;Houwald-Schule;14.118443;51.908339;;;0;
+120615114164;way/127316807;Grundschule Golßen;13.599031;51.970350;Stadtwall;10;1;Golßen
+120615114435;way/192603337;Grundschule Schönwalde;13.764203;51.974254;;;1;
+120620092092;way/113606482;Berg-Grundschule;13.575620;51.626590;Finsterwalder Straße;7;1;Doberlug-Kirchhain
+120620092092;way/113606483;Evangelisches Gymnasium Doberlug-Kirchhain;13.559118;51.638513;Straße der Jugend;11;0;Doberlug-Kirchhain
+120620092092;way/111550078;Grundschule Trebbus;13.506687;51.693450;;;1;
+120620092092;node/12700555614;Hundeschule;13.614909;51.624479;;;0;
+120620124124;node/1359689684;Elsterschloss-Gymnasium;13.524700;51.454203;Schloßplatz;1 A;0;Elsterwerda
+120620124124;way/239567613;Elsterschloss-Gymnasium;13.523676;51.454234;;;0;
+120620124124;way/145004874;Elsterschulzentrum | Oberschule Elsterwerda;13.508519;51.462369;Schulweg;7;0;Elsterwerda
+120620124124;way/145013451;Friedrich Starke;13.503414;51.470260;Mittelstraße;18;1;Elsterwerda
+120620124124;way/145009806;Förderschule Elsterwerda;13.501716;51.460747;August-Bebel-Straße;84;0;Elsterwerda
+120620124124;way/239567611;"Kreismusikschule ""Gebrüder Graun""";13.523502;51.453620;;;0;
+120620124124;way/145011425;Oberstufenzentrum Elbe-Elster;13.518310;51.460891;Feldstraße;7a;0;Elsterwerda
+120620124124;way/145014578;Oberstufenzentrum Elbe-Elster | OSZ Elbe-Elster;13.516207;51.466050;Berliner Straße;52;0;Elsterwerda
+120620140140;way/1235217589;Allgemeine Förderschule;13.699183;51.631086;Tuchmacherstraße;;0;Finsterwalde
+120620140140;way/25969260;Grundschule Nehesdorf;13.711459;51.613056;Kantstraße;1;1;Finsterwalde
+120620140140;way/1076654613;Grundschule Nord;13.695043;51.639745;Frankenaer Weg;44;1;Finsterwalde
+120620140140;way/144978346;Grundschule Stadtmitte;13.710379;51.632446;Karl-Marx-Straße;3;1;Finsterwalde
+120620140140;way/101334486;Janusz-Korczak-Kolleg;13.700856;51.630071;Tuchmacherstraße;26;0;Finsterwalde
+120620140140;way/101334488;"Kreismusikschule ""Gebrüder Graun""";13.701656;51.631577;Tuchmacherstraße;22;0;Finsterwalde
+120620140140;way/145039055;Oberstufenzentrum Elbe-Elster - Sozialwesen;13.712985;51.636143;Friedrich-Engels-Straße;;0;Finsterwalde
+120620140140;way/120141208;Oscar-Kjellberg-Oberschule Finsterwalde;13.711973;51.623641;Saarlandstraße;14;0;Finsterwalde
+120620140140;way/577306893;Sängerstadt-Gymnasium;13.703982;51.630851;Straße der Jugend;3;0;Finsterwalde
+120620224224;way/508775445;Christian-Gotthilf Salzmann Ganztagsschule;13.223924;51.695001;Grochwitzer Straße;20a;0;Herzberg (Elster)
+120620224224;way/1544841369;Elsterlandgrundschule;13.226703;51.695006;Wilhelm-Pieck-Ring;9;1;Herzberg (Elster)
+120620224224;way/664591865;Grund- und Oberschule Johannes Clajus;13.239995;51.697421;;;0;
+120620224224;way/508775969;Philipp-Melanchthon-Gymnasium;13.225071;51.690012;Anhalter Straße;10;0;Herzberg (Elster)
+120620224224;way/1049564725;"Schule ""Albert Schweizer""";13.227200;51.687407;Falkenberger Straße;9;0;Herzberg (Elster)
+120620410410;way/321153868;Oberschule Prösen;13.488063;51.425369;Frauenhainer Weg;1;0;Röderland
+120620461461;way/865301184;Grundschule „Otto Nagel“;13.226705;51.816660;Pestalozzistraße;6;1;Schönewalde
+120620469469;way/1010053763;Grundschule Sonnewalde;13.650118;51.694969;Schulstraße;3a;1;Sonnewalde
+120625031024;way/863037880;Grundschulzentrum Robert Reiss;13.393954;51.513817;Riesaer Straße;5;1;Bad Liebenwerda
+120625031024;way/257927334;Robert-Reiss-Oberschule;13.400983;51.528501;Heinrich-Heine-Straße;42;0;Bad Liebenwerda
+120625031128;way/107355244;Astrid Lindgren Grundschule;13.232089;51.588177;Torgauer Straße;26;1;Falkenberg/Elster
+120625031128;way/108120077;Astrid Lindgren Grundschule;13.238940;51.585212;Friedrichstraße;40;1;Falkenberg/Elster
+120625031128;way/108120006;Oberstufenzentrum Elbe Elster | Artur-Becker-Oberschule, POS;13.234139;51.578120;Clara-Zetkin-Straße;8;0;Falkenberg/Elster
+120625031341;way/1116185561;Grundschule Mühlberg/Elbe;13.219456;51.432513;An der Postsäule;10-12;1;Mühlberg/Elbe
+120625031500;way/1131178311;Grundschule Erich Schindler | Grundschule Wahrenbrück;13.355111;51.548379;Zinsdorfer Straße;6;1;Uebigau-Wahrenbrück
+120625202417;way/1591570279;Grundschule Rückersdorf;13.566367;51.567585;;;1;
+120625202492;way/353612466;Evangelische Grundschule Tröbitz;13.426327;51.594371;Schulstraße;17;1;Tröbitz
+120625205088;way/1228965409;"Heinz-Sielmann-Grundschule Crinitz und Kita ""Crinitzer Kinderwelt""";13.766667;51.740688;;;1;
+120625207240;way/145017633;Goethe Grundschule;13.553966;51.496785;Mittelhäuser;1;1;Hohenleipisch
+120625207372;way/863037862;Goethe Grundschule;13.621725;51.464613;Steinweg;5;1;Plessa
+120625209237;way/1545826833;Grundschule Hohenbucko;13.467214;51.760323;Schulstraße;2;1;Hohenbucko
+120625209289;way/93767445;Waldschule Waidmannsruh;13.414214;51.773329;;;0;Lebusa
+120625209445;way/353607107;Ernst Legal Schule;13.381369;51.725770;Bahnhofstraße;3;0;Schlieben
+120625211196;way/1542996682;Hans Nadler Grundschule Gröden;13.568990;51.406820;Gartenstraße;9;1;Gröden
+120625211208;way/358904761;Evangelische Schraden-Grundschule;13.676025;51.381733;Denkmalplatz;4;1;Großthiemig
+120625211232;way/461696494;Grundschule Hirschfeld;13.612674;51.386946;Finkenbergstraße;4;1;Hirschfeld
+120630036036;way/36002193;Hans-Klakow-Oberschule;12.998931;52.589033;Schulplatz;5;0;Brieselang
+120630036036;way/168857864;Robinson-Grundschule;12.998292;52.589150;;;1;
+120630036036;way/36002186;Robinson-Grundschule;12.997734;52.588907;Karl-Marx-Straße;130;1;Brieselang
+120630036036;way/168860359;Zeebr@-Grundschule;12.979839;52.577503;;;1;
+120630056056;way/185708422;"Grundschule ""Am Wasserturm"" (Filiale Steinschneiderstraße)";13.061640;52.542015;;;1;
+120630056056;way/185708420;Grundschule Am Wasserturm;13.049992;52.540144;Weißdornallee;1;1;Dallgow-Döberitz
+120630056056;way/22907575;Marie-Curie-Gymnasium;13.045434;52.541402;Marie-Curie-Straße;1;0;Dallgow-Döberitz
+120630080080;way/104494742;Adolf-Diesterweg-Grundschule;13.075607;52.558437;Adlerstraße;9;1;Falkensee
+120630080080;way/22763042;"Allgemeine Förderschule ""Am Akazienhof""";13.092963;52.559534;;;0;
+120630080080;way/168851057;Erich-Kästner-Grundschule;13.091460;52.574660;;;1;
+120630080080;node/4097819340;Europaschule am Gutspark;13.092491;52.563113;;;0;
+120630080080;way/31732802;Gesamtschule Immanuel Kant mit gymnasialer Oberstufe;13.108512;52.570460;Kantstraße;17;0;Falkensee
+120630080080;way/1172042664;Geschwister Scholl Grundschule Falkensee;13.133375;52.556508;;;1;
+120630080080;way/220535047;Lessing-Grundschule;13.043552;52.566840;Waldstraße;27a;1;Falkensee
+120630080080;relation/14759366;Lise-Meitner-Gymnasium;13.096353;52.574546;Ruppiner Straße;25;0;Falkensee
+120630080080;way/913943526;Oberschule Falkensee;13.061213;52.555414;Poetenweg;30;0;Falkensee
+120630080080;way/216807377;Schulgarten Lessing-Grundschule;13.044124;52.570206;;;1;
+120630080080;way/142776923;Vicco-von-Bülow-Gymnasium;13.073254;52.578013;Rathenaustraße;35/37;0;Falkensee
+120630148148;way/206863697;Europaschule Ketzin;12.846526;52.479555;;;0;
+120630148148;way/374423558;Oberschule Theodor Fontane;12.843001;52.474452;Adolf-Diesterweg-Straße;1;0;Ketzin/Havel
+120630189189;way/211883333;Grundschule Großwudicke;12.228716;52.593101;Parkstraße;5;1;Milower Land
+120630189189;way/691269570;Inge-Sielmann-Grundschule Milow;12.314314;52.516450;Forststraße;2a;1;Milower Land
+120630208208;way/168878893;Dr. Georg Graf von Arco - Oberschule;12.883808;52.607992;;;0;
+120630208208;way/168878782;Goethe Gymnasium Nauen;12.875583;52.609862;Parkstraße;7,9;0;Nauen
+120630208208;way/1334004944;Grundschule Am Lindenplatz;12.877933;52.604632;Berliner Straße;16;1;Nauen
+120630208208;way/674717184;Havellandschule;12.877325;52.579257;;;0;
+120630208208;way/1328554023;Käthe-Kollwitz-Grundschule;12.876277;52.607097;;;1;
+120630208208;way/113311185;Leonardo-Da-Vinci-Campus;12.888603;52.599676;Alfred-Nobel-Straße;10;0;
+120630208208;node/911814471;Oberstufenzentrum Havelland;12.888312;52.600774;;;0;
+120630208208;way/168878815;Regenbogenschule;12.877725;52.603743;;;0;
+120630244244;node/6292994138;"Berufliche Schule für Sozialwesen „Sophie Scholl""";12.328743;52.533471;Alte Hauptstraße;24;0;Premnitz
+120630244244;way/307137602;Grundschule Am Dachsberg;12.346626;52.542345;Karl-Marx-Straße;15;1;Premnitz
+120630244244;way/307835979;Oberschule Premnitz;12.345711;52.526544;;;0;
+120630252252;node/1287622162;CJD Prignitz - Standort Rathenow;12.337634;52.586116;Milower Landstraße;7 b;0;Rathenow
+120630252252;way/108191242;Förderschule Spektrum;12.337337;52.611145;Große Hagenstraße;3b;0;Rathenow
+120630252252;way/52956696;Gesamtschule Bruno H. Bürgel;12.361425;52.606572;;;0;
+120630252252;way/346084452;"Grundschule ""Friedrich Ludwig Jahn""";12.349788;52.609479;;;1;
+120630252252;way/89616141;"Grundschule ""Friedrich Ludwig Jahn""";12.350254;52.609496;Friedrich-Ebert-Ring;107;1;Rathenow
+120630252252;way/345688055;"Grundschule ""Geschwister Scholl""";12.347140;52.602778;;;1;
+120630252252;way/346034627;Grundschule Am Weinberg;12.334611;52.603997;;;1;
+120630252252;way/346084454;"Gymnasium ""Friedrich Ludwig Jahn""";12.349686;52.610170;;;0;
+120630252252;way/345688604;OSZ, MKS, VHS, KVB;12.356663;52.602896;;;0;
+120630252252;way/177478935;Oberschule J.H.A. Duncker;12.336580;52.605617;;;0;
+120630252252;way/122115426;Otto-Seeger-Grundschule;12.310407;52.606806;Pfarrer-Fröhlich-Straße;9;1;Rathenow
+120630252252;way/345673086;Pestalozzi-Schule | Pestalozzi-Schule - Schule mit dem sonderpädagogischen Förderschwerpunkt Lernen;12.335604;52.608487;;;0;
+120630252252;way/121454343;Turnhalle;12.310111;52.606808;;;0;
+120630273273;way/394957335;"Grundschule ""Menschenkinder""";13.130416;52.602211;;;1;
+120630273273;way/689630579;Grundschule im Glien;13.011299;52.652290;Turmstraße;1;1;Schönwalde-Glien
+120630357357;way/715054656;Grundschule Otto Lilienthal;12.941775;52.547863;Hamburger Straße;8;1;Wustermark
+120630357357;way/1362816563;Grundschule „Heinz Sielmann“;12.983276;52.542503;;;1;
+120630357357;way/222088462;Heinz Sielmann Oberschule Elstal;12.983571;52.542980;Schulstraße;16;0;Wustermark
+120635302088;way/909647558;Kooperationsschule Friesack;12.583997;52.735790;;;0;
+120635302088;way/1095914701;OSZ Friesack;12.583730;52.733313;;;0;
+120635302228;way/143710315;Grundschule Paulinenaue;12.713188;52.672773;;;1;
+120635306212;way/127717373;Grundschule Nennhausen;12.499765;52.603175;Fontanestraße;2;1;Nennhausen
+120635309260;way/342846952;Lilienthal-Grundschule;12.341876;52.752716;;;1;
+120640029029;way/172070867;Schulcampus Altlandsberg;13.734347;52.558253;Fredersdorfer Chaussee;22;0;Altlandsberg
+120640029029;way/1338326471;Stadtschule Altlandsberg;13.725893;52.563611;;;0;
+120640029029;way/1460680905;Stadtschule Altlandsberg;13.726614;52.562556;;;0;
+120640044044;way/1117718237;Albert-Schweitzer-Schule | Logierhaus Alexandrinenbad;14.036205;52.784586;Schiffmühler Straße;;0;Bad Freienwalde (Oder)
+120640044044;way/466925987;Erna und Kurt Kretschmann Oberschule;14.042566;52.775246;Waldstraße;20a;0;Bad Freienwalde (Oder)
+120640044044;way/1117486258;Grundschule Käthe Kollwitz | Gymnasium;14.025920;52.785535;Weinbergstraße;4;1;Bad Freienwalde (Oder)
+120640044044;way/466925401;Gymnasium Bertolt Brecht | Gymnasium Bad Freienwalde | Bertholt-Brecht-Gymnasium;14.040248;52.782638;Am Scheunenberg;1;0;Bad Freienwalde (Oder)
+120640044044;way/1117718025;Laurentiusschule | Lyzeum, später Geschwister-Scholl-Schule;14.028019;52.786223;Johannisstraße;1;0;Bad Freienwalde (Oder)
+120640044044;way/1117719213;Theodor-Fontane-Grundschule;14.038564;52.781185;Linsingenstraße;15;1;Bad Freienwalde (Oder)
+120640136136;way/461756564;Fred-Vogel-Grundschule | Verlässliche Halbtagsgrundschule Fred-Vogel;13.751772;52.520110;Tieckstraße;38;1;Fredersdorf-Vogelsdorf
+120640136136;way/1040132772;Oberschule Fredersdorf;13.745840;52.538047;;;0;
+120640136136;way/461756569;Oberschule Fredersdorf;13.752485;52.521499;Tieckstraße;39;0;Fredersdorf-Vogelsdorf
+120640136136;way/221595590;Vier-Jahreszeiten-Grundschule;13.751213;52.542604;Posentsche Straße;60;1;Fredersdorf-Vogelsdorf
+120640227227;way/440781512;Gebrüder-Grimm-Grundschule;13.629033;52.536367;Kaulsdorfer Straße;15-21;1;Hoppegarten
+120640227227;way/754321668;Gebrüder-Grimm-Grundschule;13.651390;52.537791;Brandenburgische Straße;132;1;Hoppegarten
+120640227227;way/57388111;Peter-Joseph-Lenné-Oberschule mit Grundschulteil;13.647194;52.504917;von Canstein-Straße;2;0;Hoppegarten
+120640274274;way/829274238;Letschiner Schule;14.367207;52.643873;;;0;
+120640317317;way/127212424;Grundschule Müncheberg;14.146944;52.500520;;;1;
+120640317317;way/97270058;Oberschule Müncheberg;14.154538;52.505800;Bergmannstraße;18;0;Müncheberg
+120640336336;way/221139154;Einstein-Gymnasium Neuenhagen;13.672205;52.522867;Dahlwitzer Straße;79;0;Neuenhagen bei Berlin
+120640336336;way/281791146;Goethe-Grundschule;13.689084;52.521686;Rathausstraße;28;1;
+120640336336;way/1385562773;Grundschule am Gruscheweg;13.698496;52.532950;;;1;
+120640336336;way/743439054;Grundschule am Schwanenteich;13.711154;52.515412;Dorfstraße;4;1;Neuenhagen bei Berlin
+120640336336;way/198985188;Hans-Fallada-Schule;13.672895;52.522235;Langenbeckstraße;26;0;Neuenhagen bei Berlin
+120640336336;way/936328087;Oberschule Neuenhagen;13.711807;52.524080;Ziegelstraße;16;0;Neuenhagen bei Berlin
+120640336336;way/927126004;Schule am Amselsteg;13.679861;52.528527;Amselsteg;24;0;Neuenhagen bei Berlin
+120640380380;way/24704938;Giebelseehallen-Gelände;13.786279;52.527221;;;0;
+120640380380;way/24709869;Grundschule Eggersdorf;13.821820;52.540442;Karl-Marx-Straße;16;1;Petershagen/Eggersdorf
+120640380380;way/24711569;Grundschule Petershagen;13.771079;52.521413;;;1;
+120640380380;way/24711617;Katholische Grundschule St. Hedwig;13.782094;52.530458;Elbestraße;48;1;Petershagen/Eggersdorf
+120640380380;node/268592695;Private Gesamtschule Petershagen (FAWZ);13.785827;52.527289;Eggersdorfer Straße;91;0;Petershagen/Eggersdorf
+120640428428;way/356777723;Friedrich Anton von Heinitz Gymnasium;13.793796;52.464760;Brückenstraße;80a;0;Rüdersdorf bei Berlin
+120640428428;way/356777724;Grund- und Oberschule Rüdersdorf;13.794810;52.464441;Brückenstraße;79a;0;Rüdersdorf bei Berlin
+120640428428;node/267520954;Grundschule Am Stienitzsee;13.846012;52.508319;;;1;
+120640448448;way/371476901;Grundschule Seelow;14.386965;52.532676;;;1;
+120640448448;way/190404965;Gymnasium auf den Seelower Höhen;14.389166;52.529803;;;0;
+120640448448;way/177478213;Kleeblattschule Seelow;14.390994;52.533678;;;0;
+120640448448;way/371476903;OSZ Seelow;14.389675;52.532406;;;0;
+120640448448;way/371477234;"Oberschule ""Bertolt Brecht""";14.388842;52.530943;;;0;
+120640472472;way/652562416;Anne-Frank-Oberschule;13.890716;52.583867;Peter-Göring-Straße;24;0;Strausberg
+120640472472;way/992423119;Clara-Zetkin-Schule;13.844192;52.540078;Am Sportpark;1;0;Strausberg
+120640472472;way/51203081;Grundschule Am Annatal;13.865187;52.549131;Am Annatal;64;1;Strausberg
+120640472472;way/549566943;Grundschule am Wäldchen;13.898710;52.575496;Otto-Grotewohl-Ring;69;1;Strausberg
+120640472472;node/8050730961;Hegermühlen-Grundschule;13.883187;52.575039;Hegermühlenstraße;8;1;Strausberg
+120640472472;way/1292685499;Hegermühlen-Grundschule;13.883619;52.574318;;;1;
+120640472472;way/992423099;Lise-Meitner-Oberschule;13.830721;52.536581;Am Kieferngrund;5;0;Strausberg
+120640472472;node/1758630727;Montessori Oberschule Strausberg;13.844977;52.530606;Hennickendorfer Chaussee;2;0;Strausberg
+120640472472;way/38248485;Oberstufenzentrum Märkisch-Oderland;13.886550;52.584192;Wriezener Straße;28e;0;Strausberg
+120640472472;node/1526958171;Strausberger Bildungs- und Sozialwerk e.V.;13.897268;52.582042;Wirtschaftsweg;71;0;Strausberg
+120640472472;way/38496868;Theodor-Fontane-Gymnasium Strausberg | TFG;13.878526;52.574528;August-Bebel-Straße;49;0;Strausberg
+120640472472;way/651629597;Theodor-Fontane-Gymnasium Strausberg;13.878410;52.574641;;;0;
+120640472472;way/548335582;Vorstadt-Grundschule Strausberg;13.837432;52.536362;Heinrich-Dorrenbach-Straße;1;1;Strausberg
+120640472472;node/5469267151;bundtStift_Schulen;13.904075;52.589469;Prötzeler Chaussee;7;1;Strausberg
+120640512512;node/9233487163;Evangelisches Johanniter Gymnasium Wriezen;14.132769;52.721066;;;0;
+120640512512;way/287025483;Evangelisches Johanniter-Gymnasium;14.131957;52.720920;;;0;
+120640512512;way/761948406;"Grund- und Oberschule ""Salvador Allende"" Wriezen";14.133210;52.715439;Hospitalstraße;36a;1;Wriezen
+120640512512;way/944217658;"Grund- und Oberschule ""Salvador Allende"" Wriezen";14.133353;52.719164;Krausenstraße;6;1;Wriezen
+120645403125;way/56434774;Grundschule Alex Wedding;13.951283;52.807792;Ernst-Thälmann-Straße;18A;1;Falkenberg
+120645403205;way/628524728;Grundschule Auf der Höhe;13.832151;52.739361;Tuchener Weg;2;1;Heckelberg-Brunow
+120645404172;way/116039118;"Grundschule ""Kinder von Golzow""";14.492025;52.572992;Karl-Marx-Straße;2;1;Golzow
+120645404266;way/227053347;Grundschule Küstriner Vorland;14.548214;52.547444;Kirchstraße;22;1;Küstriner Vorland
+120645406268;node/1917276969;Burgschule;14.536692;52.427399;;;0;
+120645406268;way/491357370;Grundschule Burgschule;14.536891;52.427558;Lindenstraße;31;1;Lebus
+120645406539;way/995608662;Schule im Grünen;14.443150;52.423662;;;0;
+120645408084;node/8536870686;"Kneipp®-Grundschule ""Bertolt Brecht""";14.073162;52.576813;Weinbergsweg;17;1;Buckow (Märkische Schweiz)
+120645408370;way/1371919315;Schule am Tornowsee;14.105133;52.578262;Am Tornowsee;1;0;Oberbarnim
+120645408408;way/756270346;Grundschule Rehfelde;13.911829;52.531335;Ernst-Thälmann-Straße;42;1;Rehfelde
+120645412128;way/1001974788;Jagdschule Falkenhagen;14.334045;52.435860;;;0;
+120645412290;way/993241377;Realschule Dolgelin;14.404900;52.495541;Maxim-Gorki-Straße;14;0;Lindendorf
+120645412340;way/114357137;"Grundschule ""Am Windmühlenberg""";14.232616;52.595164;;;1;
+120645414365;way/829192260;Oderland Grundschule;14.226800;52.663734;;;1;
+120645414365;way/829192262;"Schulzentrum ""Am Friedensplatz"" Neutrebbin";14.223622;52.662761;Kiebitzwinkel;3;1;Neutrebbin
+120645414371;node/1301244519;Grundschule Altreetz;14.166168;52.764575;;;1;
+120650036036;way/46824240;"Integrativ-kooperative Grundschule ""Pestalozzi""";13.277362;52.689579;Hauptstraße;61;1;Birkenwerder
+120650036036;way/47329379;Pestalozzi-Grundschule;13.277519;52.689347;Hauptstraße;61;1;Birkenwerder
+120650036036;way/47161367;Regine-Hildebrandt-Schule;13.296185;52.692357;Hubertusstraße;30;0;Birkenwerder
+120650084084;way/205658290;Drei Seen Grundschule;13.142205;53.175427;Berliner Straße;76;1;Fürstenberg/Havel
+120650084084;way/122284164;"Grundschule ""An der Mühle""";13.245662;53.137429;Templiner Straße;2;1;Fürstenberg/Havel
+120650096096;way/414346815;Grundschule Glienicke / NB.;13.318917;52.631395;;;1;
+120650096096;way/928821752;Neues Gymnasium Glienicke;13.314356;52.635215;Schönfließer Straße;"16;17;18;19;20;21;22;23;24";0;Glienicke/Nordbahn
+120650136136;way/95341284;Adolf Diesterweg-Oberschule;13.211152;52.639384;Schulstraße;9;0;Hennigsdorf
+120650136136;way/500900322;Albert-Schweitzer-Oberschule;13.186620;52.646848;;;0;
+120650136136;way/170874756;Alexander S. Puschkin Gymnasium;13.203260;52.635498;Rathenaustraße;43;0;Hennigsdorf
+120650136136;way/502369465;Biber Schule;13.195537;52.611369;;;0;
+120650136136;way/198115135;Eduard-Maurer-OSZ;13.206584;52.644301;Berliner Straße;78;0;Hennigsdorf
+120650136136;way/353892913;Fontane-Grundschule;13.197866;52.636032;;;1;
+120650136136;way/475364877;Grundschule Nord;13.198500;52.650478;Rigaer Straße;1;1;Hennigsdorf
+120650136136;way/294262957;Regenbogenschule;13.206602;52.639142;;;0;
+120650144144;way/809557600;Ahorn Grundschule Bergfelde;13.317508;52.668640;Schulstraße;2;1;Hohen Neuendorf
+120650144144;way/1026950890;Dr. Hugo Rosenthal Oberschule;13.279867;52.669673;Berliner Straße;41;0;Hohen Neuendorf
+120650144144;way/97081453;Grundschule Borgsdorf;13.269653;52.715412;Bahnhofstraße;33;1;Hohen Neuendorf
+120650144144;way/97081454;Grundschule Borgsdorf;13.269863;52.715755;Bahnhofstraße;33a;1;Hohen Neuendorf
+120650144144;way/987242893;Grundschule Niederheide;13.259271;52.677458;Goethestraße;1;1;Hohen Neuendorf
+120650144144;way/494405178;Klassenzimmer (Open Air);13.247057;52.661151;;;0;
+120650144144;way/368042834;Marie-Curie-Gymnasium;13.282749;52.672175;;;0;
+120650144144;way/217350630;Mosaik Grundschule;13.283887;52.664323;;;1;
+120650144144;way/148351302;Waldgrundschule Hohen Neuendorf;13.284604;52.672217;;;1;
+120650165165;way/819817114;Goethe-Oberschule und Goethe-Grundschule;13.032087;52.765751;Straße der Einheit;2;1;Kremmen
+120650165165;way/163208361;Grundschule Beetz;13.008384;52.812970;Beetzer Dorfstraße;165;1;Kremmen
+120650180180;way/203852747;Grundschule „Johann Heinrich Pestalozzi“;13.194741;52.720205;Weidensteg;12a;1;Leegebruch
+120650193193;way/689877443;Grundschule Am Weinberg;13.395926;52.876134;;;1;
+120650198198;way/554561405;Grund- und Oberschule Grüneberg;13.226228;52.874476;Dorfanger;50;0;Löwenberger Land
+120650198198;way/654881056;Libertasschule Löwenberg Grund- und Oberschule;13.168044;52.898248;Am Waldstadion;4;0;Löwenberger Land
+120650225225;way/48484441;Europaschule am Fließ;13.373786;52.634863;;;0;
+120650225225;node/4514472128;Hort;13.377948;52.664368;;;0;
+120650225225;way/597136490;Käthe-Kollwitz-Gesamtschule;13.373637;52.665820;;;0;
+120650225225;node/4514468855;Käthe-Kollwitz-Grundschule;13.377396;52.665016;;;1;
+120650251251;way/201759045;Grundschule Bötzow;13.138626;52.649295;;;1;
+120650251251;way/1010175371;Nashornschule;13.103304;52.719871;;;0;
+120650256256;node/8455462628;AGUS Altenpflegeschule;13.247833;52.754042;;;0;
+120650256256;way/541696620;Comenius-Grundschule;13.240027;52.735488;Jenaer Straße;5;1;Oranienburg
+120650256256;way/1011322527;Friedrich-Wolf-Grundschule;13.267262;52.744562;Dianastraße;13;1;Oranienburg
+120650256256;node/8455462627;Georg-Mendheim-Oberstufenzentrum;13.247665;52.754110;;;0;
+120650256256;way/201088045;Grundschule;13.173661;52.751900;;;1;
+120650256256;way/534359532;Grundschule;13.243354;52.781764;;;1;
+120650256256;way/1571521484;Grundschule Friedrichsthal;13.272792;52.791455;;;1;
+120650256256;relation/13973187;Gymnasium Friedlieb Ferdinand Runge;13.247043;52.753738;Willy-Brandt-Straße;20;0;Oranienburg
+120650256256;way/1166074458;Gymnasium Friedlieb Ferdinand Runge;13.247156;52.753647;;;0;
+120650256256;node/253994653;Havelschule;13.241548;52.748857;Albert-Buchmann-Straße;11;1;Oranienburg
+120650256256;node/8168200658;Jagdschule Oberhavel e. V.;13.208033;52.754376;;;0;
+120650256256;way/175845895;Jean-Clermont-Schule;13.234838;52.774652;;;0;
+120650256256;way/243742470;KVHS Oberhavel;13.232305;52.751137;;;0;
+120650256256;node/8168173452;Landwirtschaftsschule Luisenhof;13.208216;52.754553;;;0;
+120650256256;way/167973602;Linden-Schule;13.246072;52.756046;Bernauer Straße;55;0;Oranienburg
+120650256256;way/168119133;Louise-Henriette-Gymnasium;13.230830;52.748005;;;0;
+120650256256;way/1046123797;Mosaik-Grundschule Oranienburg;13.243905;52.757456;Rungestraße;17;1;Oranienburg
+120650256256;node/9880715115;Mosaik-Gymnasium Oberhavel;13.245650;52.759135;Liebigstraße;34;0;Oranienburg
+120650256256;way/76937659;Neddermeyer-Grundschule;13.326044;52.773052;Schmachtenhagener Dorfstraße;33B;1;Oranienburg
+120650256256;node/8291836181;Oberschule Lehnitz;13.267895;52.738871;Mühlenbecker Weg;9;0;Oranienburg
+120650256256;node/6269724646;Schule St. Johannesberg;13.235155;52.740180;Hildburghausener Straße;4;0;Oranienburg
+120650256256;relation/13399252;Torhorst-Schule;13.244342;52.747879;Walther-Bothe-Straße;30;0;Oranienburg
+120650256256;way/193303536;Waldschule;13.261440;52.757812;Kölner Straße;21;0;Oranienburg
+120650332332;way/494405071;Barbara-Zürner-Oberschule;13.181094;52.687770;Breite Straße;32;0;
+120650332332;way/205313455;Grundschule Velten Süd;13.174318;52.677676;Hermann-Aurel-Zieger-Straße;"20;21";1;Velten
+120650332332;way/25157502;Hedwig - Bollhagen - Gymnasium;13.178914;52.685305;Emma-Ihrer-Straße;7b;0;Velten
+120650332332;way/502169742;Linden-Grundschule;13.177848;52.689211;;;1;
+120650332332;node/2122582742;Velten, Grundschule Süd;13.174544;52.677766;;;1;
+120650356356;way/154514741;Georg-Mendheim-Oberstufenzentrum;13.354395;52.982267;Wesendorfer Weg;39;0;Zehdenick
+120650356356;node/1578364347;Havelland-Grundschule;13.330476;52.971475;Marianne-Grunthal-Straße;2;1;Zehdenick
+120650356356;way/872236525;Linden-Grundschule;13.340414;52.983381;Dammhaststraße;8;1;Zehdenick
+120650356356;node/598844611;"Mildenberger Grundschule ""Am Ziegeleipark""";13.283466;53.013936;Ribbecker Straße;1;1;Zehdenick
+120655502100;way/326816676;Oberschule Gransee Werner-von-Siemens-Schule;13.163304;53.003038;Straße des Friedens;5;0;Gransee
+120655502100;way/326816647;Stadtschule Gransee;13.164201;53.003727;Koliner Straße;5A;0;Gransee
+120655502100;way/949215200;Werner-von-Siemens-Schule Gransee;13.163456;53.003411;Straße des Friedens;4;0;Gransee
+120655502310;way/358715523;Theodor Fontane Schule;13.059473;53.110152;Fürstenberger Straße;3;0;Stechlin
+120660052052;way/650047253;Grund - und Oberschule Calau;13.949425;51.742202;Springteichallee;8;0;Calau
+120660052052;way/650047254;Grund - und Oberschule Calau;13.949843;51.742912;Lindenstraße;21-28;1;Calau
+120660112112;way/412435014;Friedrich-Hoffmann-Oberschule;14.009227;51.580167;Seestraße;66;0;Großräschen
+120660112112;way/1488822726;GutsMuths-Grundschule;14.005408;51.590347;Rembrandtstraße;93;1;Großräschen
+120660112112;way/154071436;Lehrbauhof;14.000400;51.580536;;;0;
+120660112112;way/184021855;Pestalozzi-Grundschule;14.005781;51.583112;Werner-Seelenbinder-Straße;3;1;Großräschen
+120660176176;way/88380769;Europaschule Lauchhammer;13.744806;51.498346;;;0;
+120660176176;way/197195814;Gartenschule;13.744232;51.468534;Kopernikusstraße;3;0;Lauchhammer
+120660176176;way/1160135100;Hardscape;13.744391;51.468392;;;0;
+120660176176;way/863037861;"Oberschule ""Am Wehlenteich""";13.770795;51.491583;Naundorfer Straße;36;0;Lauchhammer
+120660176176;way/96414975;"Oberschule ""Am Wehlenteich""";13.770465;51.491571;Naundorfer Straße;36;0;Lauchhammer
+120660176176;way/195085502;Waldschule;13.788908;51.501401;;;0;
+120660196196;way/135934909;Jenaplanhaus;13.962151;51.863694;Poststraße;29a;0;Lübbenau/Spreewald
+120660196196;way/56383989;Jenaplanhaus Lübbenau;13.940319;51.857473;;;0;
+120660196196;way/39041542;"Oberschule ""Ehm Welk""";13.943609;51.863000;Alexander-von-Humboldt-Straße;42;0;Lübbenau/Spreewald
+120660196196;way/56253991;Paul-Fahlisch-Gymnasium Lübbenau;13.953167;51.858001;Straße des Friedens;26a;0;Lübbenau/Spreewald
+120660196196;way/135934936;Traugott-Hirschberger-Grundschule;13.961496;51.864374;Poststraße;29b;1;Lübbenau/Spreewald
+120660196196;way/57738111;Werner-Seelenbinder-Grundschule;13.938036;51.860965;Otto-Grotewohl-Straße;10;1;Lübbenau/Spreewald
+120660285285;way/1450294041;Blauer Planet;13.895127;51.560943;Bahnhofstraße;2;1;Schipkau
+120660285285;way/1382297128;Paul-Noack-Schule;13.898604;51.517790;;;0;
+120660296296;way/318195282;Grundschule Wandelhof;13.856232;51.473885;Geschwister-Scholl-Straße;27;1;Schwarzheide
+120660296296;way/192947804;SeeCampus;13.816540;51.492464;;;0;
+120660304304;way/200281745;"""Hand in Hand""";13.984495;51.509844;Usedomer Straße;51;0;Senftenberg
+120660304304;node/13328764124;Bernhard Kellermann Oberschule;13.986829;51.516558;;;0;
+120660304304;way/1013189400;Dr. Otto-Rindt-Oberschule;13.998267;51.530564;Calauer Straße;26;0;Senftenberg
+120660304304;way/148663470;Friedrich-Engels-Gymnasium;13.988460;51.508948;Fischreiherstraße;14;0;Senftenberg
+120660304304;node/13026946450;Georg Heinsius von Mayenburg Grundschule;13.974595;51.507111;;;1;
+120660304304;node/260656538;Grundschule am See;13.997958;51.513400;;;1;
+120660304304;way/199897939;Linden-Grundschule;14.007281;51.524157;Rathenaustraße;7;1;Senftenberg
+120660304304;way/137547726;Linden-Grundschule Hosena;14.023694;51.453055;August-Bebel-Straße;4;1;Senftenberg
+120660304304;node/13393386052;Marianne-Seidel-Förderschule;14.008442;51.522233;Joachim-Gottschalk-Straße;17;0;Senftenberg
+120660304304;way/641202117;Oberstufenzentrum Lausitz - Abteilung 2 | Otto-Müller-Oberschule;14.060095;51.553739;;;0;
+120660304304;way/199548845;Regenbogen Grundschule;13.980514;51.512960;Johannes-R.-Becher-Straße;19;1;Senftenberg
+120660320320;way/44860738;2.Grundschule Vetschau;14.085556;51.780884;Pestalozzistraße;12;1;Vetschau/Spreewald
+120660320320;way/204857325;Lindengrundschule Missen;14.042207;51.727761;;;1;
+120660320320;way/44860739;Oberschule Vetschau;14.085991;51.782187;Pestalozzistraße;13;0;Vetschau/Spreewald
+120660320320;way/44860813;"Schulzentrum ""Dr. Albert Schweitzer""";14.085266;51.781729;;;0;
+120665601008;way/227955055;Lilien-Grundschule;14.018537;51.650294;Schulstraße;1;1;Altdöbern
+120665606104;way/1432532505;Grundschule Großkmehlen;13.723199;51.379400;Schulstraße;2;1;Großkmehlen
+120665606240;way/103570717;Karl-Eduard-von-Lingenthal-Oberschule;13.766247;51.378782;Schulstraße;21;0;Ortrand
+120665607120;way/669512567;Grundschule Guteborn;13.921931;51.426017;Schulstraße;4;1;Guteborn
+120665607272;way/863037860;Geschwister-Scholl-Schule;13.864327;51.457527;Dresdener Straße;9;0;Ruhland
+120665607272;way/98616776;Geschwister-Scholl-Schule;13.864346;51.457471;Dresdener Straße;9;1;Ruhland
+120665607272;way/98706544;Grundschulteil Geschwister-Scholl-Oberschule;13.863717;51.458544;Wallstraße;1;0;Ruhland
+120670036036;way/97676968;Albert-Schweitzer-Gesamtschule;14.243550;52.173404;Schulstraße;1;0;Beeskow
+120670036036;way/97676951;Rouanet-Gymnasium;14.243175;52.169481;Breitscheidstraße;3;0;Beeskow
+120670036036;way/97676943;Theodor-Fontane Grundschule Beeskow | Grundschule II;14.253640;52.176048;Theodor-Fontane-Straße;9;1;Beeskow
+120670120120;way/75054669;Albert-Schweitzer Gymnasium;14.624025;52.150270;Diehloer Straße;66;0;Eisenhüttenstadt
+120670120120;node/1788279750;Förderschule;14.647182;52.135595;;;0;
+120670120120;way/109075694;Gesamtschule 3 mit gymnasialer Oberstufe;14.619332;52.145139;Maxim-Gorki-Straße;15;0;Eisenhüttenstadt
+120670120120;way/113702416;"Grundschule ""J. W. von Goethe""";14.671319;52.146482;;;1;
+120670120120;way/96596570;"Grundschule ""J. W. von Goethe""";14.669778;52.142895;;;1;
+120670120120;way/999075399;"Grundschule ""J. W. von Goethe""";14.671821;52.146778;;;1;
+120670120120;node/628822737;Grundschule 2;14.630822;52.140694;;;1;
+120670120120;way/74865817;Grundschule Astrid Lindgren;14.635341;52.148089;Platz des Gedenkens;1;1;Eisenhüttenstadt
+120670120120;node/1788279754;Grundschule Diesterweg | Oberstufenzentrum (Haus II);14.647307;52.135970;;;1;
+120670120120;node/411045183;LSTE | Landesschule und Technische Einrichtung für Brand- und Katastrophenschutz;14.664973;52.158797;;;0;
+120670120120;way/96723144;Landesschule und Technische Einrichtung für Brand- und Katastrophenschutz;14.663743;52.159032;Eisenbahnstraße;1a;0;Eisenhüttenstadt
+120670120120;node/571804607;Oberstufenzentrum Gottfried Wilhelm Leibniz;14.628859;52.154249;;;0;
+120670120120;way/74865740;Pestalozzi-Schule;14.636449;52.147845;Rosa-Luxemburg-Straße;1;1;Eisenhüttenstadt
+120670120120;way/74740376;Schönfließer Grundschule | Grundschule 3;14.608814;52.155667;;;1;
+120670120120;way/87672287;Schönfließer Grundschule | Grundschule 3;14.609850;52.156109;;;1;
+120670124124;way/36467108;Carl-Bechstein-Gymnasium;13.753466;52.416155;Neu Zittauer Straße;1-2;0;Erkner
+120670124124;node/263055655;Förderschule;13.748464;52.437435;;;0;
+120670124124;way/24299697;"Förderschule für geistig Behinderte ""Regine Hildebrandt""";13.744730;52.419783;Ahornallee;49-51;0;Erkner
+120670124124;way/185847324;Löcknitz-Grundschule;13.752930;52.419619;;;1;
+120670124124;way/24284254;MORUS-Oberschule Erkner | Oberschule Johannes R. Becher;13.757246;52.416652;;;0;
+120670137137;way/182528711;Ganztagsgrundschule Friedland;14.264669;52.106292;;;1;
+120670137137;way/1055645490;Grünes Klassenzimmer;14.264427;52.106040;;;0;
+120670144144;way/98441005;Burgdorf-Schule;14.065589;52.351466;;;0;
+120670144144;way/350019752;Erich-Kästner-Schule;14.073329;52.358599;Heinrich-Mann-Straße;;0;Fürstenwalde/Spree
+120670144144;way/263640082;Fachober- und Berufsfachschule;14.058955;52.358446;Goetheplatz;;0;Fürstenwalde/Spree
+120670144144;way/96481496;Freie Grundschule Fürstenwalde;14.062149;52.361098;;;1;
+120670144144;way/214204309;Gerhard-Goßmann-Grundschule;14.083470;52.340908;;;1;
+120670144144;way/95566696;Geschwister-Scholl-Gymnasium;14.069949;52.360987;Frankfurter Straße;;0;Fürstenwalde/Spree
+120670144144;way/96318950;"Geschwister-Scholl-Gymnasium | Städtisches Gymnasium ""Werner Seelenbinder""";14.067747;52.363496;Holzstraße;1A;0;Fürstenwalde/Spree
+120670144144;way/141394128;Juri-Gagarin-Oberschule;14.074118;52.373408;;;0;
+120670144144;way/96369302;Katholisches Schulzentrum Bernhardinum;14.053549;52.377090;;;0;
+120670144144;way/617995247;Kolping Bildungszentrum;14.054131;52.369163;;;0;
+120670144144;way/141399477;Korczak-Schule;14.065294;52.350757;;;0;
+120670144144;way/350023420;"Musikschule ""Jutta Schlegel""";14.065646;52.359809;Fiete-Schulze-Straße;5;0;Fürstenwalde/Spree
+120670144144;way/98356992;Sigmund-Jähn-Grundschule;14.073058;52.373718;;;1;Fürstenwalde/Spree
+120670144144;way/96369307;Sonnengrundschule;14.054738;52.375457;Trebuser Straße;;1;Fürstenwalde/Spree
+120670144144;way/955865710;Spree-Oberschule;14.088974;52.340221;;;0;
+120670144144;way/96318952;Theodor-Fontane-Grundschule;14.068204;52.362363;;;1;
+120670201201;node/6593878205;Bettina-von-Arnim-Oberschule;13.823738;52.414187;An der Löcknitz;10;0;Grünheide (Mark)
+120670201201;node/7342489504;Docemus Campus Grünheide;13.823588;52.414017;An der Löcknitz;10;0;Grünheide (Mark)
+120670201201;way/24459525;Freie Montessori Schule;13.926546;52.395482;;;0;
+120670201201;way/396712931;Gerhart-Hauptmann-Grundschule;13.825216;52.414135;;;1;
+120670201201;node/6264135716;Philipp-Melanchthon-Gymnasium;13.823851;52.413922;An der Löcknitz;10;0;Grünheide (Mark)
+120670426426;way/159308268;Schule des Friedens;14.199957;52.238336;;;0;
+120670440440;way/47949314;Grundschule 2 Bruno-Hans Bürgel;13.716560;52.467204;Prager Straße;31a;1;Schöneiche bei Berlin
+120670440440;way/1525415839;Gymnasium Schöneiche;13.702971;52.480319;Kirchstraße;9;0;Schöneiche bei Berlin
+120670440440;way/47703358;Storchenschule - Grundschule 1;13.703221;52.481132;Dorfaue;17-19;1;Schöneiche bei Berlin
+120670481481;way/5380995;Europaschule Storkow;13.945560;52.251526;;;0;
+120670493493;node/9220943709;Hort Hummelnest;14.159357;52.152660;Wulfersdorfer Straße;1;0;Tauche
+120670493493;way/910904151;Rolf-Zuckowski-Grundschule;14.115457;52.205501;;;1;
+120670544544;way/142035888;FAWZ Gesamtschule mit gymnasialer Oberstufe Woltersdorf;13.753444;52.453882;Vogelsdorfer Straße;7;0;Woltersdorf
+120670544544;node/12441435608;Freie Schule Woltersdorf;13.749864;52.465724;;;0;
+120670544544;way/242939883;Grundschule am Weinberg | Grundschule Woltersdorf;13.753931;52.454201;Weinbergstraße;27;1;Woltersdorf
+120675701180;node/687385622;Grundschule Lindenbäumchen | POS Erich Weinert;14.538460;52.240968;;;1;
+120675701180;way/1039534706;Grundschule Lindenbäumchen;14.538034;52.240625;;;1;
+120675701552;relation/1902968;Grundschule Ziltendorf;14.628028;52.202321;;;1;
+120675705357;node/671434217;Freie Oberschule und Freies Gymnasium im Stift Neuzelle;14.652233;52.091273;Stiftsplatz;7;0;Neuzelle
+120675705357;node/1396215532;Förderschule St.Florian-Stift;14.648867;52.089590;;;0;
+120675705357;way/110060340;"Grundschule ""Am Fasanenwald"" Neuzelle";14.654280;52.088038;Kirchstraße;36;1;Neuzelle
+120675705357;node/486279546;Grundschule am Fasanenwald;14.654083;52.087967;Kirchstraße;36;1;Neuzelle
+120675706072;relation/1874244;Martin Andersen Nexö Schule;14.280474;52.348313;;;0;
+120675706473;way/625817586;Grundschule Heinersdorf;14.218029;52.453733;Straße der Jugend;5;1;Steinhöfel
+120675707024;way/353712809;"Grund- und Oberschule ""Maxim-Gorki""";14.062114;52.286708;Pieskower Straße;31;0;Bad Saarow
+120675708336;node/1366621760;Grund- und Oberschule Müllrose;14.410097;52.238819;Jahnstraße;3;1;Müllrose
+120675708336;relation/1968846;Grund- und Oberschule Müllrose;14.410134;52.238654;;;0;
+120675708336;node/12519004487;Hort SchlaubeKids;14.410740;52.238892;Jahnstraße;3;0;Müllrose
+120675708336;way/1004730091;Praxislernzentrum GOS Müllrose;14.409597;52.239772;Jahnstraße;6;0;Müllrose
+120675708438;way/125376953;Fünfeichener Grundschule;14.527800;52.140720;;;1;
+120675709173;way/377634084;Bertha von Suttner Fachoberschule Neu Zittau;13.735470;52.391149;;;0;
+120675709173;way/36952172;Docemus Campus Neu Zittau;13.736457;52.391590;;;0;
+120675709173;way/24927244;Grundschule;13.736915;52.391326;Berliner Straße;35;1;Gosen-Neu Zittau
+120675709173;way/1326355022;Grundschule Neu Zittau;13.736633;52.391196;;;1;
+120675709408;way/158565294;Evangelische Grundschule Rauen;14.028161;52.327685;Schulstraße;;1;Rauen
+120675709469;way/113232923;Grundschule Am Kiefernwald;13.876027;52.346082;;;1;
+120680117117;way/495447282;Grundschule Wustrau;12.856468;52.846711;;;1;
+120680117117;way/188248272;Johann-Heinrich-Bolte-Grundschule;12.762175;52.814756;;;1;
+120680117117;way/876240443;Schule am Rhin;12.769894;52.810744;;;0;
+120680181181;node/2880555644;Kleine Grundschule Blumenthal;12.335963;53.077754;;;1;
+120680181181;way/799056557;Nadelbach Grundschule Heiligengrabe;12.364173;53.145782;Wittstocker Straße;63;1;Heiligengrabe
+120680264264;way/145991654;Carl-Diercke-Schule;12.395462;52.949667;Pritzwalker Straße;19;0;Hansestadt Kyritz
+120680264264;way/304771351;Goethe-Grundschule;12.396862;52.938557;Holzhausener Straße;27;1;Hansestadt Kyritz
+120680264264;way/148298155;Gymnasium Friedrich Ludwig Jahn;12.392971;52.948483;Perleberger Straße;6;0;Hansestadt Kyritz
+120680264264;way/668361682;Linden-Schule;12.379652;52.950859;;;0;
+120680320320;node/4208874814;AGUS/GADAT Berufliche Schule;12.826209;52.949037;Alt Ruppiner Allee;40;0;Neuruppin
+120680320320;way/632210121;Evangelische Oberschule Neuruppin;12.806219;52.921062;;;0;
+120680320320;way/632196415;Evangelische Schule Neuruppin;12.807040;52.917022;Regattastraße;9;0;Neuruppin
+120680320320;way/145571166;Evangelisches Gymnasium;12.807936;52.917012;Regattastraße;9;0;Neuruppin
+120680320320;way/145226598;Fontane-Oberschule Neuruppin;12.796746;52.914819;Artur-Becker-Straße;11;0;Neuruppin
+120680320320;way/147026837;"Grundschule ""Am Weinberg"" Alt Ruppin";12.846237;52.951657;Weinberg;1;1;Neuruppin
+120680320320;node/2399223449;Grundschule Gildenhall;12.827973;52.927204;Hermsdorfer Weg;1;1;Neuruppin
+120680320320;way/1299518599;Grundschule Rosa Luxemburg;12.797165;52.926867;Rosa-Luxemburg-Straße;16;1;Neuruppin
+120680320320;way/145577094;Grundschule „Wilhelm Gentz“;12.810126;52.932728;Gerhart-Hauptmann-Straße;38;1;Neuruppin
+120680320320;way/888483673;Grundschule „Wilhelm Gentz“;12.810236;52.932521;;;1;
+120680320320;way/1299520786;Johann-Heinrich-Pestalozzi-Schule;12.795053;52.923334;Puschkinstraße;5c;0;Neuruppin
+120680320320;way/888476078;Karl-Friedrich-Schinkel-Gymnasium;12.803369;52.910672;;;0;
+120680320320;way/145406169;Karl-Liebknecht-Grundschule;12.789398;52.911955;;;1;
+120680320320;way/147514192;Montessori Grundschule | Lyzeum;12.806571;52.923621;Wichmannstraße;17;1;Neuruppin
+120680320320;node/6897072687;Montessori-Schule;12.805306;52.923833;;;0;
+120680320320;way/1299519928;Oberschule Alexander Puschkin;12.797032;52.924257;Puschkinstraße;5b;0;Neuruppin
+120680320320;way/148970497;Schule am Kastaniensteg;12.810546;52.931372;Kastaniensteg;6;0;Neuruppin
+120680353353;way/1086441143;Grund- und Oberschule Schulzentrum „Bildungscampus-Rheinsberg“ | bis 2018: Heinrich-Rau-Oberschule und Dr.-Salvador-Allende-Grundschule;12.898555;53.098769;Schloßstraße;38-40;0;Rheinsberg
+120680353353;way/189670996;Grundschule Flecken Zechlin;12.765015;53.156851;Töpferweg;1;1;Rheinsberg
+120680353353;way/51066571;Grundschule Schulzentrum „Bildungscampus-Rheinsberg“;12.902125;53.101637;Kiefernweg;10;1;Rheinsberg
+120680468468;way/95086997;Diesterweg-Grundschule;12.485394;53.160398;Auf der Freiheit;3;1;Wittstock/Dosse
+120680468468;way/945633757;Dr.-Wilhelm-Polthier-Oberschule;12.480087;53.154555;Polthierstraße;19;0;Wittstock/Dosse
+120680468468;relation/1375748;Förderschule;12.494257;53.163018;Rheinsberger Straße;3;0;Wittstock/Dosse
+120680468468;way/259417580;Grundschule Waldring;12.503046;53.172949;Waldring;27;1;Wittstock/Dosse
+120680468468;way/945633759;Mosaik-Schule;12.492210;53.166568;Röbeler Straße;18;0;Wittstock/Dosse
+120680468468;way/362275170;Schullandheim;12.627983;53.177569;;;0;
+120680468468;way/667822483;Städtisches Gymnasium Wittstock;12.484031;53.167033;;;0;
+120680477477;way/1249881980;Astrid-Lindgren-Grundschule;12.462697;52.892771;;;1;
+120685804280;way/238452681;Drei-Seen-Schule;12.993794;52.967454;;;0;
+120685804280;way/238283088;Sportschule Lindow;13.010319;52.974362;;;0;
+120685805052;way/104731117;Löwenzahn Grundschule;12.226597;52.887502;Schulstraße;3;1;Breddin
+120685805324;way/166702823;Nachbarschaftsschule Roddahn;12.307480;52.830751;Roddahner Dorfstraße;9;0;Neustadt (Dosse)
+120685805324;way/813072868;Prinz-von-Homburg-Schule;12.433749;52.856411;Lindenstraße;6;0;Neustadt (Dosse)
+120685807426;way/638800084;Grundschule am Burgwall;12.628275;52.879709;Werdersteg;1;1;Temnitztal
+120685807452;way/844572491;Grundschule Thomas Müntzer;12.668351;52.942476;;;1;
+120690017017;way/288529377;Diesterweg-Grundschule Beelitz;12.976048;52.235508;Clara-Zetkin-Straße;197a;1;Beelitz
+120690017017;way/127472128;Grundschule Fichtenwalde;12.890880;52.280607;Berliner Allee;107-109;1;Beelitz
+120690017017;way/1409396336;Loris Campus;12.927764;52.262329;Straße am Bahnhof;1;0;Beelitz
+120690017017;way/259267401;Oberschule Beelitz;12.976387;52.240707;Platanenring;2;0;Beelitz
+120690017017;way/259267477;Sally-Bein-Gymnasium | Wilhelm-Auguste-Viktoria-Stiftung (1908 - 1942);12.965450;52.240895;Karl-Liebknecht-Straße;5;0;Beelitz
+120690017017;node/13136827801;Solar Oberschule Beelitz;12.977189;52.240283;Platanenring;2;0;
+120690020020;node/1194517864;Albert-Baur-Halle;12.586813;52.148165;Weitzgrunder Weg;1a;0;Bad Belzig
+120690020020;way/693793988;Fläming-Gymnasium;12.587465;52.142899;Ernst-Thälmann-Straße;2;0;Bad Belzig
+120690020020;way/1359812373;Freie Schule Fläming;12.583622;52.143891;Ernst-Thälmann-Straße;10;0;Bad Belzig
+120690020020;way/1321847591;Geschwister-Scholl-Grundschule;12.587235;52.149310;;;1;
+120690020020;way/190651549;Geschwister-Scholl-Grundschule;12.587393;52.149359;Weitzgrunder Weg;3;1;Bad Belzig
+120690020020;node/1094869376;Kleine Grundschule Dippmannsdorf;12.588682;52.227093;Freibadstraße;54a;1;Bad Belzig
+120690020020;way/1321847590;Krause-Tschetschog-Oberschule;12.588093;52.148121;;;0;
+120690020020;way/190651548;Krause-Tschetschog-Oberschule;12.588045;52.148065;Weitzgrunder Weg;1;0;Bad Belzig
+120690020020;node/1194517124;Puschkin-Halle;12.588014;52.145487;;;0;
+120690020020;way/1359082984;Schule Am Grünen Grund;12.585928;52.145620;Puschkinstraße;24;0;Bad Belzig
+120690020020;way/83045536;ZEGG - Zentrum für Experimentelle Gesellschaftsgestaltung;12.590302;52.156761;Rosa-Luxemburg-Straße;89;0;Bad Belzig
+120690249249;way/291162112;Bildungs- und Innovationscampus Handwerk (BIH);12.728502;52.405684;Am Mühlenberg;15;0;Groß Kreutz (Havel)
+120690249249;way/209325824;Erich-Kästner-Grundschule;12.787622;52.400270;Kleine Lindenstraße;1;1;Groß Kreutz (Havel)
+120690249249;way/209364314;Grundschule Jeserig;12.695563;52.413428;Schulstraße;15;1;Groß Kreutz (Havel)
+120690249249;way/209317762;Oberstufenzentrum Werder (Schulteil Groß Kreutz);12.773574;52.405543;;;0;
+120690304304;way/27885226;Berlin Brandenburg International School | BBIS;13.216392;52.400516;Schopfheimer Allee;10;1;Kleinmachnow
+120690304304;way/27631559;Eigenherd-Schule Kleinmachnow;13.235407;52.412469;Im Kamp;"2;3;4;5;6;7;8;9;10;11;12";1;Kleinmachnow
+120690304304;way/31679289;Evangelische Grundschule Kleinmachnow;13.234940;52.395367;Schwarzer Weg;1;1;
+120690304304;way/27885469;Freie Waldorfschule Kleinmachnow;13.221050;52.401048;Schopfheimer Allee;4;0;Kleinmachnow
+120690304304;way/170335436;Weinberg-Gymnasium Kleinmachnow;13.229481;52.395759;;;0;
+120690306306;way/614195311;Grund - und Gesamtschule „Heinrich Julius Bruhns“;12.745377;52.316249;Goethestraße;13;1;Kloster Lehnin
+120690306306;way/202333738;Grundschule Am Fenn;12.755195;52.362586;Damsdorfer Schulstraße;2;1;Kloster Lehnin
+120690306306;way/1239159129;Schule des Lebens;12.736227;52.309232;Gohlitzstraße;23a;0;Kloster Lehnin
+120690397397;way/32140074;Grund- und Oberschule Wilhelmshorst;13.063248;52.331889;Heidereuterweg;1;0;Michendorf
+120690397397;way/1163299006;Grundschule Michendorf;13.021642;52.312729;Meisenweg;1;1;Michendorf
+120690397397;way/422142877;Grundschule „Am Kiefernwald“;13.063797;52.289237;Potsdamer Allee;11;1;Michendorf
+120690397397;way/48758581;Oberlin Norberthausschule;13.035406;52.311769;Langerwischer Straße;27;0;Michendorf
+120690397397;way/49898840;Wolkenberg-Gymnasium;13.040269;52.314869;Am Wolkenberg;14;0;Michendorf
+120690454454;way/1204112191;Grundschule am Fliegerberg;13.124549;52.316997;Bergstraße;24;1;Nuthetal
+120690454454;way/31892968;Grundschule „Otto Nagel“;13.107011;52.338860;Andersenweg;43;1;Nuthetal
+120690590590;way/984592428;Evangelische Jugendhilfe Geltow;12.970782;52.356801;;;0;
+120690590590;way/159685363;"Grundschule ""Albert Einstein"" Caputh";12.993732;52.347269;Straße der Einheit;45;1;
+120690590590;way/173020695;Meusebach-Grundschule Geltow;12.971767;52.364384;Hauffstraße;33;1;Schwielowsee
+120690596596;way/203394432;Grundschule „Friedrich List“;12.990996;52.289408;Hans-Beimler-Straße;17;1;Seddiner See
+120690596596;way/421777579;Heimvolkshochschule am Seddiner See;13.008722;52.277461;;;0;
+120690604604;way/263459172;Evangelisches Gymnasium Kleinmachnow;13.236610;52.394519;Schwarzer Weg;7;0;Kleinmachnow
+120690604604;way/32135554;Lindenhof-Grundschule Stahnsdorf;13.220937;52.389670;;;1;
+120690604604;way/103659607;Vicco-von-Bülow-Gymnasium;13.193890;52.389352;Heinrich-Zille-Straße;30;0;Stahnsdorf
+120690616616;way/121705524;Anne-Frank-Grundschule;13.278664;52.391613;John-Schehr-Straße;18;1;Teltow
+120690616616;way/116688532;Ernst-von-Stubenrauch Grundschule;13.247818;52.396922;;;1;
+120690616616;way/1338861046;Ernst-von-Stubenrauch Grundschule;13.257040;52.401622;Potsdamer Straße;51;1;Teltow
+120690616616;way/1449378447;Ernst-von-Stubenrauch Grundschule;13.247831;52.396270;;;1;
+120690616616;relation/271321;Ernst-von-Stubenrauch- Grundschule;13.247319;52.396638;Egerstraße;10;1;Teltow
+120690616616;way/341648782;Evangelische Ursula-Wölfel-Grundschule | Evangelische Grundschule Teltow-Seehof;13.279889;52.402077;Lichterfelder Allee;45;1;Teltow
+120690616616;way/662073204;Grace-Hopper-Gesamtschule;13.283063;52.396709;Mahlower Straße;146;0;Teltow
+120690616616;way/28028373;Grundschule am Röthepfuhl;13.261378;52.373433;Sputendorfer Straße;1;1;Teltow
+120690616616;way/766428173;Hans-Christian-Andersen-Schule;13.277489;52.402236;Lichterfelder Allee;45;0;Teltow
+120690616616;way/121692427;Immanuel-Kant-Gymnasium;13.275236;52.395692;Liselotte-Herrmann-Straße;4;0;Teltow
+120690616616;way/27631656;Oberstufenzentrum Technik;13.238764;52.395949;Potsdamer Straße;4;0;Teltow
+120690632632;way/34389300;Gesamtschule Treuenbrietzen;12.877515;52.099261;Burgwallstraße;1;0;Treuenbrietzen
+120690632632;way/826275233;"Grundschule ""Albert Schweitzer""";12.848940;52.088759;Albert-Schweitzer-Straße;23;1;Treuenbrietzen
+120690632632;way/454902156;Grundschule „Albert Schweitzer“;12.849218;52.089583;Albert-Schweitzer-Straße;23;1;Treuenbrietzen
+120690656656;way/172919141;Ernst-Haeckel-Gymnasium;12.912793;52.390361;Kesselgrundstraße;62-68;0;Werder (Havel)
+120690656656;way/339375050;Freie Waldorfschule Werder;12.924923;52.396558;Elsastraße;14/16;0;Werder (Havel)
+120690656656;way/172919140;Grund- und Oberschule Carl von Ossietzky;12.934432;52.375779;Unter den Linden;11;0;Werder (Havel)
+120690656656;way/413689566;Grundschule Glindow;12.908656;52.365077;Glindower Dorfstraße;1;1;Werder (Havel)
+120690656656;way/1013016467;Hoffbauer Bildungscampus Werder;12.904836;52.346997;Zum Schulcampus;5;0;Werder (Havel)
+120690656656;way/34068438;Inselschule Töplitz;12.906930;52.433395;Hasselberg;11;0;Werder (Havel)
+120690656656;way/477255696;Karl-Hagemeister-Grundschule;12.925020;52.380606;Gluckstraße;8;1;Werder (Havel)
+120690656656;way/1025848642;OSZ Werder Oberstufenzentrum;12.927863;52.380219;Altenkirch-Weg;6-8;0;Werder (Havel)
+120690656656;way/208236613;Schule am Plessower See;12.899269;52.393736;Kemnitzer Chaussee;75;0;Werder (Havel)
+120690665665;way/906162593;Grundschule am Schlosspark;12.445570;52.110196;Parkstraße;4;1;Wiesenburg/Mark
+120695902018;way/91969654;Grundschule Am Beetzsee;12.585726;52.483502;Am Hasselberg;11;1;Beetzsee
+120695902270;way/321556352;Grundschule Pritzerbe „Johann Wolfgang von Goethe“;12.457209;52.494851;Kirchstraße;8;1;Havelsee
+120695902270;way/321556354;Grundschule Pritzerbe „Johann Wolfgang von Goethe“;12.456598;52.494485;Kirchstraße;18;1;Havelsee
+120695902541;way/322046640;Grundschule Roskow;12.720603;52.470755;Dorfstraße;29a;1;Roskow
+120695904052;way/239734544;Hans-Grade-Grundschule;12.856379;52.225269;Friedrich-Engels-Straße;34;1;Borkheide
+120695904076;way/459585847;Grundschule Brück;12.751736;52.186645;Friedrich-Ludwig-Jahn-Straße;2;1;Brück
+120695904076;way/459585846;Oberschule Brück;12.753429;52.187039;Friedrich-Ludwig-Jahn-Straße;1;0;Brück
+120695904216;way/170432198;Grundschule Golzow „Friedrich Eberhard von Rochow“;12.599918;52.284665;Straße der Freundschaft;17;1;Golzow
+120695910448;way/526689699;Grundschule „Robert Koch“;12.699425;52.071515;Waldstraße;1;1;Niemegk
+120695917688;way/321796953;Wilhelm-Götze Grundschule;12.378135;52.376426;Ernst-Thälmann-Straße;58;1;Wusterwitz
+120695918224;way/1192042944;Grundschule Görzke;12.380476;52.175442;Nonnenheider Weg;3;1;Görzke
+120695918680;way/321796951;Kleine Grundschule Wollin;12.462038;52.277784;Dr.-Richard-Sorge-Straße;4;1;Wollin
+120695918696;way/278834775;Thomas-Müntzer-Grundschule;12.290916;52.269271;Schulstraße;12;1;Ziesar
+120695918696;way/278834774;Thomas-Müntzer-Oberschule;12.290446;52.268715;Schulstraße;11;0;Ziesar
+120695918696;way/1361480570;Thomas-Müntzer-Schulzentrum;12.291057;52.268920;Schulstraße;11-12;0;Ziesar
+120700173173;node/7911942377;Anne Frank Grundschule;11.622098;53.225682;;;1;
+120700296296;way/375971945;Geschwister-Scholl-Grundschule;11.868635;53.068821;Dobberziner Straße;28;1;Perleberg
+120700296296;way/375971941;Gottfried-Arnold-Gymnasium;11.864959;53.076473;;;0;
+120700296296;way/386855716;Gottfried-Arnold-Gymnasium;11.863984;53.073027;;;0;
+120700296296;way/375973988;Rolandschule;11.861208;53.073263;;;0;
+120700302302;way/368995170;CJD Christophorusschule;12.058899;53.035355;Rambower Weg;3;0;Plattenburg
+120700302302;way/1469979141;"Grundschule ""Thomas Müntzer""";11.958417;53.054427;;;1;
+120700302302;node/2281497476;Oberschule mit Grundschulteil Glöwen;12.084249;52.911778;Bahnhofstraße;25;0;
+120700316316;way/1479519643;Evangelische Grundschule;12.172179;53.148860;;;1;
+120700316316;node/551800931;Freiherr-v.-Rochow-Oberschule;12.177338;53.155838;;;0;
+120700316316;way/1143774573;Goethe-Gymnasium;12.170050;53.147662;;;0;
+120700316316;way/1143774576;Herbert-Quandt-Grundschule;12.182387;53.153743;;;1;
+120700424424;way/1347732271;Albert-Schweitzer-Schule;11.738768;52.998625;;;0;
+120700424424;way/315688481;DGZfP-Ausbildungszentrum;11.760781;53.001176;;;0;
+120700424424;way/605369651;Elblandgrundschule;11.752135;53.007370;;;1;
+120700424424;way/177765157;Friedrich-Ludwig-Jahn-Grundschule;11.759960;53.000185;;;1;
+120700424424;way/381815526;Förderschule;11.760331;53.007665;;;0;
+120700424424;way/825463910;Marie-Curie-Gymnasium;11.751010;53.000368;;;0;
+120700424424;way/835317601;Marie-Curie-Gymnasium;11.749464;52.997287;;;0;
+120700424424;way/236262842;Oberschule Wittenberge Haus 1;11.753845;52.993464;Scheunenstraße;13;0;Wittenberge
+120700424424;way/236262846;Oberschule Wittenberge Haus 2;11.754924;52.993600;;;0;
+120700424424;way/103001587;Oberstufenzentrum Prignitz;11.765309;52.991026;Bad Wilsnacker Straße;48;0;Wittenberge
+120700424424;way/239445204;e^home IT-Zentrum;11.753917;52.996435;Perleberger Straße;165;0;Wittenberge
+120705001008;relation/1385515;Elbtalgrundschule;11.948393;52.957916;Dr.-Wilhelm-Harnisch-Straße;1;1;Bad Wilsnack
+120705001008;node/11059478422;Hort Wirbelwind;11.948355;52.958102;;;0;
+120705001052;node/2803010309;Waldschule Breese;11.800196;53.007026;Lüchstraße;9;0;Breese
+120705005236;way/177866622;Friedrich-Ludwig-Jahn-Grundschule;11.597493;53.075446;Hopfenweg;8;1;Lanz
+120705005244;way/264934463;Gijsel Van Lier Grundschule;11.478461;53.099383;;;1;
+120705009028;way/251999529;Grundschule Berge;11.875586;53.238960;Schulstraße;2;1;Berge
+120705009325;way/945780197;Grundschule Putlitz;12.037780;53.254469;;;1;
+120710057057;way/59422177;Grundschule Leuthen;14.254767;51.694692;;;1;
+120710057057;way/28534672;Schiebell Grundschule;14.219589;51.658834;General-von-Schiebell-Straße;1;1;Drebkau
+120710076076;way/1310010775;Archimedes Grundschule Forst;14.618037;51.723450;;;1;
+120710076076;way/292313720;BWS Behindertenwerk GmbH Werkstatt für behinderte Menschen, Betriebsstätte Forst (Lausitz);14.623152;51.722476;Ebereschenweg;25;0;Forst (Lausitz)
+120710076076;way/1304633912;Evangelische Grundschule Forst;14.626114;51.748618;Cottbuser Straße;151;1;Forst (Lausitz)
+120710076076;way/307722865;Friedrich-Ludwig-Jahn-Gymnasium | FLJG;14.643775;51.735713;Jahnstraße;3-9;0;Forst (Lausitz)
+120710076076;way/261897603;Grundschule Forst Mitte;14.651469;51.739920;Max-Fritz-Hammer-Straße;15;1;Forst (Lausitz)
+120710076076;way/291581344;Grundschule Keune;14.665257;51.719281;;;1;
+120710076076;way/188065445;Grundschule Nordstadt;14.643076;51.750618;;;1;
+120710076076;way/261905649;Gutenberg Oberschule;14.639704;51.742030;Bahnhofstraße;31;0;Forst (Lausitz)
+120710160160;way/159050439;Corona-Schröter-Grundschule;14.684338;51.954638;Corona-Schröter-Straße;25;1;Guben
+120710160160;way/42105137;Europaschule Marie & Pierre Curie;14.690545;51.955738;Akazienstraße;10;0;Guben
+120710160160;relation/2122797;Friedensschule;14.716530;51.953737;Schulstraße;4;0;Guben
+120710160160;way/135776677;Pestalozzi-Gymnasium;14.707519;51.948166;Friedrich-Engels-Straße;72;0;Guben
+120710244244;way/990306715;Gesamtschule Spree-Neiße;14.285220;51.717532;Annahofer Graben;"15;16";0;Kolkwitz
+120710244244;way/38289479;Grundschule Krieschow;14.145497;51.757824;Eichower Weg;6;1;Kolkwitz
+120710301301;way/117737294;Grundschule Laubsdorf;14.437297;51.674105;Chausseestraße;17;1;Neuhausen/Spree
+120710337337;way/160751434;Grundschule und Kinderhaus;14.631299;51.972990;;;1;
+120710372372;way/160488994;Astrid Lindgren Grundschule;14.357824;51.572782;;;1;
+120710372372;way/161469256;Berufsorientierte Oberschule Spremberg;14.375710;51.569556;;;0;
+120710372372;way/1049116942;Berufsorientierte Oberschule Spremberg - Standort 2;14.396367;51.572071;;;0;
+120710372372;way/122131991;Erwin Strittmatter Gymnasium;14.372814;51.572649;Mittelstraße;1;0;Spremberg
+120710372372;way/995436471;Grundschule Geschwister Scholl;14.327631;51.522084;An der Schule;2;1;Spremberg
+120710372372;way/179877213;Grundschule Kollerberg;14.371347;51.564307;;;1;
+120710408408;way/68694790;Grundschule Welzow Johann-Wolfgang von Goethe;14.171043;51.585465;Jahnstraße;24;1;Welzow
+120715101028;way/123216283;Grundschule Briesen;14.241580;51.818042;;;1;
+120715101032;way/24965711;"Grund- und Oberschule ""Mina Witkojc"" Burg (Spreewald)";14.141754;51.836070;Bahnhofstraße;10;0;Burg (Spreewald)
+120715102044;way/1063201065;Grundschule Döbern;14.602774;51.618355;Ringstraße;8;1;Döbern
+120715102044;way/1063730794;"Oberschule ""Germanus Theiss""";14.602266;51.617626;Schulstraße;1;0;Döbern
+120715102294;way/244211598;Evangelische Grundschule Groß Kölzig;14.597346;51.638351;Dorfstraße;22;1;Neiße-Malxetal
+120715107193;way/1353091675;Krabat Grundschule;14.538334;51.873253;;;1;
+120715107193;way/994972122;Waldschule Kleinsee.;14.512052;51.944414;Kolonie Kleinsee;1;0;Jänschwalde OT Drewitz
+120715107304;way/658527761;Mosaik Grundschule Peitz;14.412402;51.856454;;;1;
+120720002002;way/26817312;Anne-Frank-Grundschule;13.358514;52.140839;;;1;
+120720002002;way/335264909;Grundschule Am Mellensee;13.414556;52.184886;Hauptstraße;16;1;Am Mellensee
+120720014014;node/1375692715;Lehmbauschule Glashütte;13.583828;52.026295;;;0;
+120720014014;way/169360101;Schulzentrum Baruth;13.513231;52.042901;;;0;
+120720017017;way/604508865;Evangelische Grundschule Mahlow;13.400737;52.366149;;;1;
+120720017017;way/261253366;Herbert-Tschäpe Grundschule;13.409394;52.364408;;;1;Blankenfelde-Mahlow
+120720017017;way/787120238;Ingeborg-Feustel-Grundschule;13.399536;52.325703;Max-Liebermann-Ring;6;1;Blankenfelde-Mahlow
+120720017017;way/170118770;Kopernikus-Gymnasium;13.406209;52.342189;Bachstraße;14;0;Blankenfelde-Mahlow
+120720017017;way/787359419;Oberschule Herbert Tschäpe;13.425276;52.325104;Bahnhofstraße;63;0;Blankenfelde-Mahlow
+120720017017;way/108654690;Schule am Waldblick;13.389547;52.364474;;;0;
+120720017017;way/170118771;Wilhelm-Busch-Grundschule;13.407455;52.342305;;;1;
+120720120120;relation/11282658;Otfried-Preußler-Schule;13.307492;52.357043;Teltower Straße;1;0;Großbeeren
+120720120120;node/5892790086;Schule;13.273845;52.338831;;;0;
+120720169169;way/1550964303;Evangelische Grundschule Jüterbog;13.073761;51.990928;Am Dammtor;16;1;Jüterbog
+120720169169;node/355515254;Förderschule für Geistigbehinderte;13.113120;51.972686;;;0;
+120720169169;way/459182377;Geschwister-Scholl-Grundschule;13.075337;52.003833;Eichenweg;43;1;Jüterbog
+120720169169;way/1546574228;Goethe-Schiller-Gymnasium;13.076885;51.992963;;;0;
+120720169169;way/1556460828;Goethe-Schiller-Gymnasium;13.083743;51.989755;Schulstraße;1;0;Jüterbog
+120720169169;way/644966390;Goethe-Schiller-Gymnasium;13.074390;51.992619;Schillerstraße;50;0;Jüterbog
+120720169169;way/1546449150;Kastanienschule;13.089028;51.996113;Ziegelstraße;20;0;Jüterbog
+120720169169;way/1551713671;Lindenschule;13.087595;51.994490;Geschwister-Scholl-Straße;10a;0;Jüterbog
+120720169169;way/458962166;Wiesenschule;13.072200;51.994446;Friedrich-Ebert-Straße;76;0;Jüterbog
+120720232232;way/1563232482;Allgemeine Förderschule „Johann Heinrich Pestalozzi“ | Pestalozzischule;13.159397;52.094376;Pestalozzistraße;2a;0;Luckenwalde
+120720232232;way/1563281775;Ernst-Moritz-Arndt Grundschule;13.158900;52.092177;Frankenstraße;12;1;Luckenwalde
+120720232232;node/337530814;Friedrich Gymnasium;13.175209;52.084365;Parkstraße;59;0;Luckenwalde
+120720232232;way/102882207;Friedrich-Ebert-Grundschule;13.176021;52.088140;Theaterstraße;15a;1;Luckenwalde
+120720232232;node/10913649729;Friedrich-Ludwig-Jahn-Grundschule;13.151440;52.103204;Ludwig-Jahn-Straße;28;1;Luckenwalde
+120720232232;node/7416810354;Friedrich-Ludwig-Jahn-Oberschule;13.151623;52.103235;Ludwig-Jahn-Straße;27;0;Luckenwalde
+120720232232;way/1442196020;KMG Akademie für Gesundheitsberufe;13.163506;52.086572;;;0;
+120720232232;way/917607104;Oberstufenzentrum Landkreis Teltow-Fläming;13.159193;52.083308;;;0;
+120720240240;node/1657638134;Akademie 2. Lebenshälfte;13.243504;52.303973;August-Bebel-Straße;2;0;Ludwigsfelde
+120720240240;way/124913406;Gebrüder-Grimm-Grundschule;13.256919;52.296770;Ernst-Thälmann-Straße;35;1;Ludwigsfelde
+120720240240;way/209588196;Gottlieb-Daimler-Schule;13.245558;52.302364;;;0;
+120720240240;way/1552306455;"Grundschule ""Im Kiefernwald""";13.244862;52.301696;Karl-Liebknecht-Straße;2b;1;Ludwigsfelde
+120720240240;way/1555499886;Kleeblatt Grundschule;13.251063;52.309945;;;1;
+120720240240;way/124913405;Marie-Curie-Gymnasium;13.258010;52.298265;Ernst-Thälmann-Straße;17;0;Ludwigsfelde
+120720240240;way/124913403;Mosaik Schule;13.245014;52.306039;;;0;
+120720240240;way/1218689273;Regenbogen Grundschule;13.252364;52.311495;Albert-Schweitzer-Straße;14b;1;Ludwigsfelde
+120720240240;way/346580357;Schule am Wald | Heidehof;13.358242;52.269518;;;0;
+120720240240;way/124913407;Theodor-Fontane-Grundschule;13.265144;52.304053;Theodor-Fontane-Straße;2a;1;Ludwigsfelde
+120720297297;node/14050107263;Flugschule FlyMagicM;12.969219;51.998210;;;0;
+120720297297;way/1553957389;Grundschule „Thomas Müntzer“;12.886554;51.956337;Blönsdorf;22;1;Niedergörsdorf
+120720312312;way/1562511851;Grundschule Stülpe;13.313211;52.048319;Kastanienweg;1;1;Nuthe-Urstromtal
+120720312312;way/580414857;Grundschule „Am Pekenberg“;13.026696;52.118838;Schulallee;1;1;Nuthe-Urstromtal
+120720340340;way/39640632;Fontane-Gymnasium Rangsdorf;13.425014;52.293955;;;0;
+120720340340;way/113958022;Grundschule Groß Machnow;13.463882;52.274183;Dorfstraße;11;1;Rangsdorf
+120720340340;way/1468014678;Grundschule Rangsdorf;13.426282;52.294034;;;1;
+120720340340;way/171853712;Internat der Seeschule Rangsdorf;13.415522;52.279576;;;0;
+120720340340;way/39518755;Oberschule Rangsdorf;13.441294;52.289579;Großmachnower Straße;4;0;Rangsdorf
+120720340340;way/171853713;Seeschule Rangsdorf;13.415847;52.280698;Stauffenbergallee;6;0;Rangsdorf
+120720426426;way/319185276;Goetheoberschule Trebbin;13.218498;52.216125;Goethestraße;18;0;Trebbin
+120720426426;way/319185275;Grundschule Trebbin;13.217556;52.216460;Goethestraße;19;1;Trebbin
+120720477477;way/741736734;Comenius Oberschule Wünsdorf;13.466336;52.160846;Chausseestraße;6;0;Zossen
+120720477477;way/37854995;Erich-Kästner-Grundschule;13.466103;52.185663;;;1;
+120720477477;way/648214260;Geschwister Scholl Schule Zossen;13.426112;52.239909;Zum Königsgraben;10;0;Zossen
+120720477477;way/38032785;Goetheschule - Grundschule Zossen;13.467992;52.218199;;;1;
+120720477477;way/496279108;Grundschule Dabendorf;13.432165;52.240770;;;1;
+120720477477;way/34604150;Grundschule Glienick;13.380710;52.256655;Jühnsdorfer Straße;16a;1;Zossen
+120725204053;way/270619790;Grundschule Dahme;13.421669;51.870108;;;1;
+120725204053;way/332271582;Otto-Unverdorben-Oberschule;13.426704;51.872502;;;0;
+120725204298;way/833186405;Ludwig-Achim-von-Arnim-Grundschule | POS Ernst Thälmann;13.190291;51.926202;Werbig - Gräfendorfer Straße;3;1;Niederer Fläming
+120730008008;way/818745954;Berufliche Schule Angermünde;13.990198;53.008955;Puschkinallee;12;0;Angermünde
+120730008008;way/818741868;Ehm Welk Oberschule;13.995546;53.011454;Puschkinallee;30a;0;Angermünde
+120730008008;way/89405782;Einstein-Gymnasium;13.998364;53.018433;;;0;
+120730008008;node/4578884767;Freie Draussenschule Angermünde;13.991819;53.010452;Puschkinallee;10;0;Angermünde
+120730008008;way/1129620996;Freie Draußenschule;13.991727;53.010456;Puschkinallee;10;0;Angermünde
+120730008008;way/1129656303;Freie Schule Angermünde;14.002246;53.018708;Kirchgasse;;0;Angermünde
+120730008008;way/435930757;Grundschule Gustav Bruhn;13.985392;53.018379;;;1;
+120730008008;way/1132254697;Puschkin-Grundschule;14.004158;53.020146;;;1;
+120730008008;way/818734271;"Schule für Ergotherapie ""Regine Hildebrandt""";13.987071;53.011927;;;0;
+120730069069;way/422628598;Puschkin-Grundschule;13.607588;53.266449;Puschkinstraße;12;1;Boitzenburger Land
+120730384384;way/1191567519;Pannwitz-Grundschule;13.321622;53.204815;Pannwitzallee;1;1;Lychen
+120730429429;way/1417218732;Grundschule Fürstenwerder;13.587613;53.391922;Wallscheunenweg;9;1;Nordwestuckermark
+120730429429;node/5130410587;Kleine Grundschule Gollmitz;13.724102;53.297957;Schulstraße;2;1;Nordwestuckermark
+120730452452;node/3097289470;Aktive Naturschule Prenzlau;13.846281;53.308985;Neustädter Damm;5;0;Prenzlau
+120730452452;way/316039991;Berufsbildungsverein Prenzlau e.V.;13.878239;53.322624;Brüssower Allee;60;0;Prenzlau
+120730452452;way/217377128;Christa-und-Peter-Scherpf-Gymnasium;13.865222;53.308200;Dr.-Bähr-Straße;1;0;Prenzlau
+120730452452;way/399102693;Diesterweg-Grundschule;13.862957;53.309290;Am Steintor;5;1;Prenzlau
+120730452452;way/315789530;"Grundschule ""Artur Becker"" | Grundschule 4";13.879963;53.321765;Robert-Schulz-Ring;58;1;Prenzlau
+120730452452;way/519866023;Johann Heinrich Pestalozzi;13.859116;53.320141;Winterfeldtstraße;44;1;Prenzlau
+120730452452;node/563923961;Max-Lindow-Schule;13.854364;53.313334;Lindenstraße;2;0;Prenzlau
+120730452452;way/333356226;Oberschule Carl Friedrich Grabow;13.822446;53.299826;Berliner Straße;29;0;Prenzlau
+120730452452;way/430379542;Oberstufenzentrum;13.894360;53.331465;Brüssower Allee;97;0;Prenzlau
+120730452452;way/177212505;Phillip-Hackert Oberschule;13.868157;53.317058;Georg-Dreke-Ring;58;0;Prenzlau
+120730572572;way/378666642;Aktive Naturschule Templin;13.485733;53.119249;Röddeliner Straße;1;0;Templin
+120730572572;way/383602573;"Förderschule ""Willy-Gabbert""";13.514742;53.111836;Dargersdorfer Straße;69b;0;Templin
+120730572572;way/382208894;"Grundschule ""Am Egelpfuhl""";13.506086;53.114270;Rosa-Luxemburg-Straße;18;1;Templin
+120730572572;way/380028027;Grundschule „Johann Wolfgang von Goethe“;13.500401;53.123038;Seestraße;2;1;Templin
+120730572572;way/382217432;Gymnasium Templin;13.512094;53.110535;Feldstraße;1;0;Templin
+120730572572;node/12419325756;Kreisvolkshochschule Uckermark;13.511970;53.115451;Dargersdorfer Straße;16;0;Templin
+120730572572;way/383024540;Oberschule | Kosmodemjanski Schule;13.513574;53.115888;Dargersdorfer Straße;14;0;Templin
+120730572572;node/12479416859;Oberstufenzentrum Uckermark;13.511911;53.115506;Dargersdorfer Straße;16;0;Templin
+120730572572;node/897815225;Waldhofschule;13.479736;53.116195;;;0;
+120730572572;way/1524854069;Waldhofschule - Evangelische Grund- und weiterführende Schule;13.477271;53.114804;Waldhof;4;0;Templin
+120730579579;way/1577685917;Grundschule Uckerland;13.866607;53.457389;Werbelow;33;1;Uckerland
+120735051440;way/198642509;Wilhelm-Busch-Grundschule;14.086002;53.059430;;;1;
+120735051532;node/8205297498;Astrid Lindgren Grundschule;14.282264;53.058596;Dr.-Theodor-Neubauer-Straße;3;1;Schwedt/Oder
+120735051532;way/378875582;Carl-Friedrich-Gauß-Gymnasium;14.291922;53.059469;August-Bebel-Straße;"26;26A";0;Schwedt/Oder
+120735051532;way/443314559;Cornelia-Funke-Grundschule Passow;14.115185;53.141457;Schulstraße;27;1;Schwedt/Oder
+120735051532;node/8205297497;Dreiklang Oberschule;14.281705;53.058302;Dr.-Theodor-Neubauer-Straße;1;0;Schwedt/Oder
+120735051532;way/904593579;Erich-Kästner-Grundschule;14.265645;53.063876;Rosa-Luxemburg-Straße;47;1;Schwedt/Oder
+120735051532;way/291368629;Evangelische Grundschule;14.288124;53.059757;Lindenallee;32;1;Schwedt/Oder
+120735051532;way/285414555;Förderschule am Schloßpark;14.294532;53.057298;Berliner Straße;50;0;Schwedt/Oder
+120735051532;way/183848832;Förderschule im Odertal;14.295971;53.059911;Wasserplatz;2;0;Schwedt/Oder
+120735051532;way/1307986510;Gesamtschule Talsand;14.258734;53.066282;Rosa-Luxemburg-Straße;6;0;Schwedt/Oder
+120735051532;way/292760277;Grundschule Bertolt Brecht;14.295520;53.067259;Straße der Jugend;9;1;Schwedt/Oder
+120735051532;node/8209604940;Grundschule am Waldrand;14.247768;53.067374;Dr.-Wilhelm-Külz-Viertel;2;1;Schwedt/Oder
+120735051532;node/13728178401;Oberstufenzentrum Uckermark;14.229486;53.087002;Passower Chaussee;97;0;
+120735051532;way/256897298;Wildnisschule Teerofenbrücke;14.348905;53.134408;Teerofenbrücke;2;0;Schwedt/Oder
+120735303085;way/716992614;Regenbogengrundschule Brüssow;14.123705;53.398505;;;1;
+120735303093;way/503445857;Dorfschule Wallmow;14.091440;53.342430;Wallmow;6;0;
+120735303216;way/679256540;Goethe-Grundschule Göritz;13.914231;53.411985;Dorfstraße;18a;1;
+120735304097;way/1137303353;Casekower Grundschule;14.209446;53.209684;Straße der Jugend;3;1;Casekow
+120735304189;way/178321422;Grundschule Gartz;14.375975;53.209545;;;1;
+120735304189;way/178338475;Grundschule Gartz;14.376892;53.209845;Kastanienallee;54;1;Gartz (Oder)
+120735304565;way/994083740;Evangelische Salveytal-Schule;14.349556;53.266402;;;0;
+120735305201;way/933336548;Grundschule Gerswalde;13.754621;53.172359;Kaakstedter Straße;6;1;Gerswalde
+120735305396;way/365632011;Grundschule Clara Zetkin;13.638468;53.109646;Betonstraße;7;1;Milmersdorf
+120735306225;node/2407513917;Anna-Karbe Grundschule;14.009928;53.210855;Am Poetensteig;9;1;Gramzow
+120735306430;node/8553268700;Grundschule Warnitz;13.874593;53.183978;Schulstraße;10;1;Oberuckersee

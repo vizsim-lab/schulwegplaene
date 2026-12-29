@@ -62,7 +62,8 @@ def sammle(kommunen: Iterable[Kommune], plaene: Iterable[Plan]) -> list[Link]:
 
 def _ist_datei(anfang: bytes, art: str) -> bool:
     return (b"%PDF" in anfang or anfang.startswith(BILDER)
-            or art.startswith(("application/pdf", "image/")))
+            or art.startswith(("application/pdf", "image/", "application/msword",
+                               "application/vnd.openxmlformats-officedocument.wordprocessingml")))
 
 
 def _oeffne(link: Link, sitzung) -> None:

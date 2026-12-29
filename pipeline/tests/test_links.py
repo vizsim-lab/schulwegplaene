@@ -66,6 +66,7 @@ def test_sammle_nennt_jeden_link_einmal():
 @pytest.mark.parametrize(("antwort", "datei", "ergebnis"), [
     (Antwort(inhalt=b"%PDF-1.7", art="application/octet-stream"), True, "gut"),
     (Antwort(inhalt=b"\xff\xd8\xff", art=""), True, "gut"),
+    (Antwort(inhalt=b"\xd0\xcf\x11", art="application/msword"), True, "gut"),
     (Antwort(inhalt=b"<html>"), True, "keine_datei"),
     (Antwort(inhalt=b"<html>"), False, "gut"),
     (Antwort(404), True, "tot"),

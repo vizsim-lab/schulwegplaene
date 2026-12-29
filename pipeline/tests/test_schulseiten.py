@@ -33,9 +33,11 @@ def test_schulen_mit_webseite_aber_nicht_bei_der_stadt():
     ("/downloads/schulwegplan.pdf", "", 0), ("/dok/12", "Unser Schulwegplan", 0),
     ("/sicherer-schulweg", "", 1), ("https://karte.example/?q=Schulweg+3,+Nordstadt", "", None),
     ("/kontakt", "Schulweg 3", None), ("/mensa", "Speiseplan", None),
+    ("/wp-login.php?redirect_to=https%3A%2F%2Fx.example%2F%3Fs%3DSchulwegplan", "Login", None),
 ])
 def test_rang(url, text, rang):
-    """„Schulweg 3“ ist die Adresse der Schule, kein Hinweis auf einen Plan."""
+    """„Schulweg 3“ ist die Adresse der Schule, kein Hinweis auf einen Plan, und in der Adresse der
+    Anmeldung steht nur das Suchwort."""
     assert s.rang(url, text) == rang
 
 
@@ -118,6 +120,15 @@ def test_zweiter_versuch_hebt_die_anderen_funde_auf(tmp_path):
     ], ergaenze=True)
     assert [f["osm"] for f in s.lies_funde(pfade)] == ["way/1", "way/2"]
     assert s.lies_protokoll(pfade)["way/2"]["ergebnis"] == "treffer"
+
+
+def test_alte_funde_ohne_brauchbare_seite_fallen_heraus(tmp_path):
+    pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
+    s.schreibe(pfade, [s.Fund("way/1", "Nordschule", 9.1, 48.1, "BW", "treffer", "2026-12-29", [
+        s.Seite("https://x.example/wp-login.php?redirect_to=%2F%3Fs%3DSchulwegplan", "Login")])])
+    s.schreibe(pfade, [], ergaenze=True)
+    assert s.lies_funde(pfade) == []
+    assert s.lies_protokoll(pfade)["way/1"]["ergebnis"] == "nichts"
 
 
 def test_varianten_der_adresse():

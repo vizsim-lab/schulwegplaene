@@ -1,0 +1,1601 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+071110000000;node/269325982;Albert-Schweitzer-Schule;7.618580;50.345378;Lehrhohl;46;0;Koblenz
+071110000000;way/29972152;Balthasar-Neumann-Grundschule | Grundschule Pfaffendorfer Höhe;7.614590;50.338939;Karl-Friedrich-Goerdeler-Straße;8;1;Koblenz
+071110000000;way/433061838;Berufsbildende Schule Wirtschaft;7.585270;50.353623;Cusanusstraße;25;0;Koblenz
+071110000000;way/164012326;Berufsbildende Schule Wirtschaft Koblenz;7.591388;50.348408;;;0;
+071110000000;way/165201723;Berufsbildungszentrum Koblenz der Wasserstraßen- und Schifffahrtsverwaltung des Bundes;7.596866;50.365462;Hafenstraße;1;0;Koblenz
+071110000000;way/108312539;Bischöfliches Cusanus-Gymnasium;7.594164;50.352989;Hohenzollernstraße;13-17;0;Koblenz
+071110000000;node/484261790;Carl-Benz-Schule;7.564213;50.350762;Beatusstraße;143-147;0;Koblenz
+071110000000;way/31904947;Carl-Benz-Schule (BBST Koblenz & Außenstandort JWS);7.563797;50.350332;;;0;
+071110000000;way/108311602;Clemens-Brentano-/Overberg-Realschule plus;7.591402;50.361999;Weißer Gasse;6;0;Koblenz
+071110000000;way/1449245704;Dr. Zimmermannsche Wirtschaftsschule;7.595927;50.349053;Mainzer Straße;50;0;Koblenz
+071110000000;way/210394930;Eichendorff-Gymnasium;7.595346;50.355246;Friedrich-Ebert-Ring;26;0;Koblenz
+071110000000;way/974907876;Forstbetriebshof Rechte Rheinseite;7.645979;50.354903;;;0;
+071110000000;way/1450096930;Freiherr-vom-Stein-Schule;7.578487;50.362160;Steinstraße;20;0;Koblenz
+071110000000;node/2473446450;Gastronomisches Bildungs Zentrum;7.592662;50.360984;Hohenfelder Straße;12;0;Koblenz
+071110000000;way/124701636;Goethe-Realschule plus;7.601047;50.371164;Brenderweg;123;0;Koblenz
+071110000000;way/1533340102;Grundschule Arenberg;7.649963;50.368477;Urbarer Straße;8;1;Koblenz
+071110000000;way/550312114;Grundschule Arzheim;7.626678;50.354468;In der Felsch;15;1;
+071110000000;node/269325980;Grundschule Asterstein;7.615180;50.346583;Lehrhohl;42;1;Koblenz
+071110000000;way/1204166712;Grundschule Ehrenbreitstein;7.612128;50.358457;Im Teichert;110;1;Koblenz
+071110000000;way/171993095;Grundschule Kesselheim;7.582860;50.397271;Kurfürst-Schönborn-Straße;55a;1;
+071110000000;way/1003488847;Grundschule Koblenz-Güls;7.543343;50.340111;Karl-Möhlig-Straße;12a;1;Koblenz
+071110000000;way/665721019;Grundschule Lay;7.540600;50.321100;;;1;
+071110000000;way/32798136;Grundschule Lützel;7.586988;50.367177;Weinbergstraße;4;1;Koblenz
+071110000000;way/1255916053;Grundschule Metternich Oberdorf;7.551173;50.363405;Raiffeisenstraße;6;1;Koblenz
+071110000000;way/31896563;Grundschule Moselweiß;7.556644;50.351602;;;1;
+071110000000;way/138648107;Grundschule Neukarthause;7.566677;50.338286;Zwickauer Straße;23;1;Koblenz
+071110000000;way/311524300;Grundschule Niederberg;7.633187;50.371786;;;1;
+071110000000;way/33507769;Grundschule Pfaffendorf;7.601616;50.345051;Emser Straße;125;1;Koblenz
+071110000000;way/626384911;Grundschule Rohrerhof;7.564051;50.368992;Trierer Straße;130;1;Koblenz
+071110000000;way/979889439;Grundschule Rübenach;7.522505;50.368321;;;1;
+071110000000;way/108370482;Grundschule St. Castor;7.602025;50.361095;;;1;
+071110000000;way/244084229;Grundschule Wallersheim;7.606577;50.384724;Kammertsweg;27;1;Koblenz
+071110000000;way/645598849;Grundschule am Löwentor;7.578846;50.347179;Finkenherd;2;1;Koblenz
+071110000000;node/269352903;Gymnasium auf dem Asterstein;7.619610;50.344977;Lehrhohl;50;0;Koblenz
+071110000000;way/30799360;Gymnasium auf dem Asterstein;7.619198;50.345002;;;0;
+071110000000;way/138980082;Gymnasium auf der Karthause;7.567833;50.337880;Zwickauer Straße;22;0;Koblenz
+071110000000;way/89826701;Görres-Gymnasium;7.599016;50.359680;Gymnasialstraße;3;0;Koblenz
+071110000000;way/1135251369;Hans-Zulliger-Schule;7.597419;50.368088;Brenderweg;23;0;Koblenz
+071110000000;way/718165237;Hilda-Gymnasium;7.595042;50.350956;Johannes-Müller-Straße;40;0;Koblenz
+071110000000;way/1450379159;Hildegard-von-Bingen-Schule;7.596851;50.355439;Friedrichstraße;3;0;Koblenz
+071110000000;way/32799605;Integrierte Gesamtschule Koblenz;7.574051;50.373731;Johannesstraße;58-60;0;Koblenz
+071110000000;way/1551755246;Joseph-Mendelssohn-Schule | Grundschule Horchheim;7.595677;50.328924;Kirchstraße;8;0;Koblenz
+071110000000;node/484261789;Julius-Wegeler-Schule;7.563771;50.350249;Beatusstraße;143-147;0;Koblenz
+071110000000;way/155768195;Julius-Wegeler-Schule (Außenstelle Finkenherd);7.577787;50.345969;Finkenherd;4;0;Koblenz
+071110000000;way/37330836;Kath. Kindertagesstätte Am Bienhorntal;7.622142;50.344567;;;0;
+071110000000;node/484255914;Kölner Wirtschaftsfachschule;7.593561;50.357109;Schloßstraße;40;0;Koblenz
+071110000000;way/1448675697;Max-von-Laue-Gymnasium | MvLG;7.596198;50.353951;;;0;
+071110000000;node/571114433;Pestalozzi-Grundschule;7.582668;50.355745;Gutenbergstraße;30;1;Koblenz
+071110000000;way/146504602;Realschule plus auf der Karthause;7.569047;50.339181;Gothaer Straße;25;0;Koblenz
+071110000000;way/161029279;Schenkendorf-Schule;7.590407;50.344846;Schenkendorfstraße;15;0;Koblenz
+071110000000;node/269352901;Schule am Bienhorntal;7.616142;50.346128;Lehrhohl;44;0;Koblenz
+071110000000;way/299564613;St. Christophorus Grundschule;7.653976;50.373626;Schloßhofstraße;32;1;
+071110000000;way/299406024;St.-Franziskus-Schule;7.587675;50.357104;Thielenstraße;3;0;Koblenz
+071110000000;way/109440484;Willi-Graf-Schule | Willi-Graf-Grundschule;7.607904;50.375744;Handwerkerstraße;12-14;0;Koblenz
+071310007007;way/968906636;Aloisius-Grundschule Ahrweiler;7.103214;50.541859;;;1;
+071310007007;way/380808349;Carpe Diem Privatschule;7.130684;50.542039;Hardtstraße;3;0;Bad Neuenahr-Ahrweiler
+071310007007;way/1495719032;Don-Bosco-Schule;7.107841;50.542544;;;0;
+071310007007;way/279980241;Erich-Kästner-Realschule-Plus;7.118551;50.541470;St.-Pius-Straße;29;0;Bad Neuenahr-Ahrweiler
+071310007007;way/495446273;Grundschule Bad Neuenahr;7.132255;50.543938;Wolfgang-Müller-Straße;27;1;Bad Neuenahr-Ahrweiler
+071310007007;way/1387055604;Grundschule an der Landskrone Heimersheim;7.181156;50.540139;;;1;
+071310007007;node/983740785;Gymnasium Calvarienberg | Privates Gymnasium der Ursulinen;7.092526;50.534170;Blandine-Merten-Straße;30;0;Bad Neuenahr-Ahrweiler
+071310007007;way/109788429;Peter-Joerres-Gymnasium | PJG;7.122948;50.541643;Uhlandstraße;30;0;Bad Neuenahr-Ahrweiler
+071310007007;way/42108137;Philipp Freiherr von Boeselager Realschule Plus;7.113229;50.543673;Schützenstraße;109;0;Bad Neuenahr-Ahrweiler
+071310007007;node/9051158964;Realschule Calvarienberg | Private Realschule der Ursulinen;7.091970;50.533734;Kalvarienbergstraße;50;0;Bad Neuenahr-Ahrweiler
+071310007007;node/11899095055;St. Martin Grundschule Dernau;7.060632;50.540333;;;1;
+071310070070;way/762454274;Grundschule Oberwinter;7.208635;50.613073;Pfarrer-Sachsse-Straße;1;1;Remagen
+071310070070;way/334181080;Grundschule St. Martin;7.236840;50.577950;Alte Straße;11;1;Remagen
+071310070070;way/808449029;IGS Remagen;7.246960;50.576119;;;0;
+071310077077;way/967349769;Barbarossaschule;7.249706;50.549022;Werner-Lücke-Straße;37b;0;Sinzig
+071310077077;way/149013951;"Grundschule ""St. Sebastianus"" Bad Bodendorf";7.222084;50.556533;Schulstraße;32;1;Sinzig
+071310077077;way/60639372;Grundschule Sinzig;7.248713;50.547961;Dreifaltigkeitsweg;37;1;Sinzig
+071310077077;way/267837598;Hellenbach Schule;7.228490;50.535838;Lerchenweg;2;0;Sinzig
+071310077077;way/244433715;Janusz-Korczak-Schule;7.254891;50.546855;Beethovenstraße;3;0;Sinzig
+071310077077;way/967349768;Regenbogenschule;7.249481;50.548264;Dreifaltigkeitsweg;37;0;Sinzig
+071310077077;way/967349767;Rhein-Gymnasium Sinzig;7.251041;50.548970;Dreifaltigkeitsweg;35;0;Sinzig
+071310090090;way/1355153009;Ahrtalschule Realschule plus Altenahr;7.030921;50.585079;Grünstraße;10;0;Grafschaft
+071310090090;way/1057805692;Are-Gymnasium;7.105921;50.580111;Joseph-von-Fraunhofer-Straße;0;0;Grafschaft
+071310090090;way/496461788;Grundschule Leimersdorf Grafschaft;7.131971;50.584782;An der Arche;10;1;Grafschaft
+071310090090;way/1465163552;Grundschule St. Nikolaus;7.089689;50.571452;;;1;
+071315001001;node/1599081783;Erich-Klausener-Gymnasium;6.934865;50.382549;;;0;
+071315001001;way/249685045;Grundschule Adenau;6.933330;50.382431;Schulstraße;18;1;Adenau
+071315001001;way/304343090;Hocheifelschule Adenau;6.931187;50.376376;;;0;
+071315001004;way/1571893037;Margaretha-von-Arenberg Grundschule;6.826300;50.406987;;;1;
+071315001069;node/2413223842;Grundschule Reifferscheid;6.879962;50.405496;Fuchshofener Straße;12;1;Reifferscheid
+071315001082;way/118749098;Herzog-Ludwig-Engelbert-Grundschule Wershofen;6.814068;50.444559;;;1;
+071315002002;way/1110752327;Denntal-Grundschule;6.981250;50.483920;;;1;
+071315002003;way/233682460;Ahrtalschule;6.990098;50.508692;;;0;
+071315002011;way/924857870;Vischeltalschule;6.936832;50.522367;;;0;
+071315002017;way/495180514;Grundschule St. Martin;7.043966;50.535697;;;1;
+071315003006;way/1134025205;Lindenschule;7.294223;50.515404;Rheintalstraße;35-39;0;Bad Breisig
+071315003014;way/704283024;Leo-Stausberg-Schule;7.327676;50.486075;Quellenstraße;15;0;Brohl-Lützing
+071315004054;way/806342444;Grundschule am Maar;7.179084;50.458807;;;1;
+071315004202;way/1148278894;Burgweg-Schule;7.272875;50.456460;Burgweg;6;0;Burgbrohl
+071315004202;way/673159302;Grundschule Burgbrohl;7.270751;50.457020;Greimerstalweg;19;1;Burgbrohl
+071315004209;way/1190641281;Grundschule Wassenach;7.280958;50.433846;Zehntgasse;16;1;Wassenach
+071315004210;way/490725612;Grundschule Wehr;7.210405;50.421452;Kellerei;2;1;Wehr
+071315004211;way/1142500753;Grundschule Weibern;7.148129;50.406419;Schulstraße;3;1;Weibern
+071315004502;node/319798529;Grundschule;7.118149;50.419272;;;1;
+071325003018;way/206168927;Daadetal-Grundschule;7.966330;50.735545;Hachenburger Straße;7;1;Daaden
+071325003018;way/1234074215;Grundschule Biersdorf;7.951666;50.746920;;;1;
+071325003036;way/229757364;Grundschule Friedewald;7.962060;50.710725;Kaiser-Ludwig-Straße;2;1;Friedewald
+071325003050;way/700476329;Grundschule Herdorf;7.946932;50.774989;Homscheidstraße;18;1;Herdorf
+071325003113;node/1650937866;Grundschule Weitefeld;7.927562;50.724906;Schulstraße;3;1;
+071325006044;way/838144331;Grundschule Hamm;7.670823;50.761752;;;1;
+071325006044;way/838144343;IGS Hamm;7.668230;50.761658;;;0;
+071325007037;node/5313235784;Sankt Franziskus Grundschule;7.809066;50.905127;;;1;
+071325007063;way/249677954;Adolph-Kolping-Schule Grundschule Kirchen-Wehbach;7.860004;50.819874;Adolf-Kolping-Straße;5;1;Kirchen (Sieg)
+071325007063;way/168746473;Grundschule Offhausen;7.908331;50.801228;Am Rehzug;2;1;Kirchen (Sieg)
+071325007063;way/111115251;IGS Betzdorf-Kirchen;7.883136;50.806088;Jahnstraße;2;0;Kirchen (Sieg)
+071325007063;way/104567219;Michael-Grundschule;7.874333;50.802965;Auf dem Molzberg;8;1;Kirchen (Sieg)
+071325007072;way/814316946;Martin-Luther-Schule;7.959699;50.841890;Am Erlenwald;31;0;Mudersbach
+071325007076;way/111849012;W.E. Ketteler Grundschule;7.878682;50.854246;Rothenbergstraße;15;1;Niederfischbach
+071325008080;node/1706049206;Barbara Grundschule;7.822550;50.812661;;;1;
+071325008117;way/234344640;Berufsbildende Schule Wissen;7.739778;50.775355;Hachenburger Straße;47;0;Wissen
+071325008117;way/1566895632;Franziskus Grundschule;7.734506;50.779677;Schulstraße;12;1;Wissen
+071325008117;node/1798264932;Förderschule am Alserberg;7.720334;50.788545;;;0;
+071325008117;node/666209603;Kopernikus-Gymnasium;7.717787;50.785708;Pirzenthaler Straße;43;0;Wissen
+071325008117;way/1567575072;Marion-Dönhoff-Realschule(Geschlossen);7.711999;50.784827;;;0;
+071325009002;node/5130867399;Hellertal-Grundschule;7.880823;50.778256;;;1;
+071325009006;way/107097528;Bertha-von-Suttner Realschule Plus;7.867455;50.786611;Auf dem Bühl;1;0;Betzdorf
+071325009006;node/3650468725;Christophorus Grundschule;7.851491;50.791226;Johannes-Krell-Straße;17;1;Betzdorf
+071325009006;way/104695822;Christophorus Grundschule;7.851223;50.791357;Johannes-Krell-Straße;17;1;Betzdorf
+071325009006;way/1386058134;Freiherr-vom-Stein-Gymnasium;7.881610;50.798065;Freiherr-vom-Stein-Straße;25;0;Betzdorf
+071325009006;way/109857302;Integrierte Gesamtschule Betzdorf-Kirchen;7.878667;50.796392;Kirchener Straße;64;0;Betzdorf
+071325009006;relation/1555122;Martin-Luther-Grundschule;7.873299;50.795368;Schützenstraße;62;1;Betzdorf
+071325009006;way/109857301;Turnhalle der Integrierten Gesamtschule Betzdorf-Kirchen;7.879093;50.796094;;;0;
+071325009025;node/615955773;St. Martin Grundschule;7.884685;50.731716;;;1;
+071325009039;way/236705579;Grundschule;7.821658;50.746123;Schulstraße;2A;1;Gebhardshain
+071325009039;way/1138699595;Westerwaldschule Gebhardshain;7.824697;50.740821;Steinebacher Straße;12;0;Gebhardshain
+071325009098;way/106083897;Maximilian Kolbe Schule;7.847365;50.786667;Schulstraße;36;0;Scheuerfeld
+071325010032;way/57041525;Grundschule Flammersfeld;7.525424;50.644699;Südstraße;1;1;Flammersfeld
+071325010043;node/546710260;"""Glück Auf""-Grundschule Horhausen";7.526322;50.595075;;;1;
+071325010055;relation/3131178;Integrierte Gesamtschule Horhausen;7.526408;50.591778;Neue Schulstraße;24;0;Horhausen (Westerwald)
+071325010083;way/1429271075;Grundschule Lahrer Herrlichkeit;7.516029;50.623110;;;1;
+071325010115;way/503795069;Bürgermeister-Raiffeisen-Grundschule;7.551307;50.710521;Bürgermeister-Raiffeisen-Schule;11;1;Weyerbusch
+071325010501;way/1576435767;August-Sander-Schule | Realschule plus und Fachoberschule Altenkirchen;7.654814;50.691278;;;0;
+071325010501;way/760181409;Erich Kästner Schule;7.651252;50.689696;Siegener Straße;26;0;Altenkirchen (Westerwald)
+071325010501;node/1598359578;Pestalozzi-Grundschule;7.638785;50.687870;;;1;
+071325010501;way/760181430;Westerwald-Gymnasium Altenkirchen;7.653134;50.690822;;;0;
+071330006006;way/384512030;Berufsbildende Schule Agrarwirtschaft;7.846179;49.849442;Rüdesheimer Straße;60-68;0;Bad Kreuznach
+071330006006;way/283557883;Bethesda-Schule;7.865235;49.837440;Waldemarstraße;4;0;Bad Kreuznach
+071330006006;way/217756015;Crucenia Realschule plus;7.869436;49.839759;Ringstraße;112;0;Bad Kreuznach
+071330006006;way/150040213;DEULA Rheinland-Pfalz;7.839769;49.841591;Hüffelsheimer Straße;;0;Bad Kreuznach
+071330006006;node/9360439798;Don-Bosco-Schule;7.842001;49.846933;;;0;
+071330006006;way/609489452;Dr. Martin-Luther-King Grundschule;7.883293;49.837399;Richard-Wagner-Straße;39;1;Bad Kreuznach
+071330006006;node/1720698463;Euro-Schule;7.861666;49.849829;Brückes;23-25;0;Bad Kreuznach
+071330006006;way/1154782977;Freie Waldorfschule Bad Kreuznach;7.867253;49.813192;Rheingrafenstraße;155a;0;Bad Kreuznach
+071330006006;way/1020579312;Grundschule Hofgartenstraße;7.856075;49.849892;;;1;
+071330006006;way/1378350484;Grundschule Hofgartenstraße Außenstelle;7.851759;49.849969;;;1;
+071330006006;way/341133018;Grundschule Kleiststraße;7.873437;49.829471;Kleiststraße;900;1;Bad Kreuznach
+071330006006;way/606622424;Grundschule Planig;7.916009;49.862791;;;1;
+071330006006;way/261154009;Grundschule am Honigberg;7.862331;49.872670;;;1;
+071330006006;way/508449681;Gymnasium an der Stadtmauer;7.859598;49.842054;;;0;
+071330006006;way/116646913;IGS Sophie Sondhelm;7.867001;49.847669;Heidenmauer;16;0;Bad Kreuznach
+071330006006;way/28246253;Lina-Hilger-Gymnasium | LiHi;7.867895;49.840225;;;0;
+071330006006;way/606648672;Realschule plus am Rotenfels;7.831517;49.811427;;;0;
+071330006006;node/9360439799;Schule am Ellerbach;7.842109;49.846170;;;0;
+071330006006;way/853676253;Schulzentrum am Ellerbach;7.841635;49.846339;;;0;
+071330006006;node/1720707008;VHS Bad Kreuznach;7.858187;49.843945;Kornmarkt;5;0;Bad Kreuznach
+071335001030;way/274661428;Grundschule Feilbingert;7.803747;49.778915;Fröbelstraße;1;1;Feilbingert
+071335001032;way/1037468302;Grundschule Fürfeld;7.893332;49.774788;;;1;
+071335001037;node/1768708957;Grundschule;7.898969;49.823108;;;1;
+071335001078;way/762291924;Grundschule Pfaffen-Schwabenheim;7.955858;49.847575;;;1;
+071335006040;way/111773756;Alfred-Delp-Schule;7.834771;49.866132;;;0;
+071335006040;way/109573110;Grundschule;7.824312;49.864969;;;1;
+071335006070;way/436342853;Bürgerhaus;7.780240;49.801611;Schulstraße;17;0;Niederhausen
+071335006071;way/892408289;Grundschule St. Martin Norheim;7.814153;49.811208;;;1;
+071335006089;way/790667101;Burgschule;7.745629;49.810468;Schulstraße;2;0;Schloßböckelheim
+071335006107;way/62280437;Geschwister-Scholl-Schule;7.719698;49.815137;;;0;
+071335006109;way/507266421;Geschwister-Scholl-Schule;7.767831;49.888481;Cremerstraße;4;0;Wallhausen
+071335006117;way/119666982;Grundschule am Rosengarten;7.810211;49.846908;;;1;
+071335009043;node/1741950820;Lützelsoonschule;7.431734;49.821886;Schulstraße;24;0;
+071335009052;node/2543604752;Berufsbildende Schule;7.476235;49.784754;Berliner Platz;1;0;Kirn
+071335009052;way/35842301;Dominikschule (Grundschule);7.459264;49.791173;;;1;
+071335009052;way/357206681;Grundschule Hellbergschule;7.482179;49.785956;Königsberger Straße;80;1;Kirn
+071335009052;way/51525349;Gymnasium Kirn;7.452065;49.791560;Turnstraße;2;0;
+071335009052;way/1086611987;Realschule plus Auf Halmen;7.459987;49.788484;;;0;
+071335009052;way/162350771;Realschule plus Auf Kyrau;7.450058;49.791476;Kallenfelser Straße;71;0;
+071335009052;node/5036705602;Wilhelm-Dröscher-Schule;7.476870;49.784860;Berliner Platz;1;0;Kirn
+071335009096;way/395055880;Simera Grundschule;7.520524;49.811290;Schulstraße;13;1;Simmertal
+071335010065;way/1139188029;Astrid-Lindgren-Grundschule;7.660437;49.712526;;;1;
+071335010065;way/207555202;Bodelschwingh Schule;7.664918;49.697249;Talweg;16;0;Meisenheim
+071335010065;way/1052052906;Paul-Schneider-Gymnasium;7.664352;49.709131;;;0;
+071335010065;way/1052053203;Realschule plus Meisenheim;7.660545;49.711325;;;0;
+071335010067;way/1036059923;Grundschule Monzingen;7.591138;49.797368;;;1;
+071335010076;way/1034826894;Disibodenberg-Schule;7.703766;49.768429;;;0;
+071335010102;way/116089101;Grundschule;7.682778;49.776784;Schulstraße;36;1;Staudernheim
+071335010501;way/190297385;Emanuel-Felke-Gymnasium;7.656852;49.783799;;;0;
+071335011018;way/765141451;Grundschule;7.902995;49.879439;;;1;
+071335011035;node/13568108780;Grundschule Guldental;7.838486;49.892646;;;1;
+071335011054;way/90275182;Sonnenberg-Realschule plus Langenlonsheim;7.894385;49.895480;;;0;
+071335011087;node/13653299148;Grundschule Rümmelsheim | Trollbachschule;7.857235;49.934623;;;1;
+071335011093;way/187928741;Grundschule;7.800325;49.923488;Naheweinstraße;5A;1;Schweppenhausen
+071335011095;way/180362596;Grundschule Dörrebach/Seibersbach;7.720494;49.964329;Schulstraße;21;1;Seibersbach
+071335011103;way/181438493;Grundschule Stromberg;7.780771;49.944416;;;1;
+071335011103;way/181438494;Integrierte Gesamtschule Stromberg;7.790832;49.945882;;;0;
+071340045045;way/876427247;Berufsbildende Schule Technik (Harald-Fissler-Schule);7.313257;49.719280;Vollmersbachstraße;53;0;Idar-Oberstein
+071340045045;way/249695914;Berufsbildende Schule Wirtschaft Idar-Oberstein;7.312031;49.718688;Vollmersbachstraße;50;0;Idar-Oberstein
+071340045045;way/1120037185;Grundschule Algenrodt | Grund- und Hauptschule Algenrodt;7.282759;49.714738;;;1;
+071340045045;way/249689933;Grundschule Göttschied Idar-Oberstein;7.334541;49.720647;Eichenwaldstraße;1;1;Idar-Oberstein
+071340045045;way/28676583;Grundschule Idarbachtal;7.274801;49.743416;;;1;
+071340045045;way/28957401;Gymnasium an der Heinzenwies;7.314562;49.724469;Heinzenwies;5;0;Idar-Oberstein
+071340045045;way/29076706;Gymnasium an der Heinzenwies;7.314381;49.724184;Heinzenwies;3;0;Idar-Oberstein
+071340045045;way/398578473;Göttenbach-Gymnasium;7.390423;49.719236;;;0;
+071340045045;way/852971906;Heidensteilschule;7.305949;49.728102;Pestalozzistraße;2;0;Idar-Oberstein
+071340045045;way/1449253889;Realschule Plus Idar-Oberstein;7.325993;49.696313;;;0;
+071345001005;way/206144982;Baumholder Middle-Highschool;7.323249;49.607424;School Road;8801;0;Baumholder
+071345001005;way/376244798;Grundschule Westrich Baumholder;7.340442;49.614165;Im Brühl;7;1;Baumholder
+071345001036;way/667165303;Grundschule Heimbach;7.250268;49.611788;;;1;
+071345002010;node/3927099257;Berufsförderungswerk Birkenfeld;7.159331;49.646298;;;0;
+071345002010;node/3928798257;Berufsförderungswerk Birkenfeld;7.156005;49.647458;;;0;
+071345002010;node/322271803;Grundschule Birkenfeld;7.162456;49.647368;;;1;
+071345002010;node/424066212;Gymnasium Birkenfeld;7.171833;49.645528;Brechkaul;12;0;Birkenfeld
+071345002010;way/244407274;RSplus Birkenfeld;7.173679;49.645962;Brechkaul;17;0;Birkenfeld
+071345002010;way/244712238;Schulzentrum Birkenfeld;7.173312;49.646993;;;0;
+071345002010;node/424066214;Sonderschule Birkenfeld;7.173647;49.646794;Brechkaul;14;0;Birkenfeld
+071345002015;way/1561728454;Grundschule Brücken;7.107175;49.637306;;;1;
+071345002042;way/1596189433;Grundschule Hoppstädten-Weiersbach;7.194428;49.618210;;;1;
+071345002042;way/1069408425;Neubrücke Elementary School;7.162092;49.608393;Zum Kindergarten;9900;0;Hoppstädten-Weiersbach
+071345002057;way/254816614;Grundschule Niederbrombach;7.238414;49.683980;Hauptstraße;2;1;Niederbrombach
+071345005025;way/720575147;Grundschule Fischbach;7.398550;49.742033;;;1;
+071345005039;way/477966149;Integrierte Gesamtschule Herrstein-Rhaunen;7.341139;49.776398;Am Teich;15;1;Herrstein
+071345005046;way/342273272;Grundschule Wildenburg Kempfeld;7.249922;49.786932;Wildenburgerstraße;11;1;Kempfeld
+071345005066;way/1007296398;Grundschule Reidenbachtal Oberreidenbach;7.461187;49.705423;Hauptstraße;57;1;Oberreidenbach
+071345005066;way/1456248369;Reidenbachtal-Grundschule;7.460547;49.708420;;;1;
+071345005069;relation/9078175;Idarwald Grundschule;7.336411;49.860639;Am Sonnenschlicher;5;1;Rhaunen
+071345005069;way/652418221;Idarwald Grundschule;7.335936;49.860806;;;1;
+071355001017;way/409867021;Petrus Mosellanus Schule;7.230066;50.130038;;;0;
+071355001020;way/570675153;Berufsbildende Schule Cochem;7.165651;50.148609;;;0;
+071355001020;way/1486526223;Grundschule Cochem;7.162568;50.146141;Jahnstraße;25;1;Cochem
+071355001020;way/325229398;Martin-von-Cochem-Gymnasium;7.164649;50.142921;;;0;
+071355001020;way/1486526222;Realschule Plus Cochem;7.161951;50.145977;Jahnstraße;25;0;Cochem
+071355001020;way/325229401;Realschule plus Cochem | Realschule Cochem;7.164058;50.142261;;;0;
+071355001024;way/851929337;St. Martinus-Schule;7.152176;50.097920;Paulusstraße;48;0;Ediger-Eller
+071355001025;way/781639151;Grundschule St. Sebastianus;7.230641;50.112501;Schulstraße;32;1;Ellenz-Poltersdorf
+071355001036;way/454010480;Grundschule;7.137410;50.186454;Hauptstraße;51;1;Greimersburg
+071355001053;way/1233516460;Wendelinus-Grundschule Lieg | Grundschule Lieg;7.349633;50.138126;;;1;
+071355001066;way/1540186763;Grundschule Müden;7.343928;50.186304;Görresstraße;38;1;
+071355001082;way/561263220;Konrad-Adenauer-Schule;7.304165;50.167731;Im Schafsberg;22;1;Treis-Karden
+071355002016;way/319170603;Grundschule Forster Kirchspiel;7.280390;50.219062;Schulstraße;8;1;Brohl
+071355002016;way/501170890;Grundschule Forster Kirchspiel;7.280340;50.218921;;;1;
+071355002023;way/399286169;Grundschule St. Martin;7.155583;50.265519;St.-Martin-Straße;33;1;Düngenheim
+071355002033;node/5949421351;Grundschule Hambuch-Gamlen;7.204824;50.240338;;;1;
+071355002038;way/397140803;Grundschule Hambuch-Gamlen;7.187468;50.226920;;;1;
+071355002044;node/683211294;Jukush;7.241936;50.182087;Unterstraße;16;0;Kail
+071355002045;node/5211310275;Kurfürst-Balduin-Grundschule;7.136783;50.233464;Im Haag;5;1;Kaisersesch
+071355002045;way/538380654;Pommerbachschule;7.139851;50.233334;;;0;
+071355002045;node/5211310274;Realschule plus und Fachoberschule Kaisersesch;7.136806;50.233543;Im Haag;5;0;Kaisersesch
+071355002045;node/5179605742;St. Martin Förderschule;7.137771;50.231566;Im Bliesblink;13;0;Kaisersesch
+071355002051;way/475071505;Grundschule Landkern;7.153010;50.194440;Hauptstraße;25;1;Landkern
+071355002052;way/690704628;Schieferland-Grundschule Laubach-Müllenbach;7.074175;50.232436;Bergstraße;2a;1;Laubach
+071355003057;relation/6882169;Realschule Plus Vulkaneifel, Grundschule Lutzerath;7.013253;50.130544;;;1;
+071355003083;way/571743027;Burg-Grundschule Ulmen;6.976905;50.212308;;;1;
+071355003083;way/92511209;Realschule Plus;6.974990;50.217134;Am Jungferweiher;3;0;Ulmen
+071355003083;way/572482215;Realschule plus Vulkaneifel Ulmen;6.975245;50.216850;;;0;
+071355005001;way/335328069;Grundschule Alf;7.124121;50.055404;;;1;
+071355005019;way/1035316054;Grundschule Bullay;7.131019;50.055371;;;1;
+071355005054;node/286715873;Alte Schule;7.265497;50.085682;;;0;
+071355005061;node/1469753723;Grundschule Strimmiger Berg;7.287293;50.090611;Schulstraße;41;1;Mittelstrimmig
+071355005092;way/320045156;Boos-von-Waldeck-Grundschule;7.177023;50.018594;;;1;
+071370003003;way/363547702;August Horch Schule (BBS);7.410541;50.432093;;;0;
+071370003003;way/1142456715;Bertha-von-Suttner Gymnasium;7.404646;50.432852;Salentinstraße;4;0;Andernach
+071370003003;way/1142456707;Duale Oberschule St. Thomas+ | St. Thomas | Hauptschule St. Thomas;7.406082;50.432704;Salentinstraße;;0;Andernach
+071370003003;way/128963432;Duale Oberschule St. Thomas+ | St. Thomas | Hauptschule St. Thomas;7.406324;50.432798;;;0;
+071370003003;way/128989137;Geschwister Scholl Realschule;7.403999;50.431474;Salentinstraße;12;0;Andernach
+071370003003;way/1164815555;Grundschule Andernach-Eich;7.356000;50.430538;Schulstraße;8;1;Andernach
+071370003003;way/177789456;Grundschule Hasenfänger;7.400899;50.425018;Kurt-Schumacher-Straße;107;1;Andernach
+071370003003;way/321597297;Grundschule Namedy;7.362098;50.453884;Hauptstraße;56;1;Andernach
+071370003003;way/128989138;Grundschule St. Peter;7.410914;50.437341;Karolingerstraße;63;1;Andernach
+071370003003;way/249866072;Grundschule St. Stephan;7.412329;50.426557;Taubentränke;56;1;Andernach
+071370003003;way/1142456706;Kurfürst Salentin Gymnasium;7.405480;50.431893;;;0;
+071370003003;way/1142456708;Kurfürst Salentin Gymnasium;7.405466;50.431722;Salentinstraße;1b;0;Andernach
+071370003003;way/128963430;Kurfürst Salentin Gymnasium;7.405505;50.432485;;;0;
+071370003003;way/305550410;Martinsschule;7.395941;50.435530;Frankenstraße;43;0;Andernach
+071370003003;way/1030114320;VHS;7.401906;50.438455;Am Stadtgraben;40;0;Andernach
+071370068068;way/212016954;Albert-Schweitzer-Realschule Plus;7.220376;50.323735;;;0;
+071370068068;way/650784560;Albert-Schweitzer-Realschule Plus;7.219463;50.321464;Joignystraße;5;0;Mayen
+071370068068;way/642629110;Carl-Burger-Schule;7.227452;50.327019;Gerberstraße;1;0;Mayen
+071370068068;way/651259791;Elisabeth-Schule;7.225675;50.327665;St.-Veit-Straße;3;0;Mayen
+071370068068;node/1345583539;Fachzentrum für Bienen und Imkerei;7.229860;50.325314;Im Bannen;38;0;Mayen
+071370068068;way/681828896;Freie Waldorfschule Mayen;7.234661;50.335234;;;0;
+071370068068;way/650752096;Grundschule Clemens;7.223352;50.331973;Bachstraße;22;1;Mayen
+071370068068;way/650752097;Grundschule Clemens;7.224139;50.331345;Habsburgring;2;1;Mayen
+071370068068;way/650789803;Grundschule Hinter Burg;7.218971;50.322982;Einsteinstraße;3-5;1;Mayen
+071370068068;node/1599150379;Grundschule Kürrenberg;7.159076;50.336834;St.-Bernhard-Straße;;1;Mayen
+071370068068;way/212615114;Grundschule St. Veit;7.236093;50.328844;Koblenzer Straße;133;1;Mayen
+071370068068;way/464576759;Megina Gymnasium;7.213018;50.332988;;;0;
+071370068068;way/1565464166;Unesco-Projekt-Schule | Unesco-Projekt-Schule - Schule mit dem Förderschwerpunkt sozial-emotionale Entwicklung;7.243363;50.317165;;;0;Mayen
+071370203203;way/158237634;Bodelschwingh Grundschule;7.563863;50.432765;;;1;
+071370203203;way/1454158578;Grundschule Stromberg;7.600135;50.457785;;;1;
+071370203203;node/12307030680;Karl-Fries-Realschule plus;7.577709;50.427948;Lohweg;22;0;Bendorf
+071370203203;way/1271375907;Medardus Grundschule;7.576687;50.416979;;;1;
+071370203203;way/157818254;Schulzentrum Bendorf;7.576616;50.427730;;;0;
+071370203203;way/1050002859;Theodor-Heuss-Schule;7.570136;50.420810;;;0;
+071370203203;node/12307030679;Wilhelm-Remy-Gymnasium;7.577371;50.427385;;;0;
+071375001057;node/1019517672;Grundschule Kruft;7.337355;50.386507;;;1;
+071375001081;node/331039111;Grundschule;7.329444;50.414754;;;1;
+071375001088;way/52938653;Grundschule;7.391474;50.388028;Schulstraße;5;1;Plaidt
+071375001088;way/98001524;IGS Pellenz;7.404749;50.391913;Wilhelm-Röntgen-Straße;4;0;Plaidt
+071375001088;way/52938652;VHS Plaidt;7.390764;50.388266;;;0;Plaidt
+071375001096;way/556476555;Grundschule;7.417010;50.380197;;;1;
+071375002065;way/1536631265;Sankt Jakobus Grundschule;7.404943;50.309244;Hinter der Ley;1;1;
+071375002070;way/101609358;Grundschule St. Martin Mertloch;7.303247;50.272450;;;1;
+071375002086;way/1127539393;Grundschule St. Martin;7.386278;50.349956;Raiffeisenplatz;5;1;
+071375002089;node/1343663834;Förderschule Stephanusschule;7.308636;50.303291;;;0;
+071375002089;way/324233559;Grundschule St. Georg;7.315955;50.302726;;;1;
+071375002089;way/344558455;IGS Maifeld;7.318079;50.304561;;;0;
+071375002112;node/330974627;St.Barbara Grundschule;7.318203;50.329798;;;1;
+071375002501;way/100767942;Cusanusschule Münstermaifeld;7.356918;50.245864;Cusanusstraße;1;0;Münstermaifeld
+071375002501;way/324043763;Kurfürst-Balduin-Gymnasium;7.362751;50.243710;;;0;
+071375003014;way/336686715;Grundschule Boos;7.015841;50.316092;Schulstraße;21;1;Boos
+071375003035;way/1078631075;Grundschule Herresbach;7.016370;50.360609;;;1;
+071375003043;way/905194965;Grundschule Kehrig;7.223543;50.279711;;;1;
+071375003055;way/214237288;Grundschule;7.258548;50.348845;Schulstraße;17;1;Kottenheim
+071375003060;node/2623231892;Grundschule Langenfeld;7.090530;50.378980;Adenau Straße;16;1;Langenfeld
+071375003074;way/781492834;Grundschule Monreal;7.153615;50.296633;Am Bahnhof;4;1;Monreal
+071375003079;way/783199463;St. Stephanus-Realschule plus Nachtsheim;7.060348;50.316292;Greimerstälchen;3;0;Nachtsheim
+071375003097;node/9857127049;Grundschule Sankt Johann;7.196359;50.347928;Kirchstraße;3;1;Sankt Johann
+071375003110;way/779128513;Grundschule Weiler;7.119929;50.310782;Schulstraße;1;1;Weiler
+071375003110;way/1104050299;Grundschule Weiler, Forsthaus;7.120731;50.311148;;;1;
+071375004069;node/8909712839;Freie Montessorischule Sonnenschein Mendig;7.284247;50.370811;Bahnstraße;27;0;Mendig
+071375004069;way/299297840;Pfarrer-Bechtel-Schule;7.273542;50.370983;Friedrich-Ebert-Straße;2;0;Mendig
+071375004069;way/1551011854;Realschule plus und Fachoberschule Mendig Laacher-See-Schule;7.263915;50.371278;Fallerstraße;49;0;
+071375004093;node/2614522743;Grundschule Rieden;7.179266;50.394687;Schulstraße;9;1;Rieden
+071375004101;node/1340355940;Grundschule Thür;7.273466;50.357168;;;1;
+071375007218;way/830099102;Grundschule Niederwerth;7.608811;50.394328;Schützenstraße;23;1;Niederwerth
+071375007224;way/1134276824;Grundschule Urbar;7.625188;50.379537;Am Sportplatz;2b;1;
+071375007226;way/1053786808;CJD Berufsförderungswerk Koblenz;7.635654;50.388560;Sebastian-Kneipp-Straße;10;0;Vallendar
+071375007226;way/830097998;Karl D'Ester Grundschule;7.615385;50.402483;Schulstraße;7;1;Vallendar
+071375007226;way/148224128;Konrad-Adenauer-Schule;7.631614;50.389162;Sebastian-Kneipp-Straße;1a;0;Vallendar
+071375007226;way/1140891125;Schönstätter Marienschule | SMS;7.622569;50.402730;Höhrer Straße;74-76;0;Vallendar
+071375007229;way/1140958906;Peter-Friedhofen-Schule;7.601695;50.410705;Peter-Friedhofen-Straße;8-10;0;Weitersburg
+071375008202;way/1167353263;Grundschule Bassenheim;7.459116;50.361852;Kettiger Weg;1;1;
+071375008209;node/2027864070;Grundschule Kaltenengers;7.541990;50.415957;;;1;
+071375008209;way/435881921;Pater-Wald-Grundschule;7.542128;50.416040;Raiffeisenstraße;2;1;Kaltenengers
+071375008211;way/464677073;Grundschule;7.461122;50.399100;;;1;
+071375008216;node/309891634;Christophorus Grundschule;7.487332;50.389800;;;1;
+071375008216;way/1141043396;Gymnasium, Haupt-und Realschule Mülheim Kärlich;7.499117;50.395443;Reihe Bäume;21;0;Mülheim-Kärlich
+071375008216;way/1037944577;Kirschblütenschule;7.500985;50.389066;Ringstraße;47;1;Mülheim-Kärlich
+071375008222;way/1483297013;Lindenbaum Grundschule;7.564880;50.411600;Hauptstraße;6;1;Sankt Sebastian
+071375008225;way/490379362;Grundschule St. Georg;7.522521;50.416027;;;1;
+071375008228;way/30090625;Grundschule Weißenthurm;7.441210;50.416345;Breslauer Straße;3;1;Weißenthurm
+071375008228;way/342123201;Realschule plus an der Römervilla Außenstelle Weißenthurm;7.460569;50.413132;Kirchstraße;3;0;Weißenthurm
+071375009204;way/1531182609;Rheingoldschule | Grundschule Brey;7.628465;50.272614;Schulstraße;1a;0;
+071375009206;way/463297006;Grundschule Burgen;7.392239;50.214474;;;1;
+071375009207;way/246621782;Grundschule Dieblich;7.467180;50.310972;;;1;
+071375009212;way/1470028767;Grundschule Kobern;7.457629;50.311020;Lennigstraße;16;1;Kobern-Gondorf
+071375009212;way/463294123;Realschule plus und Fachoberschule Untermosel;7.457347;50.303643;Obermarkstraße;56;0;Kobern-Gondorf
+071375009217;node/3451510592;Grundschule Johannes XXIII;7.461387;50.289007;;;1;
+071375009221;way/103122824;Grundschule Rhens;7.618605;50.279110;Schulstraße;4;1;Rhens
+071375009223;way/463124290;Grundschule Spay;7.648133;50.259076;Koblenzer Straße;18;1;
+071375009227;way/321869156;Grundschule Waldesch;7.549108;50.279525;;;1;
+071375009230;way/182520348;Astrid-Lindgren-Grundschule Winningen;7.513492;50.311709;Marktstraße;57;1;Winningen
+071375009504;node/1860385993;Grundschule St. Georg;7.452418;50.283731;;;1;
+071380045045;way/300354642;Carl-Orff-Schule;7.542596;50.430666;;;0;
+071380045045;way/1141078626;Carmen-Sylva-Schule;7.466150;50.465387;In der Lach;4;0;Neuwied
+071380045045;way/528336542;Christiane-Herzog-Schule;7.539834;50.424348;;;1;
+071380045045;way/135398679;David-Roentgen-Schule;7.457412;50.433863;Langendorfer Straße;65;0;Neuwied
+071380045045;way/1247030142;Freie Christliche Schule Neuwied;7.495825;50.460452;Dierdorfer Straße;413;0;Neuwied
+071380045045;way/1521709073;Friedrich-Ebert-Grundschule;7.499038;50.473089;Veilchenstraße;5;1;Neuwied
+071380045045;way/1141078622;GS Niederbieber | GS an der Wied;7.464329;50.466210;In der Lach;1;0;Neuwied
+071380045045;way/30131381;Geschwister-Scholl Schule;7.469812;50.435656;Wallstraße;2;0;Neuwied
+071380045045;way/36964474;Grundschule Feldkirchen Neuwied;7.423326;50.447893;;;1;
+071380045045;way/329607516;Grundschule Heddesdorfer Berg;7.468495;50.450189;;;1;
+071380045045;way/239208668;Grundschule Marienschule;7.463355;50.425921;;;1;
+071380045045;way/87407336;Heinrich-Haus;7.535385;50.454532;;;0;
+071380045045;way/30113608;Heinrich-Heine-Realschule plus;7.476627;50.425768;Reckstraße;24;0;Neuwied
+071380045045;node/4519333489;Integrierte Gesamtschule Johanna Löwenherz Neuwied;7.466558;50.426855;Friedrich-Siegert-Straße;3;0;Neuwied
+071380045045;way/30113614;Integrierte Gesamtschule Neuwied - IGS Johanna Löwenherz;7.466979;50.427953;Friedrich-Siegert-Straße;3;0;Neuwied
+071380045045;way/344614669;Kinzing-Schule;7.475288;50.448320;;;0;
+071380045045;way/1240262664;Kunostein-Grundschule Neuwied-Engers;7.543924;50.429562;;;1;
+071380045045;way/34635284;Landesschule für Blinde- und Sehbehinderte Neuwied;7.435045;50.454707;;;0;
+071380045045;way/30113607;Landesschule für Gehörlose und Schwerhörige;7.471992;50.424056;Elisabethstraße;46/48;0;Neuwied
+071380045045;way/329607627;Ludwig-Erhard-Schule;7.470859;50.448690;;;0;
+071380045045;way/87407318;Maria Goretti Schule;7.548314;50.446618;;;0;
+071380045045;way/1521641934;Paul-Schneider-Schule;7.506534;50.473621;Heimstraße;41;0;Neuwied
+071380045045;way/39036672;Rhein-Wied-Gymnasium;7.460909;50.432461;Im Weidchen;2;0;Neuwied
+071380045045;way/34604320;Robert-Krups-Schule Neuwied | Robert-Krups-Schule Realschule plus | Duale Oberschule Neuwied-Irlich;7.449773;50.446577;Marienstraße;21;0;Neuwied
+071380045045;way/87407317;Rommersdorf-Hauptschule;7.546905;50.449658;;;0;
+071380045045;way/1141048922;Rudolf Steiner Schule Mittelrhein | Waldorfschule Neuwied;7.466881;50.466719;Augustenthaler Straße;25;1;Neuwied
+071380045045;way/1141078629;Schulverkehrsgarten;7.464743;50.465824;;;0;
+071380045045;way/30113609;Sonnenlandschule;7.477720;50.425273;;;0;
+071380045045;way/360100757;Sporthalle Niederbieber;7.466788;50.464861;;;0;
+071380045045;way/35142615;St. Georg-Schule;7.445267;50.444512;;;0;
+071380045045;way/739546347;Werner Heisenberg Gymnasium;7.470558;50.425767;Engerser Landstraße;32;0;Neuwied
+071380045045;way/130374457;Wülfersberg-Schule Grundschule Neuwied-Gladbach;7.519419;50.458736;;;1;
+071380045045;node/11231213100;Zoo-Schule;7.563045;50.451698;;;0;
+071385001003;node/6854293854;Albert Schweitzer Schule;7.422488;50.666792;;;0;
+071385001003;node/595766034;Grundschule am Frankenwall;7.431036;50.666941;;;1;
+071385001003;way/89595396;Konrad-Adenauer-Schule;7.430244;50.666095;Flammersfelder Straße;5a;0;Asbach
+071385001044;way/35873174;C-Gebäude;7.430839;50.621110;;;0;
+071385001044;way/1142255510;Grundschule In der Au;7.425197;50.620741;Raiffeisenstraße;7;1;Neustadt (Wied)
+071385001044;relation/3224251;Realschule Neustadt (Wied);7.430310;50.621990;Im Engelsgarten;3;0;Neustadt (Wied)
+071385001044;way/96021650;Realschule Neustadt (Wied);7.430131;50.621910;;;0;
+071385001044;way/35873178;Turnhalle Gymnasium;7.430856;50.621677;;;0;
+071385001044;way/49363535;Wiedtal-Gymnasium Neustadt (Wied);7.430347;50.621395;Friedenstraße;9;0;Neustadt (Wied)
+071385001077;way/88521427;Erich Kästner Schule;7.352957;50.636025;;;0;
+071385001080;way/89472091;Grundschule Buchholz;7.394155;50.686412;Auf dem Otenbruch;1;1;Buchholz (Westerwald)
+071385001080;way/1142234305;Grundschule Jungeroth;7.379262;50.706370;Hennefer Straße;48;1;Buchholz (Westerwald)
+071385002004;way/296083777;Marienschule;7.311892;50.517077;Bischof-Stradmann-Straße;42;0;
+071385002038;way/1044308521;Grundschule St. Laurentius, Leutesdorf;7.380993;50.455912;;;1;
+071385002063;way/35951886;Astrid-Lindgren-Schule;7.325361;50.503659;Ruth-Dany-Weg;6;1;Rheinbrohl
+071385002063;way/39174227;Maximilian-Kolbe-Schule;7.326058;50.503948;Arienheller Straße;43;0;Rheinbrohl
+071385002063;relation/1351319;Römerwall-Schule;7.325083;50.504439;Ruth-Dany-Weg;2;0;
+071385003012;way/140267460;Gutenberg-Schule Dierdorf;7.663326;50.545110;Schulstraße;20;0;Dierdorf
+071385003012;way/892337494;Martin-Butzer-Gymnasium;7.665704;50.545625;Gymnasialstraße;10;0;Dierdorf
+071385003012;way/140267455;Nelson-Mandela-Schule;7.663963;50.544343;Schulstraße;22;0;Dierdorf
+071385004037;way/378362560;Grundschule St. Walburgis;7.291402;50.546153;Auf dem Kreuzberg;1a;1;Leubsdorf
+071385004041;way/104392043;Alice-Salomon-Schule;7.280183;50.564268;Am Gestade;9;0;Linz am Rhein
+071385004041;way/1319220444;Bürgermeister-Castenholtz-Schule | Grundschule Linz;7.294597;50.572241;;;0;
+071385004041;way/830321659;Martinus Gymnasium Linz;7.282203;50.569493;Martinusstraße;3;0;Linz am Rhein
+071385004041;way/283164147;Robert-Koch-Schule;7.278977;50.567104;Im Rosengarten;2;0;Linz am Rhein
+071385004068;way/1136461419;Grundschule St. Georg;7.348465;50.590110;;;1;
+071385004075;way/1308872869;"Grundschule ""Zum Blauen See""";7.338307;50.619362;;;1;
+071385005057;relation/2605431;Friedrich-von-Bodelschwingh Realschule plus Puderbach;7.614579;50.599328;Schulstraße;27;0;Puderbach
+071385005074;node/560143178;Märkerwaldschule (Grundschule);7.584969;50.560470;Schulstraße;7A;1;Urbach
+071385007019;relation/7324804;Grundschule St. Johannes;7.238384;50.586745;;;1;
+071385007062;way/1446346489;Gebrüder-Grimm-Grundschule;7.228565;50.615818;Schulstraße;4-6;1;Rheinbreitbach
+071385007073;way/1139142516;Grundschule Am Sonnenberg;7.218114;50.597881;Schulstraße;6;1;Unkel
+071385007073;way/1142490016;Stefan-Andres-Realschule Plus;7.219067;50.597169;Linzer Straße;17b;0;Unkel
+071385009002;way/108556218;Braunsburg-Grundschule;7.557581;50.496958;;;1;
+071385009043;way/1552091227;Grundschule Melsbach;7.478694;50.486704;;;1;
+071385009047;way/263804505;Neuerburg-Schule Grundschule;7.419739;50.529730;Kurtscheider Straße;14;1;Niederbreitbach
+071385009061;way/1112356105;Astrid-Lindgren Grundschule Rengsdorf;7.497268;50.499044;Schulstraße;1;1;Rengsdorf
+071385009071;way/92227078;Grundschule Straßenhaus;7.512052;50.541658;;;1;
+071385009076;node/1336701634;Deutschherrenschule;7.412775;50.545555;;;0;
+071385009076;node/2650800827;Grundschule Waldbreitbach;7.412902;50.544840;In der Au;38;1;Waldbreitbach
+071385009076;node/2722205852;Realschule plus;7.412969;50.545374;;;0;
+071400501501;way/105609783;Berufsbildende Schule Boppard;7.589015;50.228189;;;0;
+071400501501;way/947159717;Bischöfliche Realschule Marienberg;7.596738;50.228597;Am Marienberg Park;3;0;Boppard
+071400501501;node/286819408;Helene-Pagés-Schule;7.608157;50.205067;;;0;
+071400501501;way/114284865;Kant-Gymnasium;7.601352;50.230904;;;0;
+071400501501;way/426852497;Seminarhaus Villa Belgrano;7.583303;50.233226;Rheinallee;55;0;Boppard
+071405003010;way/189601971;Adolf-Reichwein-Grundschule;7.465840;50.108857;;;1;
+071405003064;way/1154780901;Freie Waldorfschule Kastellaun;7.449865;50.066025;;;0;
+071405003064;node/13965860366;Grundschule Kastellaun;7.445272;50.067287;;;1;
+071405003064;node/13970247585;Integrierte Gesamtschule Kastellaun | IGS Kastellaun;7.447547;50.068810;;;0;
+071405003064;way/1463685988;Theodor-Heuss-Schule;7.450639;50.069876;;;0;
+071405003204;way/356604370;Grundschule Mastershausen;7.354942;50.066194;;;1;
+071405004024;way/731748116;Grundschule Büchenbeuren;7.289034;49.923213;;;1;
+071405004024;way/59228117;Realschule plus und Fachoberschule Sohren-Büchenbeuren | Paul-Schneider-Schule | Realschule plus und FOS Sohren-Büchenbeuren;7.289942;49.922959;;;0;
+071405004041;way/84209495;Soonwaldschule (Grundschule);7.482634;49.892799;Soonwaldstraße;3;1;Gemünden
+071405004067;way/1547442731;Freiherr-von-Drais-Grundschule;7.405449;49.947115;Schulstraße;15;1;Kirchberg
+071405004067;way/437557043;Kooperative Gesamtschule Kirchberg | Ausonius-Gymnasium & Ausonius-Realschule plus | KGS-Kirchberg;7.404101;49.946397;Schulstraße;11;0;Kirchberg
+071405004081;way/682315651;Grundschule;7.304559;49.898603;;;1;
+071405004145;way/451909313;Grundschule Sohren;7.307449;49.930416;;;1;
+071405008003;way/1138732269;Grundschule am Waldsee;7.593442;49.974285;;;1;
+071405008125;way/790342897;Grundschule Rheinböllen;7.670782;50.009991;;;1;
+071405008125;way/790342896;Puricelli-Schule Realschule plus Rheinböllen;7.667832;50.005953;;;0;
+071405008127;way/209110563;Grundschule Riesweiler;7.558973;49.957556;Schulstraße;1;1;Riesweiler
+071405008144;way/799360449;Berufsbildende Schule;7.514572;49.984987;Liselottestraße;27;0;Simmern/Hunsrück
+071405008144;way/799360444;Dr.-Kurt-Schöllhammer-Grundschule;7.514909;49.987315;;;1;
+071405008144;way/799360441;Friedrich-Karl-Ströher Realschule plus;7.517468;49.988088;;;0;
+071405008144;way/799360442;Herzog-Johann-Gymnasium | HJG;7.516138;49.988177;;;0;
+071405008144;way/799360450;Hunsrückschule;7.516076;49.983200;;;0;
+071405008144;way/85099301;IHK Bildungszentrum;7.514899;49.985774;;;0;
+071405009036;way/1231418685;Integrierte Gesamtschule Emmelshausen;7.548032;50.154920;;;0;
+071405009036;way/1231418684;Konrad-Adenauer-Schule | Grundschule Emmelshausen;7.549108;50.155370;;;1;
+071405009043;way/1231161370;Grundschule Gondershausen;7.489437;50.161219;;;1;
+071405009045;way/522349704;Grundschule Halsenbach;7.554685;50.172728;Hauptstraße;6;1;Halsenbach
+071405009112;way/667288636;Elfenley-Schule;7.728104;50.105255;;;0;
+071405009112;way/940027206;Elfenley-Schule Oberwesel;7.728096;50.106083;;;0;
+071405009112;way/614121383;Heuss-Adenauer Mittelrhein-Realschule plus Oberwesel;7.727152;50.105853;;;0;
+071405009117;way/952276097;Grundschule Pfalzfeld;7.581581;50.112970;;;1;
+071405009133;way/227220928;Rheinfels-Schule;7.709975;50.152883;Am Hafen;6;0;Sankt Goar
+071410075075;way/27796059;Berufsbildende Schule;7.606943;50.299053;Schulstraße;2-4;0;
+071410075075;way/27252982;Freiherr-vom-Stein-Schule;7.606875;50.302848;Gymnasialstraße;8;0;
+071410075075;way/27543747;Grundschule Friedrichssegen;7.660431;50.309132;;;1;
+071410075075;way/424319740;Johannes-Gymnasium;7.597075;50.310386;;;0;
+071410075075;way/27796005;Marion-Dönhoff-Gymnasium | Schulzentrum Oberheckerweg | MDG;7.619383;50.293860;Oberheckerweg;"2;3;4";0;Lahnstein
+071410075075;way/240341618;Schillerschule;7.597244;50.312560;;;0;
+071415003002;way/1020417530;Oranien-Campus Altendiez;7.982726;50.373732;Helenenstraße;19;0;Altendiez
+071415003014;way/1020496429;Grundschule Birlenbach;8.001212;50.356941;Schulstraße;19b;1;Birlenbach
+071415003029;way/319838233;Karl-von-Ibell-Schule I;8.007416;50.373689;;;0;
+071415003029;way/157809104;Nicolaus-August-Otto-Schule | NAOS;8.019763;50.364552;Königsberger Straße;5;0;Diez
+071415003029;way/157809099;Schulzentrum Diez;8.015812;50.363862;;;0;
+071415003029;node/448944463;Sophie-Hedwig-Gymnasium | SHG;8.015192;50.363795;Danziger Straße;30;0;Diez
+071415003029;node/3260060463;Theodissa Realschule plus;8.014754;50.364391;Danziger Straße;32;0;Diez
+071415003029;node/3951803046;Waldorfpädagogisches Zentrum Diez | Waldorfschule Diez | Waldorfkindergarten Diez;8.004461;50.375705;;;0;
+071415003059;node/1599334105;Esterauschule;7.892940;50.352730;Schulstraße;4;0;Holzappel
+071415007085;way/132655974;Mühlbachschule;7.836493;50.229359;Schulstraße;10;1;Miehlen
+071415007092;way/1044281221;Grundschule Blaues Ländchen;7.860038;50.194471;;;1;
+071415007092;way/1044281222;Nicolaus-August-Otto-Schule Nastätten | IGS Nastätten;7.861824;50.194898;;;0;
+071415007092;way/1044281220;Taunus-Schule;7.859944;50.196899;;;0;
+071415009024;way/386619540;Josef-Guggemos-Grundschule;7.687850;50.210884;;;1;
+071415009066;way/555956039;Grundschule Kamp-Bornhofen;7.622148;50.223866;Marienstraße;18;1;Kamp-Bornhofen
+071415009108;way/1505664920;Willy-Brandt-Grundschule Osterspai;7.599819;50.245540;;;1;
+071415009121;way/128396732;Loreleyschule;7.728799;50.152258;Loreleyring;100;0;Sankt Goarshausen
+071415009121;way/347966732;Wilhelm-Hofmann-Gymnasium;7.715566;50.154831;;;0;
+071415009501;way/45900548;Marksburg Schule;7.640228;50.276547;Stiftstraße;1;0;Braubach
+071415010006;way/482814541;Adolf-Reichwein-Schule;7.708509;50.333888;Jahnstraße;8;0;Bad Ems
+071415010006;way/482814529;Ernst-Born-Schule;7.720243;50.348531;Arzbacher Straße;68;0;Bad Ems
+071415010006;way/481230806;Freiherr-vom-Stein-Schule;7.728310;50.326380;Karl-Busch-Straße;1;0;Bad Ems
+071415010006;way/482814536;Goethe-Gymnasium;7.707665;50.334556;Schulstraße;36;0;Bad Ems
+071415010006;relation/7109826;Realschule Plus Bad Ems-Nassau;7.709472;50.334403;Schulstraße;25;0;Bad Ems
+071415010041;way/1136886736;Grundschule Fachbach;7.688607;50.338599;Koblenzer Straße;50a;1;Fachbach
+071415010091;way/144231296;Freiherr-Vom-Stein-Grundschule | Grundschule Nassau;7.802326;50.315807;Windener Straße;21;1;Nassau
+071415010091;way/1140850311;Leifheit Campus;7.799794;50.310854;;;0;
+071415010129;way/696918860;Erich Kästner-Schule;7.832870;50.276595;;;0;
+071415010129;way/263373220;Grundschule Singhofen;7.832843;50.275250;;;1;
+071415011051;way/529707799;Grundschule Hahnstätten;8.066515;50.300233;;;1;
+071415011051;way/1245405418;Realschule plus im Aartal;8.066027;50.299380;;;0;
+071415011068;way/240770156;Grundschule im Einrich;7.979078;50.268764;;;1;
+071415011068;way/240601879;Realschule plus und Fachoberschule im Einrich;7.979367;50.269810;;;0;
+071415011095;way/1021763222;Grundschule Niederneisen;8.057083;50.334427;Mühlgasse;4;1;Niederneisen
+071435001206;way/233789109;Evangelisches Gymnasium Bad Marienberg;7.955666;50.659308;;;0;
+071435001206;way/233789120;Marie Curie Realschule plus;7.954478;50.659162;Erlenweg;3;0;Bad Marienberg (Westerwald)
+071435001206;way/233789124;Michael-Ende-Schule (Förderschule);7.955469;50.657735;;;0;
+071435001206;way/233789133;Wolfsteinschule (Grundschule);7.954565;50.657411;Erlenweg;2;1;Bad Marienberg (Westerwald)
+071435001243;node/932572926;Grundschule Hof;8.019115;50.673009;Schul- und Sportzentrum;6;1;Hof
+071435001270;node/345405729;Grundschule;7.907673;50.702169;;;1;
+071435001279;way/1262735989;Grundschule;7.898623;50.626609;Am Sportplatz;6;1;Nistertal
+071435001280;node/566766422;Grundschule;7.898136;50.672603;;;1;
+071435001300;node/2258698280;Grundschule;7.912814;50.651644;;;1;
+071435001300;node/921228738;Musikschule;7.904461;50.648638;;;0;
+071435002202;way/89802282;Grundschule;7.871368;50.631625;Schulstraße;8;1;Alpenrod
+071435002212;way/105441705;Grundschule Borod;7.706739;50.665360;Schulstraße;12;1;Borod
+071435002229;way/85564258;Burggartenschule - SFL/E (Förderschule);7.828790;50.661394;;;0;
+071435002229;way/85564257;Grundschule;7.828261;50.661250;;;1;
+071435002229;node/904867834;IBB Werkstätten;7.799154;50.657532;;;0;
+071435002229;node/836402757;Realschule plus und Fachoberschule Hachenburger Löwe;7.820718;50.656134;;;0;
+071435002229;node/964689035;Schule am Rothenberg;7.821488;50.656898;;;0;
+071435002241;way/576804279;Schullandheim;7.742173;50.628627;Bergstraße;30;0;Höchstenbach
+071435002250;node/14060009336;Grundschule Kroppach;7.733019;50.694624;;;1;
+071435002269;node/1035947027;Grundschule Müschenbach;7.780167;50.682253;;;1;
+071435002287;way/1077379318;Otfried-Preussler-Grundschule Roßbach;7.682422;50.603354;;;1;
+071435002299;way/456761955;Grundschule Atzelgift-Streithausen;7.818715;50.694759;Schulstraße;20;1;Streithausen
+071435002299;way/148058294;Privates Gymnasium Marienstatt;7.803527;50.684360;;;0;Streithausen
+071435003030;way/483661176;Sonnenfeldschule;7.691040;50.457074;;;0;
+071435003032;node/794702312;Goethe-Grundschule;7.668963;50.435147;Schulstraße;9;1;Höhr-Grenzhausen
+071435003032;way/1447889517;Schiller-Schule;7.657514;50.438171;Rathausstraße;131;0;Höhr-Grenzhausen
+071435003032;way/1447889518;Schiller-Schule;7.657355;50.438091;;;0;
+071435003032;way/89088343;Schulzentrum auf dem Scheidberg;7.666863;50.440245;;;0;
+071435004021;way/1454620663;Grundschule Girod;7.906663;50.451422;Schulstraße;17;1;Girod
+071435004034;way/307733772;Grundschule im Buchfinkenland;7.856902;50.371097;Schulstraße;17;1;Horbach
+071435004048;node/3760012655;ADG Business School;7.827132;50.439041;;;0;
+071435004048;way/30562058;Anne-Frank-Realschule plus;7.820190;50.438723;;;0;
+071435004048;way/30838068;Aula;7.814296;50.440455;;;0;
+071435004048;relation/1755041;Berufsbildende Schule;7.811491;50.439409;;;0;
+071435004048;way/150995963;Heinrich-Roth-Realschule plus;7.814837;50.440987;;;0;
+071435004048;way/82505249;Joseph-Kehrein-Grundschule;7.834445;50.434483;Gelbachstraße;1;1;Montabaur
+071435004048;way/87404749;Kreismusikschule;7.819676;50.439012;;;0;
+071435004048;way/84048805;Landesmusikgymnasium (Peter-Altmeier-Gymnasium);7.818085;50.440563;;;0;
+071435004048;way/30837669;MSS- und Fachräume;7.814971;50.440005;;;0;
+071435004048;way/30839108;Mons-Tabor-Gymnasium;7.815262;50.440167;Humboldtstraße;17;0;Montabaur
+071435004048;way/30838067;Musikräume und Mensa;7.815822;50.440477;;;0;
+071435004048;way/30724830;VHS Montabaur;7.833564;50.436606;Sauertalstraße;19;0;Montabaur
+071435004048;way/30649816;Waldschule Horressen (Grundschule);7.792516;50.436371;;;1;
+071435004051;way/1134273086;Freiherr-vom-Stein Realschule plus Nentershausen;7.940011;50.419388;;;0;
+071435004052;way/46888945;Augst-Schule;7.712990;50.379018;Eitelborner Straße;22;1;Neuhäusel
+071435004053;way/37135979;Grundschule Niederelbert;7.814322;50.408678;;;1;
+071435004065;way/793515849;Grundschule am Ahrbach;7.879073;50.464132;;;1;
+071435004079;way/585156771;Kastanien-Grundschule;7.798481;50.370123;Schulstraße;9;1;Welschneudorf
+071435005050;way/83116321;Grundschule Nauort;7.624981;50.467620;;;1;
+071435005062;way/1337656246;Astrid Lindgren Schule;7.729471;50.469909;Mozartstraße;8;0;Ransbach-Baumbach
+071435005062;node/11419960904;Erich Kästner Realschule plus;7.726146;50.456597;;;0;
+071435005084;way/1330710205;Grund- und Schwerpunktschule Haiderbach;7.700224;50.501968;Schulstraße;38;0;Wittgert
+071435006218;way/427360626;Lasterbachschule Grundschule Elsoff;8.107957;50.573896;;;1;
+071435006237;way/1507904048;Grundschule;8.024483;50.614007;;;1;
+071435006237;way/83690397;Schule;8.024400;50.614150;Schulstraße;11;0;Hellenhahn-Schellenberg
+071435006278;way/1063796536;Grundschule Hoher Westerwald;8.072387;50.656486;;;1;
+071435006286;way/96316914;Realschule plus Hoher Westerwald;8.072766;50.607530;Kohlaustraße;13;0;Rennerod
+071435006286;way/1116895122;Steinsbergschule Grundschule Rennerod;8.069370;50.603796;;;1;
+071435007067;way/1468782370;IGS Oberwaldschule;7.762998;50.533580;Jahnstraße;24;0;
+071435007067;way/1468953862;Oberwaldschule Grundschule;7.761474;50.532665;;;1;
+071435008037;way/487491576;Erich Kästner-Schule Hundsangen;7.990426;50.455214;;;1;
+071435008080;way/451568036;Linden-Grundschule Weroth;7.950423;50.460351;Hundsängerstraße;1;1;Weroth
+071435008239;way/35174569;Astrid Lindgren Schule;7.925230;50.506982;Schulstraße;8;0;Herschbach
+071435008263;way/1563480489;Grundschule Meudt;7.896170;50.497010;;;1;
+071435008266;node/983221609;Alte Schule Molsberg;7.967524;50.481893;;;0;
+071435008290;way/127084111;Realschule plus Salz;7.964863;50.513028;Schulstraße;10;0;Salz
+071435008304;way/694240602;Grundschule am Eichberg;7.957124;50.482667;Molsberger Straße;9;1;Wallmerod
+071435009242;way/365157451;St. Barbara-Schule;7.984214;50.616465;;;0;
+071435009242;relation/5425066;Wilhelm Albrecht Schule (Schule für Behinderte);7.982943;50.615676;Zehntgrafstraße;14;0;
+071435009242;node/967752187;Willhelm Albrecht Schule ( Behinderten Schule);7.982941;50.615751;;;0;
+071435009247;way/288437739;Grundschule Kaden;7.920127;50.548706;Elberbütz;;1;Kaden
+071435009254;way/464557912;Sonnental Grundschule Langenhahn;7.921557;50.582396;Kapellenweg;10;1;Langenhahn
+071435009298;node/1302381603;Grundschule;7.903811;50.606709;;;1;
+071435009308;way/133275071;Berufsbildende Schule Westerburg;7.974713;50.556164;;;0;
+071435009308;node/663429365;Grundschule Westerburg;7.979578;50.558105;;;1;
+071435009308;way/133270554;Konrad-Adenauer-Gymnasium | KAG;7.976178;50.558737;;;0;
+071435009308;way/133270473;Realschule plus Am Schlossberg;7.977453;50.557662;;;0;
+071435010010;way/89077397;Pfarrer-Giesendorf-Grundschule;7.787215;50.458964;;;1;
+071435010010;way/1297340216;Raiffeisen-Campus;7.798935;50.451979;Burgweg;21-23;0;Dernbach (Westerwald)
+071435010047;way/1447374694;Evangelische Grundschule Mogendorf;7.757302;50.492458;;;1;
+071435010070;way/1448503461;Berggarten Schule;7.788247;50.486623;;;0;
+071435010070;way/84056337;Overberg Grundschule;7.788357;50.487337;;;1;
+071435010081;way/472327599;Katharina-Kasper-Schule;7.801248;50.470402;Theodor-Heuss-Ring;8;0;Wirges
+071435010081;node/7686574135;Theodor-Heuss-Grundschule;7.801921;50.469663;Theodor-Heuss-Ring;4;1;Wirges
+071435010081;node/373535849;Theodor-Heuss-Realschule plus;7.798957;50.469355;Theodor-Heuss-Ring;2-4;0;Wirges
+072110000000;way/541567042;Ambrosius Grundschule;6.657877;49.765359;;;1;
+072110000000;relation/19568562;Auguste-Viktoria-Gymnasium | AVG Trier;6.645603;49.756840;;;0;
+072110000000;way/152379283;Ausonius-Grundschule;6.634793;49.759753;Langstraße;4;1;Trier
+072110000000;way/1165657122;Balthasar-Neumann-Technikum;6.652237;49.763869;Paulinstraße;105;0;Trier
+072110000000;way/117517723;Barbara-Grundschule;6.629633;49.747816;;;1;
+072110000000;node/14471400721;Berufsbildende Schule Gartenbau;6.645800;49.740650;;;0;
+072110000000;way/1427560481;Berufsbildende Schule Wirtschaft;6.633262;49.759740;Irminenfreihof;9;0;Trier
+072110000000;way/136505431;Berufsbildende Schule für Ernährung, Hauswirtschaft und Sozialpflege;6.636894;49.759955;Deutschherrenstraße;31;0;Trier
+072110000000;relation/2060890;Berufsbildende Schule für Gestaltung und Technik;6.635546;49.759329;Langstraße;15;0;Trier
+072110000000;way/543581705;Bischöfliche Förderschule St. Josef | Bischöfl. Förderschule St. Josef;6.651055;49.761071;;;1;
+072110000000;way/92712804;Bischöfliches Angela-Merici-Gymnasium;6.638298;49.750868;Neustraße;35;0;Trier
+072110000000;way/160211513;Blandine-Merten-Realschule;6.639766;49.744996;Bernhardstraße;26;0;Trier
+072110000000;node/6934610287;Dekra Akademie;6.682997;49.774721;Ohmstraße;5-7;0;Trier
+072110000000;way/23026466;Egbert-Grundschule | Grundschule Kürenz;6.661976;49.758761;Soterstraße;3;1;Trier
+072110000000;relation/19572503;Freie Montessori-Schule Trier;6.634486;49.759382;;;1;
+072110000000;way/110256230;Friedrich-Spee-Gymnasium Trier;6.677700;49.788558;;;0;
+072110000000;way/500430170;Friedrich-Wilhelm-Gymnasium | FWG Trier;6.644071;49.747582;;;0;
+072110000000;way/510252740;Gregor-von-Pfalzel-Grundschule;6.688404;49.779164;Pfalzgrafenstraße;49-51;1;Trier
+072110000000;way/516881080;Grundschule Heiligkreuz;6.641840;49.741059;Rotbachstraße;21;1;Trier
+072110000000;way/472644430;Grundschule Mariahof;6.659232;49.730404;;;1;
+072110000000;way/1141655228;Grundschule Olewig;6.664320;49.741575;Auf der Ayl;40;1;Trier
+072110000000;way/571783490;Grundschule Pallien;6.626146;49.762233;Im Sabel;30;1;Trier
+072110000000;way/552574385;Grundschule Quint;6.706293;49.821489;;;1;
+072110000000;way/571783496;Grundschule Reichertsberg;6.612077;49.747231;Jahnstraße;32a;1;Trier
+072110000000;way/1429546918;Grundschule Ruwer;6.711102;49.785104;Franz-Altenhofen-Straße;1;1;Trier
+072110000000;way/201917031;Grundschule St. Martin;6.640281;49.765388;;;1;
+072110000000;way/501219290;Grundschule St. Peter;6.684468;49.809017;;;1;
+072110000000;way/134203064;Grundschule Tarforst;6.693534;49.739226;Am Trimmelter Hof;206;1;Trier
+072110000000;way/160944479;Grundschule Trier-Feyen;6.628843;49.725375;Estricher Weg;11;1;Trier
+072110000000;way/495702305;Grundschule Trier-Irsch;6.697672;49.724466;;;1;
+072110000000;way/337799484;Grundschule Zewen;6.579152;49.719434;;;1;
+072110000000;way/149997899;Grundschule am Biewerbach;6.662437;49.780123;Johannes-Kerscht-Straße;9;1;Trier
+072110000000;way/130051163;Grundschule am Dom | Bischöfliche Grundschule St. Paulin;6.646287;49.755669;Dominikanerstraße;5;1;Trier
+072110000000;way/499544996;Humboldt-Gymnasium | HGT Trier;6.634349;49.751258;;;0;
+072110000000;way/160272905;Integrierte Gesamtschule Trier;6.650429;49.730364;;;0;
+072110000000;way/571082879;Johann-Herrmann-Grundschule;6.606205;49.739291;;;1;
+072110000000;way/552883517;Keune-Grundschule;6.687941;49.752379;Am Weidengraben;33;1;Trier
+072110000000;node/6934614786;Kosmetik & Massageschule Meuser;6.682911;49.774821;Ohmstraße;5-7;0;Trier
+072110000000;way/571783493;Kurfürst-Balduin Realschule plus;6.620855;49.752673;;;0;
+072110000000;way/492658238;Matthias-Grundschule;6.631791;49.741488;Kentenichstraße;2-4;1;Trier
+072110000000;way/1427363757;Max-Planck-Gymnasium | MPG Trier;6.647108;49.756360;Sichelstraße;6;0;Trier
+072110000000;way/160774113;Medard-Schule;6.629696;49.737822;Medardstraße;2;1;Trier
+072110000000;way/110561920;Moseltal Realschule plus Trier | Johann-Amos-Comenius Realschule;6.677062;49.787495;Mäusheckerweg;1;0;Trier
+072110000000;way/315324051;Nelson Mandela Realschule Plus | Pestalozzi-Hauptschule;6.628739;49.747398;Speestraße;12b;0;Trier
+072110000000;way/1172676113;Porta-Nigra-Schule;6.647081;49.733771;Trevererstraße;42;0;Trier
+072110000000;way/507791226;Porta-Nigra-Schule;6.644758;49.761450;;;1;
+072110000000;way/226796880;Privatschule Sankt Maximin;6.651240;49.760344;Maximinstraße;18b;0;Trier
+072110000000;way/129538424;St. Helena-Schule;6.645813;49.755851;Dominikanerstraße;3;0;Trier
+072110000000;node/11249058722;Staatliches Studienseminar für das Lehramt an Gymnasien;6.648627;49.757354;Christophstraße;1;0;Trier
+072110000000;way/160269594;Waldorfschule Trier;6.647152;49.729657;;;1;
+072110000000;way/1141737759;Wilhelm-Hubert-Cüppers Gehörlosenschule;6.691319;49.739500;Am Trimmelter Hof;201;1;
+072310134134;way/329305445;Berufsbildende Schule Wittlich;6.904162;49.982667;;;0;
+072310134134;relation/952282;Bildungszentrum für Berufe im Gesundheits- und Sozialwesen Eifel-Mosel;6.934533;49.973615;Petrusstraße;2;0;Wittlich
+072310134134;way/1323679066;Clara-Viebig-Realschule plus Wittlich;6.898128;49.985192;;;0;
+072310134134;way/1013355987;Cusanus-Gymnasium Wittlich | CGW;6.895589;49.983208;;;0;
+072310134134;way/329304487;Gebäude A;6.903624;49.981625;;;0;
+072310134134;way/329304490;Gebäude B;6.904053;49.981839;;;0;
+072310134134;way/329304479;Gebäude C;6.904262;49.982159;;;0;
+072310134134;relation/7733032;Georg-Meistermann-Grundschule Wittlich;6.884430;49.984401;;;1;
+072310134134;way/943458211;Grundschule Bombogen;6.943980;49.990761;;;1;
+072310134134;way/837165104;Grundschule Friedrichstraße;6.894881;49.986831;;;1;
+072310134134;way/1141771939;Grundschule Wengerohr;6.934751;49.972025;Schulstraße;1;1;Wittlich
+072310134134;way/1013355988;Kurfürst-Balduin-Realschule plus | KBR;6.894852;49.983734;;;0;
+072310134134;way/306702204;Liesertal-Schule;6.932022;49.975518;;;0;
+072310134134;way/48922004;Peter-Wust-Gymnasium Wittlich | PWG Wittlich;6.894438;49.993221;Koblenzer Straße;56;0;Wittlich
+072310134134;way/133896311;Schulhof;6.895157;49.993523;;;0;
+072310134134;way/329305443;Überbetriebliches Ausbildungszentrum Wittlich;6.903360;49.982462;;;0;
+072310502502;way/595185553;Grundschule Morbach;7.125139;49.809775;;;1;
+072310502502;way/595185556;Integrierte Gesamtschule Morbach;7.128290;49.813048;;;0;
+072315001008;way/882943285;Berufsbildende Schule Bernkastel-Kues | BBS Bernkastel-Kues;7.063449;49.927895;;;0;
+072315001008;way/881935331;Burg-Landshut-Schule;7.062572;49.927226;;;0;
+072315001008;way/34498224;Grundschule Kues;7.066130;49.912965;;;1;
+072315001008;node/459590700;Grundschule Wehlen;7.040502;49.941741;;;1;
+072315001008;way/633421623;Nikolaus-von-Kues-Gymnasium Bernkastel-Kues | NvKG;7.065053;49.924468;;;0;
+072315001008;way/984696964;Realschule Plus Bernkastel-Kues Gebäude 2 | Hauptschule Bernkastel-Kues;7.065726;49.923537;;;0;
+072315001008;way/397993991;Rosenberg-Schule;7.058329;49.919840;Am Rosenberg;32;0;Bernkastel-Kues
+072315001070;way/721984864;Grundschule Kleinich;7.184589;49.889313;;;1;
+072315001077;way/868592506;Ökologische Grundschule Longkamp;7.116492;49.890740;;;1;
+072315001081;way/230258999;Grundschule Maring-Noviand;6.994361;49.928874;Am Serginer Platz;4;1;Maring-Noviand
+072315001087;way/295230186;Grundschule Monzelfeld;7.074777;49.889754;Alte Poststraße;3;1;Monzelfeld
+072315001090;way/204582179;Grundschule Mülheim an der Mosel;7.007287;49.910170;;;1;
+072315001092;way/252537310;Friedrich-Spee-Realschule plus;6.898873;49.858039;;;0;
+072315001092;way/1096234016;St. Helena-Grundschule Neumagen-Dhron;6.898699;49.854458;;;1;
+072315001105;way/1142522076;Grundschule Piesport;6.922758;49.880029;Schulstraße;16 B;1;Piesport
+072315001126;way/618771347;Grundschule Veldenz;7.021157;49.887687;;;1;
+072315001133;way/1139152566;Grundschule Wintrich;6.955204;49.884888;Schulstraße;11;1;Wintrich
+072315001136;way/199387138;Grundschule Zeltingen;7.009076;49.957294;;;1;
+072315006079;way/1200840438;Auenland-Grundschule;6.988894;49.717586;;;1;
+072315006123;way/237145559;Erbeskopf-Realschule plus;6.992424;49.758443;;;0;
+072315006204;way/1141743453;Grundschule Heidenburg;6.916191;49.799310;Schulstraße;5;1;Heidenburg
+072315008001;way/473529509;Grundschule St. Andreas Altrich;6.911006;49.957149;Schulstraße;3;1;Altrich
+072315008010;way/1483715964;Grundschule Binsfeld;6.700266;49.965834;Dudeldorfer Straße;2;1;Binsfeld
+072315008024;way/761991789;Grundschule Dreis;6.815010;49.941051;;;1;
+072315008046;way/1030933719;Grundschule St. Martin;6.801925;50.028277;;;1;
+072315008049;way/157911646;Grundschule am Eichenhain;6.910640;50.054572;;;1;
+072315008053;way/149465819;Grundschule St. Hubertus;6.811257;49.878714;Bahnhofstraße;14;1;Hetzerath
+072315008062;way/987761005;Grundschule Hupperath;6.835390;49.999101;;;1;
+072315008074;way/723766648;Grundschule Laufeld;6.868351;50.080472;;;1;
+072315008080;way/723752422;Realschule Manderscheid;6.809147;50.087694;;;0;
+072315008103;way/624578600;Grundschule Osann-Monzel;6.949429;49.922648;;;1;
+072315008113;way/1527481918;Grundschule Salmtal;6.843770;49.927074;Salmstraße;48;1;Salmtal
+072315008113;way/1066701382;Integrierte Gesamtschule Salmtal;6.837089;49.927957;;;0;
+072315008503;way/337648215;Peter-Zirbes-Schule;6.766854;49.984227;;;1;
+072315009004;way/93120352;Grundschule Alftal Standort Bausendorf;6.994265;50.014472;Wyttenbachstraße;27;1;Bausendorf
+072315009029;way/680441231;Freiherrn von Wiltberg Grundschule Enkirch;7.126739;49.983203;Am Wochenmarkt;15;1;Enkirch
+072315009067;way/1006714129;Grundschule Kinderbeuern;7.016393;50.008874;Schulstraße;45;1;Kinderbeuern
+072315009072;way/203867122;Grundschule St. Remigius;7.085312;49.978341;;;1;
+072315009110;node/193860436;Grundschule Reil;7.113736;50.025914;;;1;
+072315009124;way/797910578;Grundschule Traben-Trarbach;7.123182;49.957250;;;1;
+072315009124;way/797889451;Gymnasium Traben-Trarbach | GymTT | Moselgymnasium;7.107203;49.941691;Bernkasteler Weg;72;0;Traben-Trarbach
+072315009124;way/734716905;Realschule plus Traben-Trarbach;7.127207;49.960558;;;0;
+072320018018;way/90672601;Berufsbildungszentrum Bitburg-Prüm | bebiz | Metall-Lehrwerkstatt;6.518651;49.959254;Industriestraße;14;0;Bitburg
+072320018018;node/460075745;Berufsschule;6.525186;49.979295;;;0;
+072320018018;way/695839147;Edith-Stein Hauptschule;6.537019;49.976417;;;0;
+072320018018;way/219132708;Grundschule Bitburg-Nord;6.522495;49.977213;Theobald-Simon-Straße;10;1;Bitburg
+072320018018;way/1134505562;Grundschule Bitburg-Süd;6.525228;49.971288;Borenweg;9;1;Bitburg
+072320018018;way/219177600;Grundschule St. Matthias;6.518036;49.977755;Prümer Straße;18;1;Bitburg
+072320018018;way/737463771;Maximin-Schule Bitburg;6.539181;49.976315;;;0;
+072320018018;way/691982760;Otto-Hahn-Realschule;6.532172;49.974856;Talweg;7;0;Bitburg
+072320018018;way/219177577;Realschule St.-Matthias Bitburg;6.516998;49.977825;;;0;
+072320018018;way/737463770;St.-Willibrord-Gymnasium;6.527969;49.973666;Denkmalstraße;8;0;Bitburg
+072320018018;way/772371665;Theobald-Simon-Schule;6.524798;49.978997;;;0;
+072325001201;way/1051837143;St. Christophorus Grundschule Arzfeld;6.271734;50.086803;Schulstraße;8;1;Arzfeld
+072325001213;way/1134503399;Grundschule Daleiden;6.187817;50.072181;Hauptstraße;5;1;Daleiden
+072325001263;way/1041979769;Grundschule St. Willibrord;6.187035;50.148602;;;1;
+072325001322;way/1240520248;Grundschule St. Willibrord;6.358062;50.094716;;;1;
+072325005016;way/781132557;Privates St.-Josef-Gymnasium;6.302548;49.887724;Klosterstraße;2;0;Biesdorf
+072325005019;way/1446504360;Grundschule Bollendorf;6.352625;49.851383;Sauerstaden;0;1;
+072325005063;way/416885089;Franziskus Grund- und Realschule plus;6.459011;49.845266;;;1;
+072325005064;way/1154049091;Grundschule Karlshausen;6.226432;50.021603;;;1;
+072325005067;way/909253686;Grundschule St. Hubertus;6.256354;49.924574;;;1;
+072325005080;way/1155058893;Hildegardis Grundschule;6.325840;49.949397;Hangenbach;9;1;Mettendorf
+072325005088;way/620565947;Grund- und Realschule Plus Neuerburg;6.301147;50.005961;;;0;
+072325005088;way/737468307;Staatliches Eifel-Gymnasium Neuerburg;6.300258;50.004033;;;0;
+072325006206;way/291461904;Grundschule Bleialf;6.283871;50.237858;;;1;
+072325006206;way/864202680;Realschule plus Bleialf;6.286523;50.235011;;;0;
+072325006295;way/1169552460;Grundschule St. Remigius;6.340329;50.160495;;;1;
+072325006296;way/821915228;Astrid-Lindgren-Schule Prüm;6.412779;50.205210;;;0;
+072325006296;way/821895676;Berufsbildende Schule Prüm | BBS Prüm;6.417432;50.203650;;;0;
+072325006296;way/821915221;Grundschule Prüm;6.417002;50.207004;;;1;
+072325006296;relation/12704793;Kaiser-Lothar-Realschule Plus Prüm;6.415770;50.203702;;;0;
+072325006296;way/904472068;Regino-Gymnasium;6.412663;50.204064;;;0;
+072325006304;way/1046569136;Graf-Hartard-Schule;6.468706;50.156713;;;0;
+072325006318;way/625741065;Udo-van-Meeteren-Grundschule;6.526668;50.202350;;;1;
+072325006332;node/914556275;Alte Schule Hersdorf;6.508032;50.169352;;;0;
+072325007123;way/948975469;Schulzentrum Speicher;6.641431;49.931564;;;0;
+072325007289;way/641678043;Astrid-Lindgren-Grundschule Orenhofen;6.656543;49.895821;Zemmerer Straße;55A;1;Orenhofen
+072325007311;way/917170347;Spangdahlem Middle/High School;6.696954;50.000487;;;0;
+072325007311;way/1562144935;St. Nikolaus Grundschule;6.682384;49.985905;;;1;
+072325008013;way/780971599;Grundschule Bettingen;6.400667;49.942309;;;1;
+072325008027;way/790421880;Grundschule Dudeldorf;6.634498;49.973274;;;1;
+072325008061;way/781513582;Grundschule Idesheim;6.581519;49.875306;;;1;
+072325008070;way/564683973;Grundschule Kyllburg;6.596402;50.035822;;;1;
+072325008087;way/1585929957;Grundschule Neidenbach;6.549354;50.093293;Bachstraße;27;1;Neidenbach
+072325008109;way/718465546;Grundschule St. Barbara;6.490980;49.997990;;;1;
+072325008119;way/718446042;Grundschule;6.502619;50.066054;;;1;
+072325008137;way/175356524;Grundschule Don Bosco Wolsfeld;6.467995;49.903810;;;1;
+072325008282;node/1657547421;Grundschule Oberkail;6.679138;50.038916;;;1;
+072325008282;way/1049841286;Grundschule Oberkail;6.678904;50.038855;;;1;
+072335001018;way/765843649;Grundschule Dockweiler;6.783285;50.253159;;;1;
+072335001027;way/335210740;Realschule plus Gillenfeld;6.904746;50.129771;;;0;
+072335001034;node/6149805191;Seminarhaus Vulkaneifel;6.960216;50.128730;Hauptstraße;38;0;Immerath
+072335001042;way/794754837;Grundschule Mehren;6.874515;50.178209;;;1;
+072335001075;way/796663928;Grundschule;6.811026;50.154644;Neue Schulstraße;37;1;Üdersdorf
+072335001079;way/203455453;Grundschule Wallenborn;6.716490;50.154549;Schulstraße;9;1;Wallenborn
+072335001501;way/628136766;Drei-Maare-Realschule plus Daun;6.824598;50.195421;;;0;
+072335001501;way/627456832;Geschwister-Scholl-Gymnasium | GSG;6.819983;50.197301;;;0;
+072335001501;way/627438258;Grundschule Daun;6.824726;50.197533;;;1;
+072335001501;way/628921461;St. Laurentius-Förderzentrum Daun;6.825370;50.194408;;;0;
+072335001501;way/627456806;Thomas-Morus-Gymnasium | TMG;6.821727;50.198121;;;0;
+072335004218;way/894397708;Realschule plus St. Martin;6.918587;50.284854;Schulstraße;"1;3;5";0;Kelberg
+072335004242;way/601078704;Grundschule Uersfeld;7.013875;50.254515;;;1;
+072335006026;way/820142570;Berufsbildende Schule;6.649417;50.224136;<unterschiedlich>;38a;0;Gackenbach
+072335006026;way/32495855;Grund- und Realschule plus;6.655140;50.219826;;;0;
+072335006026;way/794734861;Grundschule Gerolstein;6.662402;50.217842;;;1;
+072335006026;way/794734860;Hubertus-Rader-Förderzentrum;6.661815;50.216775;;;0;
+072335006026;way/31696779;St.-Matthias-Gymnasium;6.661276;50.225654;;;0;
+072335006029;way/448614581;Augustiner-Realschule plus Hillesheim;6.667758;50.289997;;;0;
+072335006029;way/1150741547;Grundschule Hillesheim;6.670644;50.288808;;;1;
+072335006035;way/302406726;Graf Salentin Schule;6.579768;50.347323;Schulstraße;22;1;Jünkerath
+072335006041;way/28754765;Grundschule am Möschelberg;6.612151;50.317855;Schulstraße;8;1;Lissendorf
+072335006050;way/794689571;Grundschule Neroth;6.744985;50.197517;;;1;
+072335006076;node/5064672935;Beuerhof;6.770626;50.358231;;;0;
+072335006076;way/385141141;Grundschule;6.760775;50.340335;;;1;
+072335006204;way/747154780;Grundschule Birresborn;6.625190;50.177830;;;1;
+072355001008;way/330836511;Grundschule Beuren;6.915689;49.725720;Schulstraße;4;1;Beuren (Hochwald)
+072355001036;way/1110570760;Grundschule Gusenburg;6.902565;49.635527;;;1;
+072355001045;way/1167967819;Geschwister-Scholl-Schule Berufsbildende Schule;6.941747;49.657466;Borwiesenstraße;5;0;Hermeskeil
+072355001045;way/399944509;Grundschule Hermeskeil;6.943271;49.653320;;;1;
+072355001045;way/1138731855;Gymnasium Hermeskeil;6.943927;49.658207;Borwiesenstraße;19-21;0;Hermeskeil
+072355001045;way/337980066;Integrierte Gesamtschule Hermeskeil | Schulzentrum Hermeskeil | IGS Hermeskeil;6.936968;49.652433;Schulstraße;48;0;Hermeskeil
+072355001114;way/1186854413;Grundschule Reinsfeld;6.871989;49.676473;;;1;
+072355001114;way/1324990686;St. Martinus-Schule;6.874034;49.677533;;;0;
+072355003068;way/509587068;Grundschule Könen;6.559499;49.679936;Könener Straße;12;1;Konz
+072355003068;way/510496526;Grundschule Oberemmel;6.628114;49.662887;Kirchstraße;39;1;Konz
+072355003068;way/478142016;Grundschule St. Johann;6.593781;49.710031;;;1;
+072355003068;way/473956141;Grundschule St. Nikolaus;6.572786;49.693276;Schlesierstraße;35;1;Konz
+072355003068;way/473843808;Gymnasium Konz;6.586166;49.692308;Hermann-Reinholz-Straße;6;0;Konz
+072355003068;way/473843809;Realschule plus Konz;6.584977;49.692091;Hermann-Reinholz-Straße;2;0;Konz
+072355003068;node/517960358;VHS Konz;6.577037;49.699994;Konstantinstraße;50;0;
+072355003095;way/1197271840;Grundschule St. Marien Nittel;6.447593;49.651941;Mühlenweg;4;1;Nittel
+072355003106;node/2639535482;Grundschule St. Antonius;6.672068;49.676286;Schulstraße;9;1;Pellingen
+072355003132;way/485861345;Grundschule Tawern;6.521812;49.672907;Kapellenstraße;3;1;Tawern
+072355003143;way/499444687;Grundschule St. Marien;6.540238;49.707212;In der Acht;4;1;Wasserliesch
+072355003148;way/331071615;Don Bosco-Schule Wiltingen;6.595886;49.661943;;;0;
+072355003148;way/510508061;Grundschule St. Martin Wiltingen;6.595312;49.662116;;;1;
+072355004021;way/261266646;Grundschule Farschweiler;6.831470;49.716259;Kuhbach;16;1;Farschweiler
+072355004037;way/1328319361;Grundschule St. Martin;6.720846;49.698532;;;1;
+072355004056;way/1064523418;Grundschule Kasel | Grundschule Mertesdorf-Kasel;6.733028;49.762063;Schulstraße;9;1;Kasel
+072355004085;way/1103748968;Grundschule Mertesdorf-Kasel;6.731931;49.772654;;;1;
+072355004103;way/743102735;Grundschule Osburg;6.794079;49.717153;;;1;
+072355004124;way/1328321392;Enterbach Grundschule;6.743685;49.678507;Hauptstraße;52;1;Schöndorf
+072355004141;way/363004583;Ruwertalschule;6.746317;49.745287;;;0;
+072355006022;way/699503096;Grundschule St. Barbara Fell;6.777709;49.775289;;;1;
+072355006026;way/1041701137;Grundschule Föhren;6.763033;49.856528;;;1;
+072355006060;way/753489994;Grundschule Kenn;6.722181;49.799622;;;1;
+072355006063;way/144486557;Grundschule Klüsserath;6.854492;49.843813;Dammstraße;35;1;Klüsserath
+072355006074;way/715895040;Grundschule Leiwen;6.878348;49.823111;;;1;
+072355006078;node/2169048632;Grundschule Longuich;6.770190;49.808754;Maximinstraße;2;1;Longuich
+072355006083;way/874600434;Berufsbildungszentrum;6.830628;49.799233;Im Blumengarten;33;0;Mehring
+072355006083;way/200726955;Grundschule Mehring;6.830505;49.793574;Peter-Vogt-Straße;1;1;Mehring
+072355006125;way/685324040;Dietrich-Bonhoeffer-Gymnasium;6.746779;49.816757;;;0;
+072355006125;way/1168594675;Frida-Kahlo-Schulgemeinschaft;6.738990;49.827620;Frida-Kahlo-Straße;1;0;Schweich
+072355006125;way/1052757982;Levana Schule;6.747646;49.819606;;;0;
+072355006125;way/1167971088;Meulenwald-Schule;6.749718;49.822495;Isseler Straße;37;0;Schweich
+072355006125;relation/7441576;Stefan-Andres-Schulzentrum Schweich;6.748343;49.818479;;;0;
+072355006207;way/201500796;Grundschule Trittenheim;6.897989;49.824602;Johannes-Trithemius-Straße;32;1;Trittenheim
+072355007001;node/12288684601;Cusanus-Hauptschule Aach;6.595386;49.795873;;;0;
+072355007051;way/191350919;Grundschule Igel;6.554623;49.711607;Auf der Weisley;2;1;Igel
+072355007069;way/805394546;Grundschule Kordel;6.637059;49.841575;;;1;
+072355007073;way/1063087582;Grundschule Langsur;6.496963;49.724012;;;1;
+072355007094;way/1134507789;Grundschule Aach-Newel;6.615108;49.810620;Trierer Straße;30;1;Newel
+072355007111;way/671045261;Grundschule Ralingen;6.512835;49.804053;Schulstraße;8;1;Ralingen
+072355007137;way/1139150829;Grundschule Trierweiler;6.559060;49.759974;Schulstraße;15;1;Trierweiler
+072355007151;way/547670401;Grundschule St. Michael Rodt;6.671936;49.870951;;;1;
+072355007501;way/1230808706;Grundschule Welschbillig;6.571048;49.852803;Mühlenstraße;9;1;Welschbillig
+072355007501;node/2508364730;Valdocco-Schule Helenenberg;6.543866;49.857625;;;0;
+072355008028;way/1141611808;Grundschule Freudenburg;6.529342;49.544303;Leukstraße;18;1;
+072355008033;way/725397420;Grundschule Greimerath;6.677793;49.562902;Schulstraße;15;1;Greimerath
+072355008052;way/292059385;Grundschule Irsch;6.598440;49.604601;Schulstraße;1;1;Irsch
+072355008058;way/1188036561;Realschule plus Kell am See;6.821056;49.631460;Schulstraße;12;0;Kell am See
+072355008081;way/1189790027;Grundschule Mandern-Waldweiler;6.771918;49.606561;Schulstraße;2;1;Mandern
+072355008118;way/781750234;Geschwister-Scholl-Schule;6.559325;49.604030;;;0;
+072355008118;way/387617587;Grundschule St. Laurentius;6.546168;49.607370;;;1;
+072355008118;way/473982816;Grundschule St. Marien;6.560837;49.603756;;;1;
+072355008118;way/204707208;Gymnasium Saarburg | GymSAB;6.542528;49.606034;Graf-Siegfried-Straße;72;0;Saarburg
+072355008118;way/195106954;Realschule plus Saarburg;6.557692;49.604254;Bahnhofstraße;14b;0;Saarburg
+072355008119;way/791366190;Grundschule Schillingen;6.785397;49.638508;;;1;
+072355008126;way/222905219;Grundschule Serrig;6.574245;49.573150;;;1;
+072355008131;node/12288678358;Private Grund- und Hauptschule Propstey St. Josef;6.599385;49.547095;;;0;
+072355008149;way/55343826;Grundschule Wincheringen;6.419070;49.603275;;;1;
+072355008152;way/693040771;Grundschule Zerf;6.687219;49.598953;;;1;
+073110000000;way/149172572;Albert-Einstein-Gymnasium | AEG;8.359641;49.532500;;;0;
+073110000000;relation/2102920;Andreas-Albert-Schule;8.346037;49.531719;;;0;
+073110000000;way/157164608;Andreas-Albert-Schule;8.346037;49.531719;;;0;
+073110000000;way/623040827;Carl-Bosch-Schule;8.346369;49.523570;Carl-Bosch-Ring;29;0;Frankenthal (Pfalz)
+073110000000;way/158968562;Erkenbert-Grundschule;8.340032;49.538802;Lilienstraße;10;1;Frankenthal (Pfalz)
+073110000000;way/229775433;Freie Waldorfschule;8.353440;49.521456;;;0;
+073110000000;way/233127856;Friedrich-Ebert-Schule;8.359560;49.523486;;;0;
+073110000000;way/164875071;Friedrich-Schiller-Realschule Plus;8.356994;49.540281;;;0;
+073110000000;node/2415424905;Grundschule;8.359004;49.523820;;;1;
+073110000000;way/235114225;Grundschule Eppstein-Flomersheim;8.333091;49.514188;;;1;
+073110000000;way/235835124;Grundschule Eppstein-Flomersheim;8.333359;49.509704;;;1;
+073110000000;way/236978324;Grundschule Mörsch;8.377806;49.551491;;;1;
+073110000000;way/34964782;Grundschule Studernheim;8.362545;49.507721;;;1;
+073110000000;node/2415428290;Integrative Realschule Plus;8.359384;49.523270;Jakobsplatz;3;0;Frankenthal (Pfalz)
+073110000000;way/230604275;Internatsdorf des Pfalzinstituts für Hören und Kommunikation;8.364029;49.531513;;;0;
+073110000000;way/184005422;Karolinen-Gymnasium;8.357755;49.532560;;;0;
+073110000000;relation/2175828;Lessingschule Grundschule;8.358530;49.548338;;;1;
+073110000000;way/162794387;Lessingschule Grundschule;8.358530;49.548338;;;1;
+073110000000;way/155783046;Neumayerschule;8.351307;49.531696;;;0;
+073110000000;way/638186862;Pestalozzischule;8.352862;49.540548;;;0;
+073110000000;way/227888403;Pfalzinstitut für Hören und Kommunikation, Augustin-Violet-Schule;8.357612;49.531812;;;0;
+073110000000;relation/20020669;Robert-Schumann-Integrierte Gesamtschule und Realschule Plus;8.369547;49.541242;Ziegelhofweg;16;0;Frankenthal (Pfalz)
+073110000000;way/228459916;Tom-Mutters-Schule;8.353597;49.531297;;;1;
+073120000000;way/332446155;Albert-Schweitzer-Gymnasium;7.768937;49.447995;Martin-Luther-Straße;5;0;Kaiserslautern
+073120000000;relation/5802809;Bertha von Suttner Integrierte Gesamtschule;7.771547;49.425841;;;0;
+073120000000;way/113688817;Berufsbildende Schule I - Technik;7.754637;49.452373;;;0;
+073120000000;way/105581013;Berufsbildende Schule II: Wirtschaft und Soziales | BBS II;7.770496;49.448262;;;0;
+073120000000;way/176693946;Betzenberg Grundschule;7.780809;49.428746;Kantstraße;95-97;1;Kaiserslautern
+073120000000;way/105580993;BurgGymnasium | Höhere Weibliche Bildungsanstalt;7.765697;49.446108;;;0;
+073120000000;way/184622777;Bännjerrückschule;7.725542;49.431109;;;0;
+073120000000;way/243700422;Faith Baptist School;7.664620;49.432800;Lichtenbrucher Straße;17;1;Kaiserslautern
+073120000000;way/230588560;Fischerrückschule;7.736519;49.447873;;;0;
+073120000000;way/184622778;Fritz-Walter-Schule;7.727689;49.430481;;;0;
+073120000000;way/301090132;Geschwister Scholl Schule;7.796703;49.451101;Schreberstraße;37;0;Kaiserslautern
+073120000000;way/117623463;Grundschule Dansenberg;7.726639;49.403685;;;1;
+073120000000;way/303991347;Grundschule Erzhütten;7.730528;49.459179;Erzhütter Straße;101;1;Kaiserslautern
+073120000000;way/206559258;Grundschule Hohenecken;7.697042;49.411736;;;1;
+073120000000;way/480071374;Grundschule Kaiserslautern-Erlenbach;7.771866;49.479365;;;1;
+073120000000;way/30657225;Grundschule Morlautern;7.765315;49.470526;Otterberger Straße;44;1;Kaiserslautern
+073120000000;way/702943399;Grundschule Pfaffenwog;7.711684;49.480806;Siegelbacher Straße;108;1;Kaiserslautern
+073120000000;way/107680282;Gymnasium am Rittersberg;7.771497;49.447387;;;0;
+073120000000;way/132905395;Heinrich-Heine-Gymnasium | HHG;7.760984;49.426320;;;0;
+073120000000;way/103521277;Hohenstaufen-Gymnasium;7.749527;49.438811;;;0;
+073120000000;way/282681425;Integrierte Gesamtschule „Goetheschule“;7.753705;49.440843;;;0;
+073120000000;way/1162150993;Kaiserslautern Elementary School (3300);7.705865;49.426660;Second Avenue;3300;1;
+073120000000;way/779386920;Kaiserslautern High School (3000);7.705946;49.436057;Unit 3010;3000;0;Kaiserslautern
+073120000000;way/106623698;Kottenschule;7.755897;49.445133;;;0;
+073120000000;relation/5802810;Kurpfalz-Realschule Plus;7.772179;49.427311;;;0;
+073120000000;way/104241052;Lina-Pfaff-Realschule Plus;7.777252;49.440094;Friedrichstraße;75;0;Kaiserslautern
+073120000000;way/301090133;Lina-Pfaff-Realschule Plus Orientierungsstufe;7.796458;49.450462;Schreberstraße;39;0;Kaiserslautern
+073120000000;way/107415454;Luitpoldschule;7.779253;49.446162;;;0;
+073120000000;node/6808451077;Paul-Gerhardt-Schule;7.689456;49.466651;Finkenstraße;14;0;Kaiserslautern
+073120000000;way/104122114;Paul-Münch-Schule;7.774372;49.439665;;;0;
+073120000000;way/132905396;Pestalozzischule;7.758034;49.425457;;;0;
+073120000000;node/6807593601;Prof. König und Leiser Schulen;7.802871;49.457684;;;0;
+073120000000;way/103144845;Röhmschule;7.763889;49.441266;;;0;
+073120000000;way/449011918;Schule am Beilstein;7.814598;49.438249;Velmannstraße;13;0;Kaiserslautern
+073120000000;way/105580969;St.-Franziskus-Gymnasium und -Realschule | SFGRS;7.763404;49.443644;;;0;
+073120000000;way/208054232;Stiftswaldschule;7.798426;49.441643;Stiftswaldstraße;54;0;Kaiserslautern
+073120000000;way/183049354;Stresemannschule;7.739242;49.436472;;;0;
+073120000000;way/332446160;Theodor-Heuss-Schule;7.772407;49.453804;Haspelstraße;37-39;0;Kaiserslautern
+073130000000;node/8183198669;Amt für Schulen, Kultur und Sport | Schulamt;8.125421;49.196813;Maximilianstraße;7;0;Landau in der Pfalz
+073130000000;way/31981603;Berufsbildende Schule Landau | BBS Landau;8.123176;49.207021;August-Croissant-Straße;27;0;Landau in der Pfalz
+073130000000;way/31971930;Eduard-Spranger-Gymnasium | ESG;8.129974;49.200842;Schneiderstraße;71;0;Landau in der Pfalz
+073130000000;way/561539098;Freie Montessori-Schule Landau;8.113171;49.186497;;;0;
+073130000000;way/206536889;Grundschule;8.110838;49.224484;Kirchstraße;34;1;Landau in der Pfalz
+073130000000;node/3039912264;Grundschule Dammheim;8.156473;49.220732;Bornheimer Straße;22;1;Landau in der Pfalz
+073130000000;way/1204722742;Grundschule Dammheim;8.156479;49.220764;;;1;
+073130000000;way/140515826;Grundschule Godramstein;8.077809;49.210339;Godramsteiner Hauptstraße;94;1;Landau in der Pfalz
+073130000000;way/1142069070;Grundschule Horstring;8.136956;49.205205;Helmbachstraße;100;1;Landau in der Pfalz
+073130000000;way/561539095;Grundschule Süd Landau;8.108648;49.186711;Raimund-Huber-Straße;14;1;Landau in der Pfalz
+073130000000;way/30571891;Grundschule Wollmesheimer Höhe;8.093130;49.191176;;;1;
+073130000000;way/169261283;Integrierte Gesamtschule Landau;8.129447;49.198630;Schneiderstraße;69;0;Landau in der Pfalz
+073130000000;way/1280001524;Jakob-Reeb-Schule;8.151723;49.197333;;;0;
+073130000000;way/699397449;Konrad-Adenauer-Realschule;8.106751;49.202155;;;0;
+073130000000;way/189169519;Maria-Ward-Schule;8.114377;49.191857;Cornichonstraße;1;0;Landau in der Pfalz
+073130000000;way/30777104;Max-Slevogt-Gymnasium | MSG;8.110879;49.201680;Hindenburgstraße;2;0;Landau in der Pfalz
+073130000000;way/1367353669;Michael-Ende-Grundschule Queichheim;8.137471;49.195280;Queichheimer Hauptstraße;84;1;Landau in der Pfalz
+073130000000;node/10280456942;Nordringschule;8.109046;49.200649;Nordring;4;0;Landau in der Pfalz
+073130000000;way/31981231;Otto-Hahn-Gymnasium | OHG | Otto der Hahn;8.109901;49.197809;Westring;11;0;Landau in der Pfalz
+073130000000;way/273409173;Paul-Moor-Schule;8.142345;49.205133;Münchener Straße;11;0;Landau in der Pfalz
+073130000000;way/31981233;Pestalozzischule;8.110345;49.199013;;;0;
+073130000000;way/1142069068;Schulverkehrsgarten;8.135836;49.204365;;;0;
+073130000000;way/31971931;Schulzentrum Ost;8.128782;49.198362;;;0;
+073130000000;node/7637541280;Staatliches Studienseminar für das Lehramt an Gymnasien (Landau);8.115648;49.201127;Nordring;23;0;Landau in der Pfalz
+073130000000;way/189789897;Thomas-Nast-Grundschule;8.122922;49.204787;;;1;
+073140000000;way/741066594;Adolf-Diesterweg-Schule;8.364385;49.490470;;;0;
+073140000000;way/293680065;Albert-Einstein-Schule;8.421940;49.495883;;;0;
+073140000000;way/294308265;Albert-Einstein-Schule;8.405494;49.492038;;;0;
+073140000000;way/294389952;Albert-Schweitzer-Schule;8.431748;49.471159;;;0;
+073140000000;way/28138861;Alfred-Delp-Schule;8.371723;49.456343;;;0;
+073140000000;node/9991875773;Anna-Freud-Schule - Außenstelle Hochfeldschule;8.407247;49.461622;;;0;
+073140000000;relation/12454475;Anne-Frank-Realschule plus;8.425835;49.477655;Bruchwiesenstraße;310;0;Ludwigshafen am Rhein
+073140000000;way/688820115;Astrid-Lindgren-Schule;8.326402;49.472463;;;0;
+073140000000;way/642082253;Berufsbildende Schule;8.421866;49.469673;;;0;
+073140000000;way/200033018;Berufsbildende Schule Naturwissenschaften;8.421904;49.469153;Franz-Zang-Straße;3, 5, 7;0;Ludwigshafen am Rhein
+073140000000;way/200033019;Berufsbildende Schule Technik 1 und 2;8.422078;49.470113;Franz-Zang-Straße;3, 5, 7;0;Ludwigshafen am Rhein
+073140000000;way/107571550;Berufsbildende Schule Wirtschaft 1;8.451515;49.474683;;;0;
+073140000000;way/1484168608;Berufsbildende Schule Wirtschaft II Ludwigshafen | BBS W2;8.448180;49.480453;;;0;
+073140000000;way/411767041;Berufsbildungs- und Technologiezentrum Ludwigshafen;8.408641;49.476015;;;0;
+073140000000;way/75117776;Brüder-Grimm-Schule;8.452183;49.475893;;;0;
+073140000000;way/294389956;Carl-Bosch-Gymnasium;8.441745;49.483080;;;0;
+073140000000;way/294389960;Erich Kästner-Schule;8.440114;49.480660;;;0;
+073140000000;way/208913129;Ernst-Reuter-Schule;8.411018;49.454491;;;0;
+073140000000;node/10112086362;Freilandklassenzimmer;8.428235;49.484174;;;0;
+073140000000;way/1321662344;Förderschule Schillerschule Mundenheim;8.426914;49.459262;Rheingönheimer Straße;103;0;Ludwigshafen am Rhein
+073140000000;way/1508164918;Förderschule Schillerschule Mundenheim;8.425742;49.457964;;;0;
+073140000000;way/998967310;Georgens-Schule;8.372008;49.503418;;;0;
+073140000000;node/662800985;Geschwister-Scholl-Gymnasium;8.452332;49.473462;Friedrich-Heene-Straße;9-11;0;Ludwigshafen am Rhein
+073140000000;way/298126146;Goethe-Mozart-Schule;8.399199;49.521006;;;0;
+073140000000;way/293680061;Goetheschule Nord;8.430656;49.488318;Goethestraße;19;0;Ludwigshafen am Rhein
+073140000000;way/326489161;Grundschule Gräfenauschule;8.437930;49.486418;Von-der-Tann-Straße;37;1;Ludwigshafen am Rhein
+073140000000;way/376351254;Grundschule In der Langgewann;8.358480;49.494005;;;1;
+073140000000;way/408145179;Grundschule Pfingstweide;8.387352;49.538651;;;1;
+073140000000;way/1110462915;Grundschule Schillerschule Mundenheim;8.426089;49.459333;Rheingönheimer Straße;103;1;Ludwigshafen am Rhein
+073140000000;way/1090889118;Hochfeldschule;8.407038;49.461529;;;0;
+073140000000;way/114659750;Integrierte Gesamtschule Edigheim;8.380394;49.529514;;;0;
+073140000000;way/470501968;Integrierte Gesamtschule Ernst Bloch;8.365967;49.485646;;;0;
+073140000000;way/28846706;Integrierte Gesamtschule Gartenstadt;8.403048;49.468336;;;0;
+073140000000;way/1106253203;Jugendverkehrsschule Wilhelm-Leuschner;8.406128;49.492145;;;0;
+073140000000;way/689046573;Karl-Kreuter-Schule;8.373670;49.504193;;;0;
+073140000000;way/1340233493;Kinderhort Don Bosco;8.427633;49.481204;;;0;
+073140000000;way/1090328135;LUKAS-Schule;8.422465;49.478825;;;0;
+073140000000;way/114658703;Lessingschule;8.391688;49.530011;;;0;
+073140000000;way/293680063;Luitpoldschule;8.411956;49.497986;;;0;
+073140000000;way/288197972;Max-Planck-Gymnasium;8.423567;49.494317;;;0;
+073140000000;way/1081655532;Mosaikschule;8.363632;49.485393;;;0;
+073140000000;way/256949773;Mozartschule Rheingönheim;8.416799;49.446626;;;0;
+073140000000;way/28846707;Niederfeldschule;8.405400;49.468820;;;0;
+073140000000;way/337346706;Realschule plus am Ebertpark;8.423712;49.488711;;;0;
+073140000000;way/1106491127;Rupprechtschule;8.421324;49.495548;;;0;
+073140000000;way/1095306094;Schillerschule Oggersheim;8.372951;49.493418;;;0;
+073140000000;way/1095305413;Schloss-Schule;8.379125;49.493226;;;0;
+073140000000;way/209233002;Schule;8.451899;49.473559;;;0;
+073140000000;way/185590933;Schule an der Blies;8.417987;49.475580;Krummlachstraße;10;0;Ludwigshafen am Rhein
+073140000000;way/185592722;Schule an der Blies;8.418272;49.475363;;;0;
+073140000000;way/1105584519;Schulzentrum Mundenheim;8.432148;49.464688;;;0;
+073140000000;relation/12454474;Theodor-Heuss-Gymnasium;8.426846;49.478164;Freiastraße;10;0;Ludwigshafen am Rhein
+073140000000;way/114658459;Wilhelm-von-Humboldt-Gymnasium;8.383214;49.529368;;;0;
+073140000000;way/124269529;Wittelsbachschule;8.445539;49.474569;;;0;
+073150000000;way/24317632;Anne-Frank-Realschule plus;8.261687;50.005383;Adam-Karrillon-Straße;9;0;Mainz
+073150000000;node/9911480432;Anne-Frank-Schule Standort Petersplatz;8.270194;50.003928;Petersplatz;2;0;Mainz
+073150000000;way/114550744;Astrid-Lindgren-Schule;8.247885;50.002181;John-F.-Kennedy-Straße;5;1;Mainz
+073150000000;node/12620397146;Berufsbildende Schule 1 Mainz – Gewerbe und Technik | BBS1;8.243573;50.007201;Am Judensand;12;0;Mainz
+073150000000;node/12620397145;Berufsbildende Schule 3 Mainz | BBS3;8.244944;50.005766;Am Judensand;8;0;Mainz
+073150000000;node/7618632446;Bischöfliche Willigis Realschule Plus;8.270169;49.996036;Willigisplatz;2;0;Mainz
+073150000000;way/24379316;Bischöfliches Willigis-Gymnasium und Willigis-Realschule;8.270187;49.995958;Willigisplatz;2;0;Mainz
+073150000000;way/137712504;Carl-Zuckmayer-Schulzentrum;8.195664;49.959353;Hindemithstraße;1-5;0;Mainz
+073150000000;way/114550734;Dr. Martin-Luther-King-Schule | Martin Luther King Schule;8.248430;50.002307;John-F.-Kennedy-Straße;7;1;Mainz
+073150000000;way/26358353;Dr. Martin-Luther-King-Schule;8.248468;50.002681;John-F.-Kennedy-Straße;;0;Mainz
+073150000000;way/655255272;Eisgrubschule;8.268726;49.994638;Eisgrubweg;1;1;Mainz
+073150000000;way/411498174;Elisabeth-von-Thüringen-Schule;8.238571;50.000212;Rektor-Plum-Weg;14;0;Mainz
+073150000000;way/929795539;Erich Kästner Schule | Grundschule Mainz-Bretzenheim Süd;8.238342;49.971426;Küferweg;53;1;Mainz
+073150000000;node/14408851274;Euro Akademie Mainz;8.256083;50.000832;Wallstraße;11;0;Mainz
+073150000000;way/191819060;Feldbergschule;8.264627;50.011203;Feldbergplatz;4;1;Mainz
+073150000000;way/60400704;Frauenlob-Gymnasium | FLG;8.265764;50.009061;Adam-Karrillon-Straße;35;0;Mainz
+073150000000;way/1320350205;Freie Waldorfschule Mainz;8.174118;49.994881;Merkurweg;2;1;Mainz
+073150000000;way/23575809;Goetheschule;8.254282;50.009332;Scheffelstraße;2;1;Mainz
+073150000000;way/100035368;Grundschule Am Gleisberg | Gleisbergschule;8.225521;50.002885;Gleisbergweg;50;1;Mainz
+073150000000;way/1227890134;Grundschule Im Feldgarten;8.244957;49.914770;;;1;
+073150000000;way/443000718;Grundschule Laubenheim;8.311710;49.963353;Longchampplatz;2;1;Mainz
+073150000000;way/137712515;Grundschule Mainz-Lerchenberg;8.196424;49.958882;Hindemithstraße;1;1;Mainz
+073150000000;way/41397669;Grundschule Marienborn;8.227707;49.958836;Gottfried-Schwalbach-Straße;35;1;Mainz
+073150000000;way/42127665;Grundschule Schillerschule;8.297774;49.979949;;;1;
+073150000000;relation/8055957;Grundschule an den Römersteinen;8.252326;49.987128;Am Wildgraben;29;1;Mainz
+073150000000;way/528901239;Gustav-Stresemann-Wirtschaftsschule;8.277177;49.980503;Hechtsheimer Straße;31;0;
+073150000000;way/24461164;Gutenberg-Gymnasium;8.263543;49.989188;An der Philippsschanze;5;0;Mainz
+073150000000;relation/11203928;Gymnasium Mainz-Oberstadt | GMO;8.279266;49.980604;Hechtsheimer Straße;29;0;Mainz
+073150000000;way/614464609;Gymnasium am Kurfürstlichen Schloss | Schlossgymnasium;8.269137;50.007943;Leo-Trepp-Platz;1;0;Mainz
+073150000000;way/156552105;Hans-Böckler-Berufsbildungszentrum;8.244249;50.006806;;;0;
+073150000000;way/41817120;Heinrich-Mumbächer-Grundschule;8.243760;49.978741;Essenheimer Straße;40;1;Mainz
+073150000000;way/1124429388;IGS Europa Mainz;8.282088;49.976565;Hechtsheimer Straße;2;0;Mainz
+073150000000;way/21635394;Integrierte Gesamtschule Anna Seghers | IGS Anna Seghers;8.268030;49.977414;Geschwister-Scholl-Straße;7;0;Mainz
+073150000000;way/194243104;Integrierte Gesamtschule Auguste Cornelius (Mainz-Hechtsheim) | IGS Hechtsheim;8.275441;49.960811;Ringstraße;41b;0;Mainz
+073150000000;way/41814875;Integrierte Gesamtschule Mainz-Bretzenheim | IGS Mainz-Bretzenheim;8.248173;49.976717;Hans-Böckler-Straße;2;0;Mainz
+073150000000;way/100535737;Kanonikus-Kir-Realschule plus und Fachoberschule;8.230208;50.003511;An Schneiders Mühle;2;0;Mainz
+073150000000;way/475621717;Kita Pfarrer-Bergmann-Straße;8.224126;49.963587;Pfarrer-Bergmann-Straße;18;0;Mainz
+073150000000;way/166499454;Leibnizschule;8.262024;50.005778;Leibnizstraße;13;1;Mainz
+073150000000;way/23600426;Lemmchenschule Mainz Mombach;8.216026;50.021381;Am Lemmchen;48;1;Mainz
+073150000000;way/104423033;Ludwig-Schwamb-Schule;8.264939;49.988620;Schillstraße;4;1;Mainz
+073150000000;node/6569398540;MTAL-Schule | Lehranstalt für medizinisch-technische Laboratoriumsassistenten;8.260376;49.993136;Augustusplatz;;0;Mainz
+073150000000;way/129445949;Maler-Becker-Schule;8.208122;50.001735;Schulstraße;7;1;Mainz
+073150000000;way/156513305;Marc Chagall Schule;8.192074;49.976213;Daniel-Brendel-Straße;11;1;Mainz
+073150000000;way/24379379;Maria Ward-Schule | Maria Ward-Gymnasium | MWS;8.269235;49.996826;Ballplatz;3;0;Mainz
+073150000000;way/1536372991;Martinus-Schule | Martinus-Grundschule;8.205322;50.001303;Breite Straße;2;1;Mainz
+073150000000;way/616752639;Martinus-Schule Weißliliengasse;8.271945;49.995458;Weißliliengasse;11;1;Mainz
+073150000000;way/180989114;Martinusschule Weisenau;8.296326;49.977083;Heinrich-Schrohe-Straße;10;1;Mainz
+073150000000;way/667143348;Martinusschule-Oberstadt;8.263142;49.976823;Generaloberst-Beck-Straße;9;1;Mainz
+073150000000;way/142738965;Münchfeldschule;8.228610;49.998769;Watfordstraße;30;1;Mainz
+073150000000;way/101185322;Otto-Schott-Gymnasium Mainz-Gonsenheim | Otto-Schott-Gymnasium | OSG | GyGo | Gymnasium Gonsenheim;8.231609;50.004521;An Schneiders Mühle;1;0;Mainz
+073150000000;way/282891458;Pestalozzigrundschule;8.224084;50.019452;Pestalozziplatz;6;1;Mainz
+073150000000;way/958869687;Peter-Härtling-Schule;8.165785;49.988523;Uhlerbornstraße;44;0;Mainz
+073150000000;way/235363906;Peter-Härtling-Schule Standort Lambertstraße;8.172723;49.985584;Lambertstraße;14;1;Mainz
+073150000000;way/235283833;Peter-Härtling-Schule Standort Layenhofstraße;8.168942;49.985725;Layenhofstraße;26;1;Mainz
+073150000000;node/8179960191;Peter-Jordan-Schule;8.224374;50.003029;Gleisbergweg;48;1;Mainz
+073150000000;way/1082256160;Peter-Jordan-Schule, Standort Albert-Stohr-Straße;8.249794;49.978626;Albert-Stohr-Straße;48a;0;Mainz
+073150000000;way/722721103;Rabanus-Maurus-Gymnasium | RaMa;8.265336;50.007548;117er Ehrenhof;2;0;Mainz
+073150000000;way/929291432;Realschule Plus im Carl-Zuckmayer-Schulzentrum;8.195157;49.959182;Hindemithstraße;1;0;Mainz
+073150000000;way/42201541;Schillerschule;8.297897;49.979922;Portlandstraße;26;1;Mainz
+073150000000;way/45823609;Steinhöfelschule private Wirtschaftsschule;8.269686;50.008199;Rheinallee;3;0;Mainz
+073150000000;way/1390411301;Theodor-Heuss-Grundschule | Frühlingsschule;8.276867;49.962483;;;1;
+073150000000;way/1458187575;Theodor-Heuss-Grundschule Mainz;8.274980;49.961141;Ringstraße;41a;1;Mainz
+073150000000;way/27438617;Theresianum;8.284534;49.983429;Oberer Laubenheimer Weg;58;0;Mainz
+073150000000;way/47402326;Windmühlenschule;8.264622;49.976776;Generaloberst-Beck-Straße;1;1;Mainz
+073160000000;way/1139147009;August-Becker-Schule;8.197299;49.330172;Pestalozzistraße;4;0;Neustadt an der Weinstraße
+073160000000;relation/19778234;Berufsbildende Schule Neustadt;8.156278;49.357433;Robert-Stolz-Straße;30-36;0;Neustadt an der Weinstraße
+073160000000;way/1332645965;Brüder-Grimm-Schule;8.137795;49.322540;;;0;
+073160000000;way/32484815;Dr.-Albert-Finck-Schule;8.133479;49.333320;;;0;
+073160000000;way/307865087;Eichendorff Schule;8.159542;49.349367;;;0;
+073160000000;node/1501199478;Freie Goetheschule;8.142691;49.353379;;;0;
+073160000000;way/426303032;Georg-von-Neumayer Realschule plus;8.156450;49.354788;Landwehrstraße;20;0;Neustadt an der Weinstraße
+073160000000;way/32765193;Grundschule Gimmeldingen;8.152888;49.376115;;;1;
+073160000000;way/188526689;Grundschule Mußbach;8.171918;49.370940;;;1;
+073160000000;way/31778426;Grundschule Ostschule Neustadt an der Weinstraße;8.144800;49.354160;;;1;
+073160000000;way/1334308074;Grundschule Schöntalschule;8.116786;49.354921;;;1;
+073160000000;way/360115939;Grundschule am Storchennest;8.257349;49.301798;;;1;
+073160000000;way/28750494;Hans-Geiger-Schule;8.140825;49.345512;Hans-Geiger-Straße;21;0;Neustadt an der Weinstraße
+073160000000;way/30219195;Heinz-Sielmann-Schule;8.130788;49.353029;;;1;
+073160000000;way/330767779;Kurfürst-Ruprecht-Gymnasium;8.156976;49.356386;;;0;
+073160000000;way/1363066260;Käthe-Kollwitz-Gymnasium;8.136807;49.356468;;;0;
+073160000000;way/129645825;Leibniz-Gymnasium;8.122581;49.349973;Karolinenstraße;103;0;Neustadt an der Weinstraße
+073160000000;way/836714226;Michael Ende Schule;8.139159;49.366933;;;0;
+073160000000;way/915029799;SBW International School Neustadt;8.148107;49.357011;Haardter Straße;1;1;Neustadt an der Weinstraße
+073160000000;node/479890259;Schulzentrum Böbig;8.156675;49.355845;;;0;
+073170000000;way/402925067;Berufsbildende Schule Pirmasens;7.604125;49.190556;Adlerstraße;31;0;Pirmasens
+073170000000;way/108803763;Grundschule Gersbach-Windsberg-Winzeln;7.565039;49.189745;Oskar-Metz-Straße;1;1;Pirmasens
+073170000000;way/193384159;Grundschule Gersbach-Windsberg-Winzeln;7.563576;49.201658;Windsberger Straße;48;1;Pirmasens
+073170000000;way/269838214;Grundschule Ruhbank-Erlenbrunn;7.631641;49.181954;;;1;
+073170000000;way/518675254;Grundschule Wittelsbach;7.596953;49.197184;Maler-Bürkel-Straße;24;1;Pirmasens
+073170000000;way/270461258;Horebschule;7.610003;49.201598;Herzogstraße;41;0;Pirmasens
+073170000000;way/271451513;Hugo-Ball-Gymnasium Pirmasens;7.622092;49.191238;;;0;
+073170000000;way/619483686;Husterhöhschule;7.606900;49.209855;;;0;
+073170000000;node/8123483068;Katholische Familienbildungsstätte;7.620011;49.212527;Unterer Sommerwaldweg;44;0;Pirmasens
+073170000000;way/1385497849;Käthe Dassler Realschule plus;7.606852;49.190505;Kirchbergstraße;41;0;Pirmasens
+073170000000;way/270462965;Landgraf Ludwig Realschule plus;7.606281;49.198893;Alleestraße;22;0;Pirmasens
+073170000000;relation/10297883;Leibniz-Gymnasium Pirmasens;7.606679;49.201990;;;0;
+073170000000;way/193598580;Matzenbergschule;7.603174;49.196490;Winzler Straße;36-40;0;Pirmasens
+073170000000;way/270462964;Nagelschmiedsbergschule (Teil RS +);7.607711;49.197317;Nagelschmiedsbergtreppe;8;0;Pirmasens
+073170000000;way/494915470;Pirminiusschule;7.609152;49.209866;Heinrich-Kimmle-Weg;4;0;Pirmasens
+073170000000;way/872163321;Sommerwaldschule;7.627955;49.215331;;;0;
+073180000000;way/1311480368;Burgfeld Realschule plus | Burgfeldschule;8.419517;49.321625;Josef-Schmitt-Straße;30;0;Speyer
+073180000000;node/294202003;Edith-Stein-Gymnasium;8.424532;49.321416;Langensteinweg;5;0;Speyer
+073180000000;node/294202005;Edith-Stein-Realschule;8.424930;49.320875;Gerhart-Hauptmann-Straße;4a;0;Speyer
+073180000000;way/431099886;Edith-Stein-Schule;8.425762;49.321046;;;0;
+073180000000;way/456682531;Freie Reformschule Speyer;8.437994;49.315484;Herdstraße;5;0;Speyer
+073180000000;way/459160807;Friedrich-Magnus-Schwerd-Gymnasium;8.419107;49.317270;;;0;
+073180000000;node/654562644;Grundschule Siedlungsschule;8.430949;49.351457;;;1;
+073180000000;way/160834205;Grundschule im Vogelgesang;8.435829;49.305067;Kardinal-Wendel-Straße;7;1;Speyer
+073180000000;way/112417559;Gymnasium am Kaiserdom;8.440836;49.314948;;;0;
+073180000000;way/47057775;Hans-Purrmann-Gymnasium;8.418245;49.317072;Otto-Mayer-Straße;2;0;Speyer
+073180000000;way/155417584;Integrierte Gesamtschule Speyer Georg Friedrich Kolb;8.439490;49.325003;;;0;
+073180000000;node/4529322288;Jakob-Reeb-Schule, Außenstelle Speyer;8.434771;49.310594;Hilgardstraße;26;0;Speyer
+073180000000;way/456682530;Johann-Heinrich-Pestalozzi-Schule;8.435711;49.304598;Kardinal-Wendel-Straße;9;0;Speyer
+073180000000;node/10576655233;Johann-Joachim-Becher-Schule;8.420642;49.322056;Josef-Schmitt-Straße;28;0;Speyer
+073180000000;way/456682532;Klosterschule St. Magdalena;8.443454;49.320327;Hasenpfuhlstraße;32;0;Speyer
+073180000000;way/393245715;Nikolaus-von-Weis-Gymnasium;8.419574;49.314652;Vincentiusstraße;1;0;Speyer
+073180000000;way/393245716;Nikolaus-von-Weis-Realschule plus;8.417767;49.313716;Holzstraße;8;0;Speyer
+073180000000;node/654562643;Realschule plus Siedlungsschule;8.430747;49.350468;;;0;
+073180000000;way/445191571;Salierschule;8.435541;49.327374;Mausbergweg;144;0;Speyer
+073180000000;way/97782164;Schule im Erlich (Schule mit dem Förderschwerpunkt Lernen);8.411398;49.328615;;;0;
+073180000000;way/43128282;Siedlungsschule Speyer;8.430799;49.351102;Birkenweg;10;0;Speyer
+073180000000;relation/371121;Staatliches Pfalz-Kolleg und -Abendgymnasium Speyer;8.413027;49.315150;Butenschönstraße;2;0;Speyer
+073180000000;node/12785559223;Volkshochschule Speyer;8.430569;49.321449;Bahnhofstraße;54;0;Speyer
+073180000000;way/113435783;Woogbachschule;8.411861;49.322685;Rainer-Maria-Rilke-Weg;25;0;Speyer
+073180000000;way/203829903;Zeppelinschule;8.434302;49.313626;Neufferstraße;1;0;Speyer
+073190000000;way/36519417;Bildungszentrum | BIZ;8.344533;49.640879;Von-Steuben-Straße;31;0;Worms
+073190000000;way/612515650;DRK Berufsbildungswerk;8.341004;49.645446;Eckenbertstraße;60;0;Worms
+073190000000;way/603480698;Dalberg-Schule;8.328057;49.654875;Höhenstraße;19;0;Worms
+073190000000;way/263373218;Eleonoren-Gymnasium | Elo;8.348063;49.633479;Karlsplatz;3;0;Worms
+073190000000;way/991190920;Eleonoren-Gymnasium Sporthallen;8.345933;49.632372;Brucknerstraße;1;0;Worms
+073190000000;way/209547289;Ernst-Ludwig-Schule;8.372934;49.629827;Gießenstraße;5;0;Worms
+073190000000;node/687704284;Gauß-Gymnasium;8.343618;49.640782;Von-Steuben-Straße;31c;0;Worms
+073190000000;way/603578804;Geschwister-Scholl-Schule;8.353900;49.612039;;;0;
+073190000000;way/604136142;Grundschule Rheindürkheim;8.355319;49.696649;Schulstraße;2;1;Worms
+073190000000;node/687704279;Ilse-Lang-Schule Berufsbildende Schule | Berufsbildende Schule Wirtschaft;8.341557;49.641337;Von-Steuben-Straße;31e;0;Worms
+073190000000;node/687704286;Karl-Hofmann-Schule Berufsbildende Schule;8.342756;49.641122;Von-Steuben-Straße;31d;0;Worms
+073190000000;way/209688065;Karmeliter-Realschule;8.360959;49.635795;;;0;
+073190000000;way/209562695;Karmeliter-Schule;8.360094;49.634008;;;0;
+073190000000;way/1227063088;Kerschensteiner Grundschule;8.327522;49.608872;Neubachstraße;57;1;Worms
+073190000000;way/1317565947;Klausenbergschule;8.281374;49.678878;;;0;
+073190000000;relation/1863648;Nelly-Sachs-Integrierte Gesamtschule Worms;8.326412;49.608304;;;0;
+073190000000;way/159385443;Nelly-Sachs-Integrierte Gesamtschule Worms;8.326243;49.608304;;;0;
+073190000000;way/603575605;Neusatz-Schule;8.356938;49.627219;Willy-Brandt-Ring;5;0;Worms
+073190000000;way/209371151;Nibelungenschule;8.370912;49.633909;;;0;
+073190000000;way/209371152;Nibelungenschule;8.370045;49.634440;;;0;
+073190000000;way/259174682;Paternus-Schule;8.269880;49.635742;;;0;
+073190000000;way/210629898;Pestalozzischule;8.367116;49.642780;;;0;
+073190000000;way/296573705;Pfrimmtal Realschule Plus / Diesterweg-Grundschule;8.319868;49.638998;Nievergoltstraße;63;1;Worms
+073190000000;node/687704285;Rudi-Stephan-Gymnasium;8.343539;49.641316;Von-Steuben-Straße;31b;0;Worms
+073190000000;way/263321816;Schulgebäude;8.355624;49.696641;Schulstraße;2;0;Worms
+073190000000;way/569577245;Staudinger-Schule;8.349235;49.643618;;;0;
+073190000000;way/263321796;Turnhalle / Aula;8.355269;49.696835;Schulstraße;2;0;Worms
+073190000000;way/511296232;Westend-Grundschule;8.351620;49.636646;Von-Steuben-Straße;11;1;Worms
+073190000000;way/144272676;Westend-Realschule plus;8.342324;49.635024;Röderstraße;2;0;Worms
+073190000000;way/603613746;Wiesengrundschule;8.264667;49.603860;;;1;
+073200000000;way/100819627;Ackerwegschule;7.387108;49.255877;;;0;
+073200000000;way/160222254;Berufsbildende Schule Zweibrücken;7.369036;49.247774;Johann-Schwebel-Straße;1;0;Zweibrücken
+073200000000;way/112555211;Breitwiesenschule;7.357404;49.235300;;;0;
+073200000000;way/208682447;Canadaschule;7.383807;49.247103;;;0;
+073200000000;way/400761836;Grundschule;7.377131;49.219497;Alleeweg;9;1;Zweibrücken
+073200000000;way/115715823;Grundschule Pestalozzischule;7.371091;49.246210;Himmelsbergstraße;27;1;Zweibrücken
+073200000000;way/1022398666;Grundschule Sechsmorgen;7.398178;49.255355;;;1;
+073200000000;way/108722558;Helmholtz-Gymnasium;7.366640;49.249204;;;0;
+073200000000;way/633289776;Hofenfels-Gymnasium;7.379014;49.258484;;;0;
+073200000000;way/518087495;Mannlich Realschule;7.379136;49.262473;;;0;
+073200000000;way/1011438551;Maruritiusschule;7.320630;49.237010;;;0;
+073200000000;way/215390627;Thomas-Mann-Schule | Grundschule Ixheim;7.366634;49.236057;Thomas-Mann-Straße;60;0;Zweibrücken
+073200000000;way/112454457;ehemalige Hauptschule Nord;7.365052;49.254254;Hofenfelsstraße;53;0;Zweibrücken
+073310003003;node/1830615378;Albert-Schweitzer Grundschule;8.111778;49.740926;;;1;
+073310003003;way/1030475304;Berufsbildende Schule Alzey;8.120708;49.739707;;;0;
+073310003003;way/683798597;Container;8.117661;49.742150;Frankenstraße;17;0;
+073310003003;way/1030467428;Elisabeth-Langgässer-Gymnasium;8.118607;49.740837;;;0;
+073310003003;node/1830615388;FH Worms Außenstelle AZ;8.113851;49.745902;;;0;
+073310003003;way/718932613;Grundschule Weinheim;8.063341;49.737389;;;1;
+073310003003;way/1030467427;Gustav-Heinemann-Realschule plus;8.122515;49.740750;;;0;
+073310003003;relation/10459856;Gymnasium am Römerkastell | Landes Kunstgymnasium Alzey;8.115461;49.742626;;;0;
+073310003003;node/1830615405;Kreisvolkshochschule;8.101806;49.741892;;;0;
+073310003003;way/1495161179;Löwenschule;8.112448;49.743557;;;0;
+073310003003;way/30710934;Mädcheninternat des Alzeyer Aufbaugymnasiums;8.116469;49.745816;Schlossgasse;32;0;Alzey
+073310003003;way/1561022031;Nibelungen Grundschule;8.120040;49.745662;;;1;
+073310003003;way/497195371;Nibelungen Grundschule;8.120020;49.745808;Nibelungenstraße;14;1;Alzey
+073310003003;node/1829618119;Private Berufsbildende Schule DRK Alzey;8.103767;49.746449;;;0;
+073310003003;way/1495161176;Sankt-Marien-Schule;8.111990;49.744010;;;0;
+073310003003;way/194292620;Staatliches Aufbaugymnasium Alzey | Landes Kunstgymnasium Alzey;8.109401;49.741836;Ernst-Ludwig-Straße;47-51;0;
+073310003003;way/1031010998;Volkerschule;8.120286;49.740391;;;0;
+073315001001;way/260791808;Grundschule Albig;8.123368;49.776489;Ardennenstraße;;1;Albig
+073315001007;way/320849948;Grundschule Bechtolsheim;8.189288;49.802239;Bahnhofstraße;11;1;Bechtolsheim
+073315001021;way/784273674;Grundschule Erbes-Büdesheim;8.028531;49.754652;;;1;
+073315001024;way/140741471;Grundschule Flomborn;8.156237;49.689965;;;1;
+073315001032;way/925942615;Grundschule Gau-Odernheim;8.186475;49.779671;Freiherr-vom-Stein-Straße;49;1;Gau-Odernheim
+073315001032;node/1199919304;Realschule plus am Alten Schloss Gau-Odernheim;8.194420;49.785189;;;0;
+073315001044;way/1068734063;Grundschule Mauchenheim;8.043820;49.716013;;;1;
+073315002002;way/614261014;Grundschule am Sonnenberg;8.336347;49.761337;;;1;
+073315002018;way/385542005;Realschule Plus Eich;8.408330;49.747052;Schulstraße;2;0;Eich
+073315002034;way/396993127;Prof. Jakob Muth Grundschule;8.375220;49.781057;;;1;
+073315003023;way/839328481;Realschule Plus Flomborn/Flörsheim-Dalsheim;8.208389;49.658164;Albert-Schweitzer-Straße;1;0;Flörsheim-Dalsheim
+073315003048;way/1576346613;Grundschule Monsheim;8.212151;49.633808;;;1;
+073315003054;way/620693703;Grundschule am Engelsberg;8.241188;49.608342;;;1;
+073315005030;way/319259423;Grundschule St. Martin;8.014628;49.837146;;;1;
+073315005060;way/1535788334;Grundschule Am Martinsberg;7.961011;49.796748;;;1;
+073315005072;way/881250503;Grundschule Am Appelbach;7.950625;49.810278;;;1;
+073315005072;way/200902002;Realschule plus Wöllstein;7.955192;49.808007;Schulrat-Spang-Straße;7-9;0;Wöllstein
+073315006056;way/1141343491;Gelände Grundschule;8.072214;49.883233;Am Sportplatz;2;1;Partenheim
+073315006058;way/154503956;Grundschule am Mühlbach, Saulheim;8.148262;49.873364;;;1;
+073315006059;way/23274046;Grundschule;8.169709;49.846919;;;1;
+073315006068;way/1563213162;Grundschule;8.047859;49.834245;;;1;Wallertheim
+073315006073;way/87529059;Erich-Kästner-Realschule plus;8.107885;49.842693;Humboldtstraße;1;0;Wörrstadt
+073315006073;way/87495623;Georg-Forster-Gesamtschule;8.108236;49.842772;;;0;
+073315006073;way/31101313;Neuborn Grundschule;8.111606;49.840366;Obere Schulstraße;16;1;Wörrstadt
+073315006073;way/87495624;Rheingrafenschule;8.110128;49.841238;Pestalozzistraße;16;0;Wörrstadt
+073315007006;way/256953090;Grundschule Bechtheim;8.295408;49.727811;Am Markt;7;1;Bechtheim
+073315007015;way/228692098;Von-Dalberg-Grundschule;8.246313;49.743423;Kämmerergasse;12;1;Dittelsheim-Heßloch
+073315007036;way/249675822;Grundschule Gundersheim;8.201783;49.694295;Am Schulberg;2;1;Gundersheim
+073315007055;way/671793012;Integrierte Gesamtschule Osthofen | IGS Osthofen;8.321320;49.700872;;;0;
+073315007055;way/669735097;Seebachschule;8.328511;49.707554;;;1;
+073315007055;way/786033351;Wonnegauschule Osthofen;8.321372;49.699556;Heinrich-Heine-Straße;13;0;
+073315007071;way/1174611959;Otto-Hahn-Schule;8.253122;49.705081;;;0;Westhofen
+073320002002;way/400541402;Berufsbildende Schule Bad Dürkheim;8.166363;49.466948;;;0;
+073320002002;way/1323778234;Grundschule Grethen;8.144506;49.459140;;;1;
+073320002002;way/400720758;Limburgschule;8.175572;49.455807;;;0;
+073320002002;way/397489861;Maria-Montessori-Schule Bad Dürkheim;8.159420;49.454398;Eduard-Jost-Straße;24;0;Bad Dürkheim
+073320002002;way/258072066;Pestalozzischule;8.166284;49.461063;Schulplatz;1;0;Bad Dürkheim
+073320002002;way/397489503;Valentin-Ostertag-Schule;8.160135;49.454825;;;0;
+073320002002;way/1552409889;WHG;8.186229;49.466881;;;0;
+073320024024;way/222813152;Dekan Ernst Schule;8.167765;49.558681;;;0;
+073320024024;way/324441629;Grundschule Sausenheim;8.153449;49.551311;;;1;
+073320024024;way/671590400;Hans-Zulliger-Schule;8.159056;49.566228;Westring;62;0;Grünstadt
+073320024024;way/672633024;IGS Grünstadt;8.166001;49.572056;Pfortmüllerstraße;33;0;Grünstadt
+073320024024;way/1237809257;Käthe-Kollwitz-Schule;8.163852;49.572100;;;0;
+073320024024;way/327096217;Leininger-Gymnasium;8.164763;49.560332;;;0;
+073320024024;way/1529201900;Theodor-Heuss-Schule;8.160442;49.581274;;;1;
+073320025025;way/138293746;Ernst-Reuter-Schule;8.248654;49.359096;;;0;
+073320025025;way/106572211;Gottlieb-Wenz-Schule;8.253191;49.373028;;;0;Haßloch
+073320025025;way/66179556;Hannah-Arendt-Gymnasium | HAG;8.260958;49.369656;;;0;
+073320025025;way/87262804;Kinderhort Rasselbande;8.260377;49.361606;Schillerstraße;1 a;0;Haßloch
+073320025025;way/87262822;Schillerschule;8.261040;49.361554;Schillerstraße;1;0;Haßloch
+073325001009;way/1142035682;Grundschule Deidesheim;8.186274;49.407856;;;1;
+073325001009;node/811084531;Grünes Klassenzimmer;8.158914;49.414123;;;0;
+073325001009;way/1313899122;IGS Deidesheim / Wachenheim;8.195053;49.405372;;;0;
+073325001035;way/1298882225;Grundschule Meckenheim;8.239658;49.402344;;;1;
+073325001039;way/284924988;Don-Bosco-Schule;8.213115;49.410815;;;0;
+073325002019;way/360780677;Grundschule Freinsheim;8.209749;49.505377;;;1;
+073325002028;way/108104547;Grundschule Kallstadt;8.173801;49.490899;Weinstraße;79;1;Kallstadt
+073325002049;way/654260788;Grundschule Weisenheim am Berg;8.146976;49.515534;Neumayerstraße;27b;1;Weisenheim am Berg
+073325002049;way/654260787;von Carlowitz Realschule Plus Weisenheim am Berg;8.147146;49.514740;Neumayerstraße;27 B;0;Weisenheim am Berg
+073325002050;way/45768609;Grundschule Weisenheim am Sand;8.247761;49.515206;;;1;
+073325005014;node/13342589842;Heinrich-Weintz-Schule;7.935206;49.351010;;;0;
+073325005016;way/31482858;Grundschule Esthal;7.986500;49.377264;Hauptstraße;63;1;Esthal
+073325005032;way/220225901;Grundschule Lambrecht;8.070814;49.372078;Schulstraße;7;1;Lambrecht
+073325005032;way/220108091;Realschule plus Lambrecht - Integrative Realschule;8.079233;49.372024;;;0;
+073325005034;way/1139139625;Grundschule Lindenberg;8.096160;49.378693;Hauptstraße;49;1;Lindenberg
+073325005037;way/649597185;Gemeinsame Grundschule Neidenfels-Frankeneck;8.048588;49.388308;Schulstraße;1;1;Neidenfels
+073325005048;way/435046933;Grundschule Weidenthal;7.989394;49.421591;;;1;
+073325006020;way/682815650;Grundschule Friedelsheim-Gönnheim;8.230512;49.446494;;;1;
+073325006046;way/946528712;Kurpfalzschule Grund- und Regionalschule;8.184204;49.441004;Hinterm Graben;3;0;Wachenheim an der Weinstraße
+073325007001;way/674296641;Caritas-Förderzentrum St.-Rafael;8.085163;49.511133;;;0;
+073325007001;way/691636072;Grundschule Altleiningen;8.076633;49.508680;Hauptstraße;50;1;Altleiningen
+073325007006;way/529670199;Jakob-Böshenz-Schule;8.183245;49.608419;;;0;
+073325007007;way/692976370;Grundschule am Atzenberg;8.041872;49.504175;Lindenstraße;45;1;Carlsberg
+073325007010;node/295078565;Grundschule Dirmstein;8.249144;49.565739;;;1;
+073325007012;way/694769335;Grundschule Ebertsheim;8.108894;49.568756;Rodenbacher Straße;4;1;Ebertsheim
+073325007021;way/1540295496;Grundschule Gerolsheim;8.262933;49.547917;;;1;
+073325007027;way/435326947;Grundschule Hettenleidelheim;8.068501;49.535624;Hauptstraße;27;1;Hettenleidelheim
+073325007030;way/1154418436;Grundschule An der Pforte;8.179502;49.538235;;;1;
+073325007031;way/347284773;Grundschule Burgenländchen;8.155871;49.541148;Bachweg;;1;Kleinkarlbach
+073325007033;relation/21115292;Grundschule Gerolsheim-Laumersheim;8.247836;49.550523;;;1;
+073325007033;way/1540295495;Grundschule Laumersheim;8.232664;49.553079;;;1;
+073325007041;node/2131038184;Grundschule am Sonnenberg;8.182695;49.585453;Gasseweg;17;1;Obrigheim (Pfalz)
+073325007041;way/997746591;Grundschule am Sonnenberg;8.182808;49.585451;;;1;
+073325007047;way/255660204;Grundschule Wattenheim;8.062672;49.522003;Hauptstraße;34;1;Wattenheim
+073335002019;way/220797540;Berufsbildende Schule Donnersbergkreis;8.059290;49.558447;Martin-Luther-Straße;18;0;Eisenberg (Pfalz)
+073335002019;way/217962175;Integrierte Gesamtschule und Realschule plus Eisenberg;8.066459;49.559026;Friedrich-Ebert-Straße;19;0;Eisenberg (Pfalz)
+073335002019;way/217962588;Pestalozzischule Eisenberg;8.071511;49.561620;;;0;
+073335002019;way/220797545;Realschule plus Eisenberg;8.060742;49.559702;Martin-Luther-Straße;12;0;Eisenberg (Pfalz)
+073335002038;way/1115908818;Grundschule Kerzenheim;8.058749;49.575426;;;1;
+073335002060;way/905202252;Grundschule Ramsen;8.013140;49.535473;Klosterstraße;18;1;Ramsen
+073335003026;way/376817768;Grundschule am Königspfad;8.045856;49.588178;Jahnstraße;1;1;Göllheim
+073335003026;way/376817771;Gutenbergschule;8.044069;49.590060;Königskreuzstraße;63;0;Göllheim
+073335003501;way/412096766;Grundschule Zellertal-Schule;8.135805;49.645671;;;1;
+073335004010;way/395787961;Grundschule Bolanden;8.009938;49.636929;Im Goschental;5;1;Bolanden
+073335004010;way/291278326;Gymnasium Weierhof;8.027647;49.635176;;;0;
+073335004013;way/400601811;Grundschule Dannenfels;7.938689;49.631599;;;1;
+073335004039;way/132661921;Georg-von-Neumayer-Schule Realschuleplus;8.010498;49.655063;Dr.-Heinrich-von-Brunck-Straße;47;0;Kirchheimbolanden
+073335004039;way/361040685;Grundschule Kirchheimbolanden;8.012514;49.660322;Linsenpfad;4;1;Kirchheimbolanden
+073335004039;way/361040686;Mathilde-Hitzfeld-Schule;8.011492;49.660244;Dannenfelser Straße;29;0;Kirchheimbolanden
+073335004039;way/132661912;Nordpfalzgymnasium;8.008281;49.655185;Dr.-Heinrich-von-Brunck-Straße;47a;0;Kirchheimbolanden
+073335004040;way/388471388;Grundschule Kriegsfeld;7.917414;49.711713;Hinter Kirch;8;1;Kriegsfeld
+073335004045;way/416558922;Grundschule Marnheim;8.041772;49.633837;Kirchstraße;17;1;Marnheim
+073335004076;way/431647413;Grundschule Stetten;8.087807;49.669592;Hohlstraße;6;1;Stetten
+073335006033;way/225491996;Grundschule Imsbach;7.884128;49.583888;Triftstraße;6;1;Imsbach
+073335006048;node/3617634631;Astrid-Lindgren-Grundschule;7.884416;49.552698;Ringstraße;25;1;Münchweiler an der Alsenz
+073335006071;way/691985447;Grundschule Sippersfeld;7.939411;49.556528;Amtsstraße;9a;1;Sippersfeld
+073335006503;way/94515503;Albert-Schweitzer-Realschule plus;7.847224;49.569896;Schulstraße;20a;0;
+073335006503;way/225495915;Astrid Lindgren Grundschule;7.880614;49.564388;Sattelhof;10;1;Winnweiler
+073335006503;way/94515506;Maria-Montessori-Grundschule;7.848554;49.569348;;;1;
+073335006503;way/94515498;Wilhelm-Erb-Gymnasium;7.849792;49.566982;Gymnasiumstraße;15;0;
+073335007003;way/813817082;Nordpfalz-Grundschule Alsenz;7.812691;49.726745;;;1;
+073335007024;way/1011221483;Paula-Best-Schule;7.773706;49.574459;;;0;
+073335007025;way/566072695;Grundschule Gerbach;7.868186;49.672273;;;1;
+073335007034;way/58995685;Paula-Best Grundschule Imsweiler/Gehrweiler;7.800579;49.603146;Alsenzstraße;12;1;Imsweiler
+073335007049;way/885939916;Regenbogenschule Münsterappel;7.876793;49.737205;Schulstraße;4;0;Münsterappel
+073335007054;way/711849763;Landsbergschule Obermoschel;7.774993;49.725707;Am Klausengarten;2;0;Obermoschel
+073335007079;way/451549546;Grundschule Waldgrehweiler;7.740496;49.668629;Felsenstraße;6;1;
+073335007502;way/584959912;BBS Donnersbergkreis Standort Rockenhausen;7.823612;49.630709;Alleestraße;8;0;Rockenhausen
+073335007502;way/689487844;Förderschule Rockenhausen;7.821773;49.624818;;;0;
+073335007502;way/498857196;Grundschule Rockenhausen;7.820099;49.624702;;;1;
+073335007502;way/809483062;IGS Rockenhausen;7.820885;49.624011;;;0;
+073335007502;way/809483063;Realschule plus Rockenhausen;7.821590;49.623946;;;0;
+073340007007;way/510416185;Berufsbildende Schule Germersheim;8.374790;49.216243;;;0;
+073340007007;way/170475992;Eduard-Orth-Grundschule;8.370398;49.213807;Zeppelinstraße;11;1;Germersheim
+073340007007;way/768496007;Geschwister-Scholl-Realschule plus;8.361898;49.215619;;;0;
+073340007007;way/510422974;Goethe-Gymnasium Germersheim | GGG;8.373605;49.213025;August-Keiler-Straße;34;0;Germersheim
+073340007007;way/1309097828;Gottfried-Tulla-Schule;8.363387;49.192821;;;0;
+073340007007;way/510422975;Richard-von-Weizsäcker-Realschule plus Germersheim;8.376892;49.213665;August-Keiler-Straße;1;0;Germersheim
+073340501501;node/767818136;Berufsbildende Schule Germersheim (Außenstelle Wörth);8.247193;49.052410;;;0;
+073340501501;node/663229829;Carl-Benz-Gesamtschule | Integrierte Gesamtschule Wörth | IGS Wörth;8.249899;49.048923;Forststraße;1a;0;Wörth am Rhein
+073340501501;way/1177719477;Dammschule;8.270846;49.051099;Königstraße;1;0;Wörth am Rhein
+073340501501;way/249177749;Europa-Gymnasium;8.250502;49.050217;Forststraße;1;0;
+073340501501;way/157870002;Grundschule;8.172456;49.021386;;;1;
+073340501501;node/3656605951;Grundschule Dorschberg;8.250430;49.048053;Zeisigweg;2;1;Wörth am Rhein
+073340501501;way/760457856;Johann-Gottfried-Tulla Grundschule Maximiliansau;8.284328;49.032673;;;1;
+073340501501;way/456357191;St. Nepomuk Grundschule;8.079555;49.059278;Hauptstraße;85;1;Wörth am Rhein
+073340501501;node/1026425491;ehemalige Bienwaldschule;8.245623;49.054313;;;0;
+073345001001;way/1465799868;Grundschule Bellheim;8.284417;49.193641;;;1;
+073345001001;way/1465799869;Realschule plus Bellheim;8.287101;49.193701;Schulstraße;4;0;Bellheim
+073345001023;way/269858801;Grundschule Ottersheim;8.232153;49.193411;Schulstraße;2;1;Ottersheim bei Landau
+073345002002;way/1090027972;Grundschule Berg;8.203317;48.982766;;;1;
+073345002008;way/52108744;Hainbuchenschule;8.243915;49.019415;;;0;
+073345002021;way/695970129;Grundschule Neuburg;8.245270;48.988873;;;1;
+073345003009;way/1142099073;Grundschule St. Wendelinus;8.242381;49.108940;Feigenberg;16;1;Hatzenbühl
+073345003012;way/30960036;DFB Kleinspielfeld;8.281963;49.097266;;;0;
+073345003022;way/41747186;Grundschule Neupotz;8.320396;49.118981;Schulstraße;29;1;Neupotz
+073345003024;way/1108538303;IGS Rheinzabern;8.281080;49.104745;;;0;
+073345004005;way/315844576;Grundschule Freckenfeld;8.116494;49.066343;;;1;
+073345004013;way/1090019979;Integrierte Gesamtschule Kandel | IGS Kandel;8.192572;49.076891;Jahnstraße;20;0;Kandel
+073345004013;way/250698799;Ludwig-Riedinger-Grundschule;8.195009;49.083045;;;1;
+073345004013;way/1090021907;Realschule plus Kandel;8.194514;49.077318;;;0;
+073345004020;way/1190631452;Schulhof Mundoschule;8.140559;49.070939;;;0;
+073345004030;way/1526116867;Grundschule;8.138395;49.119471;Jahnstraße;4;1;Steinweiler
+073345005017;way/377826367;Grundschule Lingenfeld;8.347396;49.245639;Humboldtstraße;5;1;Lingenfeld
+073345005017;way/377825749;Realschule plus Lingenfeld;8.347585;49.244640;Schillerstraße;10-12;0;Lingenfeld
+073345005017;way/879152633;Schulzentrum Lingenfeld;8.347206;49.245026;Schillerstraße;10-12;0;Lingenfeld
+073345005018;way/553028105;Grundschule Lustadt;8.275253;49.245647;;;1;
+073345005018;node/2925576001;Waldklassenzimmer;8.263849;49.226867;;;0;
+073345005028;way/35008257;Grundschule Schwegenheim;8.327488;49.271936;Schulstraße;20;1;Schwegenheim
+073345005032;way/336044487;Ritter-von-Weingarten-Schule;8.286081;49.256647;Schulstraße;12;0;Weingarten (Pfalz)
+073345005033;way/424044011;Grundschule Westheim;8.323263;49.244297;;;1;
+073345006011;node/298109454;Grundschule Hördt;8.328286;49.162965;;;1;
+073345006015;way/558617289;Grundschule Kuhardt;8.311027;49.145605;;;1;
+073345006025;way/246715796;Grundschule Rülzheim;8.288678;49.151313;Schulstraße;15;1;Rülzheim
+073345006025;way/161596065;Integrierte Gesamtschule;8.289442;49.150574;Schulstraße;17;0;Rülzheim
+073345006025;way/745266585;Schulzentrum Rülzheim;8.289098;49.150864;;;0;
+073345006025;way/258342295;Sonderschule Rülzheim;8.286969;49.148686;;;0;
+073345006025;way/35825124;Sonderschule Rülzheim;8.287631;49.149017;;;0;Rülzheim
+073355001003;node/12327786307;Grundschule Bruchmühlbach-Martinshöhe;7.456638;49.385331;;;1;
+073355001003;way/677294401;Grundschule Miesau;7.436717;49.406807;;;1;
+073355001203;way/250273272;Grundschule Martinshöhe;7.480489;49.363066;;;1;
+073355002004;way/40821634;Grundschule Enkenbach;7.890592;49.484459;;;1;
+073355002004;way/1018380335;Hans-Zulliger-Schule;7.894972;49.487883;;;0;
+073355002004;node/1718688669;Integrierte Gesamtschule Enkenbach-Alsenborn | IGS Enkenbach-Alsenborn;7.904504;49.494940;;;0;
+073355002004;relation/2138367;Integrierte Gesamtschule Enkenbach-Alsenborn | IGS Enkenbach-Alsenborn;7.904391;49.495459;Am Mühlberg;23;0;Enkenbach-Alsenborn
+073355002015;way/257078926;Münchhofschule Grundschule Hochspeyer;7.897740;49.441310;Kreuzhohlstraße;2;1;Hochspeyer
+073355002026;way/285600774;Grundschule Mehlingen;7.858640;49.490064;Hauptstraße;11;1;Mehlingen
+073355008016;way/417629383;Grundschule;7.476536;49.420498;Marktstraße;1;1;Hütschenhausen
+073355008016;way/417935324;Grundschule Spesbach;7.500236;49.423815;Schulstraße;3;1;Hütschenhausen
+073355008038;way/1119918316;Kooperative Realschule plus Ramstein-Miesenbach;7.565278;49.448970;;;0;
+073355008038;way/696177054;Ramstein High School;7.573530;49.447818;;;0;
+073355008038;way/1119918315;Reichswald-Gymnasium Ramstein-Miesenbach;7.565031;49.449667;;;0;
+073355008038;way/252517619;Wendelinusschule;7.552210;49.442900;;;0;
+073355009024;way/627088566;Grundschule Mackenbach;7.584087;49.471060;Marktstraße;16;1;Mackenbach
+073355009040;way/776274917;Grundschule Rodenbach;7.654657;49.472124;Am Keltenplatz;6;1;Rodenbach
+073355009049;way/512869723;Grundschule Weilerbach;7.635669;49.481750;;;1;
+073355009049;way/512052691;Westpfalzschule Weilerbach;7.643584;49.480648;;;0;
+073355009501;way/96380757;Grundschule Reichenbach-Steegen;7.534680;49.501264;Schulstraße;9;1;Reichenbach-Steegen
+073355010017;way/112311157;Grundschule Storchenblick;7.697629;49.504839;Schulstraße;6;1;Katzweiler
+073355010029;way/1052052176;Grundschule Niederkirchen;7.696854;49.580747;;;1;
+073355010034;way/110074526;Goethe Grundschule;7.730638;49.487187;Ziegelhütterstraße;12;1;Otterbach
+073355010034;node/1791357435;Grundschule Otterbach;7.730810;49.487047;;;1;
+073355010035;way/160205795;Bettina von Arnim Integrierte Gesamtschule Otterberg;7.763653;49.500422;;;0;
+073355010035;node/2390812622;Die Gitarrenschule - Inh. Klaus Rosenthal;7.772527;49.501502;Hauptstraße;36;0;Otterberg
+073355010035;way/421432948;Otfried Preußler Grundschule Otterberg;7.773476;49.500082;;;1;
+073355010041;way/1052052637;Grundschule am Reiserberg Schallodenbach;7.713872;49.549074;;;1;
+073355011002;way/285600769;Don-Bosco-Grundschule;7.608444;49.392437;;;1;
+073355011012;way/1138726916;Grundschule Hauptstuhl;7.487727;49.399431;;;1;
+073355011018;way/935399911;Heidenfels Grundschule Kindsbach;7.614540;49.417144;;;1;
+073355011022;way/843226162;BBS Landstuhl, Berufsbildende Schule des Landkreises Kaiserslautern;7.566997;49.410610;Vordere Fröhnstraße;6;0;Landstuhl
+073355011022;way/1181024711;Grundschule In der Au;7.571595;49.414651;;;1;
+073355011022;way/255643118;Integrierte Gesamtschule und Realschule plus Landstuhl;7.586649;49.413125;;;0;
+073355011022;way/42792137;International School Westpfalz;7.565132;49.409188;;;0;
+073355011022;way/432763419;Jakob-Weber-Schule;7.568375;49.408709;Neugasse;2;0;Landstuhl
+073355011022;way/327397394;Landstuhl Elementary Middle School;7.555234;49.408356;;;0;
+073355011022;way/257734619;Sickingen-Gymnasium Landstuhl | SGL;7.565199;49.413427;;;0;
+073355011022;way/1183878639;Theodor-Heuss-Grundschule;7.569675;49.398904;;;1;
+073355011023;way/512416545;Grundschule Linden;7.644821;49.349582;Schulstraße;4;1;Linden
+073355011037;way/363007861;Realschule plus Queidersbach;7.638550;49.374958;Jahnstraße;23A;0;Queidersbach
+073355011047;way/285967917;Grundschule Wilenstein;7.769604;49.355710;Steiggasse;5;1;Trippstadt
+073355011204;node/2832568075;Grundschule Schopp;7.688457;49.352589;Hauptstraße;11a;1;Schopp
+073365008048;way/1015698710;Königsland-Grundschule Jettenbach;7.565454;49.529530;;;1;
+073365008058;way/1231574460;Grundschule Lauterecken;7.593561;49.651433;;;1;
+073365008058;way/1231574459;Janusz-Korczak-Schule;7.594229;49.651275;Schulstraße;14;1;Lauterecken
+073365008058;way/1231809173;Realschule plus Lauterecken;7.576939;49.647347;;;0;
+073365008058;way/201785672;Veldenz Gymnasium Lauterecken;7.578342;49.647825;;;0;
+073365008069;way/1051956544;Grundschule Nußbach;7.693397;49.630716;;;1;
+073365008095;way/1090087773;Grundschule St. Julian;7.509996;49.602932;;;1;
+073365009010;way/970164097;Grundschule Breitenbach;7.265942;49.432002;Auf dem Wilcher;9;1;Breitenbach
+073365009011;way/1416984594;Grundschule Brücken;7.356635;49.429903;;;1;
+073365009031;way/462792373;Grundschule Glan-Münchweiler (Glantalschule);7.444309;49.476252;;;1;
+073365009041;way/1001986745;Herzog-Christian-Schule;7.348402;49.475142;;;1;
+073365009092;way/983698415;Grundschule;7.369778;49.406744;;;1;
+073365009092;way/977552362;Integrierte Gesamtschule Schönenberg-Kübelberg / Waldmohr | IGS SKW | Erich Kästner-Schulzentrum im Kohlbachtal;7.364160;49.413394;;;0;
+073365009102;way/252469738;Grundschule Waldmohr - Rothenfeldschule;7.333744;49.383603;;;1;
+073365010003;way/383939860;Realschule Plus;7.459838;49.551090;Schulstraße;11;0;Altenglan
+073365010003;way/433812045;Realschule Plus;7.458995;49.551868;;;0;
+073365010052;way/1251321747;Schulhof GS Konken;7.353886;49.510748;;;0;
+073365010055;node/1976790649;Berufsbildende Schule Schulzentrum Kusel;7.400695;49.532930;;;0;
+073365010055;way/186765447;Ehemalige Landwirtschaftsschule;7.395757;49.539526;Haselrech;1;0;Kusel
+073365010055;way/284824692;Grundschule Kusel;7.397659;49.538451;;;1;
+073365010055;way/794386928;Jakob-Muth-Schule;7.411684;49.536550;;;0;
+073365010055;node/1976790647;Realschule plus Kusel;7.401253;49.532587;;;0;
+073365010055;way/862825907;Schulzentrum Kusel;7.399995;49.531390;Am Roßberg;1;0;Kusel
+073365010055;way/256278955;Siebenpfeiffer-Gymnasium Kusel | SGK;7.391457;49.543308;;;0;
+073365010055;node/11627374152;Wirtschaftsgymnasium BBS Kusel;7.400509;49.532756;;;0;
+073365010066;way/1008792270;Potzbergschule;7.493098;49.508085;;;0;
+073365010077;way/422823331;Grundschule Pfeffelbach;7.329044;49.537768;Kirchenstraße;4;1;Pfeffelbach
+073365010079;way/378026600;Grundschule Rammelsbach;7.442274;49.543020;;;1;
+073365010098;way/863863327;Grundschule Theisbergstegen;7.442646;49.514066;;;1;
+073375001001;way/1158068451;Grundschule Albersweiler;8.033232;49.219959;;;1;
+073375001033;way/1142101311;Grundschule Gossersweiler-Stein;7.935053;49.160103;Kastanienweg;2;1;Gossersweiler-Stein
+073375001064;node/13398907227;Grundschule Ramberg-Eußerthal | Grundschule Ramberg;8.009663;49.259591;;;1;
+073375001083;way/1153318036;Grundschule;7.927319;49.191399;Schulstraße;20;1;Wernersberg
+073375001501;way/93133109;Berufsbildende Schule SÜW Standort Annweiler;7.972522;49.203529;Prof.-Schloßstein-Straße;41;0;Annweiler am Trifels
+073375001501;way/522957037;Grundschule Annweiler;7.967793;49.202626;;;1;
+073375001501;way/28675093;Realschule Plus Annweiler;7.977007;49.203145;Herrenteich;12;0;Annweiler am Trifels
+073375001501;way/97104268;Stauferschulzentrum Annweiler;7.975378;49.202780;;;0;
+073375001501;way/28666587;Trifelsgymnasium Annweiler | TGA | Heimschule am Trifels;7.963772;49.197101;Bannenbergstraße;17;0;Annweiler am Trifels
+073375002005;way/221176885;Altenbergschule;7.996254;49.103739;Zeppelinstraße;55;1;Bad Bergzabern
+073375002005;way/1173241179;Berufsbildende Schule SÜW Standort Bad Bergzabern;8.005224;49.096565;Steinfelder Straße;53;0;Bad Bergzabern
+073375002005;way/117106989;Böhämmer Grundschule Bad Bergzabern;7.996623;49.096838;Lessingstraße;36;1;Bad Bergzabern
+073375002005;way/117106987;Gymnasium im Alfred-Grosser-Schulzentrum Bad Bergzabern;7.995405;49.096825;Lessingstraße;24;0;Bad Bergzabern
+073375002005;way/117107878;Realschule Plus mit Fachoberschule Bad Bergzabern;7.998529;49.097037;Pestalozzistraße;18;0;Bad Bergzabern
+073375002019;way/30728751;"Grundschule ""Am Kastanienwald""";7.960377;49.091233;Am Kolmerberg;38-40;1;Dörrenbach
+073375002049;way/1169550702;August-Becker-Schule;8.020076;49.138461;;;1;
+073375002076;way/797035671;Grundschule Steinfeld;8.038168;49.050258;Schulring;14;1;Steinfeld
+073375003011;relation/2138394;Grundschule Böbingen/Gommersheim;8.225132;49.278970;In den Feldern;;1;Böbingen
+073375003011;way/159765592;Gäuschule;8.225132;49.278970;In den Feldern;1;1;Böbingen
+073375003020;way/1501488356;Berufsbildende Schule SÜW Standort Edenkoben;8.123411;49.277683;Schillerstraße;1;0;Edenkoben
+073375003020;way/744280266;Paul-Gillet-Realschule Plus Edenkoben Luitpoldstraße;8.137380;49.284628;Luitpoldstraße;74;0;Edenkoben
+073375003021;way/197906942;Grundschule Edesheim;8.131553;49.260887;Ruprechtstraße;6;1;Edesheim
+073375003069;way/1142036853;Grundschule Roschbach;8.112964;49.245701;Schulstraße;16;1;Roschbach
+073375004038;node/1722733368;Altes Rathaus;8.214975;49.144990;;;0;
+073375004038;way/815710030;Grundschule Herxheim;8.216479;49.143870;Kolpingstraße;1;1;Herxheim
+073375004038;node/7618575322;PAMINA Gymnasium;8.208543;49.142031;Südring;11;0;Herxheim
+073375004038;node/7618575323;PAMINA Realschule Plus;8.208867;49.141769;Südring;11;0;Herxheim
+073375004038;way/149176273;PAMINA-Schulzentrum Herxheim | Kooperative Gesamtschule PAMINA-Schulzentrum;8.208765;49.141929;Südring;11;0;Herxheim
+073375004038;way/256461329;St. Laurentius-Schule Herxheim;8.218967;49.149835;Bussereaustraße;21;1;Herxheim
+073375004044;way/794791359;Grundschule Insheim;8.144132;49.158278;Hauptstraße;17;1;Insheim
+073375004044;way/794791360;Grundschule Insheim;8.143800;49.158284;Hauptstraße;19;1;Insheim
+073375004044;node/758336538;Insheim Schulhaus;8.143947;49.158287;Hauptstraße;17;0;Insheim
+073375004068;way/530852753;Grundschule Rohrbach;8.136096;49.137040;Schulstraße;4;1;Rohrbach
+073375005007;way/259812156;Klingbachschule;8.089664;49.135874;Mühlhofener Straße;39;1;Billigheim-Ingenheim
+073375005042;way/1150014251;Grundschule Kleine Kalmit;8.051873;49.186917;;;1;
+073375005042;way/815720049;Grundschule Kleine Kalmit;8.051978;49.186828;Arzheimer Straße;75;1;Ilbesheim bei Landau in der Pfalz
+073375005073;way/778937299;Grundschule Siebeldingen;8.051490;49.209831;Weinstraße;63;1;Siebeldingen
+073375006047;way/100442312;Grundschule Kirrweiler;8.164770;49.302692;Hauptstraße;14;1;Kirrweiler
+073375006052;way/1161714051;Gebrüder-Ullrich-Realschule Plus;8.136303;49.301316;An der Steinmühle;14;0;Maikammer
+073375006052;way/942091984;Johannes-Leonhardt-Schule;8.132216;49.305194;Schulstraße;3-5;1;Maikammer
+073375007023;way/438274672;Grundschule Essingen;8.171684;49.236873;Am Turnplatz;14;1;Essingen
+073375007041;relation/11200824;Hainbachschule;8.211209;49.239035;Hauptstraße;112;1;Hochstadt (Pfalz)
+073375007061;way/263436083;Grundschule Offenbach;8.189165;49.188516;Hauptstraße;84;1;Offenbach an der Queich
+073380004004;way/44691419;Grundschule + Realschule Plus;8.354258;49.589242;;;1;
+073380004004;way/179888087;Grundschule Pestalozzi;8.353969;49.589521;Grünstadter Straße;6A;1;Bobenheim-Roxheim
+073380004004;way/196703341;Rheinschule;8.367275;49.580426;;;0;
+073380005005;way/159093987;Jakob-Heinrich-Lützel-Schule;8.307693;49.365716;Langgasse;10;0;Böhl-Iggelheim
+073380005005;way/1473250073;Johannes-Fink-Grundschule;8.295253;49.385194;;;1;
+073380005005;way/1435070899;Peter-Gärtner-Schule;8.302876;49.372670;Am Schwarzweiher;1;0;Böhl-Iggelheim
+073380017017;way/48856227;Carl-Bosch-Schule;8.388742;49.418040;;;0;
+073380017017;way/96355606;Carl-Bosch-Schule;8.389272;49.417863;Carl-Bosch-Straße;9;0;Limburgerhof
+073380017017;way/1463169976;Domholz-Grundschule;8.379037;49.422007;;;1;
+073380017017;way/95254796;Domholzschule;8.379463;49.421670;Hermann-Löns-Weg;21;0;Limburgerhof
+073380017017;way/650687428;Rudolf-Wihr-Realschule Plus;8.404519;49.421358;Neuhofener Straße;81D;0;Limburgerhof
+073380019019;way/692162436;Grundschule im Mandelgraben;8.368045;49.439200;;;1;
+073380019019;way/32757000;Integrierte Gesamtschule Mutterstadt | IGS Mutterstadt;8.352095;49.439124;Stuhlbruderhofstraße;12;0;Mutterstadt
+073380019019;way/37868737;Pestalozzischule;8.350585;49.442695;;;0;
+073380025025;node/4824969156;ANIMA*TANTRA;8.370781;49.381963;Schnelliggasse;2;0;Schifferstadt
+073380025025;node/3389059597;Fachoberschule (Technische Informatik) Schifferstadt;8.372479;49.373284;;;0;
+073380025025;way/1116293698;Grundschule Nord Schifferstadt;8.371222;49.388179;Rehbachstraße;11;1;Schifferstadt
+073380025025;way/473371545;Grundschule Nord Schifferstadt;8.371600;49.387471;;;1;
+073380025025;way/151231283;Grundschule Süd;8.378745;49.377711;;;1;
+073380025025;node/679840042;Landessportbund Rheinland-Pfalz - Sportschule Schifferstadt;8.373292;49.369998;;;0;
+073380025025;node/3389059558;Paul-von-Denis Gymnasium;8.370954;49.372654;;;0;
+073380025025;node/3389058775;Realschule Plus;8.371990;49.372767;;;0;
+073380025025;node/837634822;Salierschule;8.377893;49.377698;;;0;
+073380025025;way/331804843;Schulzentrum Paul-von-Denis Schifferstadt;8.372341;49.372741;;;0;
+073385001006;way/118231734;Kurpfalzschule;8.310594;49.426242;;;0;
+073385001006;way/1493722232;Kurpfalzschule;8.304371;49.439200;;;1;
+073385001014;way/746889594;Grundschule Hochdorf-Assenheim;8.272601;49.415537;;;1;
+073385001022;way/695868551;Grundschule am Neuberg;8.256171;49.426567;;;1;
+073385004003;way/655900561;Albertine-Scherer-Schule;8.266489;49.482960;;;0;
+073385004018;way/633214093;Haidwaldschule;8.286416;49.477156;Carl-Bosch-Straße;16 A;0;Maxdorf
+073385004018;way/633206287;Justus-von-Liebig-Realschule plus Maxdorf;8.284329;49.479343;Schulstraße;1;0;Maxdorf
+073385004018;way/434802108;Lise-Meitner-Gymnasium G8GTS;8.282565;49.479308;Schulstraße;4;0;Maxdorf
+073385006002;way/1029992328;Albrecht-Dürer-Schule;8.319985;49.558534;;;0;
+073385006009;way/202174613;Grundschule Großniedesheim;8.313531;49.576696;Kleinniedesheimer Straße;2;1;Großniedesheim
+073385006012;way/228926499;Grundschule Heßheim;8.308194;49.545497;Schulstraße;3;1;Heßheim
+073385006012;way/409437852;Michael-Sattler-Schule;8.314324;49.543312;;;0;
+073385006016;way/175385578;Karl Wendel Schule;8.281886;49.509316;;;0;
+073385007007;way/293237389;Clemens-Beck-Grundschule Dudenhofen;8.384294;49.322942;;;1;
+073385007007;way/753496400;Regionale Schule Dudenhofen Römerberg;8.383389;49.323735;;;0;
+073385007010;way/104971053;Grundschule Hanhofen;8.345502;49.313206;Schulstraße;3;1;Hanhofen
+073385007011;way/34427392;Karl-Hufnagel-Grundschule;8.349592;49.295293;;;1;
+073385007023;node/1269908233;Grundschule Berghausen;8.407058;49.292136;;;1;
+073385007023;way/159919089;Grundschule Mechtersheim;8.396163;49.264458;;;1;
+073385007023;node/1269908234;Realschule plus Berghausen;8.407599;49.292664;;;0;
+073385008001;way/1095087623;Albert-Schweitzer-Schule;8.494581;49.434647;;;0;
+073385008020;way/1080868174;Rehbachschule Neuhofen;8.421468;49.419358;;;0;
+073385008021;way/651505454;Grundschule Otterstadt;8.452047;49.372653;Luitpoldstraße;1;1;Otterstadt
+073385008026;way/479899866;Hermann-Gmeiner-Schule;8.436400;49.393527;;;0;
+073385008026;node/1588669153;Jugendkunstschule;8.435806;49.393966;;;0;
+073390005005;way/475525841;Berufsbildende Schule Bingen;7.912441;49.968561;Pennrichstraße;9;0;Bingen am Rhein
+073390005005;node/4872092841;Grundschule Büdesheim;7.910158;49.948110;;;1;
+073390005005;way/599381527;Grundschule Dietersheim;7.912582;49.935805;;;1;
+073390005005;way/473292876;Grundschule Gaulsheim;7.964216;49.965712;Mainzer Straße;435;1;Bingen am Rhein
+073390005005;way/303606730;Grundschule Sponsheim;7.924661;49.921913;Dromersheimer Straße;;1;Bingen am Rhein
+073390005005;way/318452963;Grundschule am Hörnchen | Grundschule Dromersheim;7.962815;49.923711;Marienstraße;1;1;
+073390005005;way/731987827;Grundschule am Mäuseturm;7.881084;49.967508;;;1;
+073390005005;node/573420484;Grundschule an der Burg Klopp;7.899094;49.964837;;;1;
+073390005005;way/492570738;Hildegardisschule | Higa;7.902996;49.966910;Holzhauserstraße;16;0;Bingen am Rhein
+073390005005;node/9429512124;Realschule Plus am Scharlachberg;7.909893;49.948058;;;0;
+073390005005;way/222059985;Rhein Nahe Schule;7.913685;49.949232;Burgstraße;17;0;Bingen am Rhein
+073390005005;way/599381529;Rochus Realschule + mit FOS;7.905762;49.946041;;;0;
+073390005005;way/653604234;Stefan-George-Gymnasium;7.899310;49.963716;;;0;
+073390009009;way/23727452;Lennebergschule;8.173710;50.022155;;;0;
+073390030030;way/965558415;Albert-Schweitzer-Schule;8.023544;49.987048;Talstraße;153;0;Ingelheim am Rhein
+073390030030;way/965233745;Berufsbildende Schule Ingelheim am Rhein;8.059608;49.972370;Wilhelm-Leuschner-Straße;25;0;Ingelheim am Rhein
+073390030030;way/967515278;Bilinguale Montessori-Schule;8.070332;49.974871;Carolinenstraße;2;0;Ingelheim am Rhein
+073390030030;way/965558421;Brüder-Grimm-Schule;8.020918;49.987128;Brüder-Grimm-Straße;27;0;Ingelheim am Rhein
+073390030030;way/117988296;Grundschule an der Sandmühle;8.123040;49.993663;Kreuzstraße;47;1;Ingelheim am Rhein
+073390030030;way/965439158;Integrierte Gesamtschule Kurt Schumacher Ingelheim | IGS-Ingelheim;8.030847;49.973954;Albrecht-Dürer-Straße;30;0;Ingelheim am Rhein
+073390030030;way/151726704;Kaiserpfalz Realschule-Plus;8.062598;49.979139;Ludwig-Langstädter-Straße;6;0;Ingelheim am Rhein
+073390030030;way/24553314;Pestalozzischule;8.071591;49.975382;;;0;
+073390030030;way/295961070;Rabenkopf-Grundschule;8.115368;49.976670;Taunusstraße;1;1;Ingelheim am Rhein
+073390030030;way/24553275;Sebastian-Münster-Gymnasium;8.052770;49.972969;;;0;
+073390030030;way/965440660;Theodor-Heuss-Schule;8.028761;49.973599;Ludwig-Richter-Straße;7;0;Ingelheim am Rhein
+073395001038;way/771284748;Grundschule Am Nahetor;7.892620;49.944010;Schulstraße;15;1;Münster-Sarmsheim
+073395001044;way/489065499;Grundschule Petersackerhof;7.799090;50.038031;;;1;
+073395001062;way/214169667;Astrid-Lindgren-Schule;7.828339;49.948274;;;0;
+073395001063;node/13708250939;Grundschule Heilig Kreuz Weiler;7.863236;49.960157;;;1;
+073395002006;way/26711485;Grundschule Bodenheim;8.307867;49.928109;Kirchbergstraße;12;1;Bodenheim
+073395002020;way/292612380;Astrid-Lindgren-Grundschule Gau-Bischofsheim;8.276775;49.912525;;;1;
+073395002034;way/88520524;Grundschule Am Alten Schloss;8.299781;49.900792;Schloßstraße;12;1;Lörzweiler
+073395002039;way/23563903;Carl-Zuckmayer-Grundschule;8.342341;49.922520;;;1;
+073395002039;way/23563882;Gymnasium Nackenheim;8.340505;49.923327;Pommardstraße;17;0;Nackenheim
+073395003001;way/352524678;Grundschule Welzbachtal Appenheim;8.030943;49.926952;Kloppgasse;24;1;Appenheim
+073395003019;way/529349795;Christian-Erbach-Realschule plus;8.014325;49.954745;Appenheimer Straße;4;0;Gau-Algesheim
+073395003019;way/122239733;Schloss-Ardeck-Grundschule;8.017418;49.954567;Schlossgasse;14;1;Gau-Algesheim
+073395003048;way/129924587;Grundschule / Gemeindekindergarten Ockenheim;7.975076;49.942976;Mainzer Straße;67;1;Ockenheim
+073395003051;way/1465468546;Grundschule Selztal Schwabenheim;8.097429;49.927451;;;1;
+073395006017;way/299895650;Grundschule Essenheim;8.159793;49.928853;Münchhofpforte;20;1;Essenheim
+073395006032;way/96221953;Paul Klee Grundschule;8.214213;49.940988;;;1;
+073395006042;way/930782300;"Grundschule ""Burgschule"" Nieder-Olm";8.203136;49.908299;Burgstraße;15;1;Nieder-Olm
+073395006042;way/72785743;Gymnasium Nieder-Olm | Gymno;8.195215;49.901610;Karl-Sieben-Straße;39;0;Nieder-Olm
+073395006042;way/945708538;Integrierte Gesamtschule Nieder-Olm | IGS Nieder-Olm;8.196005;49.902856;Karl-Sieben-Straße;33;0;Nieder-Olm
+073395006042;relation/2908628;Liesel-Metten-Schule | SFM Nieder-Olm;8.194127;49.902194;;;0;
+073395006042;node/507001482;Privates Lehrinstitut Ellen Henrichs;8.201415;49.905733;;;0;
+073395006042;way/930782299;Selztalschule | Selztalschule Nieder-Olm, Schule mit dem Förderschwerpunkt Lernen;8.200592;49.901738;;;0;
+073395006047;way/930931302;Grundschule Ober-Olm;8.189345;49.938449;Schulstraße;4;1;Ober-Olm
+073395006057;way/705675576;Grundschule Stadecken-Elsheim;8.129079;49.911962;;;1;
+073395006067;way/26477229;Grundschule Zornheim;8.223627;49.885710;;;1;
+073395007012;way/788696695;Berufsbildende Schule Agrarwirtschaft Oppenheim;8.349993;49.845013;;;0;
+073395007012;way/394808977;Falkenberg Grundschule Dienheim;8.355250;49.842429;;;1;
+073395007013;way/817247509;Grundschule am Gartenfeld;8.261327;49.794152;Gartenfeldstraße;17;1;Dolgesheim
+073395007024;way/587323109;Carl-Küstner-Grundschule;8.340914;49.795221;;;1;
+073395007025;node/4397073220;Grundschule Am Selzbogen;8.246389;49.861377;;;1;
+073395007037;way/294516435;Grundschule Mommenheim;8.268377;49.882639;;;1;
+073395007043;way/12745651;Carl Zuckmayer Realschule plus und Fachoberschule Nierstein;8.334977;49.870392;;;0;
+073395007043;way/12745117;Grundschule Nierstein;8.340775;49.870532;;;1;
+073395007049;way/234393005;"Grundschule ""Am Gautor""";8.353244;49.851909;;;1;
+073395007049;way/91647018;Gymnasium zu St. Katherinen;8.362723;49.857343;An der Festwiese;2;0;Oppenheim
+073395007049;way/153185457;IGS An den Rheinauen | Integrierte Gesamtschule An den Rheinauen | An den Rheinauen;8.368765;49.852436;Am Stadtbad;20;0;Oppenheim
+073395007049;way/388769238;Landskronschule Oppenheim;8.369807;49.851516;;;0;
+073395007060;way/1230780528;Grundschule am Goldbach;8.233197;49.840451;;;1;
+073395008056;way/1069107797;Elisabethenschule Sprendlingen;7.995327;49.861352;;;0;
+073395008056;way/1069364318;Grundschule Sprendlingen;7.984084;49.860803;Schulstraße;44;1;Sprendlingen
+073395008056;way/1069107312;Integrierte Gesamtschule Gerhard Ertl | IGS Gerhard Ertl | Regionale Schule Sprendlingen;7.991387;49.864001;Am Weiher;1;0;Sprendlingen
+073405001002;way/1054294573;Grundschule St. Georg;7.830398;49.132230;;;1;
+073405001004;way/214870022;Grundschule Dahn;7.787536;49.152813;Geschwister-Scholl-Straße;4;1;Dahn
+073405001004;relation/4641567;Schulzentrum Dahn;7.788787;49.152618;Schloßstraße;19;0;Dahn
+073405001011;way/1037880135;Grundschule Sauertal;7.713084;49.085258;;;1;
+073405001501;way/1110732145;Felsland-Grundschule;7.798175;49.108592;;;1;
+073405002014;way/398052167;Grundschule Hauenstein | Marienschule;7.850178;49.192308;Marienstraße;10;1;Hauenstein
+073405002014;way/1037879034;Wasgauschule;7.852183;49.197030;;;0;
+073405002020;way/1232487569;Grundschule Hinterweidenthal;7.758710;49.195867;;;1;
+073405003028;way/619282850;Heinrich-Weber-Schule;7.653459;49.170427;;;0;
+073405003053;way/144784503;Konrad-Adenauer-Schule;7.557457;49.157147;Rehbergstraße;17;0;Vinningen
+073405003205;way/318694879;Grundschule Bottenbach;7.497437;49.180022;Schulstraße;15;1;Bottenbach
+073405004003;way/1097056895;Grundschule Clausen;7.677434;49.260732;;;1;
+073405004007;way/1097056559;Grundschule Donsieders;7.637160;49.265527;;;1;
+073405004027;way/1096800445;Grundschule Leimen;7.768580;49.272422;;;1;
+073405004031;way/1096801196;Grundschule Merzalben;7.732478;49.246018;;;1;
+073405004032;way/275010127;Schillerschule Münchweiler;7.705823;49.216726;;;0;
+073405004038;way/404748109;Berufsbildende Schule Rodalben;7.646744;49.246643;Gabelsberger Straße;6;0;Rodalben
+073405004038;way/1096802314;Mozartschule;7.639374;49.241351;;;0;
+073405004038;relation/6067477;Realschule plus Rodalben;7.645725;49.245827;Gabelsberger Straße;4;0;Rodalben
+073405006015;way/1560747791;Holzlandgrundschule;7.708822;49.314382;;;1;
+073405006054;way/1060053649;Daniel Theysohn Schule;7.649968;49.285326;;;0;
+073405006054;way/357731867;Grundschule Heidelsburg Waldfischbach-Burgalben;7.649693;49.283287;;;1;
+073405008201;way/400170072;Hieronymus-Bock-Grundschule;7.377087;49.201419;Mauschbacher Weg;1;1;Althornbach
+073405008203;way/941077715;Grundschule Bechhofen;7.406193;49.352817;Schulstraße;8;1;Bechhofen
+073405008206;way/1223400774;Grundschule;7.456653;49.245620;;;1;
+073405008206;way/1213228497;IGS Contwig;7.428383;49.253509;;;0;
+073405008207;way/1097057990;Grundschule Dellfeld;7.474938;49.232154;;;1;
+073405008211;way/1263587954;Hieronymus-Bock-Grundschule;7.372149;49.189201;;;1;
+073405008227;way/122628470;Carl-Orff-Grundschule Wiesbach;7.459305;49.336717;Schulstraße;38;1;Wiesbach
+073405009051;way/95609690;Grundschule;7.583608;49.265091;;;1;
+073405009051;way/95609933;IGS;7.579204;49.257335;Schulstraße;2;0;Thaleischweiler-Fröschen
+073405009055;way/425607941;Grundschule;7.606343;49.334417;Hauptstraße;8;1;Weselberg
+073405009222;way/1063088753;Grundschule Rieschweiler-Mühlbach;7.500979;49.246774;;;1;
+073405009224;way/1259797396;Grundschule Wallhalben;7.522557;49.314894;;;1;

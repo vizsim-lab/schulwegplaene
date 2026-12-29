@@ -68,12 +68,13 @@
   ags: "07338025"
   name: Schifferstadt
   lage: [8.3761, 49.3861]
-  zugang: einzeln
+  zugang: plaene_online
+  umfang: 3
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.schifferstadt.de/bilder/pdf/schulen/
   hinweis: >-
-    Bisher nur ein Plan gefunden.
+    Pläne für beide Grundschulen und das Schulzentrum, von 2022.
 
 - code: bad_neuenahr_ahrweiler
   ags: "07131007"
@@ -111,3 +112,27 @@
   basis: https://www.boehl-iggelheim.de/leben-in-boehl-iggelheim/kinder-jugend/schulen/
   hinweis: >-
     Ein Bild je Grundschule.
+
+- code: vg_offenbach_queich
+  ags: "073375007"
+  name: Verbandsgemeinde Offenbach an der Queich
+  lage: [8.1901, 49.1940]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.offenbach-queich.de/rathaus/aktuelles/aktuelles/2020/september/sicherer-schulweg-in-bornheim/
+  hinweis: >-
+    Bisher nur eine Skizze für einen Weg in Bornheim.
+
+- code: speyer
+  ags: "07318000"
+  name: Speyer
+  lage: [8.4366, 49.3162]
+  zugang: plaene_online
+  umfang: 4
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.speyer.de/de/bildung/schulen/grundschulen/
+  hinweis: >-
+    Ein Plan je Schule, Woogbach- und Burgfeldschule haben einen gemeinsamen.

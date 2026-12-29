@@ -1,7 +1,0 @@
-osm;namen;lon;lat;strasse;nummer;grundschule;ort
-node/12609592881;Grundschule Waldhausen;9.634332;48.786870;;;1;
-way/32003602;Gymnasium Friedrich II.;9.697899;48.801395;Auf dem Schäfersfeld;4;0;Lorch
-way/89885318;Nebengebäude Gymnasium Friedrich II., Schäfersfeldschule;9.696709;48.800872;Auf dem Schäfersfeld;2;0;Lorch
-way/1110545024;Schulzentrum Schäfersfeld;9.698311;48.800928;;;0;
-way/32003603;Schäfersfeldschule, Realschule;9.697699;48.800558;Auf dem Schäfersfeld;1;0;Lorch
-relation/2888951;Stauferschule;9.693023;48.795861;Schießhausstraße;39;0;

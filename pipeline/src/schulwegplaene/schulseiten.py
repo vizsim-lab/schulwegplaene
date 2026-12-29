@@ -36,6 +36,7 @@ from schulwegplaene.suche import (
     DATEI,
     PLAN,
     SCHULWEG,
+    SUCHWORT,
     Besuch,
     Ende,
     Seite,
@@ -44,12 +45,15 @@ from schulwegplaene.suche import (
     _json,
     _links,
     _pfad,
+    brauchbar,
+    lies_liste,
     lies_seite,
     ohne_namen,
+    ohne_suchwort,
     suchadresse,
     varianten,
 )
-from schulwegplaene.verorten import hole_gemeinden
+from schulwegplaene.verorten import alle_schulen, gemeindeschluessel
 
 HOECHSTENS = 9
 SITEMAPS = 3
@@ -111,7 +115,7 @@ def schulen(text: str, ohne: Iterable[str] = ()) -> list[Schule]:
 
 def rang(url: str, text: str = "") -> int | None:
     """0: nennt einen Schulwegplan, 1: nennt den Schulweg, None: nichts davon."""
-    beides = f"{urllib.parse.unquote_plus(url)} {text}"
+    beides = f"{ohne_suchwort(url)} {text}"
     if PLAN.search(beides):
         return 0
     return 1 if SCHULWEG.search(beides) and not ADRESSE.search(beides) else None
@@ -234,8 +238,8 @@ def durchsuche(s: Schule, pause: float = 1.0) -> Fund:
         gefunden |= _neue(doc, r.url)
         wordpress = b"wp-content" in r.content
         if not genug():
-            suche = (urllib.parse.urljoin(r.url, "/?s=Schulwegplan") if wordpress
-                     else suchadresse(doc, r.url, "Schulwegplan"))
+            suche = (urllib.parse.urljoin(r.url, f"/?s={SUCHWORT}") if wordpress
+                     else suchadresse(doc, r.url, SUCHWORT))
             if suche:
                 try:
                     if (treffer := _dokument(b.hole(suche))) is not None:
@@ -274,6 +278,7 @@ def durchsuche(s: Schule, pause: float = 1.0) -> Fund:
             continue
         if seite.links or seite.text or rang(seite.url, seite.titel) == 0:
             f.seiten.append(seite)
+    f.seiten = [s for s in f.seiten if brauchbar(s)]
     if f.seiten:
         f.ergebnis = "treffer"
     return f
@@ -316,10 +321,12 @@ def lies_protokoll(pfade: Pfade) -> dict[str, dict]:
 
 def schreibe(pfade: Pfade, funde: list[Fund], ergaenze: bool = False) -> None:
     """Funde je Land ablegen, Protokoll fortschreiben. Mit `ergaenze` bleiben die Funde der Schulen
-    stehen, die in diesem Lauf nicht dran waren."""
+    stehen, die in diesem Lauf nicht dran waren, soweit sie noch durch die Filter kommen."""
     ordner = pfade.suche / "schulen"
     ordner.mkdir(parents=True, exist_ok=True)
     dran = {f.osm for f in funde}
+    protokoll = lies_protokoll(pfade)
+    protokoll |= {f.osm: {k: getattr(f, k) for k in PROTOKOLL} for f in funde}
     for land in {f.land for f in funde}:
         datei = ordner / f"{land}.json"
         alt = json.loads(datei.read_text("utf-8")) if ergaenze and datei.is_file() else []
@@ -327,12 +334,15 @@ def schreibe(pfade: Pfade, funde: list[Fund], ergaenze: bool = False) -> None:
         alle = [f for f in alt if f["osm"] not in dran] + neu
         datei.write_text(_json(sorted(alle, key=lambda f: f["osm"])), "utf-8")
     for datei in ordner.glob("*.json"):  # auch die der anderen Länder vom letzten Lauf
-        alle = json.loads(datei.read_text("utf-8"))
+        alle, leer = json.loads(datei.read_text("utf-8")), []
         for f in alle:
-            f["seiten"] = ohne_namen(f["seiten"])
-        datei.write_text(_json(alle), "utf-8")
-    protokoll = lies_protokoll(pfade)
-    protokoll |= {f.osm: {k: getattr(f, k) for k in PROTOKOLL} for f in funde}
+            seiten = [Seite(**s) for s in ohne_namen(f["seiten"])]
+            f["seiten"] = [asdict(s) for s in seiten if brauchbar(s)]
+            if not f["seiten"]:
+                leer.append(f["osm"])
+        datei.write_text(_json([f for f in alle if f["seiten"]]), "utf-8")
+        protokoll |= {osm: protokoll[osm] | {"ergebnis": "nichts"} for osm in leer
+                      if osm in protokoll}
     with (ordner / "protokoll.csv").open("w", encoding="utf-8", newline="") as aus:
         w = csv.DictWriter(aus, PROTOKOLL, delimiter=";", lineterminator="\n")
         w.writeheader()
@@ -354,10 +364,11 @@ def lies_gemeinden(pfade: Pfade) -> dict[str, tuple[str, str]]:
 
 
 def gemeinden(pfade: Pfade) -> tuple[int, int]:
-    """Fehlende Zuordnungen holen. (zugeordnet, offen)"""
-    da = lies_gemeinden(pfade)
-    funde = lies_funde(pfade)
-    da |= hole_gemeinden([(f["osm"], f["lon"], f["lat"]) for f in funde if f["osm"] not in da])
+    """In welcher Gemeinde liegen die Schulen mit Fund? (zugeordnet, offen)"""
+    da, funde = lies_gemeinden(pfade), lies_funde(pfade)
+    namen = {z.ags: z.name for z in lies_liste(pfade)}
+    ags = {s.osm: gemeindeschluessel(s.ars) for s in alle_schulen(pfade)}
+    da |= {f["osm"]: (a, namen.get(a, "")) for f in funde if (a := ags.get(f["osm"]))}
     pfad = pfade.suche / "schulen" / "gemeinden.csv"
     with pfad.open("w", encoding="utf-8", newline="") as aus:
         w = csv.writer(aus, delimiter=";", lineterminator="\n")

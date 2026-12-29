@@ -1,7 +1,7 @@
 schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Anna-Magdalena-Bach-Schule;;12.368640;51.336295;name;1.00;way/333049094;Anna-Magdalena-Bach-Schule
 Lessingschule;;12.362606;51.341972;name;1.00;way/94433034;Grundschule Lessingschule
-Schule 5 im Stadtbezirk Mitte;;12.351011;51.347309;fest;1.00;way/169913373;Schule 5 (Grundschule)
+Schule 5 im Stadtbezirk Mitte;;12.351011;51.347309;fest;1.00;way/169913373;Schule 5 (Grundschule)
 Schule am Floßplatz;;12.372541;51.329470;name;1.00;way/191547153;Schule am Floßplatz
 Pablo-Neruda-Schule;;12.385055;51.325938;name;1.00;way/1261682481;Pablo-Neruda-Schule
 Schule am Addis-Abeba-Platz;;12.380334;51.333546;name;1.00;way/31977181;Schule am Addis-Abeba-Platz
@@ -21,7 +21,7 @@ Ernst-Pinkert-Schule;;12.414064;51.333536;name;1.00;way/237774936;Ernst-Pinkert-
 Christoph-Arnold-Schule;;12.487232;51.341093;name;1.00;way/336529804;Christoph-Arnold-Schule
 Schule Mölkau;;12.444449;51.329909;name;1.00;node/268252994;Grundschule Mölkau
 Wilhelm-Busch-Schule;;12.394497;51.335788;name;1.00;node/14157508042;Wilhelm-Busch-Schule - Grundschule der Stadt Leipzig
-August-Bebel-Schule;;12.399301;51.341858;name;1.00;way/335711849;August-Bebel-Schule Grundschule der Stadt Leipzig
+August-Bebel-Schule;;12.399300;51.341858;name;1.00;way/335711849;August-Bebel-Schule Grundschule der Stadt Leipzig
 Franz-Mehring-Schule;;12.425323;51.316557;name;1.00;way/134079588;Franz-Mehring-Schule Grundschule der Stadt Leipzig
 Fritz-Baumgarten-Schule;;12.402146;51.326805;name;1.00;way/134582692;Fritz-Baumgarten-Schule Grundschule der Stadt Leipzig
 Heinrich-Mann-Schule;;;;;0.40;;unsicher: Heinrich-Pestalozzi-Schule - Oberschule der Stadt Leipzig (node/14461656305)
@@ -38,7 +38,7 @@ Erich-Zeigner-Schule;;12.339657;51.329997;name;1.00;node/4443825646;Erich-Zeigne
 Fanny-Hensel-Schule;;12.339515;51.330411;name;1.00;node/4443825645;Fanny-Hensel-Schule - Grundschule der Stadt Leipzig
 Schule am Auwald;;12.345291;51.319714;name;1.00;way/1450107013;Schule am Auwald - Grundschule der Stadt Leipzig
 Schule Großzschocher;;12.325601;51.307828;name;1.00;way/1064125362;Schule Großzschocher - Grundschule der Stadt Leipzig
-Schule am Grünen Gleis;;12.322936;51.317544;name;1.00;way/1100662654;Schule am Grünen Gleis
+Schule am Grünen Gleis;;12.322936;51.317545;name;1.00;way/1100662654;Schule am Grünen Gleis
 60. Schule;;;;;0.00;;
 Joachim-Ringelnatz-Schule;;12.304143;51.319165;name;1.00;way/196356019;Joachim-Ringelnatz-Schule - Grundschule der Stadt Leipzig
 Friedrich-Fröbel-Schule;;12.288423;51.316220;name;1.00;way/321423277;Friedrich-Fröbel-Schule - Grundschule der Stadt Leipzig

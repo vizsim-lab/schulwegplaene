@@ -1,0 +1,918 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+150010000000;way/31784904;"Anhaltisches Berufsschulzentrum ""Hugo Junkers""";12.211796;51.825138;;;0;
+150010000000;way/37140737;"Anhaltisches Berufsschulzentrum ""Hugo Junkers"" | Berufschulzentrum | BSZ";12.212227;51.825715;Junkersstraße;30;0;Dessau-Roßlau
+150010000000;node/640125854;Berufliches Ausbildungs- und Vorbereitungs-Werk gGmbH Dessau;12.223007;51.829214;Junkersstraße;7;0;Dessau-Roßlau
+150010000000;node/640444481;Bildungszentrum Dessau gGmbH;12.222847;51.820988;Weststraße;5;0;Dessau-Roßlau
+150010000000;node/640125866;DVS Schweißtechnische Kursstätte Anhalt;12.222350;51.829678;Zeppelinstraße;7;0;Dessau-Roßlau
+150010000000;node/672165646;Evangelische Grundschule Dessau;12.244977;51.847378;Schillerstraße;37;1;Dessau-Roßlau
+150010000000;way/886745403;Freie Sekundarschule Dessau-Roßlau;12.246677;51.817584;;;0;
+150010000000;way/130582088;Ganztagsschule Zoberberg Dessau - Gemeinschaftsschule;12.188653;51.816072;Kastanienhof;14;0;Dessau-Roßlau
+150010000000;way/101290071;"Grundschule ""An der Heide"" Kochstedt";12.183851;51.800647;Winklerstraße;4;1;Dessau-Roßlau
+150010000000;node/620116440;"Grundschule ""Geschwister Scholl"" | Mauerschule";12.240121;51.827625;Mauerstraße;35;1;Dessau-Roßlau
+150010000000;node/282675834;"Grundschule ""Hugo Junkers"" Kühnau";12.192799;51.838398;Hauptstraße;200;1;Dessau-Roßlau
+150010000000;way/1051453522;Grundschule An der Heide;12.183600;51.801037;;;1;
+150010000000;way/907391502;Grundschule Friederikenschule;12.250787;51.837146;Friederikenstraße;23;1;Dessau-Roßlau
+150010000000;way/302298298;Grundschule Meinsdorf;12.250853;51.911928;Lindenstraße;10-12;1;Dessau-Roßlau
+150010000000;way/243712970;Grundschule Tempelhofer Straße;12.245863;51.795226;;;1;
+150010000000;node/399722248;Grundschule Ziebigk;12.215397;51.845152;Elballee;24;1;Dessau-Roßlau
+150010000000;way/750425985;Grundschule am Luisium;12.275909;51.844892;Wilhelm-Feuerherdt-Straße;7;1;Dessau-Roßlau
+150010000000;way/556827649;Gymnasium Philanthropinum;12.244056;51.832466;;;0;
+150010000000;node/1711837046;Institut Braune Freie Sekundarschule für Dessau-Roßlau;12.246801;51.817491;Wasserwerkstraße;19;0;Dessau-Roßlau
+150010000000;way/816622374;Kreuzbergschule;12.248391;51.811077;;;0;
+150010000000;way/93390903;Kreuzbergschule;12.248463;51.810811;;;0;
+150010000000;way/339603903;Liborius-Gymnasium | Liborius-Gymnasium Dessau;12.247836;51.838461;Rabestraße;19;0;
+150010000000;way/887300401;Pestalozzi Schule;12.248227;51.820147;Stenesche Straße;88;0;Dessau-Roßlau
+150010000000;way/1339687812;Regenbogenschule;12.253850;51.837636;Breite Straße;6/7;0;Dessau-Roßlau
+150010000000;way/1222624920;Sekundarschule am Schillerpark;12.250671;51.843947;Ringstraße;48;0;Dessau-Roßlau
+150010000000;way/98500745;VHS Dessau;12.234574;51.833682;;;0;
+150010000000;way/243350635;Walter-Gropius-Gymnasium;12.248322;51.802295;;;0;
+150020000000;way/185040248;Albrecht-Dürer-Grundschule;11.974492;51.499712;Albrecht-Dürer-Straße;8;1;Halle (Saale)
+150020000000;way/1443686660;Ausbildungszentrum für Gesundheitsfachberufe | ABZfG Universitätsklinikum Halle;11.977295;51.475411;Prof.-Friedrich-Hoffmann-Straße;1;0;Halle (Saale)
+150020000000;way/185987756;Berufsbildende Schulen Friedrich List (Haus 1) | Listschule;11.977852;51.480478;Charlottenstraße;15;0;Halle (Saale)
+150020000000;way/189332088;Berufsbildende Schulen Friedrich List (Haus 2) | Listschule;11.975090;51.479553;Waisenhausring;13;0;Halle (Saale)
+150020000000;relation/19515991;Berufsbildende Schulen Gutjahr | BbS Gutjahr;11.913177;51.480263;An der Schwimmhalle;3;0;Halle (Saale)
+150020000000;way/188726664;Berufsbildende Schulen III Johann Christoph von Dreyhaupt | BbS III J. C. v. Dreyhaupt;11.915515;51.471675;Harzgeroder Straße;63-65;0;Halle (Saale)
+150020000000;way/1303024912;Berufsbildende Schulen Saalekreis (Standort Carl Wentzel);11.997122;51.479382;Delitzscher Straße;45;0;Halle (Saale)
+150020000000;way/1302939453;Berufsbildende Schulen V für Gesundheit, Körperpflege und Sozialpädagogik (Hauptstandort);11.967231;51.492315;Klosterstraße;9;0;Halle (Saale)
+150020000000;way/164280141;Berufsbildende Schulen V für Gesundheit, Körperpflege und Sozialpädagogik (Standort Weidenplan) | Weidenplanschule;11.970098;51.487671;Anton-Wilhelm-Amo-Straße;21;0;Halle (Saale)
+150020000000;way/1319628853;Berufsschule DRK;11.893227;51.478858;;;0;
+150020000000;way/184116783;Bildungshaus Riesenklein;11.949269;51.505067;Hoher Weg;4;0;Halle (Saale)
+150020000000;way/199664171;Christian-Wolff-Gymnasium | CWG;11.930380;51.474886;Kastanienallee;1-2;0;Halle (Saale)
+150020000000;way/159078957;Christliche Akademie für Gesundheits- und Pflegeberufe;11.949971;51.502322;Riveufer;5;0;Halle (Saale)
+150020000000;node/1710871793;DRK und ASB Landesrettungsschule;11.897211;51.484130;;;0;
+150020000000;node/1672527014;Dr. P. Rahn & Partner;11.960878;51.524707;Hans-Dittmar-Straße;7b;0;Halle (Saale)
+150020000000;way/164756642;E.L.T. The English Language Trainers;11.967279;51.494653;Ludwig-Wucherer-Straße;41;0;Halle (Saale)
+150020000000;node/3778065257;EBG Halle;11.986480;51.470320;Gutenbergstraße;15;0;Halle (Saale)
+150020000000;way/492783129;Elisabeth-Gymnasium;11.968885;51.449832;Murmansker Straße;14;0;Halle (Saale)
+150020000000;way/1303875622;Erste Kreativitätsschule;11.925132;51.475865;Max-Liebermann-Straße;4;0;Halle (Saale)
+150020000000;way/1068601425;Evangelische Grundschule Halle;11.941796;51.492303;Erich-Neuß-Weg;11;1;Halle (Saale)
+150020000000;relation/13347835;Freie Grundschule Friedemann Bach;11.962401;51.488218;Jägerplatz;24;1;Halle (Saale)
+150020000000;way/190403249;Freie Grundschule Friedemann Bach;11.962401;51.488218;Jägerplatz;24;1;Halle (Saale)
+150020000000;way/186624452;Freie Waldorfschule Halle;11.966587;51.429529;Gutsstraße;4;0;Halle (Saale)
+150020000000;way/1245600250;Friedenschule;11.980913;51.430535;Karl-Pilger-Straße;4;0;Halle (Saale)
+150020000000;way/1120909444;Förderschule Astrid Lindgren;11.960758;51.439894;August-Lamprecht-Straße;15;0;Halle (Saale)
+150020000000;way/1425592585;Förderschule Janusz Korczak;11.970931;51.441188;Roßlauer Straße;13;0;Halle (Saale)
+150020000000;way/171039409;Förderschule Pestalozzi | Pestalozzischule Halle;11.957542;51.466874;Vor dem Hamstertor;12;0;Halle (Saale)
+150020000000;way/32677645;Förderschule für Lernbehinderte Comeniusschule;11.995598;51.482730;Freiimfelder Straße;88;0;Halle (Saale)
+150020000000;way/1098639327;Gemeinschafts- und Abendsekundarschule August Hermann Francke;11.973632;51.477029;Franckeplatz;49;0;Halle (Saale)
+150020000000;way/178706640;Gemeinschaftsschule Heinrich Heine;11.905343;51.481471;Hemingwaystraße;1;0;Halle (Saale)
+150020000000;way/1319627064;Gemeinschaftsschule Kastanienallee;11.927753;51.474935;Kastanienallee;8;0;Halle (Saale)
+150020000000;relation/13353577;Georg-Cantor-Gymnasium;11.965709;51.473420;Torstraße;13;0;Halle (Saale)
+150020000000;way/1500315674;Georg-Cantor-Gymnasium;11.965729;51.473433;Torstraße;;0;Halle (Saale)
+150020000000;way/54033279;Georg-Cantor-Gymnasium;11.965696;51.473395;Torstraße;13;0;Halle (Saale)
+150020000000;way/40565302;"Gesamtschule ""Ulrich von Hutten""";11.988001;51.464655;Roßbachstraße;78;0;Halle (Saale)
+150020000000;way/183846528;Giebichenstein-Gymnasium Thomas Müntzer | Thomas-Müntzer-Gymnasium;11.958900;51.500887;Friedenstraße;33;0;Halle (Saale)
+150020000000;way/118159762;"Grundschule ""Hans Christian Andersen""";11.962362;51.514567;;;1;
+150020000000;way/1302690049;Grundschule Am Heiderand;11.920436;51.486017;Carl-Schorlemmer-Ring;66;1;Halle (Saale)
+150020000000;way/338595763;Grundschule Am Ludwigsfeld;11.964568;51.470142;Wörmlitzer Straße;93;1;Halle (Saale)
+150020000000;way/97011310;Grundschule Auenschule;11.980298;51.451382;Theodor-Neubauer-Straße;14;1;Halle (Saale)
+150020000000;way/189322227;Grundschule August Hermann Francke;11.972530;51.477310;Franckeplatz;1;1;Halle (Saale)
+150020000000;way/253584112;Grundschule Büschdorf;12.031043;51.478301;Käthe-Kollwitz-Straße;2;1;Halle (Saale)
+150020000000;way/187379880;Grundschule Diemitz / Freiimfelde;12.006573;51.490340;Apoldaer Straße;20;1;Halle (Saale)
+150020000000;way/189479243;Grundschule Diesterweg;11.954699;51.456946;;;1;
+150020000000;way/1446692599;Grundschule Dölau;11.883357;51.510436;;;1;
+150020000000;way/39092959;Grundschule Frohe Zukunft;11.995744;51.509749;Dessauer Straße;152;1;Halle (Saale)
+150020000000;way/94873896;Grundschule Glaucha;11.967249;51.476598;Heinrich-Pera-Straße;13;1;Halle (Saale)
+150020000000;way/185040862;Grundschule Gotthold Ephraim Lessing;11.978245;51.495923;Schleiermacherstraße;30b;1;Halle (Saale)
+150020000000;way/1120909440;Grundschule Hanoier Straße;11.960089;51.438334;Hanoier Straße;1;1;Halle (Saale)
+150020000000;way/39301773;Grundschule Heideschule;11.913811;51.517640;;;1;
+150020000000;way/185230743;Grundschule Johannesschule;11.973204;51.469853;Liebenauer Straße;151/152;1;
+150020000000;relation/14657309;Grundschule Karl Friedrich Friesen;11.982048;51.486825;Friesenstraße;33;1;Halle (Saale)
+150020000000;way/199664169;Grundschule Kastanienallee;11.928044;51.474350;Kastanienallee;7;1;Halle (Saale)
+150020000000;relation/13345661;Grundschule Neumarkt;11.963600;51.491666;Hermannstraße;;1;Halle (Saale)
+150020000000;way/61063532;Grundschule Neumarkt;11.963600;51.491666;Hermannstraße;32;1;Halle (Saale)
+150020000000;way/302626315;Grundschule Nietleben;11.903260;51.485994;Waidmannsweg;53;1;Halle (Saale)
+150020000000;way/203016117;Grundschule Otfried Preußler | Grundschule Wolfgang Borchert;11.909440;51.475428;Wolfgang-Borchert-Straße;42;1;Halle (Saale)
+150020000000;way/1133924878;Grundschule Radewell;11.996917;51.423152;Regensburger Straße;35;1;Halle (Saale)
+150020000000;way/1299835153;Grundschule Rosa Luxemburg;11.938513;51.477002;Haflingerstraße;13;1;Halle (Saale)
+150020000000;way/1425592584;Grundschule Silberwald;11.971754;51.441275;Roßlauer Straße;14;1;Halle (Saale)
+150020000000;way/1303575840;Grundschule Silberwald (Ausweichstandort);11.989801;51.452501;Ottostraße;25;1;Halle (Saale)
+150020000000;way/473567725;Grundschule Südstadt;11.953468;51.451591;Rigaer Straße;1 b;1;Halle (Saale)
+150020000000;way/188593233;Grundschule Ulrich von Hutten;11.973022;51.462279;Huttenstraße;40;1;Halle (Saale)
+150020000000;way/1303109098;Grundschule Wittekind;11.958658;51.500489;Friedenstraße;37;1;Halle (Saale)
+150020000000;way/1300188846;Grundschule am Kirchteich;11.928148;51.469545;Telemannstraße;5;1;Halle (Saale)
+150020000000;way/189506500;Gymnasium Südstadt;11.949254;51.456635;;;0;
+150020000000;way/83526290;"Handwerkerhof Halle (Saale) Haus 1 / Gesamtschule ""Ulrich von Hutten""";11.991701;51.468873;;;0;Halle (Saale)
+150020000000;relation/14647269;Hans-Dietrich-Genscher-Gymnasium;11.980469;51.486750;;;0;
+150020000000;way/809163451;Integrierte Gesamtschule Am Planetarium;11.957876;51.479086;Holzplatz;4;0;Halle (Saale)
+150020000000;way/119276164;Integrierte Gesamtschule Halle Am Steintor;11.973879;51.488017;Adam-Kuckhoff-Straße;37;0;Halle (Saale)
+150020000000;way/87341668;Kindersingakademie der Stadt Halle (Saale);11.968682;51.436074;Silbertalerstraße;5;0;Halle (Saale)
+150020000000;way/1049160105;Konservatorium Georg Friedrich Händel | Musikschule der Stadt Halle (Saale);11.978227;51.492290;Lessingstraße;13;0;Halle (Saale)
+150020000000;way/87440057;Kooperative Gesamtschule Wilhelm von Humboldt;11.933706;51.485590;Lilienstraße;19;0;Halle (Saale)
+150020000000;way/1313372003;Kröllwitz-Grundschule;11.952135;51.506543;An der Petruskirche;29;1;Halle (Saale)
+150020000000;way/87440061;LILIEN-Grundschule;11.933016;51.485761;Lilienstraße;23;1;Halle (Saale)
+150020000000;way/188591193;"Landesbildungszentrum für Hörgeschädigte ""Albert Klotz""";11.971022;51.449307;;;0;
+150020000000;way/188590816;Landesbildungszentrum für Körperbehinderte;11.966326;51.450105;Murmansker Straße;16;0;Halle (Saale)
+150020000000;way/1098639307;Latina August Hermann Francke;11.972968;51.475649;Franckeplatz;1;0;Halle (Saale)
+150020000000;way/1302690050;Lernzentrum Halle-Neustadt;11.921515;51.485795;Carl-Schorlemmer-Ring;62/64;0;Halle (Saale)
+150020000000;way/203322064;Lyonel-Feininger-Gymnasium;11.967091;51.481272;;;0;
+150020000000;way/189479754;Marguerite Friedlaender Gesamtschule;11.951250;51.451933;Ingolstädter Straße;33;0;Halle (Saale)
+150020000000;way/304682708;Montessori-Schule Halle | Reformschule Maria Montessori;11.974743;51.478034;Franckeplatz;19;0;Halle (Saale)
+150020000000;way/99918685;Saaleschule für (H)alle;11.960619;51.522091;Hans-Dittmar-Straße;9;0;Halle (Saale)
+150020000000;way/1300188845;Salzmann-Schule | Christian-Gotthilf-Salzmann-Schule für Ausgleichsklassen;11.928155;51.469837;Ernst-Hermann-Meyer-Straße;60;0;Halle (Saale)
+150020000000;way/190380421;Schule am Lebensbaum;11.945919;51.452623;Hildesheimer Straße;28 a;0;Halle (Saale)
+150020000000;way/1274922340;Schule des Lebens Helen Keller;11.929012;51.478174;Ernst-Barlach-Ring;37;0;Halle (Saale)
+150020000000;way/1300931809;Schule des Zweiten Bildungsweges;11.912541;51.480106;Nietlebener Straße;4;0;Halle (Saale)
+150020000000;node/5643707821;Schülernachhilfe;11.964615;51.473562;Torstraße;16;0;Halle (Saale)
+150020000000;way/30185989;Sekundarschule Am Fliederweg;11.963589;51.454793;Budapester Straße;5;0;Halle (Saale)
+150020000000;way/253020671;Sekundarschule Halle-Süd;11.979859;51.429786;Kurt-Wüsteneck-Straße;21;0;Halle (Saale)
+150020000000;way/27955074;Sekundarschule Johann Christian Reil;11.964394;51.497835;Ernst-Schneller-Straße;1;0;Halle (Saale)
+150020000000;way/47124955;Sportschulen Halle;11.968088;51.461697;Amselweg;49;0;Halle (Saale)
+150020000000;way/1303358504;Sprachheilschule Halle;11.970967;51.438064;Zeitzer Straße;10;0;Halle (Saale)
+150020000000;way/492783130;St. Franziskus-Grundschule;11.968850;51.451411;Murmansker Straße;13;1;Halle (Saale)
+150020000000;way/492783128;St. Mauritius-Sekundarschule;11.966878;51.449330;Jamboler Straße;1;0;Halle (Saale)
+150020000000;node/6173451522;TÜV Rheinland Akademie;11.988659;51.453946;;;0;
+150030000000;way/26979396;Albert-Einstein-Gymnasium;11.596223;52.154688;;;0;
+150030000000;node/5183068947;Anne-Frank-Schule;11.615914;52.140300;Albert-Vater-Straße;72;0;Magdeburg
+150030000000;way/38162013;Ausbildungszentrum für Gesundheitberufe des Universitätsklinikums;11.617276;52.111403;Emanuel-Larisch-Weg;17-19;0;Magdeburg
+150030000000;way/732611742;"BbS I ""Eike von Repgow""";11.611321;52.140720;;;0;
+150030000000;way/770612521;"Berufsbildende Schulen ""Otto von Guericke"" Magdeburg";11.637182;52.138230;;;0;
+150030000000;way/30303728;"Berufsbildende Schulen IV ""Dr. Otto Schlein""";11.677453;52.060019;Alt Westerhüsen;51-52;0;Magdeburg
+150030000000;way/908329057;Berufsbildende Schulen “Hermann Beims” - Standort Bodestraße;11.599406;52.100795;;;0;
+150030000000;way/908329060;Berufsbildende Schulen “Hermann Beims” - Standort Salzmannstraße;11.604893;52.108284;;;0;
+150030000000;way/39209928;Bildungswerk der Wirtschaft Sachsen-Anhalt;11.667599;52.132699;Tessenowstraße;4;0;Magdeburg
+150030000000;node/2209978011;Cashflow-Club Magdeburg;11.562874;52.155515;Helmstedter Chaussee;39a;0;
+150030000000;relation/1588050;"Comeniusschule | Bettina-von-Arnim-Gymnasium | POS ""Karl Wagner""";11.621022;52.157503;Kritzmannstraße;2;0;Magdeburg
+150030000000;node/5852155786;Domgrundschule;11.631701;52.127764;;;1;
+150030000000;way/31109469;Domgymnasium;11.632098;52.122621;Hegelstraße;5;0;Magdeburg
+150030000000;way/935032612;Dreisprachige Internationale Grundschule;11.650049;52.144865;Peter-Paul-Straße;34;1;Magdeburg
+150030000000;way/637772981;Editha-Gymnasium;11.623444;52.144141;Lorenzweg;81;0;Magdeburg
+150030000000;way/100189937;Erich-Kästner-Schule;11.638804;52.106798;;;0;
+150030000000;node/440825847;Euro-Schulen Magdeburg;11.616698;52.112681;;;0;
+150030000000;node/414759084;Evangelische Grundschule Magdeburg;11.615862;52.126680;Wilhelm-Külz-Straße;1;1;Magdeburg
+150030000000;way/37996056;Evangelische Sekundarschule Magdeburg;11.630859;52.105498;Freie Straße;17;0;Magdeburg
+150030000000;node/358412112;Freie Schule Magdeburg | Montessori Schule;11.599256;52.133204;Harsdorfer Straße;33;0;Magdeburg
+150030000000;way/750072158;Freie Waldorfschule;11.588003;52.112146;Kroatenwuhne;3;0;Magdeburg
+150030000000;way/765340037;"Förderschule ""Hand in Hand""";11.616154;52.105417;;;0;
+150030000000;way/26360677;Ganztagsgrundschule Lindenhof;11.617914;52.086727;Neptunweg;11;1;Magdeburg
+150030000000;way/923462433;"Gemeinschafts- / Ganztagssekundarschule ""Johann-Wolfgang-von-Goethe""";11.602053;52.115822;Helmstedter Straße;42;0;Magdeburg
+150030000000;node/355921874;"Gemeinschaftsschule ""Oskar Linke"" | Abendschule ""Oskar Linke"" | Polytechnische Oberschule ""Oskar Linke";11.581431;52.129832;Schmeilstraße;1;0;Magdeburg
+150030000000;node/1138212433;"Gemeinschaftsschule ""Thomas Mann""";11.653453;52.123980;Cracauer Straße;8-10;0;Magdeburg
+150030000000;way/37228324;Gemeinschaftsschule August Wilhelm Francke;11.609493;52.090284;Apollostraße;15;0;Magdeburg
+150030000000;way/957759982;Geschwister-Scholl-Gymnasium;11.608365;52.090259;Apollostraße;17-19;0;Magdeburg
+150030000000;way/1387074375;"Grundschule ""Am Fliederhof""";11.591082;52.153985;Hans-Grade-Straße;83;1;Magdeburg
+150030000000;way/542584723;"Grundschule ""Am Grenzweg""";11.583667;52.142678;;;1;
+150030000000;way/131669625;"Grundschule ""Am Hopfengarten""";11.625513;52.086585;Am Hopfengarten;6;1;Magdeburg
+150030000000;way/1351166497;"Grundschule ""Am Vogelgesang""";11.646306;52.166053;Am Vogelgesang;4;1;Magdeburg
+150030000000;way/391232202;"Grundschule ""An der Klosterwuhne""";11.636836;52.167551;;;1;
+150030000000;relation/4112399;"Grundschule ""Bertolt-Brecht-Straße""";11.623553;52.099662;Bertolt-Brecht-Straße;9;1;Magdeburg
+150030000000;way/295419980;"Grundschule ""Im Nordpark""";11.644448;52.144489;Am Weinhof;6;1;Magdeburg
+150030000000;way/935032609;"Grundschule ""Moldenstraße""";11.649861;52.145432;Moldenstraße;13;1;Magdeburg
+150030000000;way/1292349093;Grundschule Alt Olvenstedt;11.568656;52.155285;;;1;
+150030000000;node/469971646;Grundschule Am Brückfeld;11.665259;52.125730;;;1;
+150030000000;node/2402352922;Grundschule Am Glacis;11.616498;52.126926;Wilhelm-Külz-Straße;1;1;Magdeburg
+150030000000;way/256458970;Grundschule Am Kannenstieg;11.618439;52.171720;Pablo-Picasso-Straße;20;1;Magdeburg
+150030000000;way/747517335;Grundschule Am Pechauer Platz;11.671787;52.113649;Witzlebenstraße;1;1;
+150030000000;way/58297693;Grundschule Am Umfassungsweg;11.629759;52.156187;;;1;
+150030000000;relation/1378520;Grundschule An der Klosterwuhne;11.636571;52.167135;Pablo-Neruda-Straße;13;1;Magdeburg
+150030000000;way/80653122;Grundschule Annastraße;11.608221;52.131328;Annastraße;17;1;Magdeburg
+150030000000;way/100329309;Grundschule Buckau und Sekundarschule Heinrich Heine;11.640388;52.102068;;;1;
+150030000000;way/100519738;Grundschule Diesdorf;11.569571;52.129591;Großer Gang;1;1;Magdeburg
+150030000000;way/31898580;Grundschule Friedenshöhe;11.582421;52.105614;;;1;
+150030000000;way/52092415;Grundschule Hegelstraße;11.628926;52.118688;Hegelstraße;22;1;Magdeburg
+150030000000;relation/1588051;"Grundschule Kritzmannstraße | POS ""Hugo Launicke""";11.620631;52.158070;Kritzmannstraße;1;1;Magdeburg
+150030000000;way/120436662;Grundschule Leipziger Straße;11.621233;52.103641;Leipziger Straße;46;1;Magdeburg
+150030000000;way/149903122;Grundschule Nordwest;11.600058;52.150333;Hugo-Junkers-Allee;54b;1;Magdeburg
+150030000000;way/313673207;Grundschule Ottersleben;11.581059;52.086684;Richard-Dembny-Straße;41;1;Magdeburg
+150030000000;way/944226913;Grundschule Rothensee;11.665740;52.177532;Windmühlenstraße;30;1;Magdeburg
+150030000000;way/559142722;Grundschule Salbke;11.667460;52.075832;Friedhofstraße;2;1;Magdeburg
+150030000000;way/761425629;Grundschule St. Mechthild;11.645177;52.159120;Nachtweide;76;1;Magdeburg
+150030000000;node/5183092716;Grundschule Stadtfeld;11.615406;52.140458;Albert-Vater-Straße;72;1;Magdeburg
+150030000000;way/98670867;Grundschule Sudenburg | Wilhelm-Raabe-Gymnasium;11.598087;52.113801;;;1;
+150030000000;way/32013485;Grundschule Weitlingstraße;11.640166;52.134837;;;1;
+150030000000;way/484173049;Grundschule Westerhüsen;11.676934;52.063050;Zackmünder Straße;1;1;Magdeburg
+150030000000;way/152194101;Grundschule am Brückfeld & Sekundarschule Hans Schellheimer;11.665042;52.125551;;;1;
+150030000000;way/659363848;Grundschule am Westring | Am Westring;11.607627;52.122307;Wilhelm-Kobelt-Straße;30;1;Magdeburg
+150030000000;way/55013676;Hegel-Gymnasium;11.629865;52.117155;Geißlerstraße;4;0;Magdeburg
+150030000000;way/936505262;Hugo-Kükelhaus-Schule;11.606628;52.089962;Kosmonautenweg;1;0;Magdeburg
+150030000000;relation/1357254;Humboldt-Gymnasium;11.644460;52.161409;Nachtweide;68;0;Magdeburg
+150030000000;relation/15926945;IGS Willy Brandt | Integrierte Gesamtschule Willy Brandt;11.604490;52.126182;Westring;32;0;Magdeburg
+150030000000;way/391232203;"Integrierte Gesamtschule ""Regine Hildebrandt"" | IGS ""Regine Hildebrandt""";11.636318;52.169002;Pablo-Neruda-Straße;10;0;Magdeburg
+150030000000;way/1333254560;Internationales Stiftungsgymansium Magdeburg;11.644432;52.146625;;;0;
+150030000000;node/5649539718;Internationales Stiftungsgymnasium Magdeburg;11.644724;52.146967;Agnetenstraße;14;0;Magdeburg
+150030000000;node/2363221914;Katholische Erwachsenenbildung KEB;11.631899;52.125597;Breiter Weg;231;0;Magdeburg
+150030000000;node/2022180536;Kinderschauspielschule Magdeburg;11.595318;52.141612;Olvenstedter Chaussee;30;0;
+150030000000;node/12412285919;Landesrettungsschule der DRK- und ASB-Landesverbände Sachsen-Anhalt gGmbH;11.602215;52.122842;Liebknechtstraße;75 - 77;0;Magdeburg
+150030000000;node/289669897;"Leseschule Magdeburg GS ""Am Elbdamm""";11.653714;52.123579;Cracauer Straße;;0;Magdeburg
+150030000000;way/942673655;Makarenkoschule Magdeburg;11.591026;52.149952;Olvenstedter Scheid;43;0;Magdeburg
+150030000000;way/526402555;Montessori-Zentrum Magdeburg;11.598744;52.133360;Harsdorfer Straße;33;0;Magdeburg
+150030000000;way/1308109734;Neue Schule Magdeburg;11.644910;52.161752;Nachtweide;68;0;Magdeburg
+150030000000;way/93355697;Norbertusgymnasium;11.645166;52.158500;Nachtweide;77;0;Magdeburg
+150030000000;way/299024785;"Oskar Kämmer Schule ""Leben Lernen""";11.603032;52.122553;Liebknechtstraße;;0;Magdeburg
+150030000000;way/48560988;Oskar Kämmer Schule - Sekundarschule LebenLernen;11.602951;52.122491;Liebknechtstraße;73;0;Magdeburg
+150030000000;way/1452302480;Regenbogenschule;11.594363;52.154554;Hans-Grade-Straße;120;0;Magdeburg
+150030000000;way/898107783;Salzmannschule;11.607726;52.138711;Stormstraße;15;0;Magdeburg
+150030000000;way/556945109;"Schule ""Am Sternsee"" Förderschule für Körperbehinderte | Schule für Körperbehinderte 'Am Fermersleber Weg'";11.576010;52.147423;Roggengrund;34;0;Magdeburg
+150030000000;way/317418591;Schule am Wasserfall;11.657724;52.116310;;;0;
+150030000000;node/5699117394;Schule des zweiten Bildungsweges;11.630201;52.133274;Brandenburger Straße;8;0;Magdeburg
+150030000000;way/781750423;Sekundarschule Ernst Wille;11.572984;52.090876;Frankefelde;32;0;Magdeburg
+150030000000;node/469971649;Sekundarschule Hans Schellheimer;11.665734;52.125548;;;0;
+150030000000;way/961608356;Sekundarschule Wilhelm Weitling;11.581261;52.152562;;;0;
+150030000000;way/505048816;Sportgymnasium Magdeburg;11.664983;52.123239;Friedrich-Ebert-Straße;16;0;Magdeburg
+150030000000;way/91047272;Thomas-Müntzer-Schule;11.630547;52.155399;;;0;
+150030000000;way/182778098;Werner-von-Siemens-Gymnasium;11.654500;52.149278;Stendaler Straße;10;0;Magdeburg
+150810030030;way/249680781;Grundschule Arendsee;11.487080;52.879513;;;1;
+150810030030;way/335777021;Grundschule Fleetmark;11.383572;52.794890;;;1;
+150810030030;way/249680785;Sekundarschule Theodor Fontane;11.486212;52.879350;;;0;
+150810135135;way/104717107;Evangelische Grundschule Gardelegen;11.390231;52.529158;;;1;
+150810135135;way/1387072431;Förderschule Rosa Luxemburg;11.402695;52.529187;;;0;
+150810135135;way/1387072433;Geschwister-Scholl-Gymnasium;11.406443;52.522362;;;0;
+150810135135;way/1387072430;Goethe-Grundschule;11.390556;52.524824;Sandstraße;47;1;Gardelegen
+150810135135;way/498102540;Grundschule Mieste;11.214718;52.480569;Elsholzweg;11;1;Gardelegen
+150810135135;way/88055174;"Gymnasium ""Geschwister Scholl"" Gardelegen";11.407260;52.522646;;;0;
+150810135135;way/1387072435;Karl-Friedrich-Wilhelm-Wander-Grundschule Gardelegen;11.402239;52.523918;;;1;
+150810135135;way/1387072441;Karl-Marx-Sekundarschule;11.407679;52.530844;Straße der Opfer des Faschismus;27;0;Gardelegen
+150810135135;way/220136269;Kreismusikschule des Altmarkkreises Salzwedel - Außenstelle Gardelegen;11.390542;52.529098;;;0;
+150810135135;way/220039742;Kreisvolkshochschule;11.393224;52.524067;;;0;
+150810135135;way/1387072432;Otto-Reutter Grundschule;11.391532;52.527567;Nikolaistraße;12;1;Gardelegen
+150810135135;way/93383665;Sekundarschule Am Drömling;11.213154;52.480889;;;0;
+150810240240;way/247488804;"Grundschule ""Wilhelm Busch""";11.468858;52.746959;;;1;
+150810240240;way/1385258363;Grundschule Astrid Lindgren;11.388014;52.654147;;;1;
+150810240240;way/1385258369;Sekundarschule Johann Friedrich Danneil;11.387507;52.653141;;;0;
+150810280280;way/924845791;Grundschule Dr. Schultz-Lupitz;11.093320;52.586652;Lateiner Weg;1b;1;
+150810280280;way/32905338;Grundschule Jübar Außenstelle | Zinnbergschule;11.176483;52.627505;Straße der Jugend;4;1;
+150810280280;node/7592826412;Grundschule Theodor Hermann Rimpau;11.028055;52.566735;An der Schule;6;1;
+150810280280;way/337176968;Landwirtschaftliche Berufsschule;11.176889;52.628599;;;0;
+150810280280;way/32779653;Purnitzschule;11.176386;52.627963;Straße der Jugend;5;0;
+150810280280;way/32961537;"Sekundarschule ""Dr. Salvador Allende""";11.176052;52.626973;Straße der Jugend;2;0;
+150810455455;way/238287788;BBS Salzwedel;11.188003;52.835365;Käthe-Kollwitz-Straße;1;0;Salzwedel
+150810455455;way/383146065;Comenius Sekundarschule;11.150652;52.847139;Neutorstraße;26;0;Salzwedel
+150810455455;way/750590179;Evangelische Grundschule Stephan Praetorius;11.137989;52.856821;;;1;
+150810455455;way/518235381;Friedrich-Ludwig-Jahn-Gymnasium;11.156372;52.855969;Vor dem Lüchower Tor;2-4;0;Salzwedel
+150810455455;way/485552550;G. - E. Lessing Grundschule;11.163093;52.854951;Ernst-Thälmann-Straße;81;1;Salzwedel
+150810455455;way/87511346;Grundschule;11.258240;52.832705;Hans-Beimler-Straße;18;1;Salzwedel
+150810455455;way/712721165;Grundschule Henningen;10.961886;52.841992;Henningen;25d;1;Salzwedel
+150810455455;way/362044826;Jeetzeschule;11.153577;52.858667;;;0;
+150810455455;node/1712546972;Jenny-Marx-Grundschule;11.144751;52.854126;Südbockhorn;66-68;1;Salzwedel
+150810455455;way/505805730;Perver-Grundschule;11.165894;52.842974;;;1;
+150810455455;way/936591824;Pestalozzi-Schule;11.162720;52.847846;Amtsstraße;45;0;Salzwedel
+150810455455;way/936591823;Schule unterm Regenbogen;11.162638;52.846955;Amtsstraße;47;0;Salzwedel
+150810455455;node/520578685;Sekundarschule G.-E. Lessing;11.168961;52.845206;;;0;
+150810455455;node/7173697501;VHS Salzwedel | Kreisvolkshochschule des Altmarkkreises Salzwedel;11.149916;52.857459;;;0;
+150810455455;way/1456477938;VHS Salzwedel | Kreisvolkshochschule des Altmarkkreises Salzwedel;11.149925;52.857423;;;0;
+150815051026;way/662568264;Grundschule Apenburg;11.202566;52.711669;;;1;
+150815051045;relation/1302772;Grund- und Sekundarschule Beetzendorf;11.084249;52.699316;;;0;
+150815051045;way/928863451;Gymnasium Beetzendorf;11.095443;52.707175;;;0;
+150815051095;way/207778448;Sekundarschule Dähre;10.910333;52.799242;Bahnhofstraße;8;0;Dähre
+150815051105;way/435673907;Dr. Georg Schulze Grundschule;10.882512;52.746509;;;1;
+150815051225;node/1882355577;Grundschule Jübar;10.912797;52.689087;;;1;
+150815051290;node/9776823735;Grundschule Kuhfelde;11.108505;52.783622;;;1;
+150820005005;way/323408176;"Grundschule ""Elbe-Schule""";12.065577;51.851172;Straße des Friedens;2;1;Aken (Elbe)
+150820005005;node/1025584829;Sekundarschule;12.039988;51.855776;;;0;
+150820015015;way/104386267;Akademie für Pflegeberufe;12.302233;51.624419;Zörbiger Straße;35;0;Bitterfeld-Wolfen
+150820015015;way/104386270;Akademie für Pflegeberufe;12.302641;51.624492;Zörbiger Straße;33;0;Bitterfeld-Wolfen
+150820015015;way/1122077618;Akademie für Pflegeberufe;12.302394;51.624446;Zörbiger Straße;34;0;Bitterfeld-Wolfen
+150820015015;way/314449110;Bereich A;12.328535;51.619330;;;0;Bitterfeld-Wolfen
+150820015015;way/88308540;"Berufschulzentrum ""August von Parseval""";12.300889;51.625610;;;0;Bitterfeld-Wolfen
+150820015015;node/602500679;Bildungszentrum Bitterfeld-Wolfen e.V.;12.276405;51.656246;Saarstraße;6;0;Bitterfeld-Wolfen
+150820015015;node/4827982330;ESO Education Group;12.324664;51.622132;;;0;
+150820015015;way/345272662;Erich-Kästner-Schule;12.327945;51.634917;Hahnstückenweg;31;0;Bitterfeld-Wolfen
+150820015015;way/38209847;Erich-Weinert-Grundschule;12.256276;51.669124;;;1;
+150820015015;way/771660072;"Europagymnasium ""Walther Rathenau""";12.328327;51.619940;Saarstraße;15;0;Bitterfeld-Wolfen
+150820015015;relation/1321705;Grundschule Anhaltsiedlung;12.314112;51.638653;;;1;
+150820015015;way/1205505759;Grundschule Anhaltssiedlung;12.314269;51.638796;;;1;
+150820015015;node/310079784;Grundschule Holzweißig;12.308342;51.601210;;;1;
+150820015015;node/367377352;Grundschule Pestalozzi;12.325068;51.627570;;;1;
+150820015015;way/1125847726;Grundschule Steinfurth;12.268535;51.679830;Straße der Chemiearbeiter;1;1;Bitterfeld-Wolfen
+150820015015;way/1081259590;Grundschule „Geschwister Scholl“;12.301655;51.648431;Neue Straße;32;1;Bitterfeld-Wolfen
+150820015015;way/91751724;Haus I || Bereich B;12.329113;51.619387;;;0;Bitterfeld-Wolfen
+150820015015;way/29207971;Haus II || Bereich C-D;12.327863;51.619694;Saarstraße;15;0;Bitterfeld-Wolfen
+150820015015;way/29207973;Haus III || Bereich E;12.328432;51.620060;;;0;Bitterfeld-Wolfen
+150820015015;way/197168342;Heinrich-Heine-Gymnasium;12.247580;51.668289;;;0;
+150820015015;node/450153102;Kreisvolkshochschule;12.248114;51.667671;;;0;
+150820015015;node/12880783352;Kreisvolkshochschule Anhalt-Bitterfeld;12.323456;51.624497;;;0;
+150820015015;way/92346807;Kreisvolkshochschule Bitterfeld-Wolfen;12.323454;51.624498;Lindenstraße;12A;0;Bitterfeld-Wolfen
+150820015015;way/349882305;"Sekundarschule ""Erich-Weinert"" Wolfen";12.263801;51.662400;;;0;
+150820015015;node/367377353;Sekundarschule Helene-Lange;12.325614;51.627673;;;0;
+150820180180;way/390276798;Berufsbildende Schulen Anhalt-Bitterfeld Standort Köthen;11.978539;51.757482;Badeweg;4;0;Köthen (Anhalt)
+150820180180;way/119641306;Evangelische Grundschule;11.972064;51.753472;Stiftstraße;12;1;Köthen (Anhalt)
+150820180180;node/1653250086;Freie Schule Anhalt;11.983054;51.751233;Augustenstraße;1;0;Köthen (Anhalt)
+150820180180;way/130679729;"Förderschule (LB) ""Dr. Samuel Hahnemann""";11.951955;51.748832;Lelitzer Straße;27a;0;Köthen (Anhalt)
+150820180180;way/930352078;"Grundschule ""Johann Friedrich Naumann""";11.972524;51.751114;Schulstraße;1-3;1;Köthen (Anhalt)
+150820180180;way/131653923;"Grundschule ""Regenbogen""";11.953738;51.745011;;;1;
+150820180180;way/1124200134;Grundschule Wolfgang Ratke;11.976491;51.740705;Hugo-Junkers-Straße;19;1;Köthen (Anhalt)
+150820180180;way/110404629;Kastanienschule - Grundschule & Hort;11.987484;51.754176;Kastanienstraße;1B;1;Köthen (Anhalt)
+150820180180;node/1830473690;Kreisvolkshochschule Köthen;11.965638;51.747838;Siebenbrünnenpromenade;31;0;Köthen (Anhalt)
+150820180180;way/120424013;Ludwigsgymnasium;11.969476;51.752887;;;0;
+150820180180;node/7656246948;Regenbogenschule;11.954164;51.745029;Krähenbergstraße;10;0;Köthen (Anhalt)
+150820180180;node/7806525656;Schulförderverein der Angelika-Hartmann-Schule;11.965032;51.747868;Goethestraße;21;0;Köthen (Anhalt)
+150820180180;way/143290011;"Sekundarschule ""An der Rüsternbreite""";11.958079;51.742248;;;0;
+150820180180;way/390277858;"Sekundarschule ""Völkerfreundschaft""";11.978802;51.744516;;;0;
+150820180180;way/120783998;Sekundarschule „An der Rüsternbreite“;11.957874;51.742422;Geschwister-Scholl-Straße;1;0;Köthen (Anhalt)
+150820241241;way/1338286015;Bernsteinschule Friedersdorf;12.367253;51.646933;Kirchplatz;2;0;Muldestausee
+150820241241;way/1333720227;Gemeinschaftsschule Muldenstein;12.342671;51.670918;;;0;
+150820241241;way/938475927;"Grundschule ""Heideschule"" Gossa";12.441811;51.673817;Straße der Jugend;4;1;Muldestausee
+150820241241;node/977382505;Grundschule Pouch;12.401377;51.624544;;;1;
+150820241241;node/977382313;Grundschule Rösa;12.488336;51.614147;;;1;
+150820256256;way/1268436356;"Grundschule ""Alfred Wirth""";12.015933;51.797927;Lindenstraße;16;1;Osternienburger Land
+150820301301;way/398316655;Sekundarschule Raguhn;12.272797;51.711672;Gartenstraße;;0;
+150820340340;way/1047730943;Alte Ramsiner Schule;12.234123;51.611960;Gartenstraße;;0;Ramsin
+150820340340;way/31342360;"Grundschule ""Am Wäldchen""";12.274310;51.622748;;;1;
+150820340340;way/200512937;Grundschule Brehna;12.213477;51.556374;Pestalozzistraße;2;1;
+150820340340;way/1205450283;Grundschule Zscherndorf;12.269231;51.611332;;;1;
+150820340340;node/513781111;"Sekundarschule ""Adolph Diesterweg"" Roitzsch";12.259880;51.575531;Teichstraße;25;0;Sandersdorf-Brehna
+150820377377;way/552341491;"""Schule des Friedens"" Grundschule Görzig";11.999357;51.663946;Radegaster Straße;11a;1;Görzig
+150820377377;way/1531467467;"Grundschule ""Käthe Kollwitz""";12.126765;51.747138;;;1;
+150820377377;node/309595695;Grundschule Edderitz;11.933428;51.700305;;;1;
+150820377377;way/1315287238;Grundschule Radegast;12.089456;51.657653;Postring;2;1;Radegast
+150820377377;node/366916748;J. F. Walkhoff;11.885276;51.674432;;;0;
+150820430430;way/632090889;Ciervisti;12.091471;51.966800;;;0;
+150820430430;way/127966959;Evangelische Bartholomäischule;12.083757;51.963193;Schloßfreiheit;19;0;Zerbst/Anhalt
+150820430430;way/242613308;GS - Astrid Lindgren;12.076548;51.957005;Amtsmühlenweg;38;0;Zerbst/Anhalt
+150820430430;way/809281081;"Grundschule ""An der Nuthe""";11.937614;51.966776;;;1;
+150820430430;way/218492630;Grundschule an der Stadtmauer;12.078434;51.967962;;;1;
+150820430430;way/375153173;Gymnasium Francisceum Zerbst;12.088087;51.960636;Jeversche Straße;13;0;Zerbst/Anhalt
+150820430430;way/632094117;Gymnasium Francisceum Zerbst;12.091535;51.968815;Weinberg;1-3;0;Zerbst/Anhalt
+150820440440;way/194352270;Grundschule Zörbig;12.119649;51.626664;Kirchplatz;8;1;
+150820440440;way/177796582;Sekundarschule Zörbig;12.118897;51.626581;Grünstraße;5;0;
+150830040040;way/475681297;ECOLE - Internationale Grundschule Pierre Trudeau;11.622252;52.204306;Schulstraße;12;1;Barleben
+150830040040;way/477083897;ECOLE - Internationales Gymnasium Pierre Trudeau;11.622867;52.207928;Bahnhofstraße;27-29;0;Barleben
+150830040040;node/9484640267;Gemeinschaftsschule Barleben;11.616860;52.200290;Feldstraße;20;0;Barleben
+150830040040;node/9484640266;Grundschule Barleben;11.616897;52.200043;Feldstraße;20;1;Barleben
+150830270270;way/1035868545;Evangelische Sekundarschule Haldensleben;11.392143;52.280917;Waldring;111;0;Haldensleben
+150830270270;way/1035868544;Grundschule Erich Kästner;11.392936;52.280486;Waldring;112;1;Haldensleben
+150830270270;way/1038793555;Grundschule Gebrüder Alstein;11.415208;52.287482;Rottmeisterstraße;57;1;Haldensleben
+150830270270;way/194836621;Grundschule Otto Boye;11.407534;52.292523;Bülstringer Straße;25;1;Haldensleben
+150830270270;node/13299654546;Johann-Heinrich-Pestalozzi-Schule;11.406229;52.291175;Maschenpromenade;4;0;Haldensleben
+150830270270;way/1036516417;Johanne-Nathusius-Schule;11.372919;52.280377;Lüneburger Heerstraße;22;0;Haldensleben
+150830270270;way/1047183048;Ohre-Schule-Uthmöden;11.359877;52.349349;Bahnhofstraße;11;1;Haldensleben
+150830270270;way/292727672;Professor-Friedrich-Förster-Gymnasium | PFFG;11.412375;52.287409;Schulstraße;23;0;Haldensleben
+150830270270;way/1037704167;"Sekundarschule ""Marie Gerike""";11.411045;52.284790;Gerikestraße;26A;0;Haldensleben
+150830270270;way/1035484174;St. Hildegard-Grundschule;11.423273;52.266220;Dammühlenweg;14;1;Haldensleben
+150830298298;way/1021300710;Börde-Grundschule;11.477959;52.186199;Kirchstraße;5;1;Hohe Börde
+150830298298;way/863102461;Gemeinschaftsschule Wartbergschule;11.497883;52.136840;Goethestraße;15;0;Hohe Börde
+150830298298;way/1016542492;"Grundschule ""Am Mühlenberg""";11.497050;52.138760;Schillerstraße;24;1;Hohe Börde
+150830298298;way/1024918920;Grundschule An den Wellenbergen;11.344184;52.240675;Am Drei;11;1;Hohe Börde
+150830298298;way/1018306192;Grundschule “Am Wildpark”;11.481576;52.164601;Im Fuchstal;85;1;Hohe Börde
+150830390390;way/191579170;"Grundschule ""Astrid Lindgren""";11.537834;52.197088;Abendstraße;6;1;Niedere Börde
+150830390390;way/203289240;Grundschule Am Heiderand;11.572213;52.261482;Kommunikationsweg;11;1;Niedere Börde
+150830411411;relation/14356026;Freiherr-vom-Stein-Gymnasium Weferlingen;11.059060;52.318731;Geschwister-Scholl-Straße;2;0;Oebisfelde-Weferlingen
+150830411411;way/1080347001;Gemeinschaftsschule Drömlingschule Oebisfelde | Sekundarschule Oebisfelde;10.990423;52.431611;Ludwig-Jahn-Straße;7;0;Oebisfelde-Weferlingen
+150830411411;way/964944113;"Grundschule ""An der Aller"" Oebisfelde";10.989037;52.430242;Schulstraße;3;1;Oebisfelde-Weferlingen
+150830411411;way/964944111;"Grundschule ""Drömlingsfüchse"" Oebisfelde";10.988864;52.431781;Theodor-Müller-Straße;5;1;Oebisfelde-Weferlingen
+150830411411;way/260099540;Grundschule Rätzlingen;11.105681;52.403665;Bösdorfer Straße;13;1;Oebisfelde-Weferlingen
+150830411411;relation/14352883;Grundschule Weferlingen - Hauptgebäude;11.056331;52.316079;;;1;
+150830415415;way/296222732;Börde-Schule FÖS Klein Oschersleben;11.333126;52.009270;Alte Hauptstraße;1;0;Oschersleben
+150830415415;relation/12755009;Diesterweg-Grundschule;11.236274;52.037485;;;1;
+150830415415;node/8912140891;"Grundschule ""A.S. Puschkin""";11.232460;52.025908;Puschkinstraße;11;1;Oschersleben
+150830415415;node/8659453311;Grundschule Hadmersleben;11.306739;51.993756;Holzgasse;1;1;Oschersleben
+150830415415;way/944858587;Grundschule „Johann Wolfgang von Goethe“;11.220337;52.032598;Windthorststraße;13;1;Oschersleben
+150830415415;relation/12987893;Gymnasium Oschersleben;11.221185;52.026854;;;0;
+150830415415;way/90392346;Gymnasium Oschersleben Gebäude 1;11.223295;52.027928;Lindenstraße;2;0;Oschersleben
+150830415415;way/90392376;Gymnasium Oschersleben Gebäude 2;11.219391;52.025896;Bruchstraße;34;0;Oschersleben
+150830415415;way/932635014;Internatsschule Hadmersleben;11.293618;51.992675;Planstraße;36;0;Oschersleben
+150830415415;node/8912140892;"Sekundarschule ""A. S. Puschkin""";11.232457;52.026127;Puschkinstraße;11;0;Oschersleben
+150830415415;relation/12755010;Sekundarschule V;11.236343;52.038076;Diesterwegring;24;0;Oschersleben
+150830415415;way/965688101;St.-Martin-Grundschule;11.219446;52.027524;Alte Dorfstraße;18;1;Oschersleben
+150830490490;way/30913827;Ganztagssekundarschule Sülzetal;11.520701;52.032249;Halberstädter Straße;4;0;Sülzetal
+150830490490;way/154957796;Grundschule Altenweddingen;11.537716;51.998571;Bahrendorfer Weg;3;1;Sülzetal
+150830490490;way/986799340;Grundschule Langenweddingen;11.525029;52.032039;Kirchtor;6;1;Sülzetal
+150830490490;way/988085953;Grundschule Osterweddingen;11.582221;52.042645;Dodendorfer Straße;30;1;Sülzetal
+150830531531;way/977086335;Börde-Gymnasium Wanzleben;11.445791;52.057938;Raßbachplatz;4;0;Wanzleben-Börde
+150830531531;way/977976637;Gemeinschaftsschule Wanzleben;11.440797;52.060372;;;0;
+150830531531;way/87998390;"Grundschule ""An der Burg""";11.435059;52.061762;Lindenpromenade;28;1;Wanzleben-Börde
+150830531531;way/80445641;"Grundschule ""Ernst Sonntag""";11.295285;52.101943;Friedrich-Engels-Straße;10;1;Wanzleben-Börde
+150830531531;way/978991723;"Grundschule ""Friedrich von Matthisson""";11.505931;52.106509;Matthissonstraße;17A;1;Wanzleben-Börde
+150830531531;way/933553813;"Grundschule ""Martin Selber""";11.433827;52.093129;Martin-Selber-Straße;1;1;Wanzleben-Börde
+150830531531;way/980955714;Grundschule Zuckerdorf Klein Wanzleben;11.358788;52.068476;Mühlenstraße;19;1;Wanzleben-Börde
+150830565565;way/375227439;Adolph-Diesterweg-Grundschule;11.632059;52.247074;Triftstraße;7;1;Wolmirstedt
+150830565565;way/1039827888;"Ganztagsschule ""Johannes Gutenberg""";11.614248;52.249992;Meseberger Straße;32;0;Wolmirstedt
+150830565565;way/193170881;Gottfried Wilhelm Leibniz Gemeinschaftsschule;11.624035;52.247909;Gipfelstraße;17;0;Wolmirstedt
+150830565565;way/88836347;Kurfürst-Joachim-Friedrich-Gymnasium;11.612403;52.247885;Schwimmbadstraße;1;0;Wolmirstedt
+150830565565;way/1039829486;Sonderschule „Gerhard Schöne“;11.619835;52.249817;Samsweger Straße;10;0;Wolmirstedt
+150835051030;way/1075057594;Freie Um-Welt-Schule Angern;11.731522;52.361172;Am Weinberg;1B;1;Angern
+150835051120;way/981945763;Grundschule Burgstall;11.699353;52.413674;Alte Poststraße;25;1;Burgstall
+150835051130;way/255289822;"Grundschule ""Johann Heinrich Schulze""";11.598046;52.315794;Wiesenweg;1;1;Colbitz
+150835051440;way/1066663531;"Grundschule ""Werner Moritz""";11.766755;52.315134;Schulstraße;4;1;Rogätz
+150835051580;way/1065947724;"Ganztagsschule ""Werner Seelenbinder""";11.673810;52.287047;Friedensring;1;0;Zielitz
+150835052125;relation/14023994;Brüder-Grimm-Schule;11.301112;52.396812;;;0;
+150835052125;way/261290765;"Grundschule ""Am Wald""";11.190679;52.389854;Oebisfelder Straße;41;1;Calvörde
+150835052205;way/732512356;"Grundschule ""Beverspring""";11.223009;52.256772;Gartenstraße;8;1;Erxleben
+150835052205;way/1059860264;Grundschule Erxleben;11.242925;52.215914;Parkstraße;7;1;Erxleben
+150835052205;way/1059860268;"Sekundarschule ""Albert Niemann""";11.243378;52.216666;Parkstraße;5;0;Erxleben
+150835052230;way/262669010;Grundschule Flechtingen;11.245570;52.329362;Vor dem Tore;22;1;Flechtingen
+150835053190;way/863314352;Freie Grundschule Globus;11.216894;52.149220;Ernst-Thälmann-Straße;24;1;Eilsleben
+150835053190;way/238847943;Sekundarschule Eilsleben;11.202470;52.150376;Ummendorfer Straße;9;0;Eilsleben
+150835053275;way/1003156067;"Grundschule ""Am Ginkgo Patt""";11.048260;52.187655;Sommersdorfer Straße;3;1;Harbke
+150835053320;way/997009877;Grundschule Hötensleben;11.030917;52.118696;Barneberger Straße;19A;1;Hötensleben
+150835053505;node/8424820073;"Grundschule ""Burg Ummendorf""";11.182666;52.154952;Hinter der Burg;4;1;Ummendorf
+150835053535;way/240241305;Förderschule Miteinander;11.160746;52.181298;Bahnhofstraße;8A;0;Wefensleben
+150835054025;way/926025758;Grundschule Hamersleben;11.085448;52.060244;Malinshof;3;1;Am Großen Bruch
+150835054025;way/926865995;Schule am Mühlenberg;11.078725;52.061953;Am Mühlenberg;2;0;Am Großen Bruch
+150835054035;node/8626404157;"Grundschule ""Thomas Müntzer""";11.112241;52.092758;Bauernwinkel;23;1;
+150835054035;node/8626404158;"Sekundarschule ""Thomas Müntzer""";11.112344;52.092974;Bauernwinkel;23;0;
+150835054245;way/922773694;"Freie Grundschule ""Maria Montessori""";11.225804;51.981011;Kirchhof;1-2;1;
+150835054245;way/166476630;Friedrich-Hoffmann-Grundschule Gröningen;11.217583;51.933880;Goethepromenade;2;1;Gröningen
+150835054245;way/166616633;Rahn Education - Börde Campus;11.219149;51.933878;Goethepromenade;6;0;Gröningen
+150835054245;way/166476430;Sekundarschule Gröningen;11.218318;51.938095;Grabenstraße;14;0;Gröningen
+150835054245;way/166593988;Wirtschaftsakademie Dr. P. Rahn & Partner GmbH;11.218936;51.934431;Goethepromenade;6;0;Gröningen
+150835054355;way/191043543;"Grundschule ""Am Freikreuz"" Kroppenstedt";11.306609;51.940459;Dr.-Wilhelm-Külz-Straße;3-5;1;
+150840130130;node/6598403282;Grundschule Rehmsdorf;12.216848;51.062632;Schulstraße;21;1;Elsteraue
+150840130130;way/552384216;Grundschule Tröglitz;12.178131;51.057515;Mittelstraße;7;1;Elsteraue
+150840130130;way/545111948;Sekundarschule Elsteraue;12.191359;51.108271;Ostrauer Straße;7;0;Elsteraue
+150840235235;way/418928878;Grundschule Granschütz;12.053772;51.185124;Fröbelstraße;15;1;Hohenmölsen
+150840235235;node/5166546482;Pestalozischule Hohenmölsen;12.096781;51.158981;Clara-Zetkin-Straße;29;0;Hohenmölsen
+150840235235;way/966118667;"Sekundarschule ""Drei Türme""";12.107115;51.155752;Erich-Weinert-Straße;18;0;Hohenmölsen
+150840355355;way/313128498;Albert Schweitzer Sekundarschule;11.786154;51.150850;;;0;
+150840355355;way/881659591;Alexander-von-Humboldt-Schule;11.814671;51.151083;;;0;
+150840355355;node/5342325726;Arbeit&leben;11.809254;51.152137;Salzstraße;;0;Naumburg (Saale)
+150840355355;node/605265109;CELOOK;11.813256;51.148458;Friedensstraße;13;0;Naumburg (Saale)
+150840355355;way/140187759;Dom-Gymnasium;11.812420;51.156613;Thomas-Müntzer-Straße;22/23;0;Naumburg (Saale)
+150840355355;way/59528844;Dom-Gymnasium;11.812188;51.156294;;;0;
+150840355355;way/224903574;Domgymnasium;11.812130;51.155835;Thomas-Müntzer-Straße;22/23;0;Naumburg (Saale)
+150840355355;node/636131422;Ev. Domschule St. Martin;11.804448;51.155141;;;0;
+150840355355;node/14078712202;Freie Schule Jan Hus;11.803731;51.151546;Schulstraße;1;0;
+150840355355;way/391018147;Georgen-Schule;11.805576;51.156451;Wilhelm-Wagner-Straße;1;0;Naumburg (Saale)
+150840355355;way/1120258644;Grundschule Bergschule;11.715204;51.134390;;;1;
+150840355355;way/1091212019;Grundschule Max Klinger;11.773168;51.181058;;;1;
+150840355355;way/1164550185;Käthe Kruse;11.823780;51.149229;Carl-Broche-Straße;3;1;Naumburg (Saale)
+150840355355;node/5621423384;Landesschule Pforta;11.751786;51.142328;;;0;
+150840355355;way/884319430;Pestalozzischule;11.797741;51.150665;;;0;
+150840355355;node/1225094896;Salztorschule;11.804300;51.150851;Kramerplatz;13;0;
+150840355355;node/1333468803;Uta-Schule;11.819520;51.151903;Schönburger Straße;20;0;Naumburg (Saale)
+150840355355;way/1110361132;Uta-Schule;11.819394;51.152117;;;0;
+150840490490;way/288432612;"Grundschule ""Schule am Steinweg""";12.023863;51.119044;Steinweg;;1;Teuchern
+150840490490;way/288432613;Schule am Steinweg;12.023907;51.119252;Unterm Berge;38;0;Teuchern
+150840550550;way/296757797;Adam-Ries Grundschule Uichteritz;11.916981;51.208416;Markröhitzer Straße;33a;1;Weißenfels
+150840550550;way/420335175;Bergschule;11.979076;51.201824;;;0;
+150840550550;way/420043731;Beuditzschule;11.960836;51.200344;Beuditzstraße;41;0;Weißenfels
+150840550550;way/394105802;Euro-Akademie;11.964285;51.190532;Südring;129;0;Weißenfels
+150840550550;node/3872762905;Goethe Gymnasium;11.966346;51.199408;;;0;
+150840550550;way/219268544;Goethe-Gymnasium;11.967936;51.199392;Am Kloster;4;0;Weißenfels
+150840550550;way/420038741;Goethegymnasium;11.967801;51.199301;;;0;
+150840550550;way/420039820;Grundschule Albert Einstein;11.949600;51.200141;;;1;
+150840550550;way/978381151;Grundschule Großkorbetha;12.032912;51.262442;Friedensstraße;15;1;Weißenfels
+150840550550;way/198009742;Grundschule Leißling;11.907700;51.182674;Bahnhofstraße;7;1;Weißenfels
+150840550550;way/206321799;Grundschule Leißling;11.907411;51.182930;Bahnhofstraße;7;1;Weißenfels
+150840550550;node/9055300055;Grundschule Tagewerben-Reichardtswerben;11.952442;51.242343;An der Mühle;1;1;Weißenfels
+150840550550;way/1315390295;Grundschule Tagewerben-Reichardtswerben;11.952501;51.242421;An der Mühle;1;1;Weißenfels
+150840550550;way/254941655;PAS Großkorbetha;12.029148;51.261833;;;0;
+150840550550;way/431561163;Pestalozzi-Sonderschule;11.942417;51.200661;;;0;
+150840550550;node/2513996117;Schlossgartenschule;11.976887;51.198202;;;0;
+150840550550;way/1038227985;Ökoweg Schule;11.980751;51.193384;;;0;
+150840550550;way/179659085;Ökowegschule;11.980382;51.193557;Kugelbergring;31;0;Weißenfels
+150840590590;way/436248784;Berufsbildende Schulen Burgenlandkreis;12.123829;51.057045;Alte Werkstraße;1;0;Zeitz
+150840590590;way/435005212;"Förderschule für Geistigbehinderte ""Johann Traugott Weise""";12.150603;51.039490;Platanenweg;1a;0;Zeitz
+150840590590;way/435000160;Geschwister-Scholl-Gymnasium Haus 1;12.134974;51.046451;Humboldtstraße;7;0;Zeitz
+150840590590;way/435005211;Geschwister-Scholl-Gymnasium Haus 2;12.149437;51.039917;Käthe-Niederkirchner-Straße;56;0;Zeitz
+150840590590;node/2214943287;"Grundschule ""Schnaudertal"" Kayna";12.235156;50.993072;Kirchplatz;2;1;Zeitz
+150840590590;way/435019845;Grundschule Bergsiedlung;12.154721;51.036677;Platanenweg;32;1;Zeitz
+150840590590;way/399927577;Grundschule Elstervorstadt;12.130425;51.058961;Auf dem Schlagstück;11;1;Zeitz
+150840590590;node/6680051223;Grundschule Nonnewitz;12.124613;51.094431;Hauptstraße;16;1;Zeitz
+150840590590;way/436240310;Grundschule Stadtmitte / Sekundarschule III;12.141448;51.052891;Pestalozzistraße;5;1;Zeitz
+150840590590;way/435018884;Grundschule Zeitz-Ost / Evangelische Grundschule;12.155907;51.043424;Gustav-Mahler-Straße;14;1;Zeitz
+150840590590;way/399924284;Grundschule Zeitz-Rasberg;12.141906;51.038287;Karl-Marx-Straße;31;1;Zeitz
+150840590590;way/196886380;"Städtische Sekundarschule ""Am Schwanenteich""";12.129751;51.044759;Rasberger Straße;2;0;Zeitz
+150845051015;node/1765159477;Sekundarschule Bad Bibra;11.578331;51.201596;;;0;
+150845051125;way/579479987;Grundschule Eckartsberga;11.552357;51.119897;;;1;
+150845051133;way/383326972;Grundschule Saubach 1;11.525671;51.213235;;;1;
+150845052115;way/832231733;CJD Christophorusschule;12.030637;51.041521;Zeitzer Straße;3;0;Droyßig
+150845052115;way/1137146490;Grundschule Droyßig;12.027718;51.040460;Schulstraße;8b;1;Droyßig
+150845052115;way/831220741;Sekundarschule Droyßig;12.031669;51.038673;Friedensstraße;6;0;Droyßig
+150845052207;way/1116728710;Grundschule Droßdorf;12.125958;51.006863;Schulweg;23;1;Gutenborn
+150845053135;way/202405605;Friedrich-Ludwig-Jahn;11.771587;51.212700;Schützenstraße;24;0;Freyburg (Unstrut)
+150845053285;way/320699098;Burgenland-Gymnasium Laucha;11.668278;51.217613;Eckartsbergaer Straße;19;0;Laucha an der Unstrut
+150845053285;way/320699096;Grundschule Friedrich Bödecker;11.669228;51.218722;Eckartsbergaer Straße;17;1;Laucha an der Unstrut
+150845053360;way/279074880;Grundschule Nebra;11.587491;51.289435;;;1;
+150845054375;way/1130548624;Grundschule Osterfeld;11.933481;51.078402;Schloßberg;1;1;Osterfeld
+150850040040;way/202196123;Brinckmeier Grundschule;11.231898;51.719797;Allee;9;1;Ballenstedt
+150850040040;way/202213210;Friederiken Grundschule;11.237739;51.721629;;;1;
+150850040040;node/1221215874;Grundschule Rieder;11.169129;51.733399;;;1;
+150850040040;way/202196129;Wolterstorff-Gymnasium;11.224317;51.717485;Wolterstorffstraße;20;0;
+150850055055;way/65288705;"Europasekundarschule ""August Bebel""";10.952616;51.793727;Am Thie;1;0;Blankenburg (Harz)
+150850055055;way/1067673663;"Grundschule ""An der Teufelsmauer""";11.008029;51.772335;;;1;
+150850055055;way/237232113;"Grundschule ""An der Teufelsmauer""";11.008109;51.772364;Silberweg;2;1;Blankenburg (Harz)
+150850055055;way/318932324;Grundschule „Diesterweg“;10.907847;51.871525;;;1;
+150850055055;way/1150540229;"Gymnasium ""Am Thie"" | GAT";10.956499;51.795486;Friedensstraße;26;0;Blankenburg (Harz)
+150850055055;way/65279336;"Martin-Luther-Grundschule | POS ""Rudolf Claus""";10.958594;51.790777;Herzogstraße;3;1;Blankenburg (Harz)
+150850055055;relation/6784933;"Sekundarschuele ""August Bebel"" | Sekundarschule ""Heinrich Heine""";10.966262;51.789831;;;0;
+150850055055;way/188725462;Stabil Harz;10.959613;51.795703;Kuno-Rieke-Straße;9-11;0;Blankenburg (Harz)
+150850055055;way/188725463;Stabil Harz;10.959332;51.795859;Kuno-Rieke-Straße;9-11;0;Blankenburg (Harz)
+150850055055;way/188725464;Stabil Harz;10.959183;51.795754;Kuno-Rieke-Straße;9-11;0;Blankenburg (Harz)
+150850110110;node/2301795441;"Sekundarschule ""Ludwig Gleim""";11.345600;51.728468;;;0;
+150850135135;way/1313758943;"Berufsbildende Schulen ""Geschwister Scholl"" Halberstadt";10.961336;51.857343;;;0;
+150850135135;way/49153281;Berufsschule | Kurie;11.049171;51.896994;Domplatz;34;0;Halberstadt
+150850135135;node/701192008;DAA Halberstadt;11.057232;51.882569;Rudolf-Diesel-Straße;4;0;Halberstadt
+150850135135;way/240537215;Diesterweg-Grundschule;11.021538;51.910099;;;1;
+150850135135;way/1267100029;"Grundschule ""Miriam Lundner"" Halberstadt";11.045135;51.891334;;;1;
+150850135135;way/41122487;Grundschule Freiherr von Spiegel;11.066876;51.893607;;;1;
+150850135135;node/721177478;Grundschule Goethe;11.038032;51.903857;Wolfsburger Straße;17;1;Halberstadt
+150850135135;way/54385716;Grundschule Miriam Lundner;11.045065;51.891591;;;1;
+150850135135;way/163800770;Gymnasium Martineum;11.045937;51.897140;Johannesbrunnen;34;0;Halberstadt
+150850135135;way/660916932;Käthe Kollwitz Gymnasium;11.052681;51.887578;;;0;
+150850135135;way/44845927;Landesbildungszentrum für Hörgeschädigte;11.051094;51.881690;;;0;
+150850135135;node/13133972485;Oskar Kämmer Schule Pflegeschule Halberstadt;11.045644;51.894375;Westendorf;26;0;Halberstadt
+150850135135;way/1107199001;Reinhard-Lakomy-Schule-Halberstadt;11.067566;51.895035;;;0;
+150850135135;way/41122486;Spiegelschule;11.068260;51.893548;;;0;
+150850145145;way/38869771;Gemeinschaftsschule Harzgerode;11.141271;51.634940;;;0;
+150850145145;node/506247887;Grundschule;11.139987;51.639500;;;1;
+150850185185;node/5184768296;Grundschule Albert Klaus;10.885250;51.982796;;;1;
+150850185185;node/8708720540;Grundschule Schlanstedt;11.036921;52.012005;Schießwinkel;3;1;Huy
+150850190190;way/541621941;Evangelische Grundschule Ilsenburg;10.678320;51.866449;;;1;
+150850190190;way/22778193;Grundschule Prinzess Ilse;10.677404;51.866133;;;1;
+150850190190;way/1473298114;Kinderdschungel | Klassenzimmer im Wald;10.708713;51.842624;Darlingeröder Schulweg;2;0;Ilsenburg
+150850190190;node/12285372724;Marianne-Buggenhagen-Schule;10.722603;51.846338;Oehrenfelder Weg;25a;1;Ilsenburg
+150850190190;way/441973355;Paritätische Fachschule für Sozialwesen;10.715920;51.859061;Am Kamp;5;0;Ilsenburg
+150850190190;way/1569473059;Schulwald;10.708864;51.842439;Darlingeröder Schulweg;2;0;Ilsenburg
+150850190190;node/4255462455;Thomas-Mann-Grundschule;10.732525;51.846545;;;1;
+150850190190;way/891337838;Thomas-Mann-Grundschule;10.732770;51.846491;Darlingeröder Schulweg;;1;Ilsenburg
+150850227227;way/665434976;Albert-Schweitzer-Grundschule Stapelburg;10.657890;51.899525;;;1;
+150850227227;node/1758781441;"Grundschule Langeln ""Erich Kästner""";10.802160;51.909758;Heerstraße;13;1;Nordharz
+150850227227;way/661090189;Landschulheim Grovesmühle;10.714814;51.895227;;;0;
+150850228228;way/202637882;Berufsfachschule „Altenpflege“ und „Sozialassistenz“;10.793244;51.772627;Unter den Birken;2;0;Oberharz am Brocken
+150850228228;node/377712182;Grundschule Dr. Hermann Blumenau;10.850140;51.691004;Hagenstraße;4;1;Oberharz am Brocken
+150850228228;way/1191885753;Grundschule Paul Ernst;10.801841;51.770825;;;1;
+150850228228;way/335342060;Grundschulverband Paul Ernst;10.718720;51.669876;Bruno-Ellinger-Weg;4;1;Oberharz am Brocken
+150850228228;way/1193024690;Sekundarschule Bodfeld;10.794699;51.769929;Straße des Friedens;1;0;Oberharz am Brocken
+150850230230;way/1033524103;Fallsteingymnasium;10.713173;51.967793;;;0;
+150850230230;way/1164153034;Grundschule Bühne;10.639311;51.996398;Hoppenstedter Straße;25;1;Osterwieck
+150850230230;way/1594628138;Grundschule Sonnenklee;10.708498;51.968963;;;1;
+150850230230;way/1174888292;Grundschule „Aue-Fallstein“;10.780187;52.016676;Lindenstraße;9;1;Osterwieck
+150850235235;way/256364516;Berufsbildende Schule J. P. C. Mette;11.149273;51.795181;Bossestraße;3;0;Quedlinburg
+150850235235;way/72557468;Berufsbildende Schule J. P. C. Mette;11.151863;51.793350;Weyhestraße;1;0;Quedlinburg
+150850235235;way/186922824;Bosseschule;11.145272;51.791448;;;0;
+150850235235;way/356094000;Bosseschule;11.145237;51.791367;Schulstraße;1;0;Quedlinburg
+150850235235;way/263868393;David-Sachs-Schule;11.142074;51.785234;Neuer Weg;24b;0;Quedlinburg
+150850235235;way/244411019;Ernst-Bansi-Sekundarschule;11.149391;51.779033;Albert-Schweitzer-Straße;19;0;Quedlinburg
+150850235235;way/244411016;Grundschule Am Heinrichsplatz;11.150460;51.781126;Heinrichstraße;21;1;Quedlinburg
+150850235235;way/232234779;Grundschule Gernrode;11.131256;51.729652;Starenweg;18;1;Quedlinburg
+150850235235;way/364400055;Grundschule Süderstadt;11.147289;51.781891;Albert-Schweitzer-Straße;35;1;Quedlinburg
+150850235235;way/112384999;GutsMuths-Gymnasium (Haus Erxleben);11.156201;51.782137;August-Bebel-Ring;19;0;Quedlinburg
+150850235235;way/293929788;GutsMuths-Gymnasium (Konvent);11.150737;51.789098;Konvent;26a;0;Quedlinburg
+150850235235;way/74531576;Integrationsschule Am Kleers;11.158165;51.795121;Erlenstraße;16;0;Quedlinburg
+150850235235;node/2981669455;Kreismusikschule Quedlinburg;11.145517;51.787835;Heiligegeiststraße;8;0;Quedlinburg
+150850235235;way/258835399;Marktschule;11.140583;51.790694;Marktstraße;8a;0;Quedlinburg
+150850235235;way/264885329;Neustädter Grundschule;11.146616;51.790886;Weberstraße;6b;1;Quedlinburg
+150850235235;node/301353972;Sekundarschule Hagenberg;11.129033;51.729431;Starenweg;20;0;
+150850330330;relation/3154570;Europagymnasium Richard v. Weizsäcker;11.052056;51.750512;Erich-Weinert-Straße;34;0;Thale
+150850330330;way/83650269;Freie Ganztagsschule Neinstedt;11.083373;51.752624;Kramerringstraße;32;0;Thale
+150850330330;way/235881217;Freie Waldorfschule Thale;11.033721;51.749301;Steinbachstraße;6;0;Thale
+150850330330;way/218121654;Geschwister-Scholl-Grundschule;11.036964;51.753236;Uferstraße;14;1;Thale
+150850330330;node/470423454;Grundschule;11.055523;51.805396;;;1;
+150850330330;way/135519095;"Grundschule ""Auf den Höhen""";11.052996;51.749936;Erich-Weinert-Straße;36;1;Thale
+150850330330;way/783646806;Grundschule Auf den Höhen Thale, Teilstandort Friedrichsbrunn;11.038697;51.688631;Hauptstraße;33b;1;Thale
+150850330330;way/231142051;Grundschule H. C. Andersen;11.090226;51.752142;Lindenstraße;21a;1;Thale
+150850330330;way/135635674;Sekundarschule Thale/Nord;11.040680;51.758773;Neustädter Straße;48;0;Thale
+150850370370;way/376885268;BG-Bildungsstätte Schierke;10.645493;51.772206;Brockenstraße;56;0;
+150850370370;way/206873068;Berufsbildende Schulen des Landkreises Harz;10.796670;51.845501;Feldstraße;79;0;
+150850370370;way/282687780;Freie Grundschule Wernigerode;10.774732;51.845389;;;1;
+150850370370;relation/966560;Ganztagsschule Burgbreite;10.801469;51.837710;;;0;
+150850370370;way/448954266;Gerhart-Hauptmann-Gymnasium;10.782479;51.832411;;;0;
+150850370370;way/54961723;Gerhart-Hauptmann-Gymnasium;10.782381;51.832398;Westernstraße;29;0;Wernigerode
+150850370370;way/183975069;Gerhart-Hauptmann-Gymnasium, Raabe-Gebäude;10.784118;51.837057;;;0;
+150850370370;node/7890916502;Grundschule Henning Calvör;10.850472;51.861408;;;1;
+150850370370;relation/966559;Grundschule Stadtfeld;10.800307;51.845045;Ernst-Pörner-Straße;17;1;
+150850370370;way/301624906;Internat des Landesgymnasiums für Musik;10.777693;51.826136;Salzbergstraße;43;0;Wernigerode
+150850370370;way/100168669;Kreisvolkshochschule Harz;10.788837;51.838643;Bahnhofstraße;39;0;Wernigerode
+150850370370;node/769076629;Landesgymnasium für Musik;10.784927;51.831492;Kanzleistraße;4;0;Wernigerode
+150850370370;way/101371676;Landesgymnasium für Musik - Lyceum;10.783232;51.832083;;;0;
+150850370370;way/1145113908;Liv-Ullmann-Schule;10.792646;51.832920;;;0;
+150850370370;relation/966556;Stadtfeld Gymnasium;10.798814;51.844246;Ernst-Pörner-Straße;15;0;
+150850370370;way/22716037;Thomas Müntzer Schule;10.782186;51.835009;;;0;
+150855051140;node/317280768;Grundschule;11.093896;51.872364;;;1;
+150855051160;way/671925987;Grundschule Hedersleben;11.253995;51.854800;An der Schule;2;1;Hedersleben
+150855051365;way/1329136107;Dr. Wilhelm Schmidt Grundschule;11.170046;51.881926;Schulstraße;1;1;Wegeleben
+150860005005;way/174143301;Ausbildungszentrum Königsborn Bahnbau Gruppe;11.753929;52.137746;;;0;
+150860005005;way/910728266;Grundschule Biederitz;11.721035;52.152646;Heyrothsberger Straße;13G;1;Biederitz
+150860005005;way/406950509;Grundschule Gerwisch;11.747935;52.173038;Woltersdorfer Straße;1;1;Biederitz
+150860005005;node/14246985947;Institut für Brand-und Katastrophenschutz Heyrothsberge;11.730207;52.138911;;;0;
+150860015015;way/181663961;"Berufsschule ""Conrad Tack""";11.849408;52.267933;Magdeburger Chaussee;1;0;Burg
+150860015015;way/181663954;Burger Roland-Gymnasium | Rolandgymnasium Burg;11.857691;52.268876;Brüderstraße;46;0;Burg
+150860015015;way/957560203;Evangelische Grundschule Burg;11.853922;52.270534;Jacobistraße;9;1;Burg
+150860015015;way/1167991770;"Förderschule ""Dr. Theodor Neubauer""";11.835239;52.264420;In der Alten Kaserne;15a;1;Burg
+150860015015;way/276655790;"Grundschule ""Albert Einstein""";11.847396;52.274436;Kirchhofstraße;3;1;Burg
+150860015015;way/270916302;"Grundschule ""J. H. Pestalozzi""";11.861300;52.268123;Kapellenstraße;8-12;1;Burg
+150860015015;way/270761457;Grundschule Burg-Süd;11.841427;52.262129;Yorckstraße;4;1;Burg
+150860015015;way/1162456133;Grundschule Niegripp;11.758214;52.268070;Lindenstraße;3;1;Burg
+150860015015;way/1167991771;Lindenschule;11.834791;52.263928;In der Alten Kaserne;15A;1;Burg
+150860015015;way/270509679;"Sekundarschule ""Friedrich Adolph Wilhelm Diesterweg""";11.853163;52.275394;Karl-Marx-Straße;37;0;Burg
+150860015015;way/199095119;Sekundarschule “Carl von Clausewitz”;11.845926;52.269665;Straße der Einheit;35A;0;Burg
+150860035035;way/1192472166;Grundschulzentrum Elbe-Parey Sitz Güsen;11.982345;52.342830;An der Heide;4A;1;Elbe-Parey
+150860035035;way/1194062702;"Sekundarschule ""An der Elbe"" Parey";11.978440;52.378908;Am Deich;6;0;Elbe-Parey
+150860040040;relation/16277386;Bismarck-Gymnasium;12.160044;52.407474;;;0;
+150860040040;way/1202109108;"Förderschule mit Ausgleichsklassen ""Albrecht Dürer""";12.080263;52.355794;Genthiner Straße;54A;0;Genthin
+150860040040;way/1207213061;"Grundschule ""A. W. Diesterweg""";12.140128;52.417407;Jungfernsteg;2A;1;Genthin
+150860040040;way/192435074;Grundschule Stadtmitte;12.163289;52.407574;Werderstraße;4;1;Genthin
+150860040040;way/800016321;Grundschule Tucheim;12.185463;52.287777;Schulstraße;5;1;Genthin
+150860040040;way/192320106;Ludwig Uhland;12.168702;52.401385;Guerickestraße;11;1;Genthin
+150860040040;way/206643734;"Sekundarschule ""Am Baumschulenweg""";12.164284;52.398288;Mützelstraße;50;0;Genthin
+150860055055;way/1097135387;Europaschule Gymnasium Gommern;11.820758;52.076742;Magdeburger Straße;26;0;Gommern
+150860055055;way/1097776454;"Grundschule ""Am Weinberg""";11.820278;52.074520;Am Weinberg;7;1;Gommern
+150860055055;way/1097135380;"Sekundarschule ""Fritz Heicke""";11.820910;52.074921;Nordhausener Straße;18;0;Gommern
+150860080080;way/1216114904;Grundschule Jerichow;12.026942;52.497787;Rathausstraße;2;1;Jerichow
+150860080080;way/1209715697;Grundschule Schlagenthin;12.278367;52.462093;Schulstraße;12A;1;Jerichow
+150860080080;way/666675182;Sekundarschule Brettin;12.179673;52.426298;Am Bahnhof;8;0;Jerichow
+150860140140;way/167602764;"Gemeinschaftsschule ""Am Park""";11.957963;52.140196;Lochower Weg;3;0;Möckern
+150860140140;way/1115593106;"Grundschule ""Heinrich Heine""";11.847705;52.170460;Platz der Jugend;1;1;Möckern
+150860140140;way/351028439;Grundschule Grabow;11.959780;52.243766;Schulstraße;8;1;Möckern
+150860140140;way/332872795;Grundschule Loburg;12.071428;52.115844;Kirchstraße;2;1;Möckern
+150860140140;way/1121082156;Grundschule Schloss Möckern;11.954925;52.140139;Am Park;3;1;Möckern
+150860145145;way/1149756875;Grundschule Möser;11.792248;52.216696;Gartenstraße;27-28;1;Möser
+150860145145;way/1133918547;Sekundarschule Möser;11.792570;52.217069;Thälmannstraße;9;0;Möser
+150870015015;way/57935668;Grundschule Allstedt;11.384267;51.404840;Breite Straße;25;1;Allstedt
+150870015015;way/235130222;Grundschule Holdenstedt;11.446282;51.476031;;;1;
+150870015015;way/331480597;"Sekundarschule ""Thomas Müntzer""";11.380724;51.407343;Sophienstraße;11;0;Allstedt
+150870031031;way/320722442;Alte Dorfschule Stangerode;11.355092;51.658570;Am Kirchberg;;0;Arnstein
+150870031031;way/164251240;Grundschule Sandersleben;11.565212;51.677084;;;1;
+150870130130;node/4336714082;BbS Mansfeld - Südharz Haus 3;11.554375;51.524203;Geiststraße;2;0;Lutherstadt Eisleben
+150870130130;node/4338286501;BbS Mansfeld - Südharz Haus 4;11.547019;51.520074;Querfurter Straße;12;0;Lutherstadt Eisleben
+150870130130;way/183451307;Berufsbildende Schulen;11.542112;51.518270;;;0;
+150870130130;way/170733060;Geschwister Scholl Grundschule;11.547232;51.525091;;;1;
+150870130130;way/180951045;"Grundschule ""Am Schloßplatz""";11.549239;51.529946;Schloßplatz;1;1;
+150870130130;way/170733059;"Grundschule ""Geschwister Scholl""";11.547356;51.525146;Friedrich-König-Straße;15;1;Lutherstadt Eisleben
+150870130130;way/183237453;"Grundschule ""Torgartenstraße""";11.543798;51.533019;Torgartenstraße;7;1;
+150870130130;way/179462710;Grundschule Schlossplatz | POS Hans Seidel;11.549003;51.529932;;;1;
+150870130130;way/183237652;Katharinenschule | Polytechnische Oberschule (POS) John Scheer;11.541253;51.530575;Katharinenstraße;1a;0;Lutherstadt Eisleben
+150870130130;node/1612868185;Kreisvolkshochschule Mansfeld-Suedharz e.V. Geschaeftsstelle Eisleben;11.554095;51.523530;Geiststraße;2;0;Lutherstadt Eisleben
+150870130130;way/183237882;Martin-Luther-Gymnasium;11.546644;51.522558;Siegfried-Berger-Weg;16;0;Lutherstadt Eisleben
+150870130130;way/207879186;Pestalozzi;11.551610;51.533085;Schulgartenweg;1;0;Lutherstadt Eisleben
+150870130130;way/183237333;Thomas Müntzer;11.566958;51.510601;Raismeser Straße;9;1;Lutherstadt Eisleben
+150870220220;way/257475576;"Ganztagsschule ""Anne Frank"" Hettstedt | Sekundarschule Ⅱ";11.503287;51.653402;Pestalozzistraße;1;0;Hettstedt
+150870220220;way/110520456;Grundschule am Markt;11.510784;51.645656;Kirchplatz;8;1;Hettstedt
+150870220220;way/166390388;Kolping-Berufsbildungswerk Hettstedt;11.490302;51.659189;;;0;
+150870220220;node/1612783682;Kreisvolkshochule Mansfeld-Suedharz e.V. Geschaeftsstelle Hettstedt;11.503300;51.653766;Pestalozzistraße;1;0;Hettstedt
+150870220220;way/201928251;Novalis-Grundschule | Grundschule Ⅴ;11.503191;51.659503;Fichtestraße;82;1;Hettstedt
+150870220220;way/1424761533;Waldschule;11.512553;51.656721;Arnstedter Weg;11;0;Hettstedt
+150870220220;way/110520409;Wilhelm und Alexander von Humboldt Gymnasium;11.511633;51.646469;Rathausstraße;2;0;Hettstedt
+150870275275;way/791682108;Grundschule Großörner;11.491226;51.614490;Alfred-Schröder-Straße;;1;Mansfeld
+150870370370;node/411850842;Geschwister-Scholl-Gymnasium;11.295019;51.462506;Karl-Liebknecht-Straße;31;0;Sangerhausen
+150870370370;way/183214647;Goethe Schule;11.296252;51.470916;Alte Promenade;4;0;Sangerhausen
+150870370370;way/115087803;Grundschule Oberröblingen;11.307417;51.437119;;;1;
+150870370370;relation/16368670;Grundschule Othal;11.321692;51.476226;Otto-Grotewohl-Straße;19;1;Sangerhausen
+150870370370;node/2892606453;Grundschule Riestedt;11.357240;51.492740;Schulstraße;53;1;Sangerhausen
+150870370370;way/316443949;Grundschule Wippra;11.279320;51.573588;Untere Bornholzstraße;5;1;Sangerhausen
+150870370370;way/169234808;Sekundarschule Thomas Müntzer;11.301889;51.478445;Borngasse;2;0;Sangerhausen
+150870370370;way/184072779;Turnhalle Berufschule;11.291661;51.466151;;;0;
+150870386386;way/410025672;Grundschule Erdeborn;11.634933;51.475665;Denkmalsplatz;1;1;Seegebiet Mansfelder Land
+150870386386;way/215422830;Grundschule Erdeborn & Hort;11.634977;51.475729;;;1;
+150870386386;way/64993861;Grundschule Wansleben;11.751055;51.460193;;;1;
+150870412412;way/1500617088;"Grundschule ""Thyratal""";10.945849;51.521453;Neue Straße;3;1;Südharz / OT Rottleberode
+150870412412;node/497160227;Grundschule Stolberg;10.949891;51.575777;;;1;
+150870412412;way/682374414;Sekundarschule Roßla;11.082897;51.461880;;;0;
+150870412412;way/1313985963;Südharzschule Roßla;11.077829;51.464193;Agnesdorfer Straße;30/31;0;Südharz
+150875051250;node/7638981325;Burg-Grundschule;11.041957;51.436816;Bornstraße;10A;1;Kelbra (Kyffhäuser)
+150875051250;way/1524314467;Burg-Grundschule Kelbra;11.042104;51.437507;;;1;
+150875051250;node/413011734;Goethe-Gymnasium;11.044383;51.433831;Frankenhäuser Straße;7;0;Kelbra (Kyffhäuser)
+150875051440;way/694034466;"Grundschule ""Goldene Aue""";11.206747;51.463132;;;1;
+150875052010;way/348672643;Grundschule Ahlsdorf;11.465642;51.550516;;;1;
+150875052045;way/88548750;Kooperative Gesamtschule Benndorf;11.496871;51.574371;;;0;
+150875052045;node/7370333396;Sekundarschule Benndorf;11.496970;51.574436;Adolf-Diesterweg-Straße;2;0;Benndorf
+150875052260;way/181289358;Grundschule;11.491483;51.581236;;;1;
+150880020020;way/373775416;Friedrich-Engels-Schule;12.069789;51.293729;;;0;
+150880020020;way/146467607;Grundschule Tollwitz;12.097649;51.281659;;;1;
+150880020020;way/136874798;Johann-Gottfried-Borlach Gemeinschaftsschule Bad Dürrenberg;12.072329;51.300227;August-Bebel-Straße;18;0;Bad Dürrenberg
+150880020020;way/981177520;Johann-Gottfried-Borlach Sekundarschule;12.071883;51.300233;August-Bebel-Straße;18;0;Bad Dürrenberg
+150880025025;way/1468607452;Goethe-Schule Bad Lauchstädt;11.864974;51.387859;Querfurter Straße;12;0;Bad Lauchstädt
+150880025025;way/126391211;Goethe-Schule Bad Lauchstädt (Haus2);11.870870;51.391487;Hallesche Straße;17 A;0;Goethestadt Bad Lauchstädt
+150880025025;way/1137128440;Grundschule Bad Lauchstädt;11.869490;51.384861;Roter Platz;2a;1;Goethestadt Bad Lauchstädt
+150880025025;way/189635079;Grundschule Klobikau;11.848004;51.354434;;;1;
+150880065065;way/978632026;"Förderschule ""H. Kielhorn"" Großkayna";11.934571;51.290319;Schulstraße;30;0;Braunsbedra
+150880065065;way/1233612906;Grundschule Roßbach;11.899468;51.260653;;;1;
+150880065065;way/978383348;Lessing-Grundschule Braunsbedra;11.884247;51.285702;Lessingstraße;6;1;Braunsbedra
+150880065065;way/978385932;"Sekundarschule ""Unteres Geiseltal""";11.893062;51.286741;Häuerstraße;39;0;Braunsbedra
+150880150150;way/169100373;Grundschule Dieskau;12.039735;51.438251;Zur Schule;6;1;Kabelsketal
+150880150150;node/7340747761;Grundschule Gröbers;12.121148;51.428803;Schulstraße;2;1;Kabelsketal
+150880150150;node/4295468992;"Hort ""Strolche"" Gröbers";12.121047;51.429470;Schulstraße;6;0;Kabelsketal
+150880150150;way/301444775;Schulsporthalle Gröbers;12.120645;51.428431;Schulstraße;2;0;Kabelsketal
+150880150150;node/4295469007;"Sekundarschule ""Prof. Otto Schmeil"" Gröbers";12.120111;51.429002;Schulstraße;1;0;Kabelsketal
+150880195195;node/806842365;Bergschule Landsberg;12.162121;51.526109;;;0;
+150880195195;way/356988676;Bildungscampus Landsberg;12.169197;51.526520;;;0;
+150880195195;node/687874289;Evangelische Grundschule Martin Luther;12.032690;51.551236;;;1;
+150880195195;way/103462708;Grundschule Niemberg;12.102752;51.552541;;;1;
+150880195195;way/1007224398;Grundschule Peißen;12.057923;51.503510;;;1;
+150880195195;way/1434378934;Grundschule „Am Mühlberg“;12.095050;51.515755;Alte Schulstraße;3;1;Landsberg
+150880195195;node/12385449244;Gymnasium Landsberg;12.169324;51.526469;;;0;
+150880195195;node/1861868965;Regenbogenschule;12.168440;51.526311;;;0;
+150880195195;way/1338964963;Sekundarschule „An der Doppelkapelle“ Landsberg;12.169274;51.524943;;;0;
+150880205205;way/199304855;"""Friedrich-Ludwig-Jahn"" Grundschule Leuna";12.006180;51.332489;Jahnweg;1-3;1;Leuna
+150880205205;way/88310310;August-Bebel-Schule;12.023904;51.327255;;;0;
+150880205205;way/1054401442;Berufsschule Leuna;12.018562;51.320405;;;0;
+150880205205;way/1054401443;Bildungsakademie Leuna;12.019464;51.319393;;;0;
+150880205205;node/6279178682;Freie Grundschule Spergau;12.021747;51.291108;Am Kindergarten;2;1;Leuna
+150880205205;way/978374406;"Grundschule ""Thomas Müntzer"" Kötzschau";12.124215;51.310710;Bahnhofstraße;26;1;Leuna
+150880205205;way/612295497;Sekundarschule Bertolt Brecht | Sekundarschule Zöschen;12.120757;51.358263;Eichsfeld;10;0;Leuna
+150880216216;node/307621004;Burg-Gymnasium Wettin;11.811139;51.582944;;;0;
+150880216216;way/391906330;Burg-Gymnasium Wohnheim;11.806417;51.584481;Burgstraße;;0;
+150880216216;way/219371090;Carl-Loewe-Grundschule;11.884811;51.604021;;;1;
+150880216216;way/219371092;Carl-Loewe-Grundschule;11.884287;51.603669;Am Sportzentrum;2;1;Wettin-Löbejün
+150880216216;way/696507586;Carl-Loewe-Grundschule;11.884241;51.604191;;;1;
+150880216216;way/231613305;Grundschule Wettin;11.800192;51.587526;;;1;
+150880220220;way/1392182120;Domgymnasium Merseburg;11.999376;51.358752;;;0;
+150880220220;way/150812326;Domgymnasium Merseburg;11.982570;51.354702;Albrecht-Dürer-Straße;2;0;Merseburg
+150880220220;way/150812330;Dürerschule Merseburg;11.982241;51.355631;Albrecht-Dürer-Straße;6;1;Merseburg
+150880220220;way/166894143;Goethe-Schule Merseburg Haus 2;11.997492;51.360118;Unteraltenburg;12;0;Merseburg
+150880220220;node/12922096175;"Grundschule ""Albrecht Dürer"" Merseburg";11.982324;51.355464;;;1;
+150880220220;way/697776879;"Grundschule ""Am Geiseltaltor""";11.985586;51.333476;;;1;
+150880220220;way/978332104;Grundschule Geusa;11.941462;51.335354;Lange Gasse;73;1;Merseburg
+150880220220;node/3781168957;Grundschule Joliot Curie;11.985589;51.365197;Von-Harnack-Straße;73;1;Merseburg
+150880220220;way/1323992768;Grundschule Joliot Curie;11.986288;51.364999;;;1;
+150880220220;way/150542296;Grundschule im Rosental;11.996273;51.362663;Rosental;12;1;Merseburg
+150880220220;node/14402374501;HoMe- Akademie;11.975100;51.344911;;;0;
+150880220220;way/989906932;Johann Wolfgang von Goethe | Goetheschule;11.997314;51.357783;Bahnhofstraße;7;1;Merseburg
+150880220220;way/978337950;Johannes-Schule Merseburg;11.996883;51.342457;Lessingstraße;5;1;Merseburg
+150880220220;node/12922096176;"Sekundarschule ""Albrecht Dürer"" Merseburg | GTS Sekundarschule „Albrecht Dürer“";11.982196;51.355771;;;0;
+150880235235;way/463277445;Freies Gymnasium Geiseltal;11.808568;51.300763;;;0;
+150880235235;way/185483474;"Grundschule ""Geschwister Scholl""";11.810984;51.302599;Eptinger Rain;4;1;Mücheln (Geiseltal)
+150880235235;way/964932826;Grundschule Geschwister Scholl;11.810818;51.302691;;;1;
+150880235235;way/221961120;Grundschule Langeneichstädt;11.743203;51.346514;;;1;
+150880235235;way/192492618;"Sekundarschule ""Adolf Holst""";11.813694;51.297577;Arthur-Scheibner-Ring;1;0;Mücheln (Geiseltal)
+150880235235;way/474215887;Sekundarschule Adolf Holst;11.813894;51.297746;;;0;
+150880295295;way/220330264;Grundschule Sennewitz;11.953230;51.541682;Karl-Liebknecht-Straße;1;1;Petersberg
+150880295295;way/347296718;Umweltzentrum Franzigmark;11.913181;51.530996;;6;0;Petersberg
+150880305305;node/1123680062;Burgstadtgymnasium Haus II;11.603596;51.378143;;;0;
+150880305305;node/1007357083;"Grundschule ""Philipp Müller""";11.601256;51.381601;;;1;
+150880305305;way/173672607;Jugendwaldschule;11.496421;51.364745;;;0;
+150880319319;way/1569482255;Grünes Schulzimmer;11.828882;51.526164;;;0;
+150880319319;way/227683976;Sekundarschule An der Weinstrasse;11.739174;51.503126;Schochwitzer Straße;8;0;
+150880330330;way/126198809;"Grundschule ""Paul Maar"" | Grundschule Raßnitz";12.103246;51.393815;Thomas-Müntzer-Straße;55c;1;Schkopau
+150880330330;way/185284451;"Grundschule ""Paul Maar""";12.102786;51.394283;Thomas-Müntzer-Straße;55b;1;Schkopau
+150880330330;way/198140866;Grundschule Astrid Lindgren;11.982988;51.391329;Zum Königsborn;4;1;Schkopau
+150880330330;way/203345373;Grundschule Döllnitz;12.032214;51.407186;Friedensstraße;8;1;Schkopau
+150880330330;way/978329851;Grundschule Wallendorf;12.070244;51.358468;Schulweg;9;1;Schkopau
+150880330330;way/1303555858;Sekundarschule Saale-Elster-Auen;11.982189;51.390749;Schulstraße;1;0;Schkopau
+150880365365;node/367013095;Grundschule “Am Talkessel”;11.803400;51.452342;Am Stadion;4;1;Teutschenthal
+150880365365;node/367013088;"Sekundarschule ""Würdetal""";11.802943;51.452602;Am Stadion;4;0;Teutschenthal
+150880365365;way/223684615;Überbetriebliches Ausbildungszentrum Holleben;11.907877;51.431179;Südstraße;4a;0;Teutschenthal
+150885051100;way/1136912647;"Grundschule ""Am Weinberg""";11.574208;51.431555;Weinbergsiedlung;12;1;Farnstädt
+150890015015;way/303672343;Albert Schweitzer Ganztagsschule;11.473577;51.765454;Güstener Straße;10;0;Aschersleben
+150890015015;node/458160713;Berufsbildende Schule;11.449968;51.759335;Magdeburger Straße;22;0;Aschersleben
+150890015015;way/307690211;Bildungszentrum des Einzelhandels Sachsen-Anhalt;11.401107;51.836063;Lange Straße;32;0;Aschersleben
+150890015015;way/307690249;Concordia Grundschule;11.401887;51.835786;Heerstraße;18;1;Aschersleben
+150890015015;way/169979823;Europaschule Gymnasium Stephaneum;11.454962;51.750610;;;0;
+150890015015;way/170085221;Europaschule Gymnasium Stephaneum;11.455248;51.750668;;;0;
+150890015015;way/170085588;Europaschule Gymnasium Stephaneum;11.458828;51.752102;Dr.-Wilhelm-Külz-Platz;16;0;Aschersleben
+150890015015;way/119861180;Freie Montessori-Grundschule Aschersleben und Evangelische Grundschule Aschersleben;11.461482;51.754396;Bestehornstraße;5;1;Aschersleben
+150890015015;way/187262754;"Gemeinschaftsschule ""Adam-Olearius-Schule"" (Ganztagsschule)";11.461909;51.753578;Wilhelmstraße;21 - 23;0;Aschersleben
+150890015015;way/158755636;Grundschule Pfeilergraben;11.462782;51.749237;;;1;
+150890015015;way/158755794;Grundschule Pfeilergraben;11.463265;51.749200;;;1;
+150890015015;way/119694121;Kreismusikschule Béla Bartók;11.459915;51.756737;;;0;
+150890015015;node/811343675;Kreisvolkshochschule;11.452147;51.758003;Magdeburger Straße;4;0;Aschersleben
+150890015015;node/474998754;Luisenschule;11.452659;51.756555;;;0;
+150890015015;way/119694122;Salzlandkreis Bildungsakademie Kreisvolkshochschule;11.459102;51.756621;Augustapromenade;44;0;Aschersleben
+150890015015;way/199338605;Sekundarschule Burgschule Aschersleben;11.450314;51.755366;Burgplatz;2;0;Aschersleben
+150890015015;way/185019941;Walkmühle;11.504443;51.732585;;;0;
+150890026026;way/1264366628;Christliche Sekundarschule Gnadau;11.885829;51.966075;;;0;
+150890026026;way/638181280;Grundschule am Prinzeßchen;11.885314;51.972330;;;1;
+150890030030;way/118358401;Berufsbildende Schule Schönebeck Außenstelle Bernburg;11.769070;51.780761;;;0;
+150890030030;way/118358461;Berufsbildende Schule Schönebeck Außenstelle Bernburg;11.768935;51.780572;Thomas-Müntzer-Straße;41;0;Bernburg (Saale)
+150890030030;way/306490909;Campus Technicus - Haus 1;11.749570;51.785882;;;0;
+150890030030;way/306488716;Campus Technicus - Haus 2;11.737379;51.793374;;;0;
+150890030030;way/306488715;Campus Technicus - Haus 3;11.739600;51.794153;;;0;
+150890030030;way/234540054;Franz-Mehring;11.747583;51.790993;Karlstraße;40;0;Bernburg
+150890030030;way/338093277;"Grundschule ""Adolph Diesterweg"" Bernburg";11.736733;51.800140;;;1;
+150890030030;way/363891500;"Grundschule ""Regenbogen""";11.754043;51.778826;;;1;
+150890030030;way/330249440;Grundschule Baalberge;11.798940;51.765474;;;1;
+150890030030;way/332877910;Grundschule Franz-Mehring;11.747191;51.790917;;;1;
+150890030030;way/334715342;Gymnasium Carolinum;11.735478;51.795275;;;0;
+150890030030;way/334715343;Gymnasium Carolinum;11.740760;51.794788;;;0;
+150890030030;way/206540770;Johann Wolfgang von Goethe | Goetheschule;11.735312;51.791293;Waisenhausstraße;15;1;Bernburg (Saale)
+150890030030;way/366207932;Kreisvolkshochschule Salzlandkreis;11.738173;51.799106;;;0;
+150890030030;way/366107684;Martinszentrum;11.749497;51.790798;;;0;
+150890030030;way/196539422;SOS Kinderdorf e.V.;11.737794;51.800200;Nienburger Straße;20-22;0;Bernburg
+150890030030;node/1878200611;Schule Martinszentrum;11.749248;51.790524;;;0;
+150890030030;way/365992364;"Schule für geistig behinderte Menschen ""Lebensweg""";11.750468;51.784150;;;0;
+150890030030;way/236369866;"Schule für lernbehinderte Menschen ""Otto Dorn""";11.729808;51.801062;;;0;
+150890030030;way/229802774;"Sekundarschule ""Süd-Ost""";11.751973;51.783472;Krummacherring;45;0;
+150890042042;node/1841101421;Christliche Sekundarschule Gnadau;11.707033;51.956615;Breiter Weg;3;0;Großmühlingen
+150890042042;node/14136998436;"Grundschule ""Friedrich Loose""";11.706721;51.957209;Breiter Weg;3;1;Großmühlingen
+150890042042;way/497079052;Grundschule Juri Gagarin;11.637220;52.005160;Krumme Straße;13;1;Bördeland
+150890055055;way/293130642;Friedrich-Schiller-Gymnasium;11.780587;51.906068;Große Angergasse;10;0;Calbe (Saale)
+150890055055;node/641123928;"Grundschule ""Gotthold Ephraim Lessing""";11.785254;51.915752;Lessingstraße;28a;1;Calbe
+150890055055;node/641124193;"Grundschule ""Johann Wolfgang von Goethe""";11.772894;51.899251;;;1;
+150890055055;way/28181065;"Sekundarschule ""Johann Gottfried Herder""";11.768015;51.902178;Feldstraße;19;0;Calbe (Saale)
+150890175175;way/307845978;Katharinenschule;11.439411;51.888627;Hospitalstraße;4;0;Hecklingen
+150890175175;node/1612522082;Oskar Kämmer Schule;11.450708;51.892580;Heinrich-Heine-Straße;18;0;Hecklingen
+150890195195;node/956290380;Grundschule;11.768503;51.670047;;;1;
+150890195195;node/956290411;Schulzentrum;11.768479;51.670833;;;0;
+150890195195;node/956290404;Sekundarschule;11.768790;51.671371;;;0;
+150890235235;way/266599864;"Sekundarschule ""Happy Children""";11.769732;51.839426;Schäferplatz;16;0;Nienburg (Saale)
+150890305305;way/366702407;BQI Bildungszentrum;11.723199;52.019359;;;0;
+150890305305;way/28759866;"Berufsbildende Schulen ""Otto Allendorff""";11.707904;52.031488;Magdeburger Straße;302;0;Schönebeck (Elbe)
+150890305305;way/923641238;Dr.-Carl-Hermann-Gymnasium;11.735508;52.006952;Berliner Straße;8b;0;Schönebeck (Elbe)
+150890305305;node/361412770;Freie Schule Schönebeck - Grundschule nach Maria Montessori;11.727025;52.009580;Otto-Kohle-Straße;23a;1;Schönebeck (Elbe)
+150890305305;node/479111697;Freie Waldschule Elbenau;11.758807;52.041300;;;0;
+150890305305;node/297712454;"Förderschule ""J. H. Pestalozzi""";11.734072;52.020900;;;0;
+150890305305;node/448921067;GB Schule 'Lindenstraße';11.716597;51.997462;;;0;
+150890305305;node/8573994493;"Grundschule ""Am Lerchenfeld""";11.736663;52.008081;;;1;
+150890305305;node/292276729;"Grundschule ""Dr. Tolberg""";11.722046;52.012237;;;1;
+150890305305;way/366702406;"Grundschule ""Karl Liebknecht""";11.721457;52.019560;Pestalozzistraße;1;1;Schönebeck (Elbe)
+150890305305;node/417942428;"Grundschule ""Käthe Kollwitz""";11.744124;52.018620;St.-Jakobi-Straße;3/4;1;Schönebeck (Elbe)
+150890305305;way/525426360;Grundschule Plötzky;11.800184;52.053315;;;1;
+150890305305;node/287444920;Kreisvolkshochschule;11.736769;52.020804;;;0;
+150890305305;way/1587541625;LebenLernen;11.703918;52.022281;Magdeburger Straße;241;0;Schönebeck (Elbe)
+150890305305;way/167627886;Ludwig-Schneider-Grundschule;11.722118;52.005770;Kirchstraße;22;1;Schönebeck (Elbe)
+150890305305;node/12769972772;Schönebecker Jagd- und Naturschule;11.837160;52.048537;Dornburger Straße;45;0;Schönebeck (Elbe)
+150890305305;node/283913926;"Sekundarschule ""Am Lerchenfeld""";11.736345;52.007892;;;0;
+150890305305;node/365551324;Sekundarschule Maxim-Gorki;11.712646;52.021655;;;0;
+150890305305;way/39987048;Teutloff;11.735074;52.023883;;;0;
+150890307307;node/299106960;Grundschule Kaethe Schulken;11.280882;51.822374;;;1;
+150890307307;node/5570883858;Grundschule Prinzenhaus;11.314658;51.784313;Schlossplatz;1;1;Seeland
+150890307307;way/38073394;Seelandschule Nachterstedt;11.340299;51.797558;Schulstraße;15;0;Seeland
+150890310310;node/3878287890;BBRZ Rathmannsdorf;11.625442;51.822103;Friedensplatz;5;0;Staßfurt
+150890310310;way/351924487;Grundschule Förderstedt;11.642860;51.896936;;;1;
+150890310310;way/256707388;Johann-Wolfgang-von-Goethe-Grundschule;11.580757;51.858867;;;1;
+150890310310;node/2286057572;"Schule ""Am Tierpark""";11.579996;51.845581;Am Tierpark;2;0;
+150890310310;way/200986747;Sekundarschule Förderstedt;11.632732;51.896939;;;0;
+150895051043;node/10830599938;Dressurausbildung Krysmanski;11.410508;51.979942;Neustädter Straße;1;0;Börde-Hakel
+150895051043;way/206524447;Grundschule Westeregeln;11.392473;51.961110;Grüne Straße;4;1;Börde-Hakel
+150895051075;node/2188621040;Grundschule Vier Jahreszeiten;11.437503;51.942841;Am Hunnengraben;9;1;Egeln
+150895051075;node/2188621071;Sekundarschule An der Wasserburg;11.438206;51.943070;Am Hunnengraben;9;0;Egeln
+150895051365;way/243687128;"Schule ""Am Park""";11.478895;51.950256;;;0;
+150895052005;way/184252524;Grundschule Alsleben;11.674335;51.702809;;;1;
+150895052130;way/35999622;"Grundschule ""Wippertal""";11.557344;51.766699;Siedlung;225a;1;Giersleben
+150895052245;way/1586275618;MUTIG;11.684471;51.746394;Hauptstraße;23a;1;Plötzkau
+150900070070;way/359507602;Grundschule Bismark;11.561279;52.664535;Wilhelm-Lüdecke-Straße;16;1;Bismark (Altmark)
+150900070070;way/1186988764;Grundschule Schinne;11.732469;52.655023;Am Alten Bahnhof;6;1;Bismark (Altmark)
+150900070070;way/359507607;Sekundarschule Bismark;11.554776;52.663147;Karl-Marx-Straße;5;0;Bismark (Altmark)
+150900225225;way/392328222;Diesterweg-Gymnasium;12.084898;52.826538;;;0;
+150900225225;way/392328223;Förderschule am Lindenweg;12.088926;52.827677;;;0;
+150900225225;way/211194138;Grundschule am Eichenwald;12.087096;52.826477;;;1;
+150900415415;way/263934625;Förderschule Erxleben;11.763167;52.749575;Neue Schulstraße;6;0;Osterburg (Altmark)
+150900415415;way/143181232;"Förderschule Stendal-Osterburh Haus ""Anne Frank""";11.757382;52.783479;Düsedauer Straße;2;0;Osterburg (Altmark)
+150900415415;way/255637399;Grundschule Flessau;11.672819;52.759266;Flessauer Bahnhofstraße;12;1;Osterburg (Altmark)
+150900415415;way/143181236;Grundschule am Hain;11.758019;52.787627;Hainstraße;14;1;Osterburg (Altmark)
+150900415415;relation/21407810;Markgraf-Albrecht-Gymnasium;11.754824;52.791797;Wallpromenade;;0;Osterburg (Altmark)
+150900415415;way/130121474;"Sekundarschule ""Karl Marx""";11.745751;52.783515;Ballerstedter Straße;50;0;Osterburg (Altmark)
+150900535535;way/544378550;"""Johann Heinrich Pestalozzi"" Förderschule Stendal";11.826087;52.596402;Max-Planck-Straße;36;1;Stendal
+150900535535;way/464387363;"Bilinguale Grundschule ""Altmark""";11.865231;52.608851;Bruchweg;3;1;Stendal
+150900535535;way/93015692;Comenius Sekundarschule;11.853061;52.599125;Blumenthalstraße;40;0;Stendal
+150900535535;way/544594311;"Europaschule Grundschule ""Am Stadtsee""";11.848498;52.601325;Carl-Hagenbeck-Straße;11;1;Stendal
+150900535535;node/12753044903;Freie Montessori-Schule;11.898788;52.589515;Bindfelder Dorfstraße;2;1;Stendal
+150900535535;way/92223414;Ganztagsgrundschule Stendal;11.851770;52.596735;Nicolaistraße;80;1;Stendal
+150900535535;way/109241243;"Grundschule ""Juri Gagarin""";11.833456;52.597600;;;1;
+150900535535;node/12673673963;Grundschule Börgitz;11.626959;52.548119;Volgfelder Straße;43;1;Stendal
+150900535535;way/852143494;Grundschule Haferbreite;11.866296;52.612615;Haferbreiter Weg;136;1;Stendal
+150900535535;way/88521253;Grundschule Nord;11.857161;52.617153;Bergstraße;22B;1;Stendal
+150900535535;way/88523114;Helen-Keller-Schule;11.858549;52.617613;Preußenstraße;44;0;Stendal
+150900535535;way/289261032;Klinikschule;11.600112;52.539276;;;0;
+150900535535;relation/19301147;Privatgymnasium Stendal;11.858755;52.601015;Weberstraße;27;0;Stendal
+150900535535;way/109241233;"Sekundarschule ""Komarow""";11.834169;52.597982;Stadtseeallee;95;0;Stendal
+150900535535;way/571184635;Sekundarschule Adolf Diesterweg;11.862157;52.609727;Arneburger Straße;1A;0;Stendal
+150900535535;way/1421585768;Sekundarschule Stendal;11.855566;52.604273;Mönchskirchhof;2;0;Stendal
+150900535535;relation/19160204;Winckelmann-Gymnasium;11.852893;52.603382;Westwall;6;0;Stendal
+150900546546;way/928369239;"Gemeinschaftsschule ""Wilhelm Wundt""";11.802239;52.437857;Schönwalder Straße;33;0;Tangerhütte
+150900546546;way/1168264580;Grundschule Am Tanger;11.820074;52.433921;Bismarckstraße;65;1;Tangerhütte
+150900546546;way/1230434515;Grundschule Grieben;11.956123;52.433750;Griebener Chausseestraße;20;1;Tangerhütte
+150900546546;way/1266844981;Grundschule Lüderitz;11.752549;52.506830;Tangermünder Straße;43;1;Tangerhütte
+150900546546;way/209737627;Grundschule Lüderitz;11.752078;52.506350;Tangermünder Straße;43;1;Tangerhütte
+150900546546;way/928369238;Landesbildungszentrum Tangerhütte;11.824853;52.428983;Birkholzer Chaussee;6;0;Tangerhütte
+150900550550;relation/17621594;Diesterweg Gymnasium;11.972175;52.544557;;;0;
+150900550550;way/1283891482;Förderschule Tangermünde;11.956587;52.538840;Robert-Schumann-Straße;7A;1;Tangermünde
+150900550550;way/312812334;"Grundschule ""Comenius""";11.973497;52.543997;Schäferstraße;12-14;1;Tangermünde
+150900550550;relation/17638722;Privatgymnasium Tangermünde;11.969969;52.539211;;;0;
+150900550550;way/59315000;"Sekundarschule ""Hinrich Brunsberg""";11.961239;52.539471;Augustastraße;31;0;Tangermünde
+150905051010;way/337172535;Grundschule Arneburg;12.001936;52.673676;Elbstraße;27;1;Arneburg
+150905051180;way/1329988804;Grundschulverbund Goldbeck-Iden Standort Goldbeck;11.862941;52.712366;Friedrich-Ebert-Straße;21;1;Goldbeck
+150905051180;way/87510279;"Sekundarschule ""Geschwister Scholl""";11.862633;52.712528;Friedrich-Ebert-Straße;19;0;Goldbeck
+150905051270;way/316522640;Grundschulverbund Goldbeck-Iden - Standort Iden;11.912755;52.779568;Rohrbecker Straße;9;1;Iden
+150905051610;way/204626275;Hans-Steyer Schule;11.975605;52.860889;Vor dem Seehäuser Tor;37;0;Werben (Elbe)
+150905052285;way/131344659;Freie Schule Elbe–Havel-Land;12.107000;52.749488;Am See;22;0;Kamern
+150905052310;way/450840494;Grundschule am Wäldchen;12.070173;52.668759;;;1;
+150905052445;way/218254702;Grundschule Sandau;12.048223;52.789770;;;1;
+150905052500;way/399874763;Grundschule Schönhausen;12.038858;52.576829;;;1;
+150905052631;way/427282831;Grundschule;12.114215;52.548740;Breite Straße;60;1;Wust-Fischbeck
+150905052631;way/427282838;Sommerschule Wust e.V.;12.113155;52.548528;Am Park;2a;0;Wust-Fischbeck
+150905053520;way/256952052;Gemeinschaftsschule J.J. Winckelmann;11.750420;52.892132;Winckelmannplatz;5A;0;Seehausen (Altmark)
+150905053520;way/206273306;"Grundschule ""Dr. Albert Steinert""";11.747085;52.891247;Schulweg;8;1;Seehausen (Altmark)
+150905053635;way/315427356;Grundschule Groß Garz;11.604011;52.932555;Am Neubau;12;1;Zehrental
+150910010010;way/1133077460;Grundschule Annaburg;13.049785;51.729841;Baderei;6;1;Annaburg
+150910010010;way/944018060;Grundschule Prettin;12.919621;51.666705;;;1;
+150910010010;way/489326332;Sekundarschule Annaburg;13.046196;51.728599;;;0;
+150910010010;way/56123263;Sekundarschule Annaburg;13.045864;51.728566;Kellerberg;4;0;Annaburg
+150910020020;way/865462388;Grundschule Trebitz;12.749689;51.753191;Wittenberger Chaussee;;1;Bad Schmiedeberg
+150910060060;way/1387301504;Ein-Stein-Grundschule;12.375993;51.890746;;;1;
+150910060060;way/1385757886;Fröbel-Grundschule;12.453255;51.891475;;;1;
+150910060060;way/1387981138;Naturpark - Grundschule Jeber - Bergfrieden;12.352492;51.980558;;;1;
+150910060060;way/1436244409;Sekundarschule Johann-Gottfried-Wilke;12.453703;51.883854;;;0;
+150910110110;node/853773804;Heideschule Schköna;12.537504;51.681458;;;0;
+150910110110;relation/13545211;Paul-Gerhardt-Gymnasium;12.462296;51.730261;;;0;
+150910110110;way/27389929;Pestalozzischule;12.397025;51.713818;;;0;
+150910145145;way/259781677;Grundschule Max Lingner;12.951647;51.791179;Alte Gorsdorfer Straße;10;1;Jessen (Elster)
+150910145145;node/297758858;Grundschule Seyda;12.909242;51.880764;;;1;
+150910145145;way/318097621;Gymnasium Jessen;12.948715;51.790368;Mühlberger Straße;24;0;Jessen (Elster)
+150910145145;way/1132997916;Sekundarschule Jessen-Nord;12.962761;51.797681;Straße der Jugend;9;0;Jessen (Elster)
+150910160160;node/2784416131;GTS Ernestine Reiske;12.634964;51.774028;;;0;
+150910160160;way/1393664949;Grundschule Dabrun;12.717365;51.826953;;;1;
+150910160160;node/2784414991;Grundschule Kemberg;12.634084;51.774081;;;1;
+150910160160;way/1300524654;Grundschule Radis;12.510052;51.753208;Johann-Gottfried-Galle-Straße;5;1;Kemberg
+150910241241;way/1008247285;Gesamtschule im Gartenreich;12.394897;51.794777;Marienstraße;42;0;Oranienbaum-Wörlitz
+150910241241;node/12858340765;Luisenschule Wörlitz;12.423353;51.844555;Amtsgasse;37;0;Oranienbaum-Wörlitz
+150910375375;node/564844554;BBW Wittenberg;12.590334;51.869427;;;0;
+150910375375;way/668022788;Evangelische Gesamtschule Philipp Melanchthon;12.660286;51.872378;Kreuzstraße;20a;0;Wittenberg
+150910375375;way/1300366544;Evangelische Grundschule Wittenberg;12.662338;51.881802;Sandstraße;4;1;Wittenberg
+150910375375;way/701594762;Förderschule Pestalozzi;12.659949;51.874028;Kreuzstraße;19;0;Wittenberg
+150910375375;way/1300367131;Gemeinschaftsschule Friedrichstadt;12.662931;51.882350;Sandstraße;4;0;Wittenberg
+150910375375;way/1300362920;Grundschule Diesterweg;12.651635;51.870225;Geschwister-Scholl-Straße;4 - 7;1;Wittenberg
+150910375375;way/1299551979;Grundschule Friedrich Engels;12.596373;51.868788;Pestalozzistraße;1;1;Wittenberg
+150910375375;node/9022179343;Grundschule Heinrich Heine;12.608489;51.899010;Heinrich-Heine-Weg;1;1;Wittenberg
+150910375375;way/1303650842;Grundschule Käthe Kollwitz;12.664278;51.888137;Johann-Strauß-Straße;10;1;Wittenberg
+150910375375;node/9022191127;Grundschule Nudersdorf;12.592209;51.926908;Dobiener Straße;1;1;Wittenberg
+150910375375;way/1299548207;Gymnasium Leucorea (Haus Cranach I & II) | Lucas-Cranach-Gymnasium;12.596020;51.868530;An der Stiege;6a;0;Wittenberg
+150910375375;way/701593898;Luther-Melanchthon-Gymnasium (Haus Hundertwasser) | Hundertwasserschule | LMG | POS Erich Weinert und POS Hans Lorbeer;12.657314;51.876556;Schillerstraße;22;0;Wittenberg
+150910375375;way/1160109848;Luther-Melanchthon-Gymnasium (Haus Melanchthon);12.650505;51.867758;Neustraße;10 b;0;Wittenberg
+150910375375;way/41815247;Schule für Geistigbehinderte Sonnenschein;12.648925;51.876586;Gustav-Adolf-Straße;31;0;Wittenberg
+150910375375;way/480078119;Sekundarschule Rosa Luxemburg;12.647022;51.869588;Lutherstraße;54;0;Wittenberg
+150910375375;node/271393269;Stadthalle;12.652012;51.874334;;;0;
+150910391391;node/579684036;"Grundschule ""Elbkinderland"" Elster";12.815439;51.832506;Molkereistraße;32;1;Zahna-Elster
+150910391391;way/305905819;Grundschule Elster (Elbe);12.815462;51.832556;;;1;
+150910391391;way/305833206;Sekundarschule;12.821318;51.828181;;;0;

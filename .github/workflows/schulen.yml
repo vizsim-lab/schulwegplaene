@@ -1,8 +1,9 @@
 # Webseiten der Schulen durchsuchen: Viele Schulwegpläne stehen nur bei der Schule
 # (pipeline/src/schulwegplaene/schulseiten.py). Welche Schulen es gibt, sagt der Schulabgleich
 # (schulabgleich.osm-verkehrswende.org). Das Ergebnis liegt danach auf dem Branch daten/schulen: je
-# Land die Funde und ein Protokoll. Funde anderer Länder vom letzten Lauf bleiben dabei erhalten. Der
-# Branch ist öffentlich, darum kommen nur Links hinein, die zu einem Plan führen, und keine Namen.
+# Land die Funde und ein Protokoll. Funde anderer Länder vom letzten Lauf bleiben dabei erhalten.
+# Seiten und Links davon werden später veröffentlicht, darum kommen nur Links hinein, die zu einem Plan
+# führen, und keine Namen.
 #
 # Je Schule höchstens neun Abrufe mit Pause, nur was robots.txt erlaubt. Läuft nur von Hand.
 name: Schulseiten durchsuchen
@@ -18,6 +19,10 @@ on:
         default: "0"
       nochmal:
         description: "nur Schulen, deren Webseite beim letzten Mal nicht antwortete"
+        type: boolean
+        default: false
+      neu:
+        description: "nur Schulen, die noch nicht dran waren"
         type: boolean
         default: false
 
@@ -53,15 +58,17 @@ jobs:
           LAENDER: ${{ inputs.laender }}
           HOECHSTENS: ${{ inputs.hoechstens }}
           NOCHMAL: ${{ inputs.nochmal }}
+          NEU: ${{ inputs.neu }}
         run: |
           uv sync --locked
           if [ -z "$LAENDER" ]; then exit 0; fi
           nur=()
           for l in $LAENDER; do nur+=(--land "$l"); done
           if [ "$NOCHMAL" = "true" ]; then nur+=(--nochmal); fi
+          if [ "$NEU" = "true" ]; then nur+=(--neu); fi
           uv run schulwegplaene schulen "${nur[@]}" --hoechstens "$HOECHSTENS" | tee "$RUNNER_TEMP/bericht.txt"
           { echo '```'; tail -n 30 "$RUNNER_TEMP/bericht.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      # In welcher Gemeinde liegt die Schule? OpenStreetMap über Overpass, 40 Schulen je Abfrage
+      # In welcher Gemeinde liegt die Schule? Steht in pipeline/osm/
       - name: Gemeinden zuordnen
         working-directory: pipeline
         run: uv run schulwegplaene gemeinden || echo "::warning::Nicht alle Schulen zugeordnet"

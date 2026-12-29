@@ -1260,7 +1260,8 @@
   liste: https://www.suessen.de/home/buerger+und+service/schulen.html
   basis: https://www.suessen.de/site/Suessen-Internet/get/params_E-1461474209_Dattachment/21470083/
   hinweis: >-
-    Ein Radschulwegplan für die Stadt. Einen für den Fußweg haben wir nicht gefunden.
+    Im Netz steht nur ein Radschulwegplan. Den Schulwegplan der beiden Grundschulen gibt es laut
+    Stadt dort auf Papier.
 
 - code: bruehl_baden
   ags: "08226009"
@@ -1386,12 +1387,12 @@
   name: Lenningen
   lage: [9.4719, 48.55]
   zugang: plaene_online
-  umfang: 2
+  umfang: 3
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.lenningen.de/fileadmin/Dateien/Dateien/Schulwege/
   hinweis: >-
-    Zwei Pläne von 2018.
+    Pläne für die Ortsteile, zwei von 2018 und einer von 2024.
 
 - code: heiningen
   ags: "08117030"
@@ -1410,12 +1411,12 @@
   name: Rechberghausen
   lage: [9.6397, 48.7306]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.rechberghausen.de/fileadmin/Dateien/Dateien/Schulen/
   hinweis: >-
-    Ein Plan für die Gemeinde.
+    Ein Plan je Schule.
 
 - code: grossbottwar
   ags: "08118021"
@@ -1821,12 +1822,12 @@
   name: Lichtenstein (Württemberg)
   lage: [9.2536, 48.4269]
   zugang: plaene_online
-  umfang: 1
+  umfang: 3
   recherche: 2026-12-29
-  robots: erlaubt
+  robots: pdf_gesperrt
   basis: https://www.gemeinde-lichtenstein.de/fileadmin/Dateien/Website_Buerger/Dateien/Schule/
   hinweis: >-
-    Ein Plan für die Gemeinde.
+    Ein Plan für die ganze Gemeinde als Text und Karte, dazu eine Karte für den Weg zur Sporthalle.
 
 - code: bisingen
   ags: "08417008"
@@ -2168,7 +2169,7 @@
   recherche: 2026-12-29
   robots: erlaubt
   hinweis: >-
-    Gefunden auf der Webseite der Schule.
+    Gefunden auf den Webseiten der Schulen.
 
 - code: erdmannhausen
   ags: "08118014"
@@ -2304,11 +2305,12 @@
   ags: "08119087"
   name: Aspach
   lage: [9.3975, 48.9667]
-  zugang: einzeln
+  zugang: plaene_online
+  umfang: 2
   recherche: 2026-12-29
-  robots: erlaubt
+  robots: pdf_gesperrt
   hinweis: >-
-    Gefunden auf der Webseite der Schule.
+    Die Gemeinde zeigt eine neue Fassung, die Schule noch die von 2011.
 
 - code: remshalden
   ags: "08119090"
@@ -2714,11 +2716,13 @@
   ags: "08135019"
   name: Heidenheim an der Brenz
   lage: [10.1545, 48.6761]
-  zugang: einzeln
+  zugang: plaene_online
   recherche: 2026-12-29
   robots: erlaubt
+  umfang: 13
+  liste: https://www.heidenheim.de/bildung/schulen/grundschulen
   hinweis: >-
-    Gefunden auf den Webseiten der Schulen.
+    Ein Plan je Grundschule, alle von 2026. Den des Hellenstein-Gymnasiums zeigt die Schule.
 
 - code: essingen
   ags: "08136021"
@@ -2777,8 +2781,10 @@
   zugang: einzeln
   recherche: 2026-12-29
   robots: erlaubt
+  liste: https://www.aalen.de/schulwegsicherung-schulwegplaene.6512.25.htm
   hinweis: >-
-    Gefunden auf den Webseiten der Schulen.
+    Die Stadt erstellt Pläne für ihre Grundschulen auf Antrag, zeigt sie aber nicht. Dieser steht auf der
+    Webseite der Schule.
 
 - code: marxzell
   ags: "08215047"
@@ -2834,11 +2840,14 @@
   ags: "08216043"
   name: Rastatt
   lage: [8.2031, 48.8572]
-  zugang: einzeln
+  zugang: plaene_online
+  umfang: 17
   recherche: 2026-12-29
   robots: erlaubt
+  liste: https://www.rastatt.de/mein-rastatt/bildung/schulen/sicherer-schulweg
   hinweis: >-
-    Gefunden auf den Webseiten der Schulen.
+    Schulwegempfehlungen für die Grundschulen und Radschulwegpläne für die weiterführenden. Sechs
+    davon stehen auf den Webseiten der Schulen.
 
 - code: sinzheim
   ags: "08216049"
@@ -3754,10 +3763,11 @@
   name: Kusterdingen
   lage: [9.1208, 48.5222]
   zugang: einzeln
+  umfang: 3
   recherche: 2026-12-29
   robots: erlaubt
   hinweis: >-
-    Gefunden auf der Webseite der Schule.
+    Zwei Pläne stehen auf der Webseite der Schule, einer bei der Gemeinde.
 
 - code: rottenburg_am_neckar
   ags: "08416036"
@@ -4930,3 +4940,51 @@
   liste: https://www.iffezheim.de/gemeinde/bildung
   hinweis: >-
     Ein Plan je Schule auf der Webseite der Gemeinde.
+
+- code: pfronstetten
+  ags: "08415058"
+  name: Pfronstetten
+  lage: [9.3621, 48.2750]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://pfronstetten.de/freizeit/familie/grundschule/
+  hinweis: >-
+    Eine Datei mit einem Plan je Teilort, aus dem Schulwegplaner Baden-Württemberg.
+
+- code: steinmauern
+  ags: "08216052"
+  name: Steinmauern
+  lage: [8.1988, 48.9004]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.steinmauern.de/bildung-soziales/bildung-betreuung/schule-betreuung/schulwegekonzept/
+  hinweis: >-
+    Ein Faltblatt zum Schulwegekonzept nennt den Schulwegeplan der Gemeinde. Der Plan selbst ist
+    noch nicht gefunden.
+
+- code: march
+  ags: "08315132"
+  name: March
+  lage: [7.7805, 48.0531]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.march.de/de/Leben-Wohnen/Lernen,spielen,Spass-haben/Schulen
+  hinweis: >-
+    Nur für die Grundschule in Holzhausen gefunden.
+
+- code: mosbach
+  ags: "08225058"
+  name: Mosbach
+  lage: [9.1466, 49.3520]
+  zugang: plaene_online
+  umfang: 10
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://www.mosbach.de/leben-und-soziales/bildung+_+betreuung/schulen/sicherer+schulweg
+  hinweis: >-
+    Schulwegempfehlungen für die Grundschulen vom Februar 2026, dazu ältere Radwegpläne für drei
+    Schulen.

@@ -1,7 +1,7 @@
 schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Altstadtschule;;10.835670;52.438808;name;0.82;way/42746663;Grundschule Am Drömling Standort Altstadt
 Grundschule Fallersleben;;10.722774;52.412617;name;1.00;way/329141599;Grundschule Fallersleben
-Bunte Grundschule Wolfsburg;Standort Westhagen;10.741165;52.396020;fest;1.00;way/30796695;Bunte Grundschule Standort Westhagen
+Bunte Grundschule Wolfsburg;Standort Westhagen;10.741166;52.396020;fest;1.00;way/30796695;Bunte Grundschule Standort Westhagen
 Friedrich-von-Schiller-Schule;;10.799576;52.416425;name;1.00;way/154672585;Friedrich-von-Schiller-Grundschule
 Grundschule Alt-Wolfsburg;;10.800795;52.445282;name;1.00;way/30120459;Grundschule Alt-Wolfsburg
 Leonardo-da-Vinci-Schule;;10.815283;52.446383;name;1.00;way/29902211;Leonardo da Vinci Grundschule
@@ -20,11 +20,11 @@ Käferschule;Reislingen Süd-West;10.835944;52.416863;name;1.00;way/283336392;Gr
 Käferschule;Standort Neuhaus;;;;0.00;;Nebenstelle ohne eigenen Eintrag
 Laagbergschule;;10.747764;52.416382;name;1.00;way/29734385;Laagbergschule
 Moorkämpeschule;;10.841423;52.431678;name;0.82;way/292407334;Grundschule Am Drömling Standort Moorkämpe
-Neue Schule Wolfsburg;;10.781270;52.418416;fest;1.00;way/357670655;Neue Schule
+Neue Schule Wolfsburg;;10.781270;52.418415;fest;1.00;way/357670655;Neue Schule
 Regenbogenschule;;10.740509;52.406548;name;1.00;node/8267264329;Regenbogenschule
 Waldschule Eichelkamp;;10.762079;52.407953;name;1.00;way/155990066;Waldschule Eichelkamp
 Grundschule Eichendorf;;10.788354;52.415486;name;0.90;way/30781565;Eichendorffschule
-Freie Waldorfschule Wolfsburg;Detmerode;10.756525;52.395445;fest;1.00;way/359348276;Freie Waldorfschule Wolfsburg
+Freie Waldorfschule Wolfsburg;Detmerode;10.756525;52.395444;fest;1.00;way/359348276;Freie Waldorfschule Wolfsburg
 Bunte Grundschule Wolfsburg;Detmerode;10.749729;52.389756;fest;1.00;relation/3890436;Bunte Grundschule Standort Detmerode
 Grundschule Hasenwinkel;Haltestellen Almke;10.830129;52.332861;name;1.00;way/887294415;Grundschule Hasenwinkel
 Friedrich-von-Schiller-Schule;Haltestellen Barnstorf;10.799576;52.416425;name;1.00;way/154672585;Friedrich-von-Schiller-Grundschule

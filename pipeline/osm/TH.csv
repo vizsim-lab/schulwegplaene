@@ -1,0 +1,973 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+160510000000;way/686829639;Aktiv-Schule Erfurt;11.085062;50.943312;Schellrodaer Weg;4;0;Erfurt
+160510000000;way/181564080;Albert-Schweitzer-Gymnasium;11.012498;51.004480;Vilniuser Straße;17 - 19;0;Erfurt
+160510000000;way/893055189;Am Hirnzigenpark | Kolpingschule;11.047734;50.966020;Hirnzigenweg;31;0;Erfurt
+160510000000;way/397960381;Am Schwemmbach;11.046640;50.962747;Am Schwemmbach;10;0;Erfurt
+160510000000;way/1192037437;Am Urbach;11.094339;50.961737;Zur Steinbrücke;8;1;Erfurt
+160510000000;relation/5172582;Andreas-Gordon-Schule | Staatliche Berufsbildende Schule 4;11.033611;50.978859;;;0;
+160510000000;way/331035008;Andreas-Gordon-Schule (Hügelschule) | Hügelschule;11.026977;50.981890;Weidengasse;8;0;Erfurt
+160510000000;way/113714025;Andreas-Gordon-Schule (Neuerbeschule) | Neuerbeschule;11.040185;50.975934;Müfflingstraße;5;0;Erfurt
+160510000000;way/885076220;Astrid-Lindgren-Schule;11.080754;50.948823;Curiestraße;29;0;Erfurt
+160510000000;node/5794368122;Aus- und Fortbildungszentrum Erfurt | Lehrbauhof;11.007603;51.016350;;;0;
+160510000000;node/10601255382;BZT Bildungszentrum Handel und Dienstleistungen;11.011832;50.969026;Bergstromweg;1;0;Erfurt
+160510000000;way/281795366;Barfüßerschule;11.030346;50.976046;Barfüßerstraße;21;0;Erfurt
+160510000000;way/563065313;Bechsteinschule;11.024260;50.994442;;;0;
+160510000000;way/775126396;Bergkreisschule Alach;10.933165;50.986201;Vor dem Hirtstor;18;1;Erfurt
+160510000000;node/11201578938;Bildungs- und Wissenschaftszentrum der Bundesfinanzverwaltung | Zoll-Bildungszentrum Erfurt | BWZ Erfurt;11.041944;50.958095;Werner-Seelenbinder-Straße;14;0;Erfurt
+160510000000;node/9766385918;Bildungswerk für Gesundheitsberufe;11.040723;50.991033;Am Kühlhaus;27;0;Erfurt
+160510000000;way/192235849;CJD Christophorus-Schule;10.995235;51.011109;Havannaer Straße;29;0;Erfurt
+160510000000;way/180369346;Christian-Reichart-Schule;10.990082;50.963793;Im Gebreite;34;1;Erfurt
+160510000000;way/563065314;Christophorus-Schule Erfurt;11.022457;50.993696;Spittelgartenstraße;1;0;Erfurt
+160510000000;way/331969700;DEHOGA Thüringen;11.005716;50.978655;Witterdaer Weg;3;0;Erfurt
+160510000000;way/33169691;Edith-Stein-Schule | ESS;11.037471;50.976059;Trommsdorffstraße;26;0;Erfurt
+160510000000;relation/8041839;Ernst-Benary-Schule;11.007181;50.977569;Langer Graben;82;0;Erfurt
+160510000000;way/686827692;Evangelische Gemeinschaftsschule Erfurt | EGS;11.037538;50.989758;Eugen-Richter-Straße;22;0;Erfurt
+160510000000;way/598958835;Evangelische Grundschule Erfurt;11.023796;50.972839;Regierungsstraße;42a;1;Erfurt
+160510000000;way/166294607;Floranum | Friedrich-Ebert-Schule;11.007343;50.977548;Langer Graben;19;0;Erfurt
+160510000000;way/132916778;Freie Waldorfschule Erfurt;10.985347;50.938112;Dorstbornstraße;5;0;Erfurt
+160510000000;way/688876605;Friedrich-Schiller-Schule;11.027891;50.966782;Schillerstraße;33;0;Erfurt
+160510000000;way/495055741;Gemeinschaftsschule Kerspleben;11.097747;51.004096;Gartenstraße;19;0;Erfurt
+160510000000;way/905747633;Gemeinschaftsschule Otto Lilienthal | Staatliche Gemeinschaftsschule 8 Otto Lilienthal;11.019916;51.004913;Mittelhäuser Straße;21;0;Erfurt
+160510000000;way/515772645;Gemeinschaftsschule am Großen Herrenberg | Staatliche Gemeinschaftsschule 4 Erfurt;11.074791;50.953796;Hermann-Brill-Straße;129;0;Erfurt
+160510000000;way/234248607;Gemeinschaftsschule am Roten Berg;11.019535;51.016763;Karl-Reimann-Ring;14;1;Erfurt
+160510000000;node/2428355734;"Grundschule ""An der Geraaue"" GS 28";10.999733;51.012573;;;1;
+160510000000;way/134637745;Grundschule Johannesschule;11.030236;50.988986;Rosa-Luxemburg-Straße;49;1;Erfurt
+160510000000;way/1059228246;Grundschule Stotternheim;11.037537;51.052865;Gau-Algesheimer Straße;2;1;Erfurt
+160510000000;way/1080018583;Grundschule Vieselbach (Ausweichschule);11.145210;50.998414;;;1;
+160510000000;way/242403522;Grundschule am Berliner Platz;11.005806;51.004218;Berliner Straße;1a;1;Erfurt
+160510000000;way/546330611;Grundschule am Johannesplatz;11.032628;50.994573;Wendenstraße;24;1;Erfurt
+160510000000;node/293268819;Grundschule am Schwemmbach;11.046785;50.963373;Wilhelm-Leibl-Straße;1;1;Erfurt
+160510000000;way/688876604;Grundschule am Steigerwald;11.028010;50.966255;Goethestraße;72;1;Erfurt
+160510000000;way/234261677;Heinrich-Hertz-Gymnasium | HHG;11.025838;51.016639;Alfred-Delp-Ring;41;0;Erfurt
+160510000000;way/925518704;Heinrich-Mann-Gymnasium | Heinrich-Mann-Gymnasium Erfurt – Staatliches Gymnasium „Zur Himmelspforte“;11.031581;50.964725;;;0;
+160510000000;way/365258242;Humboldt-Grundschule | Staatliche Grundschule 9 Erfurt;11.039019;50.978252;Juri-Gagarin-Ring;126;1;Erfurt
+160510000000;way/116642564;Hügelschule;11.026958;50.982021;;;0;
+160510000000;way/546330610;Integrierte Gesamtschule Erfurt;11.031810;50.994415;Wendenstraße;23;0;Erfurt
+160510000000;way/28368503;Internationale Gemeinschaftsschule Erfurt | John F. Kennedy School Erfurt;11.057756;50.964344;Am Rabenhügel;10;0;Erfurt
+160510000000;way/668636566;Jacob-und-Wilhelm-Grimm-Schule | Europa-Schule | Europaschule;11.008584;50.983524;Blumenstraße;20;0;Erfurt
+160510000000;relation/8103453;Jenaplanschule Erfurt | Gemeinschaftsschule am Nordpark;11.019913;50.990721;Nettelbeckufer;25;0;Erfurt
+160510000000;way/364480854;Johannesschule;11.030212;50.988776;;;0;
+160510000000;way/987885016;Jugendberufsförderung ERFURT;11.024064;50.989334;Storchmühlenweg;8;0;Erfurt
+160510000000;node/2409197510;Kolping - Bildungswerk Thüringen e.V.;11.021089;50.996698;Wermutmühlenweg;11;0;Erfurt
+160510000000;way/385832504;Ludwig-Erhard-Schule | Staatliche Berufsbildende Schule 3;11.024590;50.986562;Talstraße;24;0;Erfurt
+160510000000;way/756461882;Marie-Elise-Kayser-Schule;11.041404;50.982579;Leipziger Straße;15;0;Erfurt
+160510000000;way/201785433;Montessori-Integrationsschule;11.061881;50.953972;Paulinzeller Weg;12;0;Erfurt
+160510000000;way/352497947;Moritzschule | Staatliche Grundschule 7;11.022390;50.984883;Auenstraße;77;0;Erfurt
+160510000000;way/281795371;Musikschule Erfurt;11.029825;50.975762;;;0;
+160510000000;way/339507968;Pierre-de-Coubertin-Gymnasium;11.040237;50.958408;;;0;
+160510000000;node/14352346986;Private Fachschule für Technik und Wirtschaft Erfurt;11.033115;51.004773;Magdeburger Allee;216;0;Erfurt
+160510000000;way/571694436;Puschkinschule;11.023897;50.969304;Kartäuserstraße;50;1;Erfurt
+160510000000;node/2428355798;"Regelschule ""An der Geraaue"" RS 23";10.999815;51.012210;;;0;
+160510000000;node/2547519042;Regenbogen;11.026809;51.001601;Vollbrachtstraße;5;0;Erfurt
+160510000000;node/2552440936;Regenbogen;11.027017;51.000038;Salinenstraße;144;0;Erfurt
+160510000000;way/223842969;Riethschule;11.013527;51.001779;Riethstraße;28;0;Erfurt
+160510000000;node/12590977882;Ronmanshow Bike & Racing School;10.986235;50.994684;Meininger Straße;12;0;Erfurt
+160510000000;way/305449232;Schule am Andreasried;11.007634;51.001870;Warschauer Straße;4;0;Erfurt
+160510000000;way/880278135;Schule am Südpark | Schule am Südpark, Staatliches überregionales Förderzentrum Erfurt, Förderschwerpunkt Hören | Gehörlosenschule;11.039956;50.966545;Windthorststraße;41;1;Erfurt
+160510000000;way/688870531;Schule am Wiesenhügel;11.065498;50.951368;Weißdornweg;2;0;Erfurt
+160510000000;way/654213270;Schule am Zoopark;11.033773;51.018877;Stotternheimer Straße;12;0;Erfurt
+160510000000;way/948250371;Sebastian-Lucius-Schule;10.994197;51.019173;Am Flüßchen;10;0;Erfurt
+160510000000;node/2428355799;"Staatliche Berufsbildende Schule 1 ""Sebastian-Lucius-Schule""";10.999017;51.011369;;;0;
+160510000000;node/2783301017;"Staatliche Berufsbildende Schule 3 ""Ludwig-Erhard-Schule""";10.999436;51.010954;;;0;
+160510000000;way/56803597;Staatliche Grundschule 20 „Gisperslebener Schule“;10.990547;51.020449;Gubener Straße;10a;1;Erfurt
+160510000000;way/1499873135;"Staatliche Grundschule 21 ""Thomas Müntzer"" Erfurt";10.991184;50.924911;Hauptstraße;1;1;Erfurt
+160510000000;way/89412232;"Staatliche Grundschule 28 ""An der Geraaue""";10.999843;51.012311;Bukarester Straße;4;1;Erfurt
+160510000000;node/13634005156;"Staatliches Gymnasium ""Hannah Arendt"" Erfurt | Hannah-Arendt-Gymnasium | Staatliches Gymnasium 10";11.060810;50.957570;Scharnhorststraße;43;0;Erfurt
+160510000000;way/197168498;Steigerblick;10.994970;50.955358;Wartburgstraße;71;0;Erfurt
+160510000000;way/767812910;Thomas-Mann-Schule;11.049460;50.983967;Hallesche Straße;18;0;Erfurt
+160510000000;way/338287799;Ulrich-von-Hutten-Schule | Staatliche Regelschule 7;11.025551;50.983888;Grünstraße;9;0;Erfurt
+160510000000;way/676496937;Waidschule;11.060927;50.955647;Muldenweg;10;0;Erfurt
+160510000000;way/171194201;Walter-Gropius-Schule;10.994873;50.973800;Binderslebener Landstraße;162;0;Erfurt
+160510000000;way/171194203;Walter-Gropius-Schule;10.994431;50.973652;Binderslebener Landstraße;162;0;
+160510000000;way/171194208;Walter-Gropius-Schule;10.994619;50.973774;Binderslebener Landstraße;162;0;
+160510000000;way/171194210;Walter-Gropius-Schule;10.995377;50.973823;Binderslebener Landstraße;162;0;
+160510000000;way/331971006;Walter-Gropius-Schule;10.994779;50.974256;;;0;
+160510000000;way/597630020;Wilhelm-Busch-Schule | Staatliche Grundschule 15 - Wilhelm Busch;11.049721;50.967322;Wilhelm-Busch-Straße;34;0;Erfurt
+160510000000;node/1143839017;learn science;11.020848;50.972418;;;0;
+160510000000;node/3085845422;my Music Company;11.030499;50.967550;;;0;
+160520000000;way/1044747483;Außenbereich Bildungszentrum Ostthüringen;12.083774;50.857440;;;0;
+160520000000;way/308551886;Bergschule;12.089307;50.880701;Ziegelberg;19;0;
+160520000000;way/408730085;Berufsbildende Schule Bautechnik;12.087234;50.874299;;;0;
+160520000000;way/498945081;Bildungszentrum Ostthüringen Gera;12.084197;50.854238;Lange Straße;52;0;Gera
+160520000000;way/197899421;Bildungszentrum der Handwerkskammer für Ostthüringen;12.103196;50.962536;Straße der Freundschaft;27;0;Gera
+160520000000;way/1305053767;CJD Berufsbildungswerk Gera;12.111599;50.873070;Am Ferberturm;72;0;Gera
+160520000000;way/1158352197;Christliche Gemeinschaftsschule Gera;12.079473;50.884103;Franz-Mehring-Straße;2;0;Gera
+160520000000;node/12700844040;Deutsches Erwachsenen-Bildungswerk gGmbH;12.074691;50.852470;Wiesestraße;189;0;Gera
+160520000000;way/87450996;Erich-Kästner-Grundschule;12.064845;50.836796;Otto-Worms-Straße;58;1;
+160520000000;way/1000922142;Freie Gemeinschaftsschule der Grundig Akademie Gera;12.073708;50.877206;Friedericistraße;11;0;Gera
+160520000000;way/408817930;Freie Gemeinschaftsschule der Grundig Akademie Gera, Schulteil Grundschule | Kreativitätsgrundschule;12.060587;50.842385;Zeulenrodaer Straße;37;1;Gera
+160520000000;way/87451001;Freie Waldorfschule;12.065919;50.837170;Otto-Rothe-Straße;32;0;
+160520000000;node/13258955709;"Geraer Volkshochschule ""Aenne Biermann""";12.077992;50.874018;Talstraße;3;0;Gera
+160520000000;way/488779257;"Grundschule ""Am Bieblacher Hang""";12.086925;50.899736;;;1;
+160520000000;way/498975745;Grundschule Saarbachtal;12.029249;50.867533;Scheubengrobsdorfer Straße;65 C;1;Gera
+160520000000;way/88451802;IGS Gera;12.072115;50.844825;Ahornstraße;1-3;0;Gera
+160520000000;way/494470076;Integrierte Gesamtschule Gera;12.071907;50.844841;;;0;
+160520000000;way/348805945;Karl-Theodor-Liebe-Gymnasium;12.087812;50.889926;;;0;
+160520000000;way/348805942;Ostschule Gera - Europaschule;12.096946;50.879317;Karl-Liebknecht-Straße;5;1;Gera
+160520000000;way/110304873;Pfortener Schule Gera;12.091739;50.862700;;;0;
+160520000000;way/110304883;Pfortener Schule Gera;12.091279;50.862627;Plauensche Straße;165;0;Gera
+160520000000;way/408796264;Rutheneum seit 1608 | Goethe-Gymnasium;12.081682;50.875577;;;0;
+160520000000;way/430445212;SBBS Gesundheit, Soziales und Sozialpädagogik, Schulteil 3 (Werkstatt);12.068230;50.858737;;;0;
+160520000000;way/348805938;Staatlich berufsbildende Schule Gesundheit, Soziales und Sozialpädagogik;12.089708;50.901764;;;0;
+160520000000;way/498968445;Staatliche Berufsbildende Schule Technik Gera;12.076744;50.895615;Berliner Straße;157;0;Gera
+160520000000;way/308976381;"Staatliche Grund-und Regelschule ""Otto Dix""";12.069135;50.883328;;;0;
+160520000000;way/127574285;Staatliche Grundschule Astrid Lindgren;12.056302;50.922623;Wagnerstraße;1;1;Gera
+160520000000;way/224624994;Staatliche Grundschule Astrid Lindgren;12.056533;50.922534;Wagnerstraße;1;1;Gera
+160520000000;way/497409646;Staatliche Regelschule 12 Gera;12.080114;50.898975;;;0;
+160520000000;way/496949101;Staatliches regionales Förderzentrum „Am Brahmetal“;12.088627;50.906108;Leuchtenburgstraße;6;0;Gera
+160520000000;way/348805946;Tabaluga Grundschule;12.098377;50.904158;;;1;
+160520000000;way/408817929;Wilhelm-Busch-Grundschule;12.059682;50.846936;;;1;
+160520000000;way/507557856;Wilhelm-Busch-Grundschule Außenstelle Eiselstraße;12.068540;50.855604;;;1;
+160520000000;way/503711294;Zabel-Gymnasium Gera;12.082472;50.881030;;;0;
+160520000000;way/332891021;Zabel-Gymnasium Gera,Haus 2;12.087777;50.882145;;;0;
+160520000000;way/430442870;Zwötzener Schule;12.088107;50.847296;;;0;
+160530000000;way/267138372;Adolf-Reichwein-Gymnasium Jena | KGS Jena;11.592565;50.923244;Wöllnitzer Straße;1;0;Jena
+160530000000;way/31526020;Angergymnasium | Ostschule;11.605856;50.933308;Karl-Liebknecht-Straße;87;0;Jena
+160530000000;way/330874575;Carl-Zeiss-Gymnasium | CZG;11.609059;50.952723;Erich-Kuithan-Straße;7;0;Jena
+160530000000;way/238679919;Christliches Gymnasium Jena | CGJ;11.603265;50.949155;Altenburger Straße;10;0;Jena
+160530000000;node/4349544703;DAA Zechnikum (SPZ);11.597035;50.939397;Löbstedter Straße;46;0;
+160530000000;way/604612954;Ernst-Abbe-Gymnasium;11.573212;50.904550;Ammerbacher Straße;21;0;Jena
+160530000000;node/11727059660;Evangelische Grundschule Klaus-Peter-Hertzsch;11.592804;50.928039;;;1;
+160530000000;way/330602102;Freie Ganztagsschule Leonardo;11.605798;50.934779;Jenzigweg;;0;Jena
+160530000000;relation/10581580;Freie Waldorfschule Jena;11.590108;50.879003;Alte Hauptstraße;15;0;Jena
+160530000000;way/536199411;Freie berufsbildende Schule für Sozialwesen;11.614750;50.881500;Emil-Wölk-Straße;11;0;Jena
+160530000000;way/271004974;"Ganztagsgrundschule SteinMalEins | Freie Ganztagsgrundschule ""SteinMalEins""";11.604979;50.893565;Susanne-Bohl-Straße;2;1;Jena
+160530000000;way/1422857818;"Gemeinschaftsschule ""Galileo"" Winzerla";11.581226;50.893213;Oßmaritzer Straße;12;0;Jena
+160530000000;relation/14294773;Goetheschule;11.573885;50.896673;;;0;
+160530000000;way/26585769;Grete-Unrein-Schule | Integrierte Gesamtschule „Grete Unrein“;11.579000;50.930595;August-Bebel-Straße;1;0;Jena
+160530000000;way/156118994;"Grundschule ""Heinrich-Heine"" | Staatliche Grundschule ""Heinrich Heine"" Jena";11.597096;50.934034;Dammstraße;37;1;Jena
+160530000000;way/853541138;Grundschule am Rautal | Rautalschule;11.612688;50.953708;Schreckenbachweg;3;1;Jena
+160530000000;way/173622071;Janis-Schule | Staatliches regionales Förderzentrum Jena;11.624407;50.879919;Rudolf-Breitscheid-Straße;4;0;Jena
+160530000000;way/267234883;Jenaplan-Schule Jena;11.568791;50.921602;Tatzendpromenade;9;0;Jena
+160530000000;node/13000123183;"Kaleidoskop Schule | Staatliche Gemeinschaftsschule ""Kaleidoskop""";11.605199;50.884603;Karl-Marx-Allee;11;1;
+160530000000;node/8454021857;Karl-Volkmar-Stoy-Schule | SBSZ Wirtschaft & Verwaltung Karl-Volkmar-Stoy;11.589613;50.926133;Paradiesstraße;5;0;Jena
+160530000000;node/7617565233;Kulturanum;11.602059;50.883108;Karl-Marx-Allee;7;0;Jena
+160530000000;node/3376561793;Lernstudio Jena;11.584707;50.925175;Neugasse;12;0;Jena
+160530000000;way/51196510;Lobdeburgschule;11.613729;50.890763;Unter der Lobdeburg;4;1;Jena
+160530000000;way/51337806;Montessorischule Jena;11.599459;50.944773;Friedrich-Wolf-Straße;2;1;Jena
+160530000000;way/26253582;"Nordschule | 4. Staatliche Grundschule ""Nordschule Jena""";11.588771;50.938778;Dornburger Straße;31;1;Jena
+160530000000;node/13000114339;Otto-Schott-Gymnasium | OSG;11.602232;50.882973;Karl-Marx-Allee;7;0;Jena
+160530000000;node/13000123182;"Saaletalschule | Staatliche Grundschule ""Saaletalschule""";11.605591;50.884264;Karl-Marx-Allee;11;1;
+160530000000;way/54968944;"Schullandheim ""Stern""";11.555240;50.929988;Auf dem Forst;99;0;Jena
+160530000000;way/173604560;Staatliche Berufsbildende Schule für Gesundheit und Soziales Jena;11.631078;50.879585;Rudolf-Breitscheid-Straße;56/58;0;Jena
+160530000000;way/330656170;"Staatliche Grundschule ""Friedrich Schiller"" | Europaschule ""Friedrich Schiller""";11.573202;50.897233;Hugo-Schrade-Straße;3;1;Jena
+160530000000;way/330602761;Staatliche Grundschule „Südschule“;11.568075;50.921453;Döbereinerstraße;20;1;Jena
+160530000000;way/139266096;Staatliches Berufsbildendes Schulzentrum Jena-Göschwitz | SBSZ Jena;11.590893;50.883177;Rudolstädter Straße;95;0;Jena
+160530000000;way/49996714;"Staatliches Sportgymnasium ""Joh. Chr. Fr. GutsMuths""";11.589731;50.915871;Wöllnitzer Straße;40;0;Jena
+160530000000;node/13784680293;SteinMalEins | Freie Ganztagsgrundschule SteinMalEins;11.581818;50.919407;Burgauer Weg;1a;0;Jena
+160530000000;way/330657732;"TGS ""An der Trießnitz""";11.573379;50.903591;Buchenweg;34;0;Jena
+160530000000;way/219822648;Talschule;11.605305;50.921140;Ziegenhainer Straße;52;1;Jena
+160530000000;way/1305878173;Thüringer Gemeinschaftsschule Wenigenjena;11.602224;50.935841;Jenzigweg;29;1;Jena
+160530000000;node/13784721414;UniverSaale Jena | Freie Gesamtschule UniverSaale Jena;11.581864;50.919467;Burgauer Weg;1a;0;Jena
+160530000000;way/30742328;"Westschule | 7. Staatliche Grundschule ""Westschule""";11.573590;50.931302;August-Bebel-Straße;23;1;Jena
+160540000000;way/245488086;Abenteuerschule Suhl;10.694807;50.632684;An der Struth;;0;Suhl
+160540000000;way/141233093;Dombergschule;10.712896;50.612846;;;0;
+160540000000;node/360613377;Friedrich-König-Gymnasium Suhl;10.691176;50.607716;;;0;
+160540000000;node/324743668;Gewerblich-Kaufmännisches Berufsbildungszentrum Suhl;10.673039;50.609232;;;0;
+160540000000;node/1420392904;Grundschule Am Himmelreich;10.709794;50.614424;;;1;
+160540000000;node/277028364;Grundschule Goldlauter;10.740160;50.632888;;;1;
+160540000000;way/32862106;ImPULS-Schule - Staatliche Regelschule;10.809844;50.607496;Guts-Muths-Straße;12;0;Suhl
+160540000000;way/223116147;Jenaplan Schule;10.697681;50.605858;Judithstraße;70;0;Suhl
+160540000000;way/136181786;Lautenbergschule Suhl - Gemeinschaftsschule;10.672807;50.610981;Linsenhofer Straße;46;0;Suhl
+160540000000;node/1420393103;Paul-Greifzu-Schule;10.711019;50.614013;;;0;
+160540000000;node/4369349434;Private Fachschule für Wirtschaft und Soziales - Suhl I;10.684734;50.609896;Auenstraße;3-5;0;Suhl
+160540000000;node/13727028580;Private Fachschule für Wirtschaft und Soziales Suhl II;10.687128;50.602284;Neundorfer Straße;28;0;Suhl
+160540000000;way/141247217;Regionales Förderzentrum;10.674380;50.603008;;;0;
+160540000000;way/136202781;Ringbergschule;10.707242;50.629199;;;0;
+160540000000;way/74151808;Staatliches Gymnasium Suhl;10.688342;50.607443;Friedensstraße;1;0;Suhl
+160550000000;way/954554958;Anna Amalia Freie Ganztagsgrundschule;11.338315;50.982503;Tiefurter Allee;6;1;Weimar
+160550000000;way/88525836;Bertuchschule;11.319604;50.987343;Röhrstraße;19;0;Weimar
+160550000000;node/8834950901;Diesterwegschule;11.314578;50.996535;Bonhoefferstraße;26;1;Weimar
+160550000000;way/304666739;Diesterwegschule;11.316283;50.972110;;;0;
+160550000000;node/12529906854;Evangelische Gemeinschaftsschule Weimar;11.325523;50.975693;Humboldtstraße;14;0;Weimar
+160550000000;relation/19978771;Freie Waldorfschule Weimar;11.345680;50.964749;Klosterweg;8;0;Weimar
+160550000000;way/87291045;Friedrich-Schiller-Gymnasium Weimar;11.318001;50.983265;Thomas-Mann-Straße;2;0;
+160550000000;node/10280261111;GSM Training & Integration GmbH;11.331063;50.980808;Schloßgasse;17/19;0;Weimar
+160550000000;node/9336856517;Goethegymnasium;11.329116;50.981615;Herderplatz;9;0;Weimar
+160550000000;way/54249795;Goethegymnasium | Staatliches Gymnasium Johann Wolfgang von Goethe;11.326875;50.975849;Amalienstraße;4;0;Weimar
+160550000000;way/88829486;Grund- und Regelschule Weimar-Schöndorf;11.335921;51.013667;Max-Reichpietsch-Straße;14;0;Weimar
+160550000000;way/329276493;"Grundschule ""Parkschule"" Weimar | Parkschule";11.344989;50.960158;Weimarische Straße;19-21;1;Weimar
+160550000000;way/623819738;Grundschule Louis Fürnberg;11.342640;50.973308;Bodelschwinghstraße;78;1;Weimar
+160550000000;way/1154844949;Hort Bockstr.;11.328913;50.986884;Bockstraße;10;0;Weimar
+160550000000;way/87290950;Humboldt-Gymnasium Weimar;11.308374;50.989474;Prager Straße;42;0;Weimar
+160550000000;way/315440381;Jenaplanschule Weimar Staatliche Gemeinschaftsschule (Standort Am Hartwege) | Staatliche Gemeinschaftsschule Weimar Jenaplan (Standort Am Hartwege);11.351904;50.963025;Am Hartwege;2;1;Weimar
+160550000000;way/242466151;Johannes Falk Schule;11.325723;50.987159;Rathenauplatz;3;0;Weimar
+160550000000;way/88515336;Lucas Cranach;11.315091;50.996621;Bonhoefferstraße;26;1;Weimar
+160550000000;way/141124614;Ländliche Erwachsenenbildung Thüringen e.V. (LEB);11.322178;50.992113;Hinter dem Bahnhof;12;0;Weimar
+160550000000;node/10156581427;Musikgymnasium Schloss Belvedere;11.346793;50.948903;Schloß Belvedere;1;0;Weimar
+160550000000;node/9948816716;Pestalozzi Grundschule | Staatliche Grundschule Pestalozzi;11.311105;50.976472;William-Shakespeare-Straße;17;1;Weimar
+160550000000;way/79951055;Pestalozzischule;11.312056;50.975959;;;0;
+160550000000;relation/4248648;Regelschule “Parkschule“;11.326876;50.986833;Rathenauplatz;4;0;Weimar
+160550000000;way/242466161;Regelschule “Parkschule“;11.326879;50.987012;;;0;
+160550000000;way/1038347570;"SBBS Wirtschaft/Verwaltung & Ernährung ""Friedrich Justin Bertuch""";11.330437;51.010964;Ernst-Busse-Straße;2;0;Weimar
+160550000000;way/54149051;Staatliche Gemeinschaftsschule (Jenaplan);11.322970;50.978693;;;0;
+160550000000;node/9948828517;Staatliche Regelschule Pestalozzi;11.311917;50.975733;Gutenbergstraße;32;0;Weimar
+160550000000;way/624808116;Staatliches Berufsbildungszentrum Weimar Janusz Korczak - Kompetenzzentrum Gesundheit, Soziales und Technik;11.311476;50.999356;Lützendorfer Straße;10;0;Weimar
+160550000000;way/860558932;Staatliches regionales Förderzentrum Weimar | Herderschule;11.308926;50.996971;Bonhoefferstraße;46;0;Weimar
+160550000000;way/376746245;"TGS ""Carl Zeiss"" Weimar";11.302136;50.989740;Moskauer Straße;67;0;Weimar
+160550000000;way/243353133;Thuringia International School Weimar | ThIS Weimar;11.339179;50.962891;Belvederer Allee;40;0;Weimar
+160550000000;way/89166157;Thüringenkolleg Weimar;11.322440;50.982606;Schwanseestraße;11;0;Weimar
+160550000000;way/199025018;Weimarer Mal- und Zeichenschule e. V.;11.331428;50.977792;Seifengasse;16;0;Weimar
+160610045045;way/259590209;",,Johann Georg Lingemann"" Gymnasium";10.125686;51.375839;;;0;
+160610045045;node/4494541991;Bergschule St. Elisabeth;10.130564;51.376843;Friedensplatz;5/6;0;Heilbad Heiligenstadt
+160610045045;way/721125711;Bergschule St. Elisabeth;10.130842;51.376797;Friedensplatz;5/6;0;Heilbad Heiligenstadt
+160610045045;way/139926876;Grund- und Regelschule Lorenz Kellner;10.137235;51.379925;;;0;
+160610045045;node/289190337;Staatl. Regionales Förderzentrum MSD;10.136492;51.371232;;;0;
+160610045045;way/721119504;Theodor-Storm-Schule;10.137132;51.371968;;;0;
+160610045045;way/320532231;Tilman-Riemenschneider-Schule;10.140324;51.384127;;;0;
+160610074074;way/1288050164;Grundschule;10.482995;51.354636;;;1;
+160610074074;way/1288050165;Grundschule;10.482897;51.354781;Unterer Koppenhagen;93a;1;Niederorschel
+160610074074;relation/1946977;Grundschule/Regelschule;10.419404;51.376682;Bahnhofstraße;70;1;Niederorschel
+160610115115;node/7490419427;Elterninitiative Ganztagsgrundschule „Kleeblatt“ g.e.V.;10.277254;51.377553;Halle-Kasseler-Straße;18;1;Leinefelde-Worbis
+160610115115;way/155785063;Förderberufsschule des Obereichsfelder Bildungswerk e.V.;10.323879;51.378795;Hertzstraße;41;0;Leinefelde-Worbis
+160610115115;way/124095381;Gottfried-Wilhelm-Leibniz Gymnasium;10.327458;51.380883;Leibnizplatz;1;0;Leinefelde-Worbis
+160610115115;way/151385406;Grund- und Regelschule Konrad-Hentrich;10.324362;51.385774;Geschwister-Scholl-Straße;6;0;
+160610115115;way/218654367;"Grundschule ""Am Ohmgebirge""";10.361406;51.421636;Lange Straße;19;1;Leinefelde-Worbis
+160610115115;relation/1659548;Internat des Landkreises Eichsfeld;10.320635;51.379219;Goethestraße;12;0;Leinefelde-Worbis
+160610115115;way/145017987;Staatliche Regelschule Worbis;10.366462;51.422803;;;0;
+160610115115;node/1595236787;VHS Bildungswerk GmbH;10.327038;51.377555;Lisztstraße;2;0;Leinefelde-Worbis
+160610115115;way/155785064;staatliche Berufsbildende Schule Eichsfeld;10.317686;51.379482;Goethestraße;18;0;Leinefelde-Worbis
+160610115115;way/155785065;staatliche Grund- und Regelschule 'Johann Carl Fuhlrott';10.324433;51.377602;Planckstraße;9;0;Leinefelde-Worbis
+160610116116;way/53284404;"Grundschule ""Im Bodetal""";10.485754;51.476810;Schulstraße;1;1;Am Ohmberg
+160610116116;way/77882746;Staatliche Regelschule Dr. Hermann Iseke;10.446742;51.500073;Weißenborner Straße;1;0;Am Ohmberg
+160610117117;way/128510486;Grundschule;10.420765;51.531872;Hauptstraße;71;1;Sonnenstein
+160610118118;way/317356329;Erich-Kästner Grundschule;10.318020;51.321197;;;1;
+160610118118;way/1030525171;Schule;10.439285;51.327932;Am Rasenweg;4;0;
+160610118118;node/1723727169;St. Josef Gymnasium;10.312619;51.314919;;;0;
+160610118118;node/303669407;Thüringer Gemeinschaftsschule Rodeberg | TGS Rodeberg;10.309055;51.222061;Brandstraße;5;0;Dingelstädt
+160615001003;way/604285504;"Grundschule ""Am Rotenberg"", Regelschule Lindenberg/Eichsfeld";10.241653;51.458599;Mitteldorfstraße;1;1;Berlingerode
+160615001015;way/1172258666;Grundschule Am Sonnenstein;10.350167;51.493527;;;1;
+160615001114;way/447288734;Staatliche Grundschule Teistungen;10.266757;51.472562;Bergstraße;1;1;Teistungen
+160615006017;way/140303153;Staatliche Regelschule Breitenworbis;10.423719;51.410194;Halle-Kasseler-Straße;4;0;Breitenworbis
+160615006037;way/140063415;Grundschule Gernrode;10.398145;51.394607;;;1;
+160615008036;node/496282802;Staatliche Grundschule Am Hanstei;9.988065;51.335834;Kirchplatz;10;1;Gerbershausen
+160615008057;way/1264016882;Staatliche Regelschule Arenshausen;9.972798;51.379108;Heiligenstädter Straße;34;0;Kirchgandern
+160615008082;way/372377694;Grundschule „Am Rusteberg“;9.999850;51.391691;;;1;
+160615009012;way/1138470665;Grundschule Bodenrode;10.210883;51.399521;;;1;
+160615009012;way/134227438;Schule;10.210964;51.399484;;;0;
+160615009107;way/132244933;Staatliche Grundschule Wingerode;10.237504;51.389278;;;1;
+160615013027;node/890867646;Staatliche Grundschule Effelder;10.243154;51.238072;;;1;
+160615014075;node/2214674581;"Grundschule Pfaffschwende ""An der Gobert""";10.092994;51.249353;Dorfstraße;50a;1;Pfaffschwende
+160615014113;node/611162455;Staatliche Regelschule Ershausen;10.163545;51.258705;Kreisstraße;5;0;Schimberg
+160615051119;way/1144799892;"Grundschule ,,Im Luttertal""";10.119636;51.331091;Mittlau;8;1;Lutter
+160615051119;way/839560100;Grundschule Brüder Grimm;10.056492;51.323852;;;1;
+160615051119;way/137461780;Staatliche Regelschule;10.075153;51.363533;;;0;
+160615051119;way/137461783;Staatliche Regelschule Uder;10.075170;51.363498;Schulstraße;4;0;Uder
+160620005005;way/303778941;Goeckingk-Schule Ellrich;10.664142;51.585137;Hagenstraße;15;0;Ellrich
+160620005005;way/165032099;Staatliche Regelschule Ellrich;10.670067;51.585181;;;0;
+160620041041;way/137074457;Evangelische Grundschule;10.780061;51.530146;Freiheitsstraße;21;1;Nordhausen
+160620041041;way/1140787273;Grund- und Regelschule;10.796266;51.500125;;;0;
+160620041041;relation/15534896;Gymnasium-Wilhelm-von-Humboldt;10.791799;51.505003;;;0;
+160620041041;node/8192027990;Montessori Grundschule;10.779964;51.505277;Hardenbergstraße;23;1;Nordhausen
+160620041041;way/423773964;Montessori-Kinderhaus (Kindergarten und Grundschule);10.779854;51.504810;Hardenbergstraße;23;1;Nordhausen
+160620041041;node/2069607082;Staatliche Berufsbildende Schule 2;10.771252;51.507883;;;0;
+160620041041;way/517210048;Staatliche Berufsbildende Schule 2;10.771147;51.507915;;;0;
+160620041041;way/426524246;"Staatliche Grund- und Regelschule ""Am Förstemannweg""";10.819543;51.501217;;;0;
+160620041041;way/137805052;"Staatliche Grund- und Regelschule ""Käthe Kollwitz""";10.799166;51.506088;Wilhelm-Nebelung-Straße;44;0;Nordhausen
+160620041041;way/751259267;"Staatliche Grund- und Regelschule ""Käthe Kollwitz""";10.799636;51.506159;;;0;
+160620041041;way/511339828;"Staatliche Grundschule ""Albert Kuntz""";10.769099;51.514556;Theodor-Neubauer-Straße;;1;Nordhausen
+160620041041;way/501580382;Staatliche Grundschule Niedersalza;10.770680;51.497766;;;1;
+160620041041;way/1140787275;Staatliche Grundschule Petersdorf;10.825446;51.528800;;;1;
+160620041041;way/196656066;"Staatliche Regelschule ""Gotthold Ephraim Lessing""";10.778302;51.508607;Am Salzagraben;4;0;Nordhausen
+160620041041;node/1204392841;"Staatliches Gymnasium ""Wilhelm von Humboldt"" Mittelstufe";10.790096;51.504580;Domstraße;15;0;Nordhausen
+160620041041;way/751259836;"Staatliches Regionales Förderzentrum ""Johann Heinrich Pestalozzi""";10.794808;51.508341;Geiersberg;;0;Nordhausen
+160620049049;way/815547734;"Freie Schule ""Am Park""";10.516971;51.408691;Karl-Marx-Straße;21-22;0;Sollstedt
+160620049049;way/598755594;"Staatliche Grundschule ""Am Lohholz""";10.524825;51.412025;;;1;
+160620063063;way/405139940;Staatliche Grundschule Werther;10.689683;51.492210;Schulstraße;2a;1;Werther
+160620065065;way/415114953;Staatliche Grundschule Ilfeld;10.781487;51.576193;Schröderstraße;35;1;Harztor
+160620065065;way/1153467987;Staatliche Regelschule Niedersachswerfen;10.765011;51.547871;;;0;
+160620065065;way/126624624;„Heinz-Sielmann-Grundschule“ Niedersachswerfen;10.763971;51.547746;Albertstraße;;1;Harztor
+160625053008;node/8396821636;Staatliche Grundschule Görsbach;10.933234;51.462880;Heinrich-Heine-Straße;358;1;Görsbach
+160625053064;way/99858631;Regelschule Geschwister Scholl;10.877505;51.445723;Rudolf-Breitscheid-Straße;5;0;Heringen/Helme
+160625054066;way/919782434;Staatliche Grundschule Nohra;10.696610;51.432767;Sondershäuser Landstraße;105;1;Bleicherode
+160625054066;way/579221278;Staatliche Grundschule Wipperdorf;10.652270;51.453236;Straße der Einheit;129;1;Bleicherode
+160625054066;way/338960487;Staatliche Regelschule Löwentor;10.569305;51.443472;Löwentorstraße;32;0;Bleicherode
+160625054066;way/586122771;Staatliche Regelschule „Hainleite“;10.736199;51.424689;Schleifweg;3;0;Bleicherode
+160630004004;way/1122616809;Staatliche Grundschule Barchfeld;10.299097;50.799183;Schulplatz;1;1;Barchfeld-Immelborn
+160630076076;way/793484420;Staatliche Grundschule Treffurt;10.230767;51.137209;Puschkinstraße;24;1;Treffurt
+160630076076;way/793484425;Staatliche Regelschule Treffurt;10.233017;51.138083;Schulstraße;9;0;Treffurt
+160630078078;way/1119185248;Staatliche Grundschule Sünna;9.997681;50.799135;Pferdsdorfer Straße;4;1;Unterbreizbach
+160630078078;way/1119376053;Staatliche Regelschule Unterbreizbach;9.980903;50.805019;Alt Räsa;3;0;Unterbreizbach
+160630082082;way/608730223;Johann-Gottfried-Seume-Gymnasium;10.024706;50.823496;Völkershäuser Straße;9;0;Vacha
+160630092092;way/793496210;Jugendverkehrsschule;10.390729;50.944024;;;0;
+160630092092;way/47377021;Staatliche Grundschule am Rehberg Wutha-Farnroda;10.399202;50.953053;Ringstraße;27;1;Wutha-Farnroda
+160630092092;way/47373211;Staatliche Regelschule Wutha-Farnroda;10.396655;50.950134;Am Rotberg;33;0;Wutha-Farnroda
+160630097097;way/147282806;Philipp-Melanchthon-Gymnasium;10.068871;50.966626;Gartenstraße;28;0;Gerstungen
+160630097097;way/737780324;Staatliche Grundschule Fritz Erbe;10.068446;50.965466;Mittelweg;2;1;Gerstungen
+160630097097;way/116629990;Staatliche Grundschule Förtha;10.244692;50.943079;Alte Eisenacher Straße;55;1;Gerstungen
+160630097097;way/789506718;Staatliche Regelschule Schloßparkschule;10.205270;50.913668;Schlossmauer;14;0;Gerstungen
+160630098098;way/1319367200;Grundschule Am Hainich Behringen;10.520506;51.023780;Hauptstraße;75;1;Hörselberg-Hainich
+160630098098;way/92388961;Regelschule Am Rennstieg Behringen;10.519271;51.023754;Hauptstraße;75;0;Hörselberg-Hainich
+160630098098;way/784215306;Staatliche Grundschule Nessetal;10.428949;50.983498;Heugasse;1;1;Hörselberg-Hainich
+160630099099;way/1165027399;DRK Jugenbildungsstätte;10.365282;50.843851;;;0;
+160630099099;way/1127806764;Kinder- und Jugendkunstschule Wartburgkreis;10.337211;50.827704;Salzunger Straße;6;0;Bad Liebenstein
+160630099099;way/122748938;Regelschule;10.352432;50.811584;;;0;
+160630099099;way/232963267;Staatliche Grundschule - Ludwig Bechstein;10.348206;50.817782;Rohstraße;4;1;Bad Liebenstein
+160630099099;way/1127741999;Staatliche Grundschule Friedrich Fröbel;10.336638;50.827757;Sennfelder Straße;4;1;Bad Liebenstein
+160630099099;way/1123563975;Staatliche Regelschule Altensteiner Oberland;10.352737;50.811545;Heinrich-Mann-Straße;32;0;Bad Liebenstein
+160630099099;node/10311170544;TÜV Akademie Thüringen;10.351583;50.834909;Altenstein;9;0;Bad Liebenstein
+160630101101;way/1120140991;Förderzentrum Marianne Frostig;10.086033;50.836478;Schulweg;6;0;Krayenberggemeinde
+160630101101;way/1126685290;Staatliche Grundschule Am Kieselbach;10.122739;50.843761;Theo-Neubauer-Straße;2;1;Krayenberggemeinde
+160630101101;way/785311739;Staatliche Grundschule Dorndorf;10.082845;50.837484;Hersfelder Straße;9;1;Krayenberggemeinde
+160630103103;way/191084545;Eichelbergschule;10.077187;50.941247;Herdaer Straße;8c;0;Werra-Suhl-Tal
+160630103103;way/191084550;Staatliche Grundschule Berka/Werra;10.070697;50.938986;;;1;
+160630103103;way/201273458;Staatliche Grundschule Dippach;10.046715;50.920036;Schlossplatz;3;1;Werra-Suhl-Tal
+160630105105;way/779042266;4. Staatliche Regelschule Johann Wolfgang von Goethe;10.318619;50.973417;Pfarrberg;1;0;Eisenach
+160630105105;way/42439647;8. Staatliche Grundschule;10.310747;50.996050;Nordplatz;3;1;Eisenach
+160630105105;way/42176303;Diakonische Bildungsinstitut Johannes Falk gem. GmbH;10.300998;50.992185;;;0;
+160630105105;way/814173185;Elisabeth-Gymnasium;10.306264;50.987172;Nebestraße;24;0;Eisenach
+160630105105;way/42406175;Ernst-Abbe-Gymnasium;10.323163;50.977195;;;0;
+160630105105;way/444594692;Ernst-Abbe-Gymnasium;10.324707;50.972130;;;0;
+160630105105;way/38633379;Freie Waldorfschule Eisenach;10.306917;50.990171;Ernst-Thälmann-Straße;62;0;Eisenach
+160630105105;way/779042265;Georgenschule;10.318794;50.974013;Markt;13;0;Eisenach
+160630105105;way/777780573;Geschwister-Scholl-Schule;10.306304;50.977493;Katharinenstraße;150;0;Eisenach
+160630105105;node/11093746399;Gymnastiksaal d. VHS;10.327666;50.975593;Waldhausstraße;8;0;Eisenach
+160630105105;relation/11192923;Jakobschule;10.316806;50.978178;Karl-Marx-Straße;10;0;Eisenach
+160630105105;way/42461574;Johannes Falk;10.312519;50.995305;;;0;
+160630105105;way/778381997;Martin-Luther-Gymnasium;10.316324;50.974515;Predigerplatz;4;0;Eisenach
+160630105105;node/401614493;Martin-Luther-Gymnasium Eisenach;10.316013;50.974735;Predigerplatz;4;0;Eisenach
+160630105105;way/42437923;Pestalozzischule;10.302336;50.995056;Ziegeleistraße;53;0;Eisenach
+160630105105;way/775714387;SBH Nordost;10.323177;50.981617;Heinrich-Ehrhardt-Platz;1;0;Eisenach
+160630105105;way/775705962;SBSZ Heinrich Erhardt;10.337130;50.981368;Palmental;14-16;0;Eisenach
+160630105105;way/88324567;Staatliche Grundschule Hörselschule;10.294169;50.981947;Stedtfelder Straße;81a;1;Eisenach
+160630105105;way/775561914;Staatliche Regelschule Oststadtschule;10.340323;50.974480;;;0;
+160630105105;way/777097924;Staatliches Berufsschulzentrum „Heinrich Ehrhardt“ Schulteil 2;10.277914;50.978179;Siebenbornstraße;175;0;Eisenach
+160630105105;way/779116510;Staatliches Förderzentrum Pestalozzischule;10.301993;50.995147;Ziegeleistraße;53;0;Eisenach
+160630105105;way/36814314;Wartburg Schule;10.300284;50.988640;;;0;
+160635006006;way/182870888;Grundschule Berka v.d.H.;10.385762;51.044100;Schulstraße;5;1;Berka vor dem Hainich
+160635006058;way/744266496;Haineck-Schule;10.332583;51.111117;Hauptstraße;66;0;Nazza
+160635006104;way/798052564;Staatliche Grundschule;10.249926;51.054980;Klosterstraße;34;1;Amt Creuzburg
+160635006104;way/800727385;Staatliche Regelschule Thomas Müntzer;10.334889;51.075191;Schulstraße;7;0;Amt Creuzburg
+160635051003;way/1120558274;3. Staatliche Grundschule An den Beeten;10.220677;50.807811;Clara-Zetkin-Straße;8;1;Bad Salzungen
+160635051003;relation/22570;Berufsbildungszentrum;10.221658;50.805502;Lindigallee;1;0;Bad Salzungen
+160635051003;way/1120965564;Berufsschulzentrum Bad Salzungen und Medizinische Fachschule;10.221701;50.805535;Lindigallee;1;0;Bad Salzungen
+160635051003;way/1120965576;Burgseeschule;10.239435;50.812109;Hübscher Graben;20;1;Bad Salzungen
+160635051003;way/1120965586;Christian-Ludwig-Wucke-Schule;10.242515;50.806472;Albert-Schweitzer-Straße;10-12;0;Bad Salzungen
+160635051003;way/25780104;Dr. Sulzberger Gymnasium;10.215170;50.809695;Otto-Grotewohl-Straße;81;0;Bad Salzungen
+160635051003;way/1120965565;Dr.-Sulzberger-Gymnasium;10.215736;50.808839;Otto-Grotewohl-Straße;79;0;Bad Salzungen
+160635051003;way/1120965566;Dr.-Sulzberger-Gymnasium;10.219121;50.807714;Otto-Grothewohl-Straße;32;0;Bad Salzungen
+160635051003;way/136449398;Erste Staatliche Regelschule Bad Salzungen;10.232113;50.813045;Rudolf-Breitscheid-Straße;9;0;Bad Salzungen
+160635051003;node/5340542321;Grundschule;10.168465;50.840586;;;1;
+160635051003;way/1120965584;Jugendverkehrsschule;10.247457;50.808233;;;0;
+160635051003;way/1120965568;Paul-Geheeb-Schule;10.215446;50.809661;Otto-Grotewohl-Straße;81;0;Bad Salzungen
+160635051003;relation/2321418;Regelschule Werratal;10.255021;50.809569;Straße der Einheit;18;0;Bad Salzungen
+160635051003;way/1123102240;Staatliche Grundschule Moorgrundschule;10.295027;50.836283;Liebensteiner Straße;17;1;Bad Salzungen
+160635051003;way/1120965577;Staatliche Grundschule Parkschule;10.247830;50.808365;Straße der Einheit;133;1;Bad Salzungen
+160635051003;way/961064536;Staatliche Krayenburg Regelschule Tiefenort;10.168412;50.839469;Schulplatz;1;0;Bad Salzungen
+160635051003;way/1120965585;Staatliche Regelschule Werratal;10.254782;50.809555;Straße der Einheit;18;0;Bad Salzungen
+160635051003;node/11070761671;Volkshochschule Wartburgkreis | VHS Wartburgkreis;10.232541;50.810451;Andreasstraße;11;0;Bad Salzungen
+160635056011;way/1118862743;Staatliche Grundschule;9.953935;50.755528;Pfarrer-Wiegel-Straße;5;1;Buttlar
+160635056032;way/92198819;Staatliche Grundschule Konstantin Guberlet;9.926489;50.684441;Setzelbacher Straße;3;1;Geisa
+160635056032;way/465400862;Staatliche Regelschule Rhön-Ulstertal;9.948372;50.709376;Schleider Straße;7;0;Geisa
+160635056032;way/400589770;"Staatlliche Grundschule ""Rhön-Ulstertal""";9.949189;50.715559;;;1;
+160635056032;way/1119145035;Staatlliche Grundschule Rhön-Ulstertal;9.949190;50.715581;Schulstraße;6;1;Geisa
+160635057066;way/205693056;Albert Schweitzer Gymnasium - Gebäude 1;10.364543;50.891998;Bermbachtal;24;0;Ruhla
+160635057066;relation/11023868;Albert-Schweitzer-Gymnasium;10.364581;50.891703;Bermbachtal;24;0;Ruhla
+160635057066;way/783875943;Breitenbergschule;10.369359;50.890528;Köhlergasse;;0;Ruhla
+160635057066;way/783613944;Schulsportplatz;10.361825;50.891000;;;0;
+160635057071;way/766751769;Staatliche Grundschule Am Stein;10.417782;50.915082;Am Stein;3;1;Seebach
+160635057071;way/767355900;Staatliche Regelschule Johannes Dicel;10.426961;50.912703;Friedrich-Engels-Ring;1;0;Seebach
+160635059015;way/23402201;Feldatalschule;10.125986;50.783315;Eisenacher Straße;1a;0;Dermbach
+160635059015;way/1055637605;Staatliche Grundschule Dermbach;10.122793;50.708995;Bahnhofstraße;54;1;Dermbach
+160635059015;way/1055638499;Staatliche Regelschule Dermbach;10.118596;50.714461;Schulstraße;2;0;Dermbach
+160635059023;way/1128709755;Schnitzschule | Berufsfachschule für Holzbildhauer;10.093121;50.665957;Andenhäuser Straße;2 a;0;Empfertshausen
+160635059023;way/1128709754;Staatliche Grundschule Empfertshausen;10.092597;50.665515;Andenhäuser Straße;2;1;Empfertshausen
+160635059062;way/1119331430;Staatliche Grundschule Oechsen;10.067190;50.745937;Stadtlengsfelder Straße;94b;1;Oechsen
+160635059086;way/1128034664;Staatliche Grundschule Wiesenthal;10.169256;50.700399;Gartenstraße;11;1;Wiesenthal
+160640003003;way/1111990403;Albert-Schweitzer Grundschule;10.639397;51.139232;;;1;
+160640003003;way/353433368;Brückenschule Aschara;10.679302;51.052919;Brückenstraße;12;0;Bad Langensalza
+160640003003;way/1053619942;Evangelische Grundschule Ufhoven;10.630330;51.100268;Döppingstraße;1;1;Bad Langensalza
+160640003003;way/379885396;Sonnenhof;10.646705;51.118542;;;0;
+160640003003;way/161645991;Staatliches Förderzentrum;10.645116;51.104518;Poststraße;2;0;Bad Langensalza
+160640003003;way/580789605;THEPRA Grundschule Bad Langensalza;10.641777;51.103107;;;1;
+160640046046;way/318813418;"Berufsschulcampus Unstrut-Hainich | Berufliche Schulen des Unstrut-Hainich-Kreises ""Johann August Röbling""";10.487207;51.215989;Sondershäuser Landstraße;39;0;Mühlhausen/Thüringen
+160640046046;way/380095618;Bildungszentrum Handel/Gewerbe/Freie Berufe e.V.;10.431421;51.224619;Bei der Breitsülze;1;0;Mühlhausen
+160640046046;node/5644424060;Evangelisches Schulzentrum;10.450606;51.203715;Friedensstraße;16;0;Mühlhausen
+160640046046;way/693284973;Evangelisches Schulzentrum Mühlhausen;10.450889;51.203785;Friedensstraße;16;0;Mühlhausen/Thüringen
+160640046046;way/1589638922;Forstbergschule Mühlhausen;10.474901;51.218121;Forstbergstraße;37;0;Mühlhausen/Thüringen
+160640046046;way/379463379;"Förderzentrum ""Janusz Korczak""";10.495978;51.187130;Thomas-Müntzer-Weg;6;0;Mühlhausen
+160640046046;way/99012140;Georgiischule;10.465143;51.212998;;;0;
+160640046046;way/208374401;Johann-August-Röbling-Schule;10.460813;51.209292;;;0;
+160640046046;node/8110923627;Ludwig Fresenius Schulen;10.461998;51.217918;Friedrich-Naumann-Straße;36;0;Mühlhausen
+160640046046;way/99012100;Martinischule;10.464326;51.204897;;;0;
+160640046046;way/693271695;Nikolaischule;10.444062;51.205561;;;0;
+160640046046;way/870698551;Pestalozzischule Mühlhausen/Staatliches regionales Förderzentrum;10.459907;51.217904;Friedrich-Naumann-Straße;27;0;Mühlhausen
+160640046046;way/199306644;Staatliche Grundschule - Margaretenschule;10.457131;51.212904;;;1;
+160640046046;way/99012122;"Staatliche Regelschule ""Thomas Müntzer"" | TMS";10.469609;51.209518;Karl-Marx-Straße;35;0;Mühlhausen/Thüringen
+160640046046;way/189248534;Staatliche Regelschule Unstruttal;10.454518;51.233193;Schützentorstraße;20;0;Unstruttal
+160640046046;way/691626239;Staatliches regionales Förderzentrum „Pestalozzischule“;10.442291;51.211132;Johannistal;16;0;Mühlhausen
+160640046046;way/99012123;Tilesius-Gymnasium;10.455750;51.212412;;;0;
+160640071071;way/1502255536;Grundschule Unstruttal;10.449594;51.235058;;;1;
+160640071071;way/1502254807;Lindenhof;10.450629;51.234625;;;0;
+160640071071;way/1373106043;Staatliche Gemeinschaftsschule Menteroda;10.559695;51.305484;Straße der Einheit;36;0;Unstruttal
+160640071071;way/1373106042;Staatliche Gemeinschaftsschule Menteroda (Grundschule);10.559349;51.306549;;;1;
+160640074074;node/2214778186;Grundschule Lengenfeld unterm Stein;10.220751;51.216387;;;1;
+160640074074;way/176778318;Grundschule Lengenfeld unterm Stein;10.220602;51.216364;Schulstraße;30;1;Südeichsfeld
+160640074074;node/2214778158;Käthe-Kollwitz-Gymnasium Lengenfeld unterm Stein;10.221168;51.216928;;;0;
+160640074074;way/176778314;Käthe-Kollwitz-Gymnasium Lengenfeld unterm Stein;10.221146;51.216835;Effelder Weg;2;0;Südeichsfeld
+160640074074;way/148920531;Staatliche Grundschule Diedorf;10.278360;51.177214;Brunkelstraße;1a;1;Südeichsfeld
+160640074074;relation/17514832;"TGS ""Johann Wolfgang von Goethe"" | Goetheschule";10.316308;51.163485;Karlstraße;11/13;0;Südeichsfeld
+160640076076;way/786545560;Regelschule Weberstedt | Regelschule Am Nationalpark Hainich;10.505658;51.109131;Am Schloß;11a;0;Unstrut-Hainich
+160640076076;way/736763569;Staatliche Grundschule Schönstedt;10.579586;51.118988;Am alten Sportplatz;1;1;Unstrut-Hainich
+160640076076;way/59872801;Umweltbildungsstation;10.445224;51.109720;;;0;
+160645001004;way/186648887;Novalisschule - Staatliche Regelschule;10.838825;51.157207;Cölestien-August-Just-Straße;2;0;Bad Tennstedt
+160645051022;way/1283887173;Staatliche Gemeinschaftsschule Herbsleben;10.837403;51.118522;Mitteltor;4;0;Herbsleben
+160645053075;way/368310243;Staatliche Realschule Langula;10.420089;51.149019;Hinterm Jakobsdorf;5;0;Vogtei
+160645053075;way/982456915;Vogteischule;10.429740;51.165706;Oststraße;14;0;Vogtei
+160645055077;way/25479316;Grundschule / Regelschule;10.657074;51.244829;;;1;
+160645055077;way/25479315;Seilergymnasium;10.656232;51.241842;;;0;
+160650003003;way/451420380;Juri Gagarin;11.092026;51.358063;Müldenerstraße;11;0;Bad Frankenhausen/Kyffhäuser
+160650003003;way/451944711;Kurstadt-Grundschule Bad Frankenhausen;11.107544;51.352180;Alte Feldstraße;17;1;Bad Frankenhausen/Kyffhäuser
+160650003003;way/453067031;Kyffhäuser-Gymnasium Haus II;11.097639;51.354013;;;0;
+160650003003;way/528440035;Schulcampus Kyffhäuser-Gymnasium;11.098435;51.352247;;;0;
+160650003003;way/1322340130;Staatliche Grundschule Udersleben;11.163947;51.375430;Hauptstraße;;1;Bad Frankenhausen/Kyffhäuser
+160650032032;way/1356886288;TGS Menteroda - Grundschulteil Keula;10.528864;51.328644;;;0;
+160650067067;way/426072923;Bildungszentrum Sondershausen | Zivildienstschule;10.892179;51.363584;;;0;
+160650067067;node/1115743623;Carl-Schroeder-Konservatorium | Musikschule;10.869823;51.371435;;;0;
+160650067067;way/1112906489;Freie Gemeinschaftsschule Armin Mueller-Stahl;10.893571;51.361182;;;0;
+160650067067;relation/2167546;Private Fachschule für Wirtschaft und Soziales;10.876427;51.361032;;;0;
+160650067067;way/974329061;Private Fachschule für Wirtschaft und Soziales;10.876431;51.361032;;;0;
+160650067067;node/10173428160;"Regionales Förderzentrum ""Johann Heinrich Pestalozzi""";10.854390;51.366978;;;0;
+160650067067;node/10173428159;"Staatliche Grundschule ""Franzberg""";10.854615;51.367244;;;1;
+160650067067;node/10166175564;"Staatliche Grundschule ""Käthe-Kollwitz""";10.875254;51.368280;;;1;
+160650067067;way/729689051;Staatliche Grundschule Hohenebra;10.811309;51.306171;Thalebraer Straße;5;1;Sondershausen
+160650067067;node/10182486930;Staatliche Grundschule Östertal;10.887302;51.368152;;;1;
+160650067067;way/729398115;"Staatliche Regelschule ""Franzberg""";10.851128;51.370175;Max-Reger-Straße;8;0;Sondershausen
+160650067067;way/957049346;Staatliches Berufsschulzentrum Kyffhäuserkreis;10.834884;51.392645;Salzstraße;16;0;Sondershausen
+160650067067;relation/16171700;Staatliches Berufsschulzentrum Sondershausen;10.834884;51.392645;;;0;
+160650067067;way/731621206;Staatliches Berufsschulzentrum Sondershausen - Schulteil 1;10.872888;51.367789;Alexander-Puschkin-Promenade;22;0;Sondershausen
+160650067067;node/10166175565;"Staatliches Gymnasium ""Geschwister Scholl""";10.874941;51.368135;;;0;
+160650067067;way/731621209;"Staatliches Gymnasium ""Geschwister Scholl""";10.868361;51.367843;Güntherstraße;58;0;Sondershausen
+160650067067;relation/16171719;Staatliches Gymnasium Geschwister Scholl Sondershausen;10.868361;51.367843;;;0;
+160650067067;node/778204723;Volkshochschule Kyffhäuserkreis;10.871924;51.371718;Markt;8;0;Sondershausen
+160650067067;node/10182486929;Wezelschule Östertal;10.887423;51.367968;;;0;
+160650085085;way/1104067803;Staatliche Grundschule Rottleben;11.048496;51.361666;;;1;
+160650087087;way/174376431;Grundschule Bottendorf;11.403515;51.307670;Bergstraße;9;1;Roßleben-Wiehe
+160650087087;relation/2340160;Klosterschule und Internat;11.428020;51.295317;;;0;Roßleben
+160650087087;way/175593295;"Staatliche Grundschule ""Am alten Wald"" Wiehe";11.401819;51.267881;Garnbacher Straße;8;1;Roßleben-Wiehe
+160650087087;way/173496855;"Staatliche Regelschule ""Gerhart Hauptmann""";11.438930;51.299998;Glück-Auf-Straße;11;0;Roßleben-Wiehe
+160650087087;way/174977166;VHS Bildungswerk;11.442206;51.292913;Wendelsteiner Straße;63;0;Roßleben-Wiehe
+160650089089;way/729520816;Campus der Grundschule und TGS Greußen;10.933881;51.228206;Friedrich-von-Hardenberg-Straße;7;1;Greußen
+160650089089;way/181094153;Europaschule Westerengel;10.907276;51.285187;;;0;
+160650089089;way/1586985341;TGS Greußen (Schulteil);10.946333;51.228779;Herrenstraße;4;0;Greußen
+160655052014;way/456392662;Gemeinschaftsschule Ebeleben;10.738446;51.281119;Herrmann-Töppe-Straße;4;0;Ebeleben
+160655052014;node/4526583802;"Staatliche Grundschule Ebeleben ""Adolph Diesterweg""";10.736380;51.282185;Adolf-Diesterweg-Straße;7;1;Ebeleben
+160655055086;way/178164329;Am Königstuhl;11.301158;51.366282;Heinrich-Hoffmann-von-Fallersleben-Straße;1;1;Artern
+160655055086;way/178321190;BVU GmbH Artern;11.308160;51.364012;Otto-Brünner-Straße;2;0;Artern
+160655055086;way/177296121;Johann-Gottfried-Borlach-Schule;11.297009;51.362622;Straße der Jugend;8;0;Artern
+160655055086;way/178164370;Johann-Gottfried-Borlach-Schule;11.303671;51.367291;Am Königstuhl;9;0;Artern
+160655056088;way/296190402;"Freie Gemeinschaftsschule ""Armin Mueller-Stahl""";11.186023;51.302341;Am Bahnhof;23;0;An der Schmücke
+160655056088;way/967391908;Freie berufliche Schule für Therapie, Pädagogik und Pflege;11.184110;51.301379;Am Bahnhof;12-13;0;An der Schmücke
+160660023023;node/12215761748;Grünes Klassenzimmer;10.489896;50.763420;;;0;
+160660023023;way/121474977;Regelschule Floh | Bertolt Brecht POS;10.482713;50.757826;Schulstraße;4;0;Floh-Seligenthal
+160660047047;way/618517722;Staatliches Sportgymnasium Oberhof | Sportgymnasium Oberhof;10.717830;50.704092;Am Harzwald;3;0;Oberhof
+160660047047;way/124495610;TEAG Schulungszentrum;10.751012;50.686298;;;0;
+160660063063;way/354258979;Bentheim-Schule | Blindeninstitut Thüringen;10.458355;50.713560;Notstraße;11;0;Schmalkalden
+160660063063;way/644934866;Berufsbildungszentrum Schmalkalden | BBZ Schmalkalden;10.468732;50.718766;Grenzweg;1;0;Schmalkalden
+160660063063;way/26995192;Grundschule Schmalkalden | Knabenschule | Hermann-Danz-Schule | Regelschule Renthofstraße;10.458341;50.722049;Renthofstraße;19;1;Schmalkalden
+160660063063;way/331349261;Ludwig-Bechstein-Schule;10.441891;50.718220;Krötengasse;3;0;Schmalkalden
+160660063063;way/180916319;Martin-Luther-Schule;10.467409;50.717816;Näherstiller Straße;39;0;Schmalkalden
+160660063063;relation/4648991;Philipp-Melanchthon-Gymnasium;10.453025;50.727278;Geschwister-Scholl-Straße;"1;10";0;Schmalkalden
+160660063063;way/292051926;Staatliche Grundschule Wernshausen;10.351892;50.723103;;;1;
+160660063063;way/344669828;Staatliche Regelschule Schmalkalden;10.443181;50.718467;Siechenrasen;21;0;Schmalkalden
+160660063063;way/344728350;Weidenschule;10.485782;50.726538;Obere Herrenwiese;1;1;Schmalkalden
+160660069069;way/292729960;Haseltal-Grundschule Steinbach-Hallenberg;10.559650;50.688454;Hergeser Wiese;5;1;Steinbach-Hallenberg
+160660069069;way/292729958;Staatliche Regelschule Steinbach-Hallenberg;10.558368;50.689461;Hergeser Wiese;2;0;Steinbach-Hallenberg
+160660074074;way/360827881;Grundschule Brotterode;10.441717;50.824186;Schulstraße;2;1;Brotterode-Trusetal
+160660074074;way/293680365;Staatliche Gemeinschaftsschule Trusetal;10.406280;50.786573;Am Schulhof;3;0;Brotterode-Trusetal
+160660092092;way/310536378;"Grundschule ""Friedrich Schiller""";10.657048;50.664088;;;1;
+160660092092;way/116596802;Heinrich Ehrhardt Gymnasium Zella-Mehlis;10.667784;50.664719;Alte Straße;69;0;Zella-Mehlis
+160660092092;node/277913350;"Staatliche Grundschule ""Martin Luther""";10.668014;50.654054;Forstgasse;4;1;Zella-Mehlis
+160660092092;way/486377648;Staatliche Grundschule Benshausen;10.596293;50.644994;Schulstraße;9;1;Zella-Mehlis
+160660092092;node/3354674315;Staatliche Regelschule Lutherschule Zella-Mehlis;10.668692;50.654174;Forstgasse;4;0;Zella-Mehlis
+160660092092;way/247994730;Staatliches Berufsbildungszentrum Suhl/Zella-Mehlis;10.682015;50.644020;Gewerbestraße;1;0;Zella-Mehlis
+160660094094;node/2492134684;Gemeinschaftsschule Grabfeld;10.439005;50.470291;Obere Dorfstraße;4;0;Grabfeld
+160660094094;way/1414615174;Staatliche Grundschule Behrungen;10.413291;50.410073;Steinweg;12;1;Grabfeld
+160660094094;node/2478011736;Staatliche Grundschule Jüchsen;10.499963;50.479855;Schaufelhammer;8;1;Grabfeld
+160665005095;way/247347316;Dorfschule;10.075640;50.666423;Kirchberg;7;0;Kaltennordheim
+160665005095;way/458045645;"Grund- und Regelschule ""Andreas Fack""";10.163218;50.627699;Schulstraße;4;0;Kaltennordheim
+160665005095;way/662325030;Thüringisches Rhön-Gymnasium;10.154945;50.605766;;;0;
+160665013064;way/1305006681;Staatliche Berufsbildende Schule für Gesundheit und Soziales | Staatliche Berufsbildende Schule für Gesundheit- und Soziales - Schulteil Schwallungen | SBBS-GuS;10.348609;50.690569;Am Gymnasium;1;0;Schwallungen
+160665013086;way/392568768;Grundschule „Am Hahnberg“;10.239662;50.643884;;;1;
+160665013086;way/129788524;Staatliche Regelschule Wasungen;10.372315;50.661101;Meininger Straße;21;0;Wasungen
+160665014038;node/287963971;Grundschule Kühndorf;10.496353;50.608510;Schulstraße;2;1;Kühndorf
+160665014049;way/1104476202;"Staatliche Regelschule ""Im Werratal""";10.442734;50.527596;Kapellenstraße;16;0;Obermaßfeld-Grimmenthal
+160665014058;node/925591733;Berufsbildungs- und Technologie-Zentrum Rohr-Kloster;10.511738;50.573800;;;0;
+160665014065;way/1210287250;Staatliche Regelschule Schwarza;10.529584;50.616134;;;0;
+160665014081;way/611493997;Staatliche Grundschule Vachdorf;10.536840;50.525140;Straße der Jugend;122;1;Vachdorf
+160665050042;node/841825331;Berufsbildungszentrum Meiningen;10.426474;50.575274;;;0;
+160665050042;node/841827897;Berufsbildungszentrum Meiningen / Kaufmännischer Teil;10.432063;50.572714;;;0;
+160665050042;node/355998463;Berufsschule für Gesundheit und Soziales;10.422783;50.581802;;;0;
+160665050042;way/391768342;Bildungsträger Meiningen | BTM;10.420108;50.581041;Am Flutgraben;1;0;Meiningen
+160665050042;way/49136745;Bildungszentrum der Thüringer Polizei;10.426327;50.584545;;;0;
+160665050042;way/56002157;DRK-Bildungswerk - Höhere Berufsfachschule für die Notfallsanitäterausbildung;10.412319;50.581794;Dammstraße;28;0;Meiningen
+160665050042;way/70681720;Evangelisches Gymnasium;10.421180;50.565526;Berliner Straße;27;0;
+160665050042;node/841827893;Förderschule Anne Frank;10.430323;50.572560;;;0;
+160665050042;node/1589792282;Förderschule Jean Paul;10.423925;50.581285;;;0;
+160665050042;node/755834401;GAW-Berufsfachschule;10.415987;50.572281;;;0;
+160665050042;way/70396069;Grund- und Regelschule am Pulverrasen;10.411873;50.564473;;;0;
+160665050042;way/309372376;Grundschule Henneberg;10.357081;50.488693;;;1;
+160665050042;way/72729883;Grundschule Herpf;10.332490;50.579029;;;1;
+160665050042;node/8015807864;Grundschule Ludwig Bechstein;10.413876;50.591840;;;1;
+160665050042;way/70384202;Grundschule Ludwig Chronegk;10.416598;50.577769;;;1;
+160665050042;way/49134780;Henfling Gymnasium;10.415835;50.591148;Moritz-Seebeck-Allee;1;0;Meiningen
+160665050042;way/1122309441;Max-Reger-Konservatorium;10.415161;50.571866;;;0;
+160665050042;node/8015807863;Regelschule Kiliansberg;10.413862;50.591604;;;0;
+160665050042;way/563427851;Staatliche Grundschule Landsbergblick;10.385594;50.611271;Schulstraße;26;1;Meiningen
+160665051013;way/27141009;Staatliche Regelschule Breitungen;10.330219;50.756771;Schulstraße;1;0;Breitungen/Werra
+160665051022;way/669997316;Thomas Müntzer;10.372859;50.737310;Süffig;9a;0;Fambach
+160665051061;way/436298830;Staatliche Grundschule Roßdorf;10.211693;50.707387;Bernshäuser Straße;18;1;Roßdorf
+160670019019;way/155643441;Grundschule Friedrich Buschmann;10.572052;50.862056;Max-Küstner-Straße;2;1;Friedrichroda
+160670019019;way/155671313;Helene Lange Regelschule;10.564868;50.858869;Alexandrinenstraße;2;0;Friedrichroda
+160670019019;way/155849672;Perthes-Gymnasium;10.575532;50.855537;Engelsbacher Weg;13;0;Friedrichroda
+160670029029;way/79972426;Arnoldi-Gymnasium;10.695752;50.950438;Eisenacher Straße;5;0;Gotha
+160670029029;way/690223702;Berufliches Gymnasium Gotha-Sundhausen;10.665328;50.926175;Inselsbergstraße;59;0;
+160670029029;way/382913102;Evangelische Grundschule Gotha;10.680176;50.950413;An der Wolfgangwiese;17-19;1;Gotha
+160670029029;way/953287263;Evangelische Regelschule Gotha;10.708896;50.961170;Langensalzaer Straße;72;0;Gotha
+160670029029;node/8325887597;GOBI - Private Medizinische Berufsfachschule Gotha;10.695517;50.948190;Bürgeraue;2;0;Gotha
+160670029029;node/8769126441;Grone Bildungszentrum;10.703266;50.952354;Moßlerstraße;19;0;Gotha
+160670029029;way/110156299;Grone Bildungszentrum;10.703259;50.952389;Moßlerstraße;21;0;
+160670029029;node/8241401165;"Grundschule ""Andreas Reyher""";10.715096;50.942648;Mozartstraße;17;1;Gotha
+160670029029;way/330898043;"Grundschule ""Josias Friedrich Löffler""";10.700984;50.943445;Am Tivoli;18;1;Gotha
+160670029029;way/886310759;"Grundschule ""Ludwig Bechstein""";10.687142;50.943825;Brunnenstraße;46;1;Gotha
+160670029029;way/380125387;Grundschule Gotha-Siebleben;10.745509;50.945725;;;1;
+160670029029;way/860116926;Grundschule „Peter Andreas Hansen“;10.700795;50.955467;Wilhelm-Bock-Straße;18;1;Gotha
+160670029029;way/687405619;Gustav-Freytag-Gymnasium;10.730953;50.943562;;;0;
+160670029029;way/330898039;Gymnasium Ernestinum;10.699924;50.944941;Bergallee;8;0;Gotha
+160670029029;way/231464042;Herzog-Ernst-Schule;10.695897;50.940425;Reinhardsbrunner Straße;19;0;Gotha
+160670029029;node/9295708776;Institut für Pflegeberufliche Bildung;10.711669;50.940328;Bahnhofstraße;20;0;Gotha
+160670029029;way/548181257;"Kreismusikschule ""Louis Spohr""";10.711837;50.945980;Helenenstraße;4;0;Gotha
+160670029029;node/8771528517;Kreisvolkshochschule - Außenstelle;10.698765;50.947479;Bürgeraue;23;0;Gotha
+160670029029;way/942708236;Myconiusschule;10.698379;50.947200;Bürgeraue;23;0;Gotha
+160670029029;node/8241401164;"Regelschule ""Andreas Reyher""";10.714480;50.942527;Mozartstraße;17;0;Gotha
+160670029029;way/383042600;Regelschule Conrad Ekhof;10.684100;50.949658;Eschleber Straße;39;0;Gotha
+160670029029;way/957241368;"Regionales Förderzentrum ""Lucas-Cranach-Schule""";10.705279;50.954104;Breite Gasse;5;1;Gotha
+160670029029;way/331197760;Staatliche Fachschule für Bau, Wirtschaft und Verkehr;10.690915;50.950702;Trützschlerplatz;1;0;Gotha
+160670029029;way/953296748;Staatliche Gemeinschaftsschule Gotha;10.710281;50.961561;Bufleber Straße;13;1;Gotha
+160670029029;way/377783938;Staatliche Regenbogenschule;10.681449;50.945858;Von-Zach-Straße;18;0;Gotha
+160670029029;way/332109052;Staatliches Berufsschulzentrum - Hugo Mairich;10.728131;50.968019;Kindleber Straße;99b;0;Gotha
+160670029029;way/377789747;Staatliches Berufsschulzentrum Gotha-West;10.679346;50.946022;Von-Zach-Straße;61;0;Gotha
+160670064064;way/1006744446;"Staatliche Gemeinschaftsschule ""Am Inselsberg""";10.510066;50.879966;Karl-Marx-Straße;19;0;Bad Tabarz
+160670065065;way/1173760182;"Grundschule ""Am Rennsteig""";10.610234;50.789324;Burgstallstraße;33;1;Tambach-Dietharz
+160670065065;way/1173760181;Regelschule „Am Rennsteig“;10.610999;50.788852;Burgstallstraße;33;0;Tambach-Dietharz
+160670072072;way/606958342;Europaschule;10.553939;50.899581;Schulplatz;8;0;Waltershausen
+160670072072;way/606958341;Friedrich Hohlbein;10.555324;50.899085;Schulplatz;6;1;Waltershausen
+160670072072;way/766371181;GutsMuths-Schule;10.573865;50.886522;Dr.-Salvador-Allende-Straße;7;1;Waltershausen
+160670072072;way/137869845;Salzmannschule Schnepfenthal;10.572811;50.884019;Klostermühlenweg;2-8;0;Waltershausen
+160670072072;way/1172838030;Staatliche Grundschule Emsetal;10.466104;50.901844;Schlossplatz;4;1;Waltershausen
+160670087087;way/290409180;Grund- und Regelschule Neudietendorf;10.910060;50.910103;;;0;
+160670087087;way/228642342;Staatliche Grundschule Neudietendorf;10.909054;50.910248;Straße des Friedens;15;1;Nesse-Apfelstädt
+160670087087;way/228642348;Staatliche Regelschule Herman Anders Krüger;10.908810;50.910344;Straße des Friedens;15;0;Nesse-Apfelstädt
+160670087087;way/334201728;von-Bülow-Gymnasium Neudietendorf;10.912791;50.910595;Zinzendorfstraße;19;0;Nesse-Apfelstädt
+160670087087;way/300675828;von-Bülow-Gymnasium Neudietendorf, Haus Apfelstädt;10.891709;50.903067;Hainstraße;19;0;Nesse-Apfelstädt
+160670088088;way/1172819398;Hörselschule Hörselgau;10.584675;50.920065;Falltorstraße;14;1;Hörsel
+160670088088;way/1117846629;"Staatl. Regelschule ""Bertha von Suttner""";10.524647;50.942938;Schulstraße;6;0;Hörsel
+160670088088;way/1117846630;"Staatliche Grundschule ""Hörseltal""";10.525750;50.942900;Schulstraße;2;1;Hörsel
+160675007022;way/333052309;"Staatliche Grundschule ""Immertal"" Friemar";10.787116;50.976395;Goethestraße;7;1;Friemar
+160675007047;way/988641117;"Staatliche Regelschule ""An der Nesse"" Molschleben";10.782671;51.002264;Gothaer Straße;20a;0;Molschleben
+160675012009;way/1172814922;"Staatliche Grundschule ""Geschwister Scholl""";10.854240;51.076829;Schulstraße;36;1;Dachwig
+160675012026;node/6787644488;Jagdschule Thüringen;10.827288;51.045391;Apfelring;41;0;Gierstädt
+160675012033;way/379703192;Staatliche Grundschule Großfahner;10.829460;51.056213;Gartenstraße;218a;1;Großfahner
+160675012067;way/769746106;Gemeinschaftsschule Tonna;10.736958;51.086815;Fahnerscher Weg;1;0;Tonna
+160675050053;way/548132538;"Grundschule ""Carl Eduard Meinung""";10.729554;50.821902;Südstraße;28;1;Ohrdruf
+160675050053;relation/20187486;Gymnasium Gleichense;10.732310;50.823106;Trinitatisstraße;2;0;Ohrdruf
+160675050053;way/547880544;Michaelisschule Staatliche Regelschule;10.735723;50.828812;Michaelisplatz;3;0;Ohrdruf
+160675050053;way/293058261;"Staatliche Grundschule ""Adolf von Trützschler"" Wölfis";10.774616;50.809755;Schillbachstraße;16;1;Ohrdruf
+160675050053;way/25026984;"Staatliche Regelschule ""Am Kienberg"" Crawinkel";10.777482;50.777901;Friedrichsanfang;7 A;0;Ohrdruf
+160675052089;way/313364585;Staatliche Grundschule Wandersleben;10.847739;50.897433;Schulstraße;6;1;Drei Gleichen
+160675052089;way/316778322;Staatliche Regelschule Burgenland Wechmar;10.769963;50.898638;Burgenlandallee;14;0;Drei Gleichen
+160675053063;way/1169529910;Grundschule Sonneborn;10.589175;50.995719;Gothaer Straße;183e;1;Sonneborn
+160675053091;way/154681472;Grundschule Goldbach;10.658435;50.991114;Carl-Lerp-Straße;2;1;Nessetal
+160675053091;way/106410631;Staatliche Gemeinschaftsschule Warza | Nessetalschule;10.695663;50.997292;Am Schwimmbad;5;0;Nessetal
+160675054013;way/292284658;AKTIV-Schule Emleben;10.701051;50.892051;Gartenstraße;11a;1;Emleben
+160675054092;way/291758387;"Grundschule ""Christian-Ludwig-Brehm""";10.637641;50.858224;Schmiedsgasse;28;1;Georgenthal
+160675054092;way/292879136;"Grundschule ""Dr. Louis Mayer""";10.663561;50.834695;Auestraße;36;1;Georgenthal
+160680034034;way/978215623;"Staatliche Grundschule ""Wippertus""";11.248081;51.190937;Salzstraße;6;1;Kölleda
+160680034034;way/243061829;Staatliche Regelschule Friedrich Ludwig Jahn;11.251932;51.184635;Straße der Jugend;15;0;Kölleda
+160680034034;way/303460904;Staatliches Gymnasium „Prof. Fritz Hofmann“ | Prof. Fritz Hofmann Gymnasium;11.238102;51.187107;Langer Weg;165;0;Kölleda
+160680051051;way/173365208;Albert-Schweitzer-Gymnasium | Schulteil Fichtestraße | J.H.-Pestalozzi-Schule;11.132365;51.162368;Fichtestraße;1;0;Sömmerda
+160680051051;way/179746600;Albert-Schweitzer-Gymnasium | Hauptgebäude Salzmannstraße;11.128083;51.160068;Salzmannstraße;39;0;Sömmerda
+160680051051;way/209317490;Christian-Gotthilf-Salzmann-Schule;11.121905;51.157992;;;0;
+160680051051;node/5558966971;Evangelische Grundschule Sömmerda;11.138868;51.157604;Lucas-Cranach-Straße;20 a;1;Sömmerda
+160680051051;relation/2758839;"Grundschule ""Adolph Diesterweg""";11.134211;51.154069;Albert-Schweitzer-Straße;45;1;Sömmerda
+160680051051;node/8363579171;Kreisvolkshochschule Sömmerda;11.112812;51.165555;;;0;
+160680051051;node/877648262;Linden-Schule;11.119711;51.154776;;;0;
+160680051051;way/1000509495;Lindenschule;11.117745;51.154278;Robert-Koch-Platz;2;0;Sömmerda
+160680051051;node/8102250939;Maria Martha;11.115381;51.163044;Nicolaus-von-Dreyse-Straße;9;0;Sömmerda
+160680051051;node/877648266;Rothenbachschule;11.122248;51.159646;;;0;
+160680051051;way/205484508;"Staatliche Gemeinschaftsschule ""Albert Einstein""";11.134184;51.155493;;;0;
+160680051051;way/205484518;"Staatliche Gemeinschaftsschule ""Albert Einstein""";11.134057;51.155502;;;0;
+160680051051;way/878193436;Staatliche Grundschule Adolph Diesterweg;11.134663;51.153805;;;1;
+160680051051;way/588901943;Staatliche Regelschule Albert Einstein;11.134391;51.155514;;;0;
+160680051051;node/8363579170;Staatliche berufsbildende Schule Sömmerda;11.113559;51.165615;;;0;
+160680058058;way/279812155;Staatliche Regelschule „Geschwister Scholl“ Weißensee | Regelschule „Geschwister Scholl“;11.065396;51.196977;Fischhof;5;0;Weißensee
+160680058058;way/279445945;Traumzauberbaum-Schule | Traumzauberbaum;11.067810;51.201681;Johannesstraße;1;0;Weißensee
+160680063063;way/72729305;Grundschule Guthmannshausen;11.360678;51.133734;;;1;
+160680063063;relation/12639513;Prof. Gräfe;11.421113;51.122516;Roßplatz;7;0;Buttstädt
+160680063063;way/761971785;Sophienschule;11.418223;51.123355;Roßplatz;1;0;Buttstädt
+160680063063;way/761971787;Staatliches regionales Förderzentrum Buttstädt;11.416567;51.120531;;;0;
+160685002014;way/561257193;Laurentius-Schule GeRA-Aue | Staatliche Grundschule Gebesee;10.933922;51.114885;Schulstraße;54;0;Gebesee
+160685002014;way/109882542;Oskar-Gründler-Gymnasium;10.935045;51.111337;Ernst-Thälmann-Straße;17;0;Gebesee
+160685002057;node/1501285095;Grundschule;10.935499;51.065151;;;1;
+160685002057;way/136843622;Hans Christian Andersen Grundschule;10.935385;51.066909;;;1;
+160685005064;way/476365593;Grundschule Kindelbrück;11.081950;51.259072;Thomas-Müntzer-Straße;1;1;Kindelbrück
+160685006042;way/187196925;Finneck Schule Maria Martha;11.422667;51.174049;Herrenstraße;34;0;Rastenberg
+160685006042;way/477466432;"Gemeinschaftsschule ""Maria Martha""";11.413586;51.176756;;;0;
+160685006042;way/45480472;Grundschule Rastenberg;11.418136;51.174950;Kirchallee;4;1;Rastenberg
+160685006042;way/477470780;Grundschule Rastenberg;11.417788;51.175233;;;1;
+160685006042;way/125021690;Maria Martha;11.422649;51.174038;;;0;
+160685006042;way/538595762;Sporthalle;11.418192;51.175146;Kirchallee;4;0;Rastenberg
+160685009025;way/778420556;Heinz-Sielmann-Grundschule;10.996124;51.107452;Töpfermarkt;25;1;Haßleben
+160685009053;way/905829187;Grundschule Straußfurt | Parkschule;10.991304;51.160003;Clara-Zetkin-Straße;22;1;Straußfurt
+160685009053;way/180696612;Regelschule Straußfurt;10.985982;51.162755;;;0;
+160685012021;way/1192091543;Grundschule Großrudestedt;11.098213;51.093219;Breite Straße;2;1;Großrudestedt
+160685012048;way/459232752;Staatliche Regelschule Schloßvippach;11.143471;51.102682;Weimarische Straße;4;0;Schloßvippach
+160685012056;way/1111571008;Staatliche Grundschule Vogelsberg;11.234730;51.134393;An der Sprötauer Straße;10;1;Vogelsberg
+160685050009;way/199909454;Regelschule Elxleben;10.949038;51.044394;;;0;
+160690012012;node/736655530;"Staatliche Regelschule ""Otto Ludwig""";10.905043;50.425043;Kirchplatz;6;0;Eisfeld
+160690024024;way/286058144;Gymnasium Georgianum;10.725612;50.428212;;;0;
+160690024024;node/5285620400;Joliot-Curie-Regelschule;10.727433;50.428329;Seminarstraße;2;0;Hildburghausen
+160690024024;node/14525063418;Staatliches Berufsbildendes Schulzentrum;10.731272;50.423369;;;0;
+160690024024;way/89205579;Technikum;10.731261;50.423375;Helenenstraße;1;0;Hildburghausen
+160690042042;way/276789939;Staatliche Grundschule Schönbrunn;10.881882;50.522601;;;1;
+160690042042;way/272352335;Staatliche Regelschule Schönbrunn;10.876271;50.521020;;;0;
+160690043043;way/521347511;Gerhart-Hauptmann-Schule;10.759623;50.508640;;;0;
+160690043043;way/481095286;"Hennebergisches Gymnasium ""Georg Ernst""";10.754085;50.509273;Klosterstraße;2;0;Schleusingen
+160690043043;way/1420904341;Lindenschule;10.719549;50.496524;Am Denkmal;12;0;Schleusingen
+160690043043;node/7035747275;Staatliche Grundschule Erlau;10.751622;50.540513;Straße der Jugend;3;1;Schleusingen
+160690053053;node/659835729;Staatliche Grundschule Veilsdorf;10.813542;50.410770;;;1;
+160690062062;way/187164098;"Jugendzentrum - Schullandheim ""Gleichberge"" e.V.";10.556664;50.387975;;;0;
+160690062062;way/1210283337;Staatliche Grundschule Bedheim;10.659069;50.388406;;;1;
+160690062062;way/124065705;Staatliche Grundschule Milz An den Gleichbergen;10.537250;50.381822;Grete-Walther-Straße;7;1;Römhild
+160690062062;way/173038947;Staatliche Regelschule Römhild;10.542287;50.394868;;;0;
+160695002051;way/148314900;Staatliche Grundschule Anne Frank;10.620907;50.509568;;;1;
+160695002051;way/148461633;Staatliche Regelschule Anne Frank;10.616471;50.503380;;;0;
+160695004049;way/251129575;Grundschule Streufdorf;10.689567;50.352084;;;1;
+160695004056;way/237921764;Hermann-Lietz-Schule;10.644921;50.337578;;;0;
+160695004063;way/37700586;Regelschule Heldburg;10.721725;50.278005;Hellinger Straße;285;0;Heldburg
+160695004063;way/1418605338;Staatliche Grundschule Hellingen | Friedrich-Wolf-Oberschule;10.686531;50.249257;;;1;
+160695051058;node/6551422402;Staatliche Grundschule Brattendorf;10.852016;50.469763;Schleusinger Straße;30;1;Auengrund
+160695051058;node/880949421;Staatliche Regelschule;10.890469;50.449869;Alte Eisfelder Straße;9;0;Auengrund
+160700004004;way/186398723;Emil-Petri-Schule;10.957372;50.834242;Rudolstädter Straße;30;0;Arnstadt
+160700004004;way/908016125;Emil-Petri-Schule (Sekundarschulteil);10.942378;50.836881;Rosenstraße;45;1;Arnstadt
+160700004004;way/32485782;Europaschule Marlishausen;11.015007;50.821611;Schulstraße;1;1;Arnstadt
+160700004004;way/186364614;Geschwister-Scholl-Schule;10.944139;50.840502;Richard-Wagner-Straße;6;0;Arnstadt
+160700004004;way/303463597;Grundschule Ludwig Bechstein;10.954680;50.824878;Prof.-Frosch-Straße;26;1;Arnstadt
+160700004004;way/186074224;Melissantes;10.959491;50.836304;Käfernburger Straße;2;0;Arnstadt
+160700004004;way/912421605;"Regelschule ""Am Schloss Neideck"" | Neideck-Gymnasium";10.951821;50.834429;Schloßplatz;2;0;Arnstadt
+160700004004;way/31776871;"Regelschule ""Ludwig Bechstein""";10.954881;50.824452;Prof.-Frosch-Straße;26;0;Arnstadt
+160700004004;way/33692912;Staatliche Berufsbildende Schule | SBBS Arnstadt;10.942597;50.844975;Karl-Liebknecht-Straße;27;0;Arnstadt
+160700004004;way/190670909;"Staatliche Grundschule ""Johann Sebastian Bach""";10.943913;50.832854;Am Plan;1;1;Arnstadt
+160700004004;node/8632173008;Staatliche Grundschule Dr. Harald Bielfeld;10.933487;50.834524;;;1;
+160700004004;node/8632173007;Staatliche Regelschule Robert Bosch;10.933862;50.834365;;;0;
+160700004004;node/13063189436;"Staatliches Förderzentrum ""Pestalozzischule"" - Schulteil Anstadt ""Villa Franz""";10.948739;50.827659;Plauesche Straße;4;0;Arnstadt
+160700028028;way/290335328;Grundschule Kirchheim;11.015643;50.880377;;;1;
+160700028028;way/33536898;"Staatliche Regelschule ""Wilhelm Hey""";10.969542;50.881524;;;0;
+160700029029;way/27413999;Forstliches Bildungszentrum Gehren | Waldarbeiterschule;11.005006;50.639785;Töpfergasse;27;0;Ilmenau
+160700029029;way/951700760;"Freie Reformschule ""Franz von Assisi"" | Assisischule";10.922273;50.696219;Humboldtstraße;2;0;Ilmenau
+160700029029;way/25346876;Geschwister-Scholl-Schule;10.923679;50.678831;Bergrat-Mahr-Straße;1;0;Ilmenau
+160700029029;way/22935080;Goetheschule | Goethegymnasium;10.907985;50.675205;Herderstraße;44;0;Ilmenau
+160700029029;way/32690577;Goetheschule | Goethegymnasium;10.915035;50.682364;Karl-Liebknecht-Straße;6;0;Ilmenau
+160700029029;way/25346875;Grundschule Am Stollen;10.923777;50.679508;Bergrat-Voigt-Straße;51;1;Ilmenau
+160700029029;way/878243321;Grundschule Thomas Müntzer;11.002934;50.650752;Zum Haideteich;3;1;Ilmenau
+160700029029;way/205703487;Grundschule Ziolkowski | Ziolkowskischule;10.925656;50.694914;Ziolkowskistraße;14;1;Ilmenau
+160700029029;way/26525157;Gymnasium Am Lindenberg;10.914040;50.678434;Gerhart-Hauptmann-Straße;5a;0;Ilmenau
+160700029029;way/37922421;"Staatliche Grundschule ""Karl Zink""";10.911688;50.685558;;;1;
+160700029029;way/1128413395;"Staatliche Grundschule""Johann Jacob Wilhelm Heinse""";10.976052;50.672595;Hofgraben;6;1;Ilmenau
+160700029029;way/205703488;"Staatliche Regelschule ""Heinrich Hertz"" Ilmenau";10.920190;50.696281;Ziolkowskistraße;27;0;Ilmenau
+160700029029;way/681327053;Staatliche Regelschule Gräfinau-Angstedt;11.016903;50.701697;Hinter den Gärten;40;1;Ilmenau
+160700029029;way/873211665;"Staatliches Förderzentrum ""Pestalozzischule"" | Pestalozzischule";10.911180;50.684865;Karl-Zink-Straße;33;0;Ilmenau
+160700029029;way/180544153;"Staatliches regionales Förderzentrum „Dr. Hans Vogel“ | Vogelvilla | FZ ""Dr. Hans Vogel"" Ilmenau";10.926131;50.685614;Neuhäuser Weg;9;0;Ilmenau
+160700048048;way/125236042;Grundschule Stadtilm;11.080852;50.777008;Schulstraße;4a;1;Stadtilm
+160700048048;way/1007374159;"Staatliche Grundschule ""K.F.W. Wander""";11.036810;50.736760;;;1;
+160700057057;way/1089028337;Regelschule Geratal;10.841698;50.718082;Ohrdrufer Straße;27a;0;Geratal
+160700057057;way/34999356;Staatliche Gemeinschaftsschule Gräfenroda;10.806930;50.748458;Zum Wolfstal;43;0;Geratal
+160700057057;way/956519656;"Staatliche Grundschule ""An der Burglehne"" Gräfenroda";10.808612;50.750504;Zum Wolfstal;48;1;Geratal
+160700057057;way/1057589005;Staatliche Grundschule Geschwenda;10.824174;50.730696;Gutshof;19 A;1;Geratal
+160700057057;way/34999352;"Thüringer Gemeinschaftsschule Gräfenroda | TGS Gräfenroda | Staatliche Regelschule ""Geratal"" Gräfenroda";10.806564;50.748544;Zum Wolfstal;43;0;Geratal
+160700058058;way/33822215;Bildungswerk Großbreitenbach e.V.;11.001361;50.581167;;;0;
+160700058058;way/33821779;Staatliche Grund- und Regelschule Großbreitenbach;11.009402;50.581230;Schulstraße;6;0;Großbreitenbach
+160705002034;way/34169841;Grundschule Martinroda;10.890493;50.720185;Schulstraße;2;1;Martinroda
+160705002043;way/1077630086;Grundschule Plaue;10.906070;50.779112;Straße des Friedens;4;1;Plaue
+160705009041;way/39949175;Astrid Lindgren;11.100376;50.851559;Schulstraße;99a;0;Osthausen-Wülfershausen
+160710001001;node/5337029575;Evangelische Grundschule;11.509008;51.030364;Christian-Zimmermann-Straße;63;1;Apolda
+160710001001;node/1548331394;"Grundschule ""Christian Zimmermann""";11.509920;51.029391;Werner-Seelenbinder-Straße;6;1;Apolda
+160710001001;relation/6384795;Grundschule Gotthold Ephraim Lessing;11.522885;51.025281;Lessingstraße;30;1;Apolda
+160710001001;way/429137232;Gymnasium Bergschule Apolda;11.509299;51.025395;Dr.-Theodor-Neubauer-Straße;10 a;0;Apolda
+160710001001;node/5388600298;"Regelschule ""Werner Seelenbinder""";11.509990;51.029261;Werner-Seelenbinder-Straße;6;0;Apolda
+160710001001;way/558697577;Schulgelände;11.510055;51.029512;Werner-Seelenbinder-Straße;6;0;Apolda
+160710001001;way/429076415;"Staatliche Grundschule ""Gotthold Ephraim Lessing""";11.523250;51.025235;Lessingstraße;30;1;Apolda
+160710001001;node/2366825516;Staatliche Grundschule Herressen-Sulzbach;11.492163;51.002170;Schötener Straße;142;1;Apolda
+160710001001;way/283794675;"Staatliche Regelschule ""Pestalozzischule"" | Pesta";11.512405;51.024134;Bachstraße;23;0;Apolda
+160710001001;node/5400634776;Staatliches regionales Förderzentrum Apolda;11.501245;51.019106;Auf dem Angespanne;7;0;Apolda
+160710003003;node/494148043;Klosterbergschule;11.284359;50.900797;;;0;
+160710003003;way/339513814;Marie-Curie-Gymnasium;11.278058;50.900116;Bergstraße;9;0;Bad Berka
+160710003003;way/254042199;"Staatliche Grundschule ""Am Hexenberg""";11.272516;50.908533;Am Hexenberg;1;1;Bad Berka
+160710003003;way/1523519475;Staatliche Grundschule Tannroda;11.243561;50.861563;Schulstraße;2;1;Bad Berka
+160710003003;node/14105243784;Thüringer Institut für Lehrerfortbildung, Lehrplanentwicklung und Medien | ThILLM;11.278640;50.894057;Heinrich-Heine-Allee;2-4;0;Bad Berka
+160710008008;way/38773531;Lindenschule Blankenhain;11.347953;50.858363;Große Nonnengasse;22a;1;Blankenhain
+160710008008;way/38772284;Staatliche Regelschule Blankenhain;11.340032;50.858502;Christian-Speck-Straße;2;0;Blankenhain
+160710101101;node/9269351395;Staatliche Grundschule Kromsdorf / Oßmannstedt;11.426881;51.016822;Wielandstraße;15;1;Ilmtal-Weinstraße
+160710101101;way/1361647459;Staatliche Grundschule Kromsdorf/Oßmannstedt;11.370651;51.000513;Bei der Kirche;5;1;Ilmtal-Weinstraße
+160710101101;way/709267011;Staatliche Grundschule Pfiffelbach;11.437592;51.058558;Weimarer Straße;9;1;Ilmtal-Weinstraße
+160710101101;node/9291491653;Staatliche Regelschule Pfiffelbach;11.437702;51.058569;Weimarer Straße;9;0;Ilmtal-Weinstraße
+160710103103;node/11158656047;Staatliche Grundschule;11.198169;51.005036;Weimarische Straße;42;1;Grammetal
+160710103103;way/232973328;Staatliche Grundschule Grammetal;11.213721;50.958100;Schloßgasse;24;1;Grammetal
+160710103103;way/1096897755;"Theodor Hellbrügge Schule | Montessori-Integrationsschule Nohra ""Theodor Hellbrügge""";11.234584;50.968271;An der Erfurter Straße;1c;0;Grammetal
+160710103103;node/11158588900;Wartenbergschule - Staatliche Regelschule;11.198755;51.005045;Weimarische Straße;42;0;Grammetal
+160715007046;node/6854320331;"Staatliche Grundschule ""Anna Sophia""";11.198692;50.852830;Große Gebind;20;1;Kranichfeld
+160715007046;node/6854346842;Staatliche Regelschule “Anna Sophia”;11.198706;50.853046;Große Gebind;20;0;Kranichfeld
+160715007087;way/1567721229;Freie Talschule Tonndorf;11.205122;50.887452;Kirchstraße;20;0;Tonndorf
+160715008025;way/156353501;Grundschule Großschwabhausen;11.486255;50.935743;Gartensiedlung;1;1;Großschwabhausen
+160715008056;way/1331552113;Lyonel-Feininger-Grundschule;11.393806;50.945360;Umpferstedter Straße;18a;1;Mellingen
+160715008056;way/1331552114;Lyonel-Feininger-Gymnasium;11.394284;50.945888;Umpferstedter Straße;18a;0;Mellingen
+160715051004;node/769037712;Grundschule Bad Sulza;11.620765;51.086913;;;1;
+160715051004;way/183242043;Saatliche Regelschule Wormstedt;11.597303;51.027433;Im Unterdorf;111;0;Bad Sulza
+160715051004;way/1535081078;Staatliche Grundschule Wickerstedt;11.542544;51.057946;Hauptstraße;49;1;Bad Sulza
+160715051004;node/698480977;Staatliche Regelschule Bad Sulza - Toskana-Schule;11.623215;51.083682;Am Sportplatz;4;0;Bad Sulza
+160715053102;node/7537509301;Am Lindenkreis;11.339281;51.074092;;;0;
+160715053102;node/7537509300;Gustav- Steinacker-Grundschule;11.338451;51.074004;;;1;
+160715053102;node/7537509302;Lyonel-Feininger-Gymnasium;11.339578;51.074114;Volkmarsener Platz;1;0;Am Ettersberg
+160720011011;way/255955451;Berufsfachschule Glas Lauscha;11.159540;50.470647;;;0;
+160720011011;way/302388282;Grundschule Lauscha;11.164168;50.479832;Kirchstraße;45;1;Lauscha
+160720015015;way/103742966;Grundschule Schalkau;11.008057;50.396611;;;1;
+160720015015;way/103742973;Regelschule Schalkau;11.008041;50.396387;;;0;
+160720018018;way/204173998;Bürgerschule;11.174440;50.365548;Unterer Markt;4;0;Sonneberg
+160720018018;way/76776372;Schulzentrum am Wolkenrasen;11.169809;50.347898;;;0;
+160720018018;relation/13692454;Sonneberger Ausbildungszentrum (SAZ);11.204664;50.352581;;;0;
+160720018018;way/79143963;Staatliche Berufsbildende Schule Sonneberg;11.214671;50.351367;Max-Planck-Straße;49;0;
+160720018018;way/79143967;Staatliche Gemeinschaftsschule Köppelsdorf;11.208086;50.354950;;;0;
+160720018018;way/275114225;"Staatliche Grundschule ""Am Stadtpark""";11.173902;50.362606;;;1;
+160720018018;way/152988357;Staatliche Grundschule Sonneberg-Grube;11.184083;50.353560;;;1;
+160720018018;node/904046509;Staatliche Grundschule Sonneberg-Oberlind;11.181519;50.341555;;;1;
+160720018018;way/203155536;"Staatliche Regelschule ""Cuno Hoffmeister""";11.166431;50.349716;;;0;
+160720018018;way/76776375;Staatliches Gymnasium „Hermann Pistor“ Sonneberg | HPG Sonneberg;11.174238;50.353153;Dammstraße;50;0;Sonneberg
+160720018018;way/274055333;Staatliches Gymnasium „Hermann Pistor“ Sonneberg (Schulteil Lohauschule);11.175275;50.356691;Oberlinder Straße;10;0;Sonneberg
+160720019019;way/301755153;Nordschule Steinach;11.154565;50.436864;;;0;
+160720019019;way/301755152;Staatliche Gemeinschaftsschule – Nordschule Steinach;11.154096;50.437620;Lauschaer Straße;35;0;Steinach
+160720019019;way/301755145;Südschule Steinach;11.157416;50.430598;;;0;
+160720023023;node/7009284585;Staatliche Grundschule Mengersgereuth–Hämmern;11.117138;50.409959;Schulstraße;15;1;Frankenblick
+160720023023;node/411501100;Staatliche Grundschule Rauenstein;11.046499;50.414719;Burggartenstraße;18;1;Frankenblick
+160720024024;way/104207585;Grundschule Föritz;11.241003;50.336729;;;1;
+160720024024;way/130775181;Joseph-Meyer-Schule;11.240692;50.314403;;;0;
+160725051013;relation/551251;"Staatliche Regelschule, ""Am Rennsteig""";11.148217;50.509612;Apelsbergstraße;60;0;
+160725051013;way/33616078;Staatliches Gymnasium Neuhaus;11.148532;50.511343;Apelsbergstraße;62;0;Neuhaus am Rennweg
+160725051013;way/33616659;Turnhalle der Grundschule Neuhaus;11.149054;50.509852;;;1;
+160730005005;node/3912535131;Förderschule „Anna-Luisen-Stift“;11.255537;50.686408;Königseer Straße;40-42;0;Bad Blankenburg
+160730005005;way/71403107;Staatliche Geschwister-Scholl-Regelschule | Regelschule;11.264409;50.682720;Bähringstraße;4;0;Bad Blankenburg
+160730005005;way/71403108;"Staatliche Grundschule ""Friedrich Fröbel""";11.265968;50.682571;Bähringstraße;10;1;Bad Blankenburg
+160730076076;way/1279028417;Freie Fröbelschule;11.344836;50.710954;Pestalozzistraße;11;0;Rudolstadt
+160730076076;way/944265458;Freie Fröbelschule Keilhau;11.247935;50.713909;Robert-Birkner-Straße;23;0;Rudolstadt
+160730076076;way/141045679;Freie Fröbelschule Rudolstadt;11.334061;50.720751;Große Allee;11;1;Rudolstadt
+160730076076;way/810260316;Friedrich-Adolf-Richter-Schule;11.319629;50.690494;Neue Schulstraße;21;0;Rudolstadt
+160730076076;way/141045692;Gymnasium Fridericianum Rudolstadt;11.333531;50.721690;;;0;
+160730076076;way/810268929;Kreismusikschule Rudolstadt;11.323328;50.705325;Breitscheidstraße;86;0;Rudolstadt
+160730076076;node/8018550278;Kreisvolkshochschule Saalfeld-Rudolstadt;11.328832;50.718263;;;0;
+160730076076;way/141045689;"Staatliche Grundschule ""Anton Sommer""";11.343776;50.719776;Anton-Sommer-Straße;59;1;Rudolstadt
+160730076076;way/860363536;Staatliche Grundschule Remda | GS Remda | Grundschule Remda;11.229412;50.762002;Remdaer Hauptstraße;7;1;Rudolstadt
+160730076076;way/810227122;Staatliche Grundschule Rudolstadt-West;11.315131;50.711264;Gustav-Freytag-Straße;4;1;Rudolstadt
+160730076076;way/480308531;Staatliche Grundschule Schwarza;11.323875;50.696384;Friedrich-Fröbel-Straße;72;1;Rudolstadt
+160730076076;way/810230515;"Staatliche Regelschule ""Friedrich Schiller""";11.324215;50.716927;Bayreuther Platz;4;0;Rudolstadt
+160730076076;way/810272678;Staatliches Berufsbildungszentrum des Landkreises Saalfeld-Rudolstadt;11.321891;50.698338;Trommsdorffstraße;3;0;Rudolstadt
+160730076076;way/810270473;"Staatliches regionales Förderzentrum ""Johann Heinrich Pestalozzi""";11.324826;50.692942;;;0;
+160730077077;way/196757937;AFI - Akademie für Informatik GmbH/BDS BildungsZentrum für DialogMarketing gGmbH;11.368047;50.643976;;;0;
+160730077077;way/196758023;AFI - Akademie für Informatik GmbH/BDS BildungsZentrum für DialogMarketing gGmbH;11.367676;50.643732;;;0;
+160730077077;way/196758045;AFI - Akademie für Informatik GmbH/BDS BildungsZentrum für DialogMarketing gGmbH;11.368611;50.643909;;;0;
+160730077077;way/917497875;Aquillaschule;11.362427;50.650332;;;0;
+160730077077;node/5013863932;Bildungswerk der Thüringer Wirtschaft e.V.;11.372708;50.656756;;;0;
+160730077077;way/724184735;Bildungszentrum Saalfeld gGmbH;11.362014;50.623303;Am Steiger;10;0;Saalfeld/Saale
+160730077077;way/1035045910;Erasmus-Reinhold-Gymnasium;11.393566;50.650257;Am Lerchenbühl;17;0;Saalfeld/Saale
+160730077077;way/155646722;Evangelische Johannesschule Saalfeld;11.354549;50.645254;Pfortenstraße;16;1;Saalfeld/Saale
+160730077077;node/3939140897;Gitarrenschule;11.355131;50.643128;;;0;
+160730077077;way/814335434;Höhere Berufsfachschule / Fachschule für Technik / Sabel Schule Saalfeld;11.371715;50.647093;Kulmbacher Straße;62;0;Saalfeld/Saale
+160730077077;way/1062927548;Jettina Schule Gorndorf - Förderzentrum Saalfeld;11.396619;50.653603;;;0;Saalfeld/Saale
+160730077077;node/1011380966;Lernstudio Grunwald;11.359431;50.647261;;;0;
+160730077077;way/196740659;"Staatliche Grundschule ""Caspar Aquila""";11.362675;50.650190;Aquilastraße;2;1;Saalfeld/Saale
+160730077077;way/283094845;"Staatliche Grundschule ""Marco Polo"" Saalfeld";11.358475;50.641465;Reinhardtstraße;24;1;Saalfeld/Saale
+160730077077;way/112144627;Staatliche Grundschule Dittrichshütte;11.258421;50.636306;Oberwirbacher Weg;1;1;Saalfeld/Saale
+160730077077;way/1084345229;Staatliche Grundschule Saalfeld-Gorndorf, offene Ganztagsschule;11.395038;50.652315;;;1;
+160730077077;way/1029636104;Staatliche Grundschule Schmiedefeld;11.217429;50.532563;Am Markt;7;1;Saalfeld/Saale
+160730077077;way/198319436;"Staatliche Regelschule ""Albert-Schweitzer"" Saalfeld-Gorndorf";11.397931;50.654526;Albert-Schweitzer-Straße;148;0;Saalfeld/Saale
+160730077077;way/155646725;"Staatliche Regelschule ""Geschwister Scholl""";11.353978;50.644993;Pfortenstraße;16;0;Saalfeld/Saale
+160730077077;way/627449819;"Staatliches Gymnasium ""Heinrich Böll"" Saalfeld, Haus B";11.357751;50.643393;Sonneberger Straße;15,17;0;Saalfeld/Saale
+160730077077;way/111749529;"Staatliches regionales Förderzentrum ""Johann Heinrich Pestalozzi"" Saalfeld/VHS";11.353946;50.648348;;;0;
+160730077077;way/195938870;"Staatliches regionales Förderzentrum ""Johann Heinrich Pestalozzi"" Saalfeld/VHS";11.354590;50.648589;;;0;
+160730106106;way/950156571;Staatliche Grundschule Leutenberg;11.453764;50.565575;Am Ilmbach;23a;1;Leutenberg
+160730109109;way/782395055;"Ganztagsgrundschule ""Heinrich Heine"" Uhlstädt";11.469953;50.740894;Jenaische Straße;46;1;Uhlstädt-Kirchhasel
+160730109109;way/167702305;Staatliche Regelschule Neusitz;11.384115;50.777179;Neusitz;29;0;Uhlstädt-Kirchhasel
+160730109109;way/845411954;Staatliche Regelschule Neusitz;11.384321;50.777635;;;0;
+160730111111;way/160609501;Bildungszentrum Saalfeld GmbH;11.437006;50.650491;;;0;
+160730111111;way/995414516;Staatliche Grundschule Kamsdorf;11.443112;50.646016;;;1;
+160730111111;way/995417704;Staatliche Grundschule „Friedrich-Herthum“ Könitz;11.487106;50.653534;;;1;
+160730111111;way/1069536945;"Staatliche Regelschule ,,Geschwister Scholl"" Interimsunterbringung";11.438792;50.650319;Maxhüttenstraße;10-12;0;Unterwellenborn
+160730111111;way/993777215;Staatliche Regelschule „Kurt Löwenstein“ Unterwellenborn;11.432533;50.661464;Gelängeweg;2;0;Unterwellenborn
+160730111111;way/995420177;Staatliches Berufschulzentrum Saalfeld-Rudolstadt Schulteil Unterwellenborn;11.438833;50.652049;Am Gewände;9;0;Unterwellenborn
+160735005028;way/39049478;"Staatliche Regelschule ,,Christoph Ullrich von Pappenheim""";11.309006;50.526876;Alte Straße;19;0;Gräfenthal
+160735005046;way/583971780;Dachdeckerschule Lehesten | Gemeinnütziges Berufsförderungswerk für das thüringische Dachdeckerhandwerk e.V.;11.449280;50.479589;Friedrichsbruch;3;0;Lehesten
+160735005046;way/691586289;"Staatliche Grundschule ,,Karl Oertel"" Lehesten";11.443711;50.477157;Straße der Jugend;46;1;Lehesten
+160735005067;way/942682882;Staatliche Grundschule Probstzella;11.378054;50.533591;Marktgölitzer Straße;4;1;Probstzella
+160735012037;way/279809598;Staatliche Grundschule;11.054720;50.552434;Neuhäuser Straße;18;1;Katzhütte
+160735012084;way/206760907;Staatliche Grundschule Sitzendorf;11.178853;50.631305;;;1;
+160735012113;way/87289735;IBKM Schule;11.102926;50.595689;Karl-Marx-Straße;21;0;Schwarzatal
+160735012113;way/87289389;IBKM Wohnheim;11.102956;50.596056;Karl-Marx-Straße;21;0;Schwarzatal
+160735012113;way/1110049648;"Regelschule ""Friedrich Fröbel""";11.139485;50.582180;Fröbelstraße;12;0;Schwarzatal
+160735012113;way/1070200141;Staatliche Grundschule Meuselbach;11.093073;50.573603;Hauptstraße;80;1;Schwarzatal
+160735051038;way/678301521;Staatliche Grund- und Regelschule Kaulsdorf;11.431998;50.618162;Straße des Friedens;29;0;Kaulsdorf
+160735054112;way/115477754;"Gymnasium ""Dr. Max Näder""";11.091888;50.657604;Neue Schulstraße;1;0;Königsee
+160735054112;way/115477748;Regelschule Königsee;11.091689;50.657849;;;0;
+160735054112;way/222858025;"Staatliche Grundschule ,,Goetheschule""";11.100385;50.661834;Bahnhofstraße;1;1;Königsee
+160740044044;way/442833149;Altstadtschule Kahla;11.589608;50.803922;Burg;20;0;Kahla
+160740044044;way/442825438;Friedensschule Kahla;11.586345;50.806163;Schulstraße;5;0;Kahla
+160740044044;way/442819017;"Staatliche Regelschule ""Johann-Wilhelm Heimbürge""";11.580038;50.804922;Am Langen Bürgel;19;0;Kahla
+160740044044;relation/21200217;Staatliches Förderzentrum „Siegfried Schaffner“ Kahla;11.591358;50.799474;Brückenstraße;1a;0;Kahla
+160740044044;way/442819016;Staatliches Gymnasium „Leuchtenburg“ Kahla;11.582987;50.805650;Schulstraße;18;0;Kahla
+160745005012;way/510059144;Grund- und Regelschule Crossen;11.975689;50.972937;;;0;
+160745005039;way/95868372;"Staatliche Grundschule ""Heinrich Heine"" Königshofen";11.908968;51.002649;Schulstraße;3;1;Heideland
+160745005116;node/10273082927;Staatliche Grundschule Am Stadtpark;11.815084;51.039543;Weg am Stadtpark;2;1;Schkölen
+160745005116;node/10273072504;Staatliche Regelschule Am Stadtpark;11.816442;51.039651;Weg am Stadtpark;2;0;Schkölen
+160745007066;relation/1920181;Tälerschule Ottendorf-Staatl. Grundschule;11.816788;50.825893;;;1;
+160745007103;relation/19374206;"Staatliche Grundschule ""Hügelland"" Tröbnitz";11.722423;50.837288;Schulstraße;1;1;Tröbnitz
+160745011057;way/242708831;Freie Ganztagsschule Milda;11.459164;50.856171;Dorfstraße;92;0;Milda
+160745011079;way/893104896;"Grundschule ""Am Trompeterfelsen""";11.601343;50.848782;Schulstraße;18;1;Rothenstein
+160745014041;way/900788792;Friedensschule Hermsdorf;11.855816;50.893994;Schulstraße;30;0;Hermsdorf
+160745014041;way/93090050;Staatliche Regelschule 'Am Hermsdorfer Kreuz';11.852451;50.907085;Erich-Weinert-Straße;25;0;Hermsdorf
+160745014041;way/256986541;Verkehrsgarten;11.855037;50.908721;;;0;
+160745015011;way/121750378;"Staatliche Grundschule ""Im Saaletal"" Camburg";11.700193;51.055174;Schmiedehäuser Straße;23;1;Dornburg-Camburg
+160745015011;way/517411063;"Staatliche Regelschule ""Unter den Dornburger Schlössern""";11.679987;51.007787;Brückenstraße;38;0;Dornburg-Camburg
+160745015026;way/653148144;Im Gleistal;11.675304;50.972095;Bürgelsche Straße;16;0;Golmsdorf
+160745015036;way/899281242;"Grundschule ""Talblick"" Stiebritz";11.599921;50.997738;Stiebritz;29;1;Hainichen
+160745050094;way/902456120;"Grundschule ""Milo Barus"" Stadtroda";11.732788;50.861100;Goetheweg;15;1;Stadtroda
+160745050094;way/93502656;"Staatliche Regelschule ""Auf der Schönen Aussicht"" Stadtroda";11.731862;50.861053;Goetheweg;17;0;Stadtroda
+160745050094;way/893217567;"Staatliches Gymnasium ""J.H. Pestalozzi""";11.730894;50.856441;Schloßstraße;15;0;Stadtroda
+160745051009;way/897202518;Thüringer Gemeinschaftsschule Bürgel;11.757686;50.940768;Schulstraße;1;0;Bürgel
+160745052018;way/899209079;"Staatliche Grundschule ""Herzog Christian"" Eisenberg";11.908384;50.968256;Rosa-Luxemburg-Straße;9;1;Eisenberg
+160745052018;way/1288729413;"Staatliche Grundschule ""Martin Luther""";11.891553;50.969073;Wiesenstraße;23;1;Eisenberg
+160745052018;relation/1369080;"Staatliche Regelschule ""Karl C.F. Krause"" Eisenberg";11.882725;50.968254;Saasaer Straße;14;0;Eisenberg
+160745052018;way/326354777;Staatliches Friedrich-Schiller-Gymnasium Eisenberg | Friedrich-Schiller-Gymnasium;11.897916;50.968496;Schillerstraße;1;0;Eisenberg
+160745052037;way/225804149;"Staatliches Förderzentrum ""Schule am See"" Hainspitz | Staatliches regionales Förderzentrum Hainspitz";11.836800;50.962057;Am Gerichtsfeld;2;0;Hainspitz
+160745053003;way/92929717;"Staatliche Grundschule ""Hermann Sachse"" Bad Klosterlausnitz";11.869493;50.915617;Kirchgasse;3a;1;Bad Klosterlausnitz
+160745053085;way/238322414;"Staatliche Grundschule ""Novalis"" Schlöben";11.691011;50.893603;Im Kirchfeld;1-4;1;Schlöben
+160750046046;way/289698549;Pestalozzi-Oberschule;11.819788;50.412215;;;0;
+160750046046;way/289698555;"Staatliche Regelschule ""Johann Heinrich Pestalozzi""";11.819563;50.412002;Pestalozzistraße;20;0;Hirschberg
+160750062062;way/166275178;Grundschule Bad Lobenstein;11.637083;50.456470;Karl-Marx-Straße;22;1;Bad Lobenstein
+160750062062;way/166275177;Montessorischule Bad Lobenstein;11.636641;50.455828;Karl-Marx-Straße;35;0;Bad Lobenstein
+160750062062;way/200565396;Regelschule Bad Lobenstein;11.642544;50.446032;Schulweg;2;0;Bad Lobenstein
+160750062062;way/158179282;"Staatliches Gymnasium ""Christian-Gottlieb-Reichard""";11.637143;50.457565;Karl-Marx-Straße;24;0;Bad Lobenstein
+160750062062;way/313263516;Staatliches Gymnasium “Christian-Gottlieb-Reichard”;11.637603;50.457484;;;0;
+160750085085;way/87202556;"Gymnasium Pößneck ""Am Weißen Turm""";11.593722;50.693045;Schulplatz;1;0;Pößneck
+160750085085;node/8009894686;Staatliche Grundschule Am Rosenhügel;11.581017;50.691159;Karl-Marx-Straße;15b;1;Pößneck
+160750085085;way/40621037;Staatliche Grundschule Pößneck;11.611005;50.698808;Rosa-Luxemburg-Straße;9;1;Pößneck
+160750085085;node/8009837284;Staatliche Regelschule Professor Franz Huth;11.580880;50.691336;Karl-Marx-Straße;15b;0;Pößneck
+160750085085;way/87202582;Staatliches Förderzentrum Pößneck;11.615006;50.697906;Julius-Fucik-Straße;25;0;Pößneck
+160750098098;way/615621210;Ehemaliger Schulhof mit Schulgarten;11.752404;50.565281;;;0;
+160750098098;way/455283584;Grundschule „Johann Friedrich Böttger“;11.803683;50.573649;;;1;
+160750098098;way/158418033;Sonderpädagogisches Zentrum;11.820950;50.578009;Schreberstraße;27;0;Schleiz
+160750098098;way/621139662;"Staatliche Regelschule ""Johann Wolfgang von Goethe"" Schleiz | Goetheschule";11.814759;50.578004;August-Bebel-Straße;10;0;Schleiz
+160750098098;way/160837450;"Staatliches Förderzentrum ""Friedrich Fröbel""";11.818794;50.577385;Greizer Straße;40 a;0;Schleiz
+160750098098;way/455294786;"Staatliches Gymnasium ""Dr. Konrad Duden""";11.807957;50.575168;Hofer Straße;10;0;Schleiz
+160750131131;way/844342410;Staatliche Grundschule Gefell;11.856253;50.438848;Lobensteiner Straße;10;1;Gefell
+160750132132;way/1090625436;Grund- und Gemeinschaftsschule Tanna;11.871288;50.491263;;;0;
+160750132132;way/1105825485;Jagdschule Zollgrün;11.821654;50.525389;;;0;
+160750133133;way/317552742;Staatliche Grundschule Wurzbach;11.529586;50.464195;Am Wurzbächle;11;1;Wurzbach
+160750133133;node/765890234;"Staatliche Regelschule ""Geschwister Scholl""";11.537885;50.464563;Schulweg;3;0;Wurzbach
+160750134134;node/5603374054;Naturparkschule Ruppersdorf;11.579562;50.507612;;;0;
+160750135135;way/459125001;Grundschule im Park;11.661149;50.483922;Weg der Jugend;6;1;Saalburg-Ebersdorf
+160750136136;node/870293201;"Grundschule ""Am Rennsteig""";11.696279;50.402332;;;1;
+160755004068;way/1386963104;Staatliche Grundschule Moßbach | Die kleine Grundschule im Grünen;11.816328;50.676920;Ortsstraße;2;1;Moßbach
+160755004076;way/606328807;Grundschule Oettersdorf;11.819566;50.595933;;;1;
+160755005054;way/688552638;Grundschule Langenorla;11.582169;50.741685;Ortsstraße;87;1;Langenorla
+160755005077;node/1174691481;Regelschule Oppurg;11.649447;50.707564;Hauptstraße;4;0;Oppurg
+160755011116;way/316177712;"Staatliche Gemeinschaftsschule ""Am Morgenberg""";11.875834;50.734640;Gabelsberger Straße;9;0;Triptis
+160755013088;way/160919981;Staatliche Grund- und Regelschule Ranis;11.570983;50.659528;Lindenstraße;20a;0;Ranis
+160755013129;way/1572155700;Grundschule Adolf Diesterweg;11.541664;50.676761;Raniser Straße;17;1;Krölpa
+160755050073;way/506113701;Grundschule am Rittergut;11.717950;50.650374;;;1;
+160755050073;way/153822004;Orlatal-Gymnasium Neustadt;11.741816;50.735636;Pößnecker Straße;24;0;Neustadt an der Orla
+160755050073;way/343942582;Orlatal-Gymnasium Neustadt;11.741903;50.735840;Pößnecker Straße;24;0;Neustadt an der Orla
+160755050073;way/211617385;Schloss-Schule der Arbeiterwohlfahrt;11.748346;50.735176;Puschkinplatz;1;0;Neustadt an der Orla
+160755050073;way/289592083;Schulgelände Neunhofen;11.715050;50.728007;Auf dem Dohlenberg;3;0;Neustadt an der Orla
+160755050073;way/211162002;Staatliche Grundschule Friedrich Schiller;11.744233;50.737267;Jungferngasse;12;1;Neustadt an der Orla
+160755050073;way/1232458640;Staatliche Regelschule - Johann Wolfgang von Goethe;11.740540;50.737524;Goethestraße;7;0;Neustadt an der Orla
+160760022022;way/1085743153;Carolinenschule;12.180343;50.643937;Am Salzacker;2;0;Greiz
+160760022022;way/1487704952;Carolinenschule Haus 2;12.178701;50.643282;Am Carolinenfeld;5;0;Greiz
+160760022022;way/783025137;Elstertalschule - Freie Gemeinschaftsschule Greiz;12.181911;50.655806;Zeulenrodaer Straße;23;0;Greiz
+160760022022;way/645960423;Freie Schule Elstertal;12.209984;50.661358;Goethestraße;37;0;Greiz
+160760022022;way/1305456751;Grund- und Förderschule „Johann Wolfgang von Goethe“ | Goetheschule;12.198698;50.659062;Marienstraße;12;0;Greiz
+160760022022;way/1141317433;Grundschule „Gotthold Ephraim Lessing“;12.196464;50.651728;Carolinenstraße;39;1;Greiz
+160760022022;way/1149535920;Lessingschule;12.201128;50.655574;Dr.-Scheube-Straße;4;0;Greiz
+160760022022;way/636976267;Schulcampus Greiz-Pohlitz;12.212935;50.659501;Pohlitzer Straße;85;0;Greiz
+160760022022;way/25342104;Sportschule Kurt Rödel;12.206189;50.650710;;;0;
+160760022022;way/358259493;Staatliche Grundschule Irchwitz;12.215838;50.646769;Hainbergstraße;3;1;Greiz
+160760022022;way/448079140;Staatliches Berufsbildungszentrum Ernst Arnold;12.195237;50.645781;Plauensche Straße;2a;0;Greiz
+160760022022;way/1141317434;Ulf-Merbold-Gymnasium;12.195946;50.651853;Heinrich-Fritz-Straße;19;0;Greiz
+160760061061;way/498402917;Staatliche Grundschule Ronneburg;12.190451;50.864757;Goethestraße;28;1;Ronneburg
+160760061061;way/498402721;"Staatliche Regelschule ""Friedrich Schiller""";12.183931;50.864967;Martin-Luther-Straße;11;0;Ronneburg
+160760088088;way/1133990030;Grundschule Frießnitz;11.993836;50.778938;Am Wachhügel;14;1;Harth-Pöllnitz
+160760092092;way/502497100;Regelschule Franz Kolbe;11.899193;50.699390;;;0;
+160760093093;way/229282882;Freie Regelschule Reudnitz;12.280226;50.678863;Schulstraße;18;0;Mohlsdorf-Teichwolframsdorf
+160760093093;way/582682964;Naturschutzstation Waldhaus;12.221596;50.691865;;;0;
+160760093093;way/431277751;Staatliche Grundschule Mohlsdorf;12.261808;50.672695;Goethestraße;22;1;Mohlsdorf-Teichwolframsdorf
+160760093093;way/429433802;Staatliche Grundschule Teichwolframsdorf;12.240605;50.718023;Kirchstraße;5;1;Mohlsdorf-Teichwolframsdorf
+160760094094;way/496540080;"Staatliche Grundschule ""Gebrüder Grimm"" Wünschendorf";12.102015;50.793970;Waldstraße;15;1;Berga-Wünschendorf
+160760094094;node/311148576;Staatliche Grundschule Berga;12.161684;50.750149;;;1;
+160760094094;way/118693589;Staatliche Regelschule Berga;12.161134;50.750117;Bahnhofstraße;15;0;Berga-Wünschendorf
+160765004062;way/818166794;Staatliche Grundschule Rückersdorf;12.217385;50.821028;Am Kirchberg;5;1;Rückersdorf
+160765004069;way/621340729;Berufsförderungswerk Thüringen;12.242306;50.790115;;;0;
+160765004069;way/799208435;Staatliche Regelschule „Im Ländereck“;12.240953;50.791011;Braunichswalder Weg;60;0;Seelingstädt
+160765006049;way/60142686;Regelschule Münchenbernsdorf;11.933900;50.823018;;;0;
+160765006049;way/521150307;Staatliche Grundschule Münchenbernsdorf;11.932376;50.820369;Kleine Schloßstraße;5A;1;Münchenbernsdorf
+160765051003;node/282860614;Staatl. Grundschule Bad Köstritz (Bergschule);12.006285;50.928883;;;1;
+160765051003;way/496482938;Staatl. Regelschule Bad Köstritz (Hans Settegast);12.007075;50.933879;Werner-Sylten-Straße;14;0;Bad Köstritz
+160765051003;node/278452284;Thüringer Landesfeuerwehr- und Katastrophenschutzschule;12.016574;50.943668;;;0;
+160765051003;way/202695344;Thüringer Landesfeuerwehr- und Katastrophenschutzschule;12.016391;50.944089;Silbitzer Weg;6;0;Bad Köstritz
+160765053079;way/496478709;Georg-Samuel-Dörffel-Gymnasium;12.052252;50.775884;Ernst-Thälmann-Straße;23;0;Weida
+160765053079;node/2114694682;Schule an der Weida;12.059933;50.769619;Gräfenbrücker Straße;6a;0;Weida
+160765053079;node/4908552964;"Staatliche Grundschule ""Osterburg""";12.059510;50.769501;Gräfenbrücker Straße;6a;1;Weida
+160765053079;way/499593760;Staatliche Grundschule Weida-Liebsdorf;12.036686;50.771875;Liebsdorfer Straße;10;1;Weida
+160765053079;way/496480164;Staatliche Regelschule Max Greil;12.062269;50.777379;Rudolf-Alander-Straße;2;0;Weida
+160765054087;way/397754262;Friedrich-Schiller-Gymnasium | Schiller-Gymnasium;11.984463;50.651340;Schopperstraße;26;0;Zeulenroda-Triebes
+160765054087;relation/10695849;Staatliche Berufsbildende Schule Zeulenroda;11.984216;50.650389;;;0;
+160765054087;way/448067217;"Staatliche Grundschule ""Friedrich-Reimann""";11.992773;50.651810;Heinrich-Heine-Straße;29;1;Zeulenroda-Triebes
+160765054087;way/397754266;"Staatliche Regelschule ""Friedrich Solle""";11.974106;50.644052;Giengener Straße;18;0;Zeulenroda-Triebes
+160765054087;way/448078607;Staatliche Regelschule Rötlein;11.981454;50.656534;;;0;
+160765054087;way/519360995;"Staatliches Regionales Förderzentrum ""Pestalozzischule"" Zeulenroda-Triebes";11.991992;50.649726;Hohe Straße;121;0;Zeulenroda-Triebes
+160765056029;way/199205176;Grundschule Hohenleuben;12.054077;50.709324;;;1;
+160765056039;way/448068060;Staatliche Grundschule Naitschau;12.104449;50.655659;Naitschau;119;1;Langenwetzendorf
+160765056039;way/405479472;Staatliche Regelschule Langenwetzendorf | Bio-Landschule Langenwetzendorf;12.090909;50.680193;Schulstraße;10;0;Langenwetzendorf
+160770001001;way/215458680;1. gemeinnütziger Aus- und Weiterbildungsverbund Altenburg -AWA- e.V.;12.432847;50.992761;Franz-Mehring-Straße;33;0;Altenburg
+160770001001;way/255481240;"Berufsschule ""Johann-Friedrich-Pierer""";12.422821;51.000987;;;0;
+160770001001;way/238113878;Christliches Spalatin-Gymnasium Altenburg;12.440950;50.999707;Schulstraße;7;0;Altenburg
+160770001001;node/10933811342;Euro Akademie;12.449573;50.984045;Münsaer Straße;33;0;Altenburg
+160770001001;node/7887864293;Freie integrative Grundschule Känguru;12.457501;50.957838;Schloßstraße;5;1;Altenburg
+160770001001;way/129453387;Friedrichgymnasium Altenburg;12.421350;50.984417;;;0;
+160770001001;relation/2632181;"Grundschule ""Platanenstraße""";12.447742;50.980392;Platanenstraße;5a;1;Altenburg
+160770001001;way/243448939;Karolinum-Schule | Karolinum;12.426069;50.984923;Hospitalplatz;8;1;Altenburg
+160770001001;way/238113879;Lerchenberggymnasium Altenburg | Lerchenberg-Gymnasium Altenburg;12.436112;50.994485;Borchertstraße;2-4;0;Altenburg
+160770001001;way/240044865;"Regelschule ""Dietrich Bonhoeffer""";12.430687;51.004027;;;0;
+160770001001;way/240042332;Regenbogenschule;12.431177;51.003345;;;0;
+160770001001;way/244486950;Staatliche Berufsbildende Schule für Wirtschaft und Soziales;12.447444;50.981216;Platanenstraße;3;0;Altenburg
+160770001001;way/247900461;"Staatliche Gemeinschaftsschule ""Erich Mäder""";12.448616;50.989311;Erich-Mäder-Straße;41;0;Altenburg
+160770001001;way/129453383;"Staatliche Grundschule ""Martin Luther""";12.437245;50.984515;Torgasse;2;1;Altenburg
+160770001001;way/255481243;Staatliche Grundschule Wilhelm Busch;12.423796;51.000559;Siegfried-Flack-Straße;33c;1;Altenburg
+160770001001;way/255481241;Staatliches regionales Förderzentrum Erich Kästner;12.421222;51.000306;Siegfried-Flack-Straße;39a;0;Altenburg
+160770028028;way/978703143;Staatliche Grundschule Lucka;12.331115;51.092580;Straße der Bauarbeiter;1a;1;Lucka
+160770032032;node/6292093610;Medienakademie;12.265519;51.045381;Brossener Dorfstraße;1;0;Meuselwitz
+160770032032;way/233227028;Staatliche Grundschule;12.355844;51.052377;Zirndorfer Straße;49;1;Meuselwitz
+160770032032;way/200720604;Staatliche Grundschule Meuselwitz;12.304242;51.046247;Pestalozzistraße;26;1;Meuselwitz
+160770032032;way/205789215;"Staatliche Regelschule & Medienschule ""Geschwister Scholl""";12.282993;51.043881;Geschwister-Scholl-Straße;9 / 10;0;Meuselwitz
+160770032032;way/200727681;Veit-Ludwig-von-Seckendorff-Gymnasium;12.299979;51.040551;Rathausstraße;16;0;Meuselwitz
+160770032032;way/205680396;Veit-Ludwig-von-Seckendorff-Gymnasium - Haus 1;12.297818;51.041854;Schulstraße;22;0;Meuselwitz
+160770043043;way/542442397;Roman-Herzog-Gymnasium;12.359239;50.902609;Hermann-von-Helmholtz-Straße;18;0;Schmölln
+160770043043;way/158258217;"Staatliche Grundschule ""Am Finkenweg""";12.352294;50.887813;Finkenweg;12;1;Schmölln
+160770043043;way/542083867;Staatliche Regelschule - Am Eichberg;12.356812;50.894704;Rudolf-Seyfarth-Straße;21;0;Schmölln
+160770043043;way/1467294250;Staatliche Regelschule Dobitschen;12.280941;50.954015;Dobitschener Straße;3a;0;Schmölln
+160770043043;way/551033505;Staatliches regionales Förderzentrum Schmölln;12.345928;50.884611;;;0;
+160775004048;relation/2824684;Landschule Pleißenaue Treben - Staatliche Regelschule;12.449899;51.055344;Kirchhof;5;0;Treben
+160775004052;node/6402114499;Staatliche Grundschule Windischleuba;12.467064;51.015854;Luckaer Straße;24;1;Windischleuba
+160775005042;way/156792314;"Staatliche Grund- u. Regelschule ""INSOBEUM""";12.367163;51.018683;Karl-Marx-Straße;1;0;Rositz
+160775005044;node/10876218741;HundertPro;12.249359;50.975684;Luftschiff;3a;0;Starkenberg
+160775005044;way/205671510;Staatliche Grundschule Posa;12.306101;50.995221;Schulweg;7;1;Starkenberg
+160775009026;node/5536970086;Staatliche Grundschule „Theodor Körner“ Großstechau;12.267261;50.893484;Am Schulberg;6;1;Löbichau
+160775009047;node/1976946653;Staatliche Grundschule Thonhausen;12.320508;50.839228;Dorfstraße;16;1;Thonhausen
+160775050012;way/660883612;Schulzentrum Gössnitz;12.438575;50.888966;;;0;
+160775050039;way/1033449012;"Staatliche Grundschule ""Geschwister Scholl""";12.426128;50.856226;Pfarrberg;4;1;Ponitz
+160775051036;way/1369365717;Staatliche Grundschule Nobitz;12.487268;50.975294;Schulstraße;8;1;Nobitz

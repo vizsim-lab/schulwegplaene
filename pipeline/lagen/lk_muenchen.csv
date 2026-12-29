@@ -9,18 +9,18 @@ Volksschule Lochham;;11.433589;48.125180;name;1.00;node/8411301911;Volksschule L
 Grundschule Neukeferloh;;11.758747;48.093982;name;1.00;way/294518213;Grundschule Neukeferloh
 Martin-Kneidl-Grundschule;;11.524493;48.044356;name;1.00;way/338401449;Martin-Kneidl-Volksschule
 Grundschule am Jagdfeldring;;11.724611;48.106990;name;1.00;node/7713888194;Grundschule am Jagdfeldring
-Grundschule an der St.-Konrad-Straße;;11.730290;48.109133;name;0.80;way/69417147;Grund- und Mittelschule St. Konrad
-Sigoho-Marchwart-Grundschule;;11.716286;48.018713;name;1.00;way/24698041;Sigoho-Marchwart-Grundschule
-Erich Kästner-Grund- und Mittelschule;;11.709255;48.016770;name;1.00;way/24698128;Erich Kästner Grund- und Mittelschule
+Grundschule an der St.-Konrad-Straße;;11.730290;48.109133;name;0.90;way/69417147;Grund- und Mittelschule St. Konrad
+Sigoho-Marchwart-Grundschule;;11.716286;48.018714;name;1.00;way/24698041;Sigoho-Marchwart-Grundschule
+Erich Kästner-Grund- und Mittelschule;;11.709256;48.016770;name;1.00;way/24698128;Erich Kästner Grund- und Mittelschule
 Grundschule Hohenbrunn;;11.705118;48.044809;name;1.00;way/23725849;Grundschule Hohenbrunn
 Grundschule Neubiberg;;11.663596;48.077927;name;1.00;way/19802400;Grundschule Neubiberg
 Grundschule Unterbiberg;;11.625339;48.084797;name;1.00;way/23862460;Grundschule Unterbiberg
 Grundschule Neuried;;11.464651;48.094097;name;1.00;way/189596568;Grundschule Neuried
 Grundschule Deisenhofen;;11.578930;48.019071;name;1.00;way/56206485;Grundschule Deisenhofen
 Grundschule Oberhaching;;11.597322;48.025571;name;1.00;way/107049514;Grundschule Oberhaching
-Berglwaldschule;;11.562802;48.253771;name;1.00;way/540047777;Berglwaldschule Grund- und Mittelschule
+Berglwaldschule;;11.562802;48.253770;name;1.00;way/540047777;Berglwaldschule Grund- und Mittelschule
 Grundschule in der Parksiedlung;;11.552811;48.254965;name;1.00;node/1345573583;Grundschule Parksiedlung
-Grundschule Friedenstraße;;11.662364;48.066617;fest;1.00;way/13864238;Grundschule 1 Ottobrunn
+Grundschule Friedenstraße;;11.662364;48.066618;fest;1.00;way/13864238;Grundschule 1 Ottobrunn
 Grundschule an der Lenbachallee;;11.684564;48.070285;adresse;0.02;way/13864473;Grundschule 2 Ottobrunn
 Grundschule an der Albert-Schweitzer-Straße;;11.661720;48.054458;fest;1.00;way/16390844;Grundschule 3 Ottobrunn
 Grundschule Planegg;;11.424553;48.104380;name;1.00;node/4513952491;Grundschule Planegg
@@ -36,4 +36,4 @@ Grund- und Mittelschule Am Sportpark;;11.614751;48.071924;name;1.00;way/25365306
 Grundschule an der Jahnstraße;;11.613236;48.061752;name;1.00;way/13302151;Grundschule an der Jahnstraße
 Grundschule Garching West;;11.647528;48.248805;name;1.00;node/846758859;Grundschule Garching West
 Grundschule Garching Ost;;11.659679;48.245342;name;1.00;way/539919183;Grundschule Ost
-Grundschule Hochbrück;;11.607447;48.247515;adresse;0.02;way/183714622;Grundschule
+Grundschule Hochbrück;;11.607448;48.247515;adresse;0.02;way/183714622;Grundschule

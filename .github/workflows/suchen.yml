@@ -1,11 +1,11 @@
 # Kommunen durchsuchen: Webseiten von Städten, Gemeinden, Kreisen und Gemeindeverbänden der Größe
 # nach auf Schulwegpläne absuchen (pipeline/src/schulwegplaene/suche.py), nach der Liste in
-# pipeline/suche/kommunen.csv („Liste der Kommunen holen“). Das Ergebnis liegt danach auf dem
+# pipeline/suche/kommunen.csv („Stammdaten holen“). Das Ergebnis liegt danach auf dem
 # Branch daten/suche: das Protokoll (wo gesucht wurde, auch ohne Treffer) und die Funde je Kommune,
-# die früherer Läufe eingeschlossen. Der Branch ist öffentlich, darum legt suche.ohne_namen nur Links
-# ab, die zu einem Plan führen können, und keine Namen. In die Karte kommt davon nichts von selbst:
-# Jemand sieht die Funde durch und trägt sie in pipeline/config/ ein. Das Protokoll gehört danach
-# nach main, sonst sucht der nächste Lauf dieselben Kommunen noch einmal ab.
+# die früherer Läufe eingeschlossen. Seiten und Links davon werden später veröffentlicht, darum legt
+# suche.ohne_namen nur Links ab, die zu einem Plan führen können, und keine Namen. In die Karte kommt
+# davon nichts von selbst: Jemand sieht die Funde durch und trägt sie in pipeline/config/ ein. Das
+# Protokoll gehört danach nach main, sonst sucht der nächste Lauf dieselben Kommunen noch einmal ab.
 #
 # Je Webseite höchstens 30 Abrufe mit Pause (im zweiten Versuch 60), nur was robots.txt erlaubt.
 # Läuft nur von Hand.

@@ -625,3 +625,38 @@
   robots: erlaubt
   hinweis: >-
     Ein Plan mit empfohlenen Übergängen für die drei Grundschulen.
+
+- code: uttenreuth
+  ags: "09572158"
+  name: Uttenreuth
+  lage: [11.0742, 49.5969]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  liste: https://uttenreuth.vg-uttenreuth.de/bildung-soziales/schulen/
+  hinweis: >-
+    Ein Plan für die ganze Gemeinde.
+
+- code: reichenschwand
+  ags: "09574150"
+  name: Reichenschwand
+  lage: [11.3720, 49.5132]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: pdf_gesperrt
+  liste: https://www.reichenschwand.de/familie-soziales/schulen/schulwegeplan
+  hinweis: >-
+    Ein Plan mit Erläuterungen, auch für den Weg zum Kindergarten.
+
+- code: bad_weissenstadt
+  ags: "09479166"
+  name: Bad Weißenstadt
+  lage: [11.8851, 50.1012]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan für die ganze Stadt, als Word-Datei.

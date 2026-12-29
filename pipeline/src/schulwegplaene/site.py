@@ -5,8 +5,8 @@ erhöhen, wenn sich Felder ändern): `version`, `stand` (jüngste Recherche) und
 (`felder` + `werte`), die über Zeilennummern aufeinander zeigen:
 
 - `kommunen`: je Kommune oder Kreis eine Zeile, auch ohne einzeln erfasste Pläne; `umfang` = Zahl
-  der Pläne laut Kommune (`mindestens` = 1: Liste nicht vollständig gesehen); `einwohner` (Wikidata)
-  entscheidet, welche Namen in der Karte Platz bekommen
+  der Pläne laut Kommune (`mindestens` = 1: Liste nicht vollständig gesehen); `einwohner` (BKG,
+  sonst Wikidata) entscheidet, welche Namen in der Karte Platz bekommen
 - `plaene`: `kommune`; `schulen` als Liste (ein Plan kann für mehrere gelten); `stand` als JJJJ,
   JJJJ-MM oder JJJJ-MM-TT oder null, `stand_aus` seine Herkunft; `direkt` = 1, wenn `link` zum Plan
   selbst führt, sonst zur Liste der Kommune oder zur Seite der Schule

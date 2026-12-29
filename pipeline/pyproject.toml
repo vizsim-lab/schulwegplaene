@@ -6,9 +6,12 @@ license = "AGPL-3.0-or-later"
 requires-python = ">=3.11"
 dependencies = [
     "lxml>=5",
+    "osmium>=4.4.0",
     "pypdfium2>=4.30",
+    "pyproj>=3.7.2",
     "pyyaml>=6.0",
     "requests>=2.32",
+    "shapely>=2.2.0",
     "typer>=0.12",
 ]
 

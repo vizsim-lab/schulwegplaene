@@ -809,7 +809,8 @@
   recherche: 2026-12-29
   robots: erlaubt
   hinweis: >-
-    Gefunden auf den Webseiten der Schulen.
+    Zwei Pläne stehen auf den Webseiten der Schulen. Für eine Baustelle an der Brunostraße hat die
+    Stadt 2026 einen eigenen gezeigt.
 
 - code: butzbach
   ags: "06440005"
@@ -1250,3 +1251,15 @@
   hinweis: >-
     Die Gemeinde setzt ihren Schulwegeplan seit August 2026 um, etwa mit gelben Füßen auf dem
     Gehweg. Der Plan selbst ist noch nicht gefunden.
+
+- code: hochtaunuskreis
+  ags: "06434"
+  name: Hochtaunuskreis
+  lage: [8.6130, 50.2284]
+  zugang: pruefen
+  recherche: 2026-12-29
+  robots: ganz_gesperrt
+  liste: https://cloud.hochtaunuskreis.de/index.php/s/NafpRTBjgzdwsgi
+  hinweis: >-
+    Der Kreis sammelt die Pläne in einem Ordner in seiner Cloud. Für welche Schulen es dort welche
+    gibt, ist noch offen: Robots dürfen den Ordner nicht öffnen.

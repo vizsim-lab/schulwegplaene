@@ -1,0 +1,386 @@
+ars;osm;namen;lon;lat;strasse;nummer;grundschule;ort
+100410100100;node/8531657717;Abendgymnasium Saarbrücken;7.000701;49.234480;Landwehrplatz;3;0;Saarbrücken
+100410100100;way/111972551;Aschbachschule;6.911774;49.238175;;;0;
+100410100100;way/996074598;Aschbachschule;6.910977;49.237833;;;0;
+100410100100;way/125311573;Ausbildungszentrum AGV Bau Saar - Außenstelle;7.044079;49.222929;;;0;
+100410100100;way/125315103;Ausbildungszentrum AGV Bau Saar - Zentrale;7.045334;49.224078;;;0;
+100410100100;way/99234317;Deutsch-Französisches Gymnasium | DFG;7.016926;49.229845;Halbergstraße;112;0;Saarbrücken
+100410100100;node/9925671938;Ecole Française de Sarrebruck | EFSD;7.016182;49.230170;;;1;
+100410100100;node/2225222337;Erweiterte Realschule Herz-Jesu;7.067724;49.201294;;;0;
+100410100100;way/1258856216;Europäische Schule Saarland;6.967611;49.240050;;;0;
+100410100100;way/162141019;Freie Waldorfschule Saarbrücken;6.914448;49.258046;Schulstraße;11;0;Saarbrücken
+100410100100;node/9998428023;Freiwillige Ganztagsgrundschule Klarenthal | Grundschule Saarbrücken-Klarenthal;6.898436;49.229481;;;1;
+100410100100;way/123352261;Freiwillige Ganztagsgrundschule Max Ophüls – Am Rotenberg | Max-Ophüls-Grundschule, Standort Rotenberg | Grundschule Rotenberg;7.002215;49.237527;Schumannstraße;42;1;Saarbrücken
+100410100100;way/31680564;Freiwillige Ganztagsgrundschule Ost | GS Ost;7.014497;49.231720;Halbergstraße;5;1;Saarbrücken
+100410100100;way/366644542;Freiwillige Ganztagsgrundschule Rastpfuhl | Grundschule Rastpfuhl;6.965322;49.251297;Im Knappenroth;2;1;Saarbrücken
+100410100100;way/400466562;Freiwillige Ganztagsgrundschule Saarbrücken-Folsterhöhe | Grundschule Heidenhübel;6.962077;49.216099;;;1;
+100410100100;relation/11494144;Freiwillige Ganztagsgrundschule St. Arnual | Grundschule St. Arnual | Arnulfschule;7.016709;49.218590;Arnulfstraße;15;1;Saarbrücken
+100410100100;way/125536039;Freiwillige Ganztagsgrundschule Wallenbaum;6.975870;49.241601;;;1;
+100410100100;way/117631128;Freiwillige Ganztagsschule Plus Albert-Schweitzer-Schule;7.047873;49.268980;;;0;
+100410100100;way/498254040;Friedrich-Joachim-Stengel-Schule;6.961550;49.252061;;;0;
+100410100100;way/1083334492;Ganztagsgrundschule Saarbrücken Füllengarten;6.928944;49.246278;;;1;
+100410100100;way/1003496351;Ganztagsgrundschule Saarbrücken-Scheidt;7.052878;49.248905;;;1;
+100410100100;way/650298245;Gebundene Ganztagsgrundschule Dellengarten | GTGS Dellengarten;6.981107;49.231068;Dellengartenstraße;2;1;Saarbrücken
+100410100100;way/125534652;Gebundene Ganztagsgrundschule Kirchberg;6.973491;49.241027;;;1;
+100410100100;way/366644540;Gebundene Ganztagsgrundschule Rastpfuhl | Ganztagsgrundschule Rastpfuhl | GTGS Rastpfuhl;6.965882;49.251853;Im Knappenroth;4;1;Saarbrücken
+100410100100;way/402650530;Gemeinschafts- und Gesamtschule Saarbrücken Ludwigspark | Erweiterte Realschule Im Ludwigspark;6.983945;49.245630;Ziegelstraße;17;0;Saarbrücken
+100410100100;way/714739712;Gemeinschaftsausbildungsstätte Saarbrücken-Halberg;7.028780;49.214277;;;0;
+100410100100;way/124014221;Gemeinschaftschule Saarbrücken-Bellevue | Gemeinschafts-/Gesamtschule Saarbrücken Bellevue;6.975882;49.226924;Am Hagen;30;0;Saarbrücken
+100410100100;way/98704899;Gemeinschaftsschule Bruchwiese | Erweiterte Realschule Bruchwiese;7.008812;49.233717;Sachsenweg;8;0;Saarbrücken
+100410100100;way/401626169;Gemeinschaftsschule Güdingen | Grund- und Erweiterte Realschule Güdingen;7.029658;49.200717;;;0;
+100410100100;way/117635592;Gemeinschaftsschule Saarbrücken-Dudweiler;7.031671;49.275754;An der Mühlenschule;3;0;Saarbrücken
+100410100100;way/98869160;Gesamtschule Rastbachtal;6.957730;49.246543;;;0;
+100410100100;way/140061487;Grundschule;7.045271;49.182340;;;1;
+100410100100;way/219084075;Grundschule Am Ordensgut;6.970493;49.230817;;;1;
+100410100100;way/129101605;Grundschule Herrensohr / Jägersfreude (Theodor Heuss);7.010232;49.274697;;;1;
+100410100100;way/125450263;Grundschule Hohe Wacht;6.985895;49.220850;Hohe Wacht;25;1;Saarbrücken
+100410100100;way/366646156;Grundschule Rodenhof;6.985816;49.247182;;;1;
+100410100100;way/444030750;Grundschule Saarbrücken Eschberg | freiwillige Ganztagsschule Eschberg;7.042467;49.236170;;;1;
+100410100100;way/290579112;Grundschule Saarbrücken-Am Geisberg;7.066702;49.222047;Friedrich-Ebert-Straße;23;1;Saarbrücken
+100410100100;node/11582510260;Grundschule St. Arnual;7.067567;49.201388;;;1;
+100410100100;way/766638493;Grundschule Turmschule | Freiwillige Ganztagsgrundschule Dudweiler;7.037102;49.279250;;;1;
+100410100100;way/877635147;Grundschule und Ganztagsgrundschule Saarbrücken-Brebach-Fechingen Wiedheck | Wiedheckschule;7.049322;49.212301;Peter-und-Paul-Straße;38;1;Saarbrücken
+100410100100;way/31615407;Gymnasium am Rotenbühl | GAR;7.013282;49.242282;Neugrabenweg;66-90;0;Saarbrücken
+100410100100;way/125500519;Gymnasium am Schloss | Städtisches Reform-Realgymnasium | Städtische Hindenburgschule | Städtisches Knabenrealgymnasium | Staatliches Knabengymnasium;6.992462;49.228785;Spichererbergstraße;15;0;Saarbrücken
+100410100100;way/1037449009;Günter-Wöhe-Gymnasium für Wirtschaft | GWG;6.983734;49.232089;;;0;
+100410100100;way/123071835;Günter-Wöhe-Schulen für Wirtschaft | GWS;6.984653;49.233180;;;0;
+100410100100;way/125309721;Integrierte Montessori-Gesamtschule Saarbrücken;7.049886;49.225305;;;0;
+100410100100;way/880065963;KBBZ Halberg;7.046160;49.206834;;;0;
+100410100100;node/9998428024;Katharine-Weißgerber-Schule | Gemeinschaftsschule Saarbrücken-Klarenthal | KWS | Erweiterte Realschule Klarenthal | ERS Klarenthal;6.899308;49.229273;;;0;
+100410100100;node/262213449;Katharine-Weißgerber-Schule – Außenstelle Gersweiler;6.922232;49.231405;;;0;
+100410100100;way/41312039;Landesfeuerwehrschule des Saarlandes;6.956893;49.245528;Weißenburger Straße;17a;0;Saarbrücken
+100410100100;way/117672335;Ludwigsgymnasium | LG;6.983596;49.233130;Stengelstraße;31;0;Saarbrücken
+100410100100;way/556836792;Maria-Montessori-Grundschule;6.974753;49.257844;Am Hof;28;1;Saarbrücken
+100410100100;way/99543808;Marienschule;6.981610;49.234528;;;0;
+100410100100;way/220056793;"Max-Ophüls-Grundschule - Schulhaus Am Homburg | Grundschule Am Homburg (Dependance von „Max Ophüls"") | Rotenberg-Schule";7.008930;49.248666;;;1;
+100410100100;way/98853797;Otto-Hahn-Gymnasium | OHG;7.001004;49.234838;Landwehrplatz;3;0;Saarbrücken
+100410100100;way/69221859;SHG Bildung;6.953570;49.241100;Konrad-Zuse-Straße;3a;0;Saarbrücken
+100410100100;way/514149227;Sankt-Barbara-Grundschule;6.913927;49.260801;Kirchstraße;1-3;1;Saarbrücken
+100410100100;way/784131477;Schule in den Grasgärten - Förderschule Lernen;6.915305;49.247883;;;0;
+100410100100;way/192232248;Sozialpflegerisches Berufsbildungszentrum Saarbrücken | SBBZ;7.004329;49.235856;;;0;
+100410100100;way/231601441;Staatliche Förderschule soziale Entwicklung | Staatliche Schule für Erziehungshilfe;6.953115;49.276671;;;0;
+100410100100;way/204676964;Technisch-Gewerbliches Berufsbildungszentrum I & II | Mügelsbergschule | TGBBZ I & II;7.001138;49.239453;;;0;
+100410100100;relation/1388058;Technisch-gewerbliches Berufsbildungszentrum 2 Saarbrücken — Außenstelle Malstatt | TGBBZ2;6.967649;49.239593;;;0;
+100410100100;way/99234318;Weyersberg-Schule;6.947610;49.243005;;;1;
+100410100100;way/98704909;Willi-Graf-Schulen;7.007661;49.235426;Sachsenweg;3;0;Saarbrücken
+100410100100;way/96785694;Wirtschaftswissenschaftliches Gymnasium / Saarland Kolleg;6.958135;49.247362;Rheinstraße;95;0;Saarbrücken
+100410100100;way/31619657;ehemalige Grundschule;7.099026;49.188402;;;1;
+100410100100;node/10008262672;taylorix, Niederlassung Saarbrücken;7.025880;49.224664;Brebacher Landstraße;9;0;
+100410511511;way/1116696221;Bismarckschule;7.096801;49.324270;;;0;
+100410511511;way/420805675;Hoferkopfschule;7.103929;49.334598;;;0;
+100410511511;way/38321715;Hofschule;7.094012;49.333537;Hofstraße;3a;0;Friedrichsthal
+100410511511;way/38902780;Johannes-Schule;7.104071;49.335042;Neunkircher Straße;70;0;Friedrichsthal
+100410511511;way/1093670198;Montessori Gemeinschaftsschule Saar;7.089558;49.325673;;;0;
+100410512512;way/220325940;Grundschule;6.830842;49.172667;Schulstraße;35;1;Großrosseln
+100410512512;way/103968678;Regenbogenschule | Robert-Schuman-Schule;6.853488;49.180682;In den Kreuzlängten;12a;0;Großrosseln
+100410512512;way/386907078;Wilhelm-Heinrich-Grundschule;6.836086;49.206018;;;1;
+100410513513;way/1267547324;Erich-Kästner Grundschule Holz;6.988552;49.330284;;;1;
+100410513513;way/340123605;Erich-Kästner Grundschule Holz;6.988511;49.330330;Glück-Auf-Weg;1;1;Heusweiler
+100410513513;way/759152908;Friedrich-Joachim-Stengel-Schule - FSG Heusweiler | Hauptschule Heusweiler;6.924042;49.336912;;;0;
+100410513513;way/126056256;Grundschule;6.936033;49.362172;Jahnstraße;15;1;Heusweiler
+100410513513;way/44360318;Grundschule Eiweiler;6.936090;49.362167;;;1;
+100410513513;way/776862099;Grundschule Heusweiler;6.932807;49.333486;;;1;
+100410513513;way/38218050;Schiller-Schule;6.923241;49.333017;;;0;
+100410514514;way/402098678;Gemeinschaftsschule Kleinblittersdorf | GemS Kleinblittersdorf | Erweiterte Realschule Kleinblittersdorf;7.041505;49.162498;;;0;
+100410514514;way/402201933;Grundschule Auersmacher;7.050769;49.145677;;;1;
+100410514514;way/1063611213;Saar-Blies Grundschule - Dependance;7.048311;49.119015;Bahnhofstraße;11;1;Kleinblittersdorf
+100410515515;way/164408127;Gemeinschaftsschule Peter Wust;6.886487;49.287479;;;0;
+100410515515;way/1424565450;Grundschule Köllerbach;6.897257;49.306628;;;1;
+100410515515;way/164408131;Grundschule Pater-Eberschweiler;6.879832;49.291059;;;1;
+100410515515;way/111607082;Grundschule Viktoria;6.911863;49.278560;;;1;
+100410515515;way/1443340771;Staatl. Förderschule körperliche und motorische Entwicklung;6.890579;49.294517;;;0;
+100410515515;way/111607072;Staatl. Schule soziale Entwicklung;6.911594;49.279001;Ritterstraße;2b;0;Püttlingen
+100410516516;way/348377989;Europäische Fachschule für Podologie;7.037005;49.312962;;;0;
+100410516516;node/7342565405;Fachschule für Pflege EFSA Quierschied;7.036820;49.312175;Fischbacher Straße;100;0;Quierschied
+100410516516;way/959179946;Gemeinschaftsschule Quierschied;7.049911;49.328919;;;0;
+100410516516;way/1116698261;Grundschule Fischbach;7.023041;49.307948;;;1;
+100410516516;way/788120948;Grundschule Quierschied – Fischbach/Göttelborn (Standort Göttelborn);7.027161;49.342554;Hauptstraße;189;1;Quierschied
+100410517517;way/140768701;Ellerschule;6.941505;49.315892;;;1;
+100410517517;way/141764498;Leonardo-Da-Vinci-Schule | Gesamtschule Riegelsberg;6.940835;49.305796;;;0;
+100410517517;way/810437509;Lindenschule | Gesamtschule Riegelsberg;6.941143;49.306591;;;1;
+100410517517;way/141765968;Pflugscheidschule;6.930512;49.299235;;;1;
+100410518518;way/39600841;Berufsbildungszentrum Sulzbach;7.064924;49.285013;;;0;
+100410518518;way/727650513;Berufsbildungszentrum Sulzbach;7.061896;49.299584;Sulzbachtalstraße;83;0;Sulzbach/Saar
+100410518518;way/219293427;Neijing-Schule;7.070896;49.296856;Waldheim;1;0;Sulzbach/Saar
+100410518518;way/145253267;Pflegeschule;7.055938;49.297634;;;0;
+100410518518;way/292907106;Schulzentrum Mellin;7.060681;49.303868;;;0;
+100410518518;way/292847446;Staatliche Förderschule Sprache-Weierwiesschule- | Sprachheilschule;7.063227;49.282193;;;0;
+100410518518;way/292906770;Theodor Heuss Gymnasium Sulzbach | THG;7.058566;49.303010;;;0;
+100410518518;way/52128965;Waldschule Altenwald;7.079966;49.316270;;;0;
+100410519519;way/33223271;Albert-Einstein-Gymnasium | Realgymnasium;6.860907;49.253416;Hohenzollernstraße;28;0;Völklingen
+100410519519;relation/18714163;Astrid-Lindgren-Schule;6.833901;49.237332;;;0;
+100410519519;way/120806832;Gemeinschaftsschule Sonnenhügel;6.867772;49.257837;Heinestraße;70;0;Völklingen
+100410519519;way/26002504;Graf-Ludwig-Gesamtschule;6.799529;49.223583;Hohlstraße;35;0;Völklingen
+100410519519;way/166703033;Grundschule Bergstraße;6.854767;49.254594;;;1;
+100410519519;way/118482526;Grundschule Heidstock;6.884049;49.257808;Neckarstraße;12;1;Völklingen
+100410519519;way/168144252;Grundschule Ludweiler;6.807933;49.218073;Schulstraße;12;1;Völklingen
+100410519519;way/166703036;Haydnschule;6.863597;49.259021;;;1;
+100410519519;way/26663077;Hermann-Neuberger-Schule;6.867401;49.256841;Heinestraße;70;0;Völklingen
+100410519519;way/103976884;Kindergarten und Grundschule Lauterbach;6.736476;49.184835;Fröbelstraße;14;1;Völklingen
+100410519519;way/168178246;Marie-Curie-Schule | Berufsbildungszentrum Völklingen | BBZ Völklingen | Technisch-gewerbliches und sozialpflegerisches Berufsbildungszentrum;6.869820;49.253479;Am Bachberg;1;0;Völklingen
+100410519519;way/26663075;Marie-Luise-Kaschnitz-Gymnasium (MLK);6.867583;49.255781;Lortzingstraße;2;0;Völklingen
+100410519519;way/896241936;Oberstufe;6.867115;49.256754;;;0;
+100410519519;way/1359966218;Regenbogen Grundschule;6.827570;49.247906;;;1;
+100410519519;way/1481726422;Schloßparkschule Geislautern;6.831038;49.234958;;;0;
+100410519519;way/93355336;Waldschule Fürstenhausen;6.867466;49.239133;Am Hasseleich;19;0;Völklingen
+100410519519;way/654565396;Warndtgymnasium;6.823518;49.230353;Am Warndtgymnasium;1;0;Völklingen
+100420111111;way/1129466118;Friedrich-Bernhard-Karcher-Schule (Gemeinschaftsschule) | FBKS;6.703726;49.387899;;;0;
+100420111111;way/299225125;Grundschule;6.702556;49.387800;Schulstraße;1;1;Beckingen
+100420111111;way/299225127;Grundschule;6.702009;49.387865;;;1;
+100420111111;node/1391734492;Grundschule Düppenweiler;6.763353;49.415587;;;1;
+100420111111;way/332656082;Grundschule Reimsbach;6.764860;49.451819;;;1;
+100420112112;way/343674102;Grundschule Bachem-Britten;6.709384;49.478009;Quellenstraße;14;1;Losheim am See
+100420112112;way/874862213;Nicolaus-Voltz-Grundschule;6.746522;49.508755;;;1;
+100420112112;way/874862214;Peter-Dewes-Gemeinschaftsschule | Peter-Dewes-Gesamtschule | PDG;6.746689;49.509200;;;0;
+100420113113;way/740992372;CEB Akademie;6.619916;49.444454;;;0;
+100420113113;way/101263885;Forscherschule Bietzen;6.653310;49.412925;;;0;
+100420113113;way/308781431;Grundschule Besseringen;6.606771;49.476264;Bezirkstraße;100;1;Merzig
+100420113113;way/343190530;Grundschule Hilbringen;6.611941;49.438066;Schulstraße;26;1;Merzig
+100420113113;way/132206108;Grundschule Kreuzberg | Kreuzbergschule;6.642658;49.446123;Kreuzbergstraße;51;1;Merzig
+100420113113;way/948414496;Grundschule Schwemlingen;6.588456;49.464675;;;1;
+100420113113;way/579229470;Grundschule St. Josef;6.635288;49.452177;;;1;
+100420113113;way/317872476;Gymnasium am Stefansberg | GaS;6.637789;49.451303;;;0;
+100420113113;way/1525629364;Jean-François-Boch-Schule - Berufsbildungszentrum Merzig;6.636259;49.452293;Waldstraße;51;0;
+100420113113;way/461961833;Peter-Wust-Gymnasium | PWG;6.654815;49.443805;;;0;
+100420113113;way/801421612;Quakennest;6.677605;49.473308;Ringstraße;1;0;Merzig
+100420114114;way/571821448;Gesamtschule;6.532662;49.508680;;;0;
+100420114114;way/125501317;Grundschule Langwies;6.584195;49.495580;Von-Boch-Liebig-Straße;34;1;Mettlach
+100420114114;way/572135372;Grundschule Orscholz;6.523390;49.506341;;;1;
+100420115115;way/1129613366;Deutsch-Luxemburgisches Schengen-Lyzeum Perl | SLP;6.386833;49.479075;;;0;
+100420115115;way/570665050;Grundschule Dreiländereck;6.387965;49.474148;;;1;
+100420115115;node/1226532042;Jagdschule Blatt;6.388780;49.474126;;;0;
+100420116116;way/320211738;BBZ Hochwald;6.837616;49.494489;Weiskircher Straße;32;0;Wadern
+100420116116;way/820530161;Förderschule Lernen;6.869442;49.523166;;;0;
+100420116116;way/337146124;Graf-Anton-Schule;6.887618;49.540999;;;0;
+100420116116;way/647882739;Grundschule Bardenbach;6.866098;49.507006;;;1;
+100420116116;way/670596711;Grundschule Lockweiler;6.926908;49.527927;;;1;
+100420116116;way/672831198;Grundschule Nunkirchen;6.840528;49.484814;;;1;
+100420116116;way/197426991;Grundschule Sankt Martin;6.891301;49.584372;Schlimmfeldstraße;1;1;Wadern
+100420116116;way/339805191;Grundschule St. Martin Wadrill-Steinberg;6.843941;49.569679;;;1;
+100420116116;way/672453683;Hochwald-Gymnasium | Hochwaldgymnasium | HWG;6.899669;49.544855;;;0;
+100420116116;way/65203849;Schulhof;6.891763;49.584419;;;0;
+100420117117;way/429037546;Eichenlaubschule;6.816831;49.555901;;;0;
+100420117117;way/201384444;Grundschule Konfeld;6.834563;49.555415;Schulstraße;10;1;Weiskirchen
+100420117117;relation/11906776;Grundschule Weiskirchen, Außenstelle Thailen;6.828726;49.537661;;;1;
+100430111111;way/632598971;Gemeinschaftsschule Eppelborn;6.960280;49.403631;;;0;
+100430111111;way/250775175;Grundschule Wiesbach;6.981415;49.369419;Jägerbergstraße;2;1;Eppelborn
+100430111111;way/266286842;Grundschule Wiesbach-Dirmingen, Standort Dirmingen;7.017859;49.419023;;;1;
+100430111111;way/352387445;Lebenshilfe Rothenbergschule;7.011917;49.421810;Am Rotenberg;3;0;Eppelborn
+100430111111;way/628388696;Sankt-Sebastian-Schule;6.962152;49.403637;;;0;
+100430111111;way/35702947;St.-Martin-Grundschule;6.947215;49.406932;St.Martin-Straße;7b;1;Eppelborn
+100430112112;relation/5305199;Fortuin Gemeinschaftsschule Illingen | FGI | Gemeinschaftsschule Illingen;7.042735;49.367726;Arnold-Fortuin-Straße;2;0;Illingen
+100430112112;way/160904758;Grundschule Illingen (Saar);7.052005;49.374571;;;1;
+100430112112;way/349535566;Grundschule Uchtelfangen;7.016864;49.377077;Am Marktplatz;5;1;Illingen
+100430112112;way/619254254;Illtal Gymnasium Illingen;7.041834;49.367011;Arnold-Fortuin-Straße;1;0;Illingen
+100430113113;way/242405148;ERS Waldschule;7.077785;49.362351;;;0;
+100430113113;way/241309618;Grundschule Zum Striedt;7.085109;49.370582;;;1;
+100430113113;way/242982906;Grundschule und Erw. Realschule Im Allenfeld;7.058233;49.356947;;;1;
+100430114114;way/241153302;Alex-Deutsch-Schule;7.226020;49.347073;;;0;
+100430114114;way/219694182;Bachschule;7.181145;49.350636;;;1;
+100430114114;way/211693884;Baustelle Gemeinschaftsschule Neunkirchen-Stadtmitte | Lutherschule;7.177698;49.346930;Lutherstraße;2;0;Neunkirchen
+100430114114;way/207051754;Edith-Stein-Schule Neunkirchen;7.189123;49.335462;;;0;
+100430114114;way/161273659;Freiherr-vom-Stein-Schule;7.170156;49.371916;;;0;
+100430114114;way/212764575;Förderschule Geistige Entwicklung;7.184855;49.355990;;;0;
+100430114114;way/196011705;Ganztagsgemeinschaftsschule Neunkirchen;7.186344;49.340123;;;0;
+100430114114;way/161277863;Grundschule Friedrich von Schiller;7.185428;49.369195;Kuchenbergstraße;47;1;
+100430114114;way/414002374;Grundschule Furpach;7.222039;49.324577;;;1;
+100430114114;way/234963882;Grundschule Steinwald;7.200334;49.346344;;;1;
+100430114114;way/241153322;Grundschule Wellesweiler;7.225338;49.347539;;;1;
+100430114114;way/207064543;Gymnasium am Krebsberg;7.191664;49.341840;Albert-Schweitzer-Straße;23;0;Neunkirchen
+100430114114;way/207074274;Gymnasium am Steinwald;7.192600;49.344536;;;0;
+100430114114;way/207080095;Kaufmännisches Berufsbildungszentrum;7.193495;49.347008;;;0;
+100430114114;way/161278636;Maximilian-Kolbe-Schule;7.188278;49.365920;Prälat-Schütz-Straße;15;0;
+100430114114;way/201664465;Parkschule;7.183103;49.344569;;;0;
+100430114114;way/219929645;Sozialpflegerisches Berufsbildungszentrum;7.187051;49.346795;;;0;
+100430114114;way/212764630;Technisch-gewerbliches Berufsbildungszentrum;7.185840;49.355653;;;0;
+100430114114;node/4297997377;Waldschulprojekt;7.126485;49.341677;;;0;
+100430115115;way/200828293;Anton-Hansen-Schule Erweiterte Realschule;7.157810;49.401615;;;0;
+100430115115;way/215837691;Eric-Carle-Schule;7.118715;49.419559;;;0;
+100430115115;way/230982337;Grundschule Lehbesch;7.239158;49.423348;;;1;
+100430115115;way/198909922;Grundschule Neumünster;7.173014;49.404140;;;1;
+100430115115;way/200828295;Gymnasium Ottweiler;7.161331;49.400258;;;0;
+100430115115;way/201178823;Landesakademie für musisch-kulturelle Bildung;7.161187;49.399332;;;0;
+100430115115;way/199349300;Lehbesch Grundschule;7.161130;49.408239;;;1;
+100430116116;way/320495162;Grundschule Heiligenwald;7.098728;49.354637;;;1;
+100430116116;way/160907694;Grundschule Landsweiler-Reden;7.127411;49.362333;;;1;
+100430116116;way/269493420;Itzenplitzschule | kfm. Baumann-Schule;7.095021;49.353419;;;0;
+100430116116;way/160907056;Mühlbachschule;7.128538;49.365811;Comeniusstraße;9;0;Schiffweiler
+100430117117;way/261096393;Albert-Schweitzer-Gemeinschaftsschule;7.134099;49.320753;Am Ring;39a;0;Spiesen-Elversberg
+100430117117;way/358222672;Grundschule Spiesen;7.149082;49.314547;;;1;
+100430117117;node/4226761224;Mittelbergschule;7.149265;49.314574;;;0;
+100430117117;way/234977313;Pestalozzischule;7.126264;49.313206;Pestalozzistraße;3;0;Spiesen-Elversberg
+100440111111;way/789554741;ASG Dillingen Karcherstraße;6.728268;49.359230;Karcherstraße;2;0;Dillingen/Saar
+100440111111;way/791333933;AWO-Förderschule geistige Entwicklung;6.714571;49.348641;;;0;
+100440111111;way/789554740;Odilienschule (Grundschule III);6.722815;49.357423;Friedrich-Ebert-Straße;69;1;Dillingen/Saar
+100440111111;way/785577369;Philipp-Schmitt-Schule;6.719668;49.344754;;;0;
+100440111111;way/278148254;Römerschule;6.712805;49.357084;Römerstraße;7;0;Dillingen/Saar
+100440111111;way/789554744;Schule Dr. Prior-Straße;6.726283;49.357628;;;0;
+100440111111;way/160506741;Sophie-Scholl-Gemeinschaftsschule;6.716803;49.347593;Industriestraße;40;0;Dillingen/Saar
+100440111111;way/111003426;Techn.-gewerbl. Berufsbildungszentrum;6.715652;49.346450;Wallerfanger Straße;14;0;Dillingen/Saar
+100440111111;way/201349611;Volkshochschule Dillingen;6.723987;49.352903;De-Lenoncourt-Straße;5;0;Dillingen/Saar
+100440111111;node/1329104909;École Française de Sarrebruck et Dilling;6.732726;49.351388;;;0;
+100440112112;way/232347028;Aula;6.891616;49.403449;;;0;Lebach
+100440112112;way/755113181;BBZ Lebach | Dörrenbachschule;6.901326;49.405156;Dörrenbachstraße;6;0;Lebach
+100440112112;way/209186636;Berufsbildungszentrum Lebach;6.908412;49.413316;;;0;
+100440112112;way/753519461;Erich-Kästner-Schule | EKS Lebach;6.903388;49.415323;;;0;
+100440112112;way/692383935;Geschwister-Scholl-Gymnasium Lebach | GSG;6.893705;49.402099;;;0;
+100440112112;way/45439971;Grundschule St. Barbara;6.921577;49.389513;;;1;
+100440112112;way/753519460;Grundschule St. Michael;6.904137;49.414281;;;1;
+100440112112;way/755110447;Johannes-Kepler-Gymnasium | JKG;6.894478;49.404746;;;0;
+100440112112;way/388653412;Katholische Erwachsenenbildung KEB, Fortbildungsstätte Lebach;6.900030;49.412823;Mottener Straße;111a;0;Lebach
+100440112112;way/43388394;Kulturzentrum Eidenborn;6.902221;49.389415;;;0;
+100440112112;way/158010678;Nikolaus-Groß-Schule;6.892995;49.404510;;;0;
+100440112112;way/743722284;Pestalozzischule;6.957615;49.460967;;;0;
+100440112112;way/39494451;Theeltalschule | ERS Lebach;6.902114;49.414624;Mottener Straße;52;0;Lebach
+100440112112;way/93257755;Verbundschule Marienhaus;6.890281;49.411219;Hans-Schardt-Straße;1a;0;Lebach
+100440113113;way/194544798;ERS Nalbach;6.783507;49.380168;Josefstraße;11;0;Nalbach
+100440113113;way/44156064;Grundschule Nalbach;6.790561;49.380515;Piesbacher Straße;11a;1;Nalbach
+100440114114;way/184484017;Freiwillige Ganztagsschule;6.685414;49.379258;;;0;
+100440114114;way/184487176;Grundschule Rehlingen;6.685643;49.379506;;;1;
+100440114114;way/881223018;Grundschule Siersburg;6.665436;49.358176;;;1;
+100440114114;relation/1625056;Lothar-Kahn-Schule;6.683310;49.377069;;;0;
+100440114114;way/341257311;Niedschule (Grundschule);6.612985;49.355053;Niedaltdorfer Straße;32;1;Rehlingen-Siersburg
+100440115115;way/72077616;Don Bosco Grundschule;6.726885;49.288876;Neuhofstraße;18;1;Saarlouis
+100440115115;way/122115772;Erweiterungsbau der Grundschule Steinrausch;6.764735;49.334569;;;1;
+100440115115;way/161702210;Gemeinschaftsschule Martin-Luther-King-Schule | Kreuzbergschule;6.781128;49.332071;Kreuzbergstraße;87;0;Saarlouis
+100440115115;way/1176704549;Gemeinschaftsschule in den Fliesen;6.742409;49.323045;;;0;
+100440115115;way/122115770;Grundschule;6.764801;49.334246;Kurt-Schumacher-Allee;127;1;Saarlouis
+100440115115;way/1182767220;Grundschule Im Alten Kloster;6.763849;49.323145;;;1;
+100440115115;way/171125391;Grundschule Prof. Ecker;6.763680;49.301432;Professor-Ecker-Straße;13;1;Saarlouis
+100440115115;way/210795838;Grundschule Römerberg;6.749113;49.335508;Römerstraße;20;1;Saarlouis
+100440115115;way/1105642425;Grundschule Steinrausch;6.765041;49.334282;Kurt-Schumacher-Allee;127;1;Saarlouis
+100440115115;way/161635019;Grundschule in den Bruchwiesen;6.723718;49.313658;;;1;
+100440115115;way/161641279;Kaufmännisches Berufsbildungszentrum Saarlouis | KBBZ Saarlouis;6.757817;49.316290;;;0;
+100440115115;node/3170264264;Kreismusikschule Saarlouis;6.748188;49.312306;Kaiser-Wilhelm-Straße;4-6;0;Saarlouis
+100440115115;node/3170260514;Kreisvolkshochschule;6.748227;49.312419;Kaiser-Wilhelm-Straße;4-6;0;Saarlouis
+100440115115;way/161639167;Max-Planck-Gymnasium | MPG;6.751412;49.319436;Pavillonstraße;24;0;Saarlouis
+100440115115;way/734615776;Robert-Schuman-Gymnasium | RSG;6.756803;49.314409;;;0;
+100440115115;way/161638085;Saarlouiser Gymnasium am Stadtgarten | SGS;6.745943;49.317550;Holtzendorffer Straße;1;0;Saarlouis
+100440115115;way/313558800;Schulzentrum Im Vogelsang;6.740990;49.308451;Taubenstraße;1;0;Saarlouis
+100440115115;way/161640676;Technisch-Gewerbliches und Sozialpflegerisches Berufsbildungszentrum Saarlouis | TGSBBZ;6.755249;49.318348;;;0;
+100440115115;way/185508759;Technisch-Gewerbliches und Sozialpflegerisches Berufsbildungszentrum Saarlouis | TGSBBZ;6.747336;49.326562;;;0;
+100440116116;node/913228981;Astrid-Lindgren-Grundschule;6.881907;49.359781;;;1;
+100440116116;way/103955824;Erweiterte Realschule;6.805217;49.362200;An der Waldwies;2-4;0;Saarwellingen
+100440116116;way/860840741;Gutbergschule;6.800847;49.353792;;;0;
+100440116116;way/43903994;Lebenshilfe;6.793505;49.368370;;;0;
+100440117117;way/47425532;Erweiterte Realschule Schmelz/Kettelerschule;6.848767;49.441442;Wilhelm-Busch-Straße;11;0;Schmelz
+100440117117;way/1232486835;Grundschule Schmelz - Dependance Limbach;6.895101;49.475982;;;1;
+100440117117;way/126119506;Johannesschule;6.848447;49.422036;Im Flürchen;19a;0;Schmelz
+100440117117;way/129101928;Johannesschule;6.848451;49.422124;;;0;
+100440117117;way/322479541;Stefanschule (GS);6.861173;49.440990;;;1;
+100440118118;way/292281716;Albero Schule;6.814500;49.302498;;;0;
+100440118118;node/387199165;Grundschule Elm;6.836808;49.290875;;;1;
+100440118118;way/866751698;Johannes-Gutenberg-Schule;6.815008;49.305831;;;0;
+100440118118;way/867953925;Kirchbergschule;6.801847;49.299135;;;0;
+100440118118;way/864809179;Laurentius Grundschule Hülzweiler;6.816374;49.321120;;;1;
+100440118118;way/301456418;Schule am Eisenbahnschacht;6.798191;49.295465;;;0;
+100440119119;way/252719088;Grundschule;6.705471;49.276925;Spitzwegstraße;7;1;Überherrn
+100440119119;way/304540371;Grundschule St. Bonifatius;6.696450;49.238874;;;1;
+100440119119;way/238048642;Grundschule St. Oranna;6.689958;49.261414;Im Pulath;12;1;Überherrn
+100440119119;way/326959202;Schule am Warndtwald (ERS/GS);6.706379;49.232910;Comeniusstraße;22;0;Überherrn
+100440120120;way/318929753;Abtei Schule;6.799145;49.268722;Abteistraße;18a;0;Wadgassen
+100440120120;way/228550371;Bisttalschule;6.814777;49.261945;;;0;
+100440120120;way/250937387;Grundschule;6.776891;49.240145;Friedhofstraße;10;1;Wadgassen
+100440120120;way/320050869;Grundschule;6.822721;49.262962;Kaiserstraße;17;1;Wadgassen
+100440120120;way/1271832929;Grundschule Hostenbach-Schaffhausen – Dependance Schaffhausen;6.807049;49.259361;;;1;
+100440120120;way/315480496;Grundschule im Bisttal;6.773598;49.241765;Eimersbergstraße;42;1;Wadgassen
+100440121121;way/335381191;Grundschule Wallerfangen;6.719786;49.326516;Adolphshöhe;1;1;Wallerfangen
+100440121121;way/161632245;Johann-Hinrich-Wichern-Schule | Staatliche Förderschule soziale Entwicklung Wallerfangen;6.715413;49.329711;Villeroystraße;3;0;Wallerfangen
+100440122122;way/675355097;Bisttalschule | Marie-Curie-Schule;6.794515;49.277932;Friedrich-Ebert-Straße;35;0;Bous
+100440122122;way/131184976;Grundschule Bous;6.804227;49.280623;Auf der Mühlenscheib;24;1;Bous
+100440122122;way/173432105;Marie-Curie-Schule Bous-Ensdorf;6.793994;49.278702;Friedrich-Ebert-Straße;35;0;Bous
+100440123123;way/292276920;Erweiterte Realschule;6.780090;49.306762;;;0;
+100440123123;way/292276789;Grundschule;6.780607;49.306969;;;1;
+100450111111;way/504069047;Freie Waldorfschule Bexbach;7.256921;49.343242;;;0;
+100450111111;way/700952546;Galileo-Schule Bexbach;7.253817;49.351877;;;0;
+100450111111;way/272803320;Grundschule Bexbach;7.254493;49.351764;;;1;
+100450111111;way/697629428;Grundschule Oberbexbach;7.263236;49.362406;;;1;
+100450111111;way/500540660;Schillerschule;7.256360;49.378781;;;0;
+100450112112;way/367424641;Franz-Carl-Schule;7.256492;49.236716;;;0;
+100450112112;way/110367899;Geschwister-Scholl-Schule;7.267453;49.234577;Bliesaue;2;0;Blieskastel
+100450112112;way/1524919404;Grundschule Burgschule Medelsheim-Altheim;7.313649;49.173494;Mittelbacher Straße;15;1;Blieskastel
+100450112112;way/363798952;Grundschule am Würzbacher Weiher;7.200790;49.245486;Kirkeler Straße;41a;1;Blieskastel
+100450112112;way/1263565753;Grundschule am Würzbacher Weiher - Dependance Aßweiler;7.184650;49.218254;;;1;
+100450112112;way/258070414;Grundschule an der Blies;7.246863;49.198439;Grießackerweg;13;1;Blieskastel
+100450112112;way/524342136;Grundschule an der Blies – Dependance Blickweiler;7.253681;49.213656;Blieskasteler Straße;24;1;Blieskastel
+100450112112;way/544310599;Grundschule der Stadt Blieskastel Kirchberg-Schlossberg;7.255763;49.236423;Am Schloß;9;1;Blieskastel
+100450112112;way/442442644;Von der Leyen-Gymnasium;7.254773;49.238505;;;0;
+100450113113;way/891723633;Gemeinschaftsschule Gersheim;7.218075;49.144166;;;0;
+100450113113;way/793766764;Grundschule Reinheim;7.179681;49.139363;;;1;
+100450113113;way/664999006;Kinder- und Jugenddorf Haus Sonne;7.227872;49.157227;;;0;
+100450114114;way/128896789;CJD Homburg/Saar gGmbH;7.319698;49.288594;Einöder Straße;80;0;Homburg
+100450114114;way/388545305;Christian von Mannlich Gymnasium;7.334893;49.320450;Hiltebrandtstraße;1;0;Homburg
+100450114114;way/332693037;Diätschule, Lehranstalt für med. techn. Labor-Assistenten (Geb. 21);7.342805;49.308387;Universitätsklinikum;21;0;Homburg
+100450114114;way/388728329;ERS 2 u Gemeinschaftsschule;7.323929;49.333484;;;0;
+100450114114;way/216535637;Grundschule Beeden;7.309099;49.306505;;;1;
+100450114114;way/731878937;Grundschule Bruchhof-Sanddorf;7.366430;49.344399;;;1;
+100450114114;way/364973136;Grundschule Homburg-Einöd;7.319754;49.270735;Im Wieschen;7a;1;Homburg
+100450114114;way/387867753;Grundschule Sonnenfeld - Standort Homburg;7.339046;49.311184;;;1;
+100450114114;way/359550031;Grundschule Sonnenfeld, Dependance Kirrberg;7.368538;49.302135;Am Dorfplatz;1;1;Homburg
+100450114114;way/558108717;Gymnasium Johanneum;7.325463;49.303711;;;0;
+100450114114;way/388760265;Langenäckerschule;7.330644;49.332549;;;0;
+100450114114;way/713951807;Oberlin-Schule;7.326209;49.341065;;;0;
+100450114114;way/708672988;Paul-Weber-Schule;7.336497;49.324623;Karlstraße;6-8;0;Homburg
+100450114114;way/389369738;Robert-Bosch-Schule;7.338926;49.315349;;;0;
+100450114114;way/389369739;Saarpfalz-Gymnasium | SPG;7.348183;49.316337;;;0;
+100450114114;way/387708893;Schule am Webersberg - Staatliche Förderschule körperliche und motorische Entwicklung;7.339985;49.302508;;;0;
+100450114114;way/713916307;Siebenpfeiffer-Schule;7.326373;49.341718;;;0;
+100450115115;way/657929448;Gemeinschaftsschule Kirkel;7.272272;49.315095;;;0;
+100450115115;way/31976799;Grundschule;7.229713;49.284687;Friedhofstraße;1c;1;Kirkel
+100450115115;way/660936910;Grundschule;7.273825;49.313523;;;1;
+100450115115;way/1286603987;Grundschule Kirkel-Neuhäusel;7.229318;49.284747;Friedhofstraße;1c;1;Kirkel
+100450115115;node/4657170903;Waldklassenzimmer;7.245253;49.281970;;;0;
+100450116116;way/32847494;Arnold-Rütter-Schule;7.182175;49.196840;Schützengasse;6;1;Mandelbachtal
+100450116116;node/4893655326;Jagdschule AJN;7.119868;49.160944;;;0;
+100450116116;way/442445802;Mandelbachtalschule;7.156727;49.217780;;;0;
+100450116116;way/31279293;Theo-Carlen-Schule;7.144537;49.198015;Theo-Carlen-Platz;4;1;Mandelbachtal
+100450117117;way/129003418;Albert-Weisgerber-Schule;7.119396;49.288965;Robert-Koch-Straße;4;0;Sankt Ingbert
+100450117117;way/190397684;Albertus-Magnus-Gymnasium | AMG;7.117104;49.276885;;;0;
+100450117117;way/336627094;Albertus-Magnus-Realschule;7.116095;49.277405;Auf der Meß;16;0;Sankt Ingbert
+100450117117;way/337684417;Eisenbergschule;7.165211;49.262695;Schulstraße;14b;0;Sankt Ingbert
+100450117117;way/336681418;GemS St. Ingbert Rohrbach;7.166335;49.286021;Sportplatzstraße;3;0;Sankt Ingbert
+100450117117;relation/17872194;Leibniz-Gymnasium;7.116040;49.272949;Koelle-Karmann-Straße;33;0;Sankt Ingbert
+100450117117;way/162181051;Montessori Grundschule Am Hasenfels;7.144475;49.241715;Hasenfelsstraße;12;1;Sankt Ingbert
+100450117117;way/122269268;Pavillon;7.102328;49.268556;Im Schmelzerwald;51;0;Sankt Ingbert
+100450117117;way/140514447;Pestalozzi Grundschule;7.165023;49.279864;Hochstraße;47;1;Sankt Ingbert
+100450117117;node/619021744;Rettungsdienstschule Saar;7.109837;49.288504;Elversberger Straße;55;0;Sankt Ingbert
+100450117117;way/34424785;Rischbachschule;7.097109;49.286250;Zur Rothell;20;0;Sankt Ingbert
+100450117117;way/1312851369;Südschule;7.113688;49.268170;St.-Fidelis-Straße;9;0;Sankt Ingbert
+100450117117;way/292835039;Trakt C;7.104407;49.270349;;;0;
+100450117117;way/129003423;Wiesentalschule;7.112258;49.279901;;;0;
+100450117117;way/406054151;Willi-Graf-Schule (BBZ);7.105380;49.270832;Johann-Josef-Heinrich-Straße;2;0;Sankt Ingbert
+100460111111;way/491670251;Gemeinschaftsschule;7.252363;49.548282;Schulstraße;41;0;Freisen
+100460111111;way/487825958;Grundschule Freisen - Oberkirchen;7.254664;49.522459;;;1;
+100460112112;node/14489286784;FGTS - Urexweiler;7.076218;49.429960;;;0;
+100460112112;way/432945057;Gemeinschaftsschule Marpingen;7.055223;49.449804;Marienstraße;21;0;Marpingen
+100460112112;node/13874170373;Großer Schulungsraum;7.045219;49.450976;;;0;
+100460112112;way/432945058;Grundschule Marpingen;7.055325;49.451008;;;1;
+100460112112;node/13887249037;Kleiner Schulungsraum;7.044861;49.451000;;;0;
+100460113113;way/409844431;ERS/GemS Namborn-Oberthal;7.142772;49.518050;;;0;
+100460113113;node/442894233;Änne-Meier-Schule;7.165660;49.492461;;;0;
+100460114114;way/406840005;Freie Waldorfschule Saar-Hunsrück;7.124009;49.560913;;;0;
+100460114114;way/508082421;Förderschule Lernen;7.157181;49.553454;;;0;
+100460114114;way/145199674;Gesamtschule Türkismühle;7.101213;49.581005;;;0;
+100460114114;way/498363081;Grundschule Gonnesweiler;7.091927;49.565874;;;1;
+100460114114;way/513709259;Grundschule Sötern;7.059349;49.595569;;;1;
+100460115115;way/523850631;Ringwallschule;6.976600;49.532112;;;0;
+100460116116;way/155084790;Bliestalschule;7.078097;49.509785;;;0;
+100460116116;way/199747291;Grundschule Oberthal;7.080201;49.508051;;;1;
+100460117117;way/238609944;Arnold-Janssen-Gymnasium St. Wendel;7.192750;49.463801;Missionshausstraße;50;0;Sankt Wendel
+100460117117;way/52254725;Cusanus-Gymnasium;7.180354;49.463550;Missionshausstraße;14;0;Sankt Wendel
+100460117117;way/160931341;Gemeinschaftsschule (GEMS);7.152149;49.469987;Willi-Graf-Straße;2;0;Sankt Wendel
+100460117117;way/25837416;Grundschule Bliesen;7.112579;49.492734;;;1;
+100460117117;way/201645832;Grundschule Niederkirchen (St. Wendel);7.248196;49.469340;;;1;
+100460117117;way/194638639;Grundschule Oberlinxweiler;7.146976;49.454488;;;1;
+100460117117;way/25858014;Gymnasium Wendalinum;7.175404;49.462837;;;0;
+100460117117;way/194902960;Kaufmännisches Berufsbildungszentrum;7.171713;49.470755;;;0;
+100460117117;way/201502802;Kultur- und Bildungsinstitut;7.174834;49.464576;;;0;
+100460117117;node/12462451008;Kurswerkstatt Saar Heiko Rech;7.144906;49.464956;;;0;
+100460117117;way/72129546;Nikolaus-Obertreis-Schule;7.172346;49.464572;;;0;
+100460117117;way/221521536;Saartechnikum;7.243783;49.462592;;;0;
+100460117117;way/160937877;Sozialpflegerisches Berufsbildungszentrum;7.173608;49.466754;;;0;
+100460117117;way/160935764;Technisch-gewerbliches Berufsbildungszentrum;7.178180;49.457625;;;0;
+100460117117;node/11076491747;Zentrum Bildung für nachhaltige Entwicklung (BNE) am Landesinstitut für Pädagogik und Medien;7.204450;49.467954;;;0;
+100460118118;way/463329180;Gemeinschaftsschule Schaumberg Theley;7.025121;49.501153;;;0;
+100460118118;way/246347460;Grundschule Hasborn;6.981032;49.491697;;;1;
+100460118118;way/463545093;Grundschule Theley;7.023594;49.501862;;;1;

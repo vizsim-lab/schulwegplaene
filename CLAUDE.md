@@ -23,12 +23,13 @@ Diese Datei = die Regeln, die in jeder Session gelten.
   `zusatz` nur, wenn sie falsch sind. Permalink-Kürzel (`js/utils/permalinkFormat.js`) nie umdeuten, nur
   ergänzen.
 - **Erzeugte Dateien nicht von Hand ändern:** `public/data/` (`uv run schulwegplaene site`), `pipeline/osm/`
-  und `pipeline/lagen/` (`verorten`), `pipeline/suche/` (`suchen`, `schulen`). Liegt eine Schule falsch, hilft die Spalte
-  `osm` in der Planliste.
+  und `pipeline/suche/kommunen.csv` (`stammdaten`), `pipeline/lagen/` (`verorten`), der Rest von
+  `pipeline/suche/` (`suchen`, `schulen`). Liegt eine Schule falsch, hilft die Spalte `osm` in der Planliste.
 - **Unsichere Lagen bleiben leer.** Lieber keine Lage als eine geratene.
 - **Funde werden veröffentlicht, darum ohne Namen:** Was die Läufe auf die Branches `daten/…` legen, geht vorher
   durch `suche.ohne_namen` (Regeln in `personen.py`): keine Beschäftigten, keine Kontaktangaben, keine Fotos, nur
-  Links, die zu einem Plan führen können. Veröffentlicht werden Seiten und Links, keine Textauszüge. Nach `main` kommen Protokoll, Lagen und die geprüften Einträge in `config/`.
+  Links, die zu einem Plan führen können. Veröffentlicht werden Seiten und Links, keine Textauszüge. Nach
+  `main` kommen Protokoll, Lagen und die geprüften Einträge in `config/`.
 - **Lücken zeigen:** Das Protokoll der Suche nennt auch Kommunen ohne Treffer. „Nichts gefunden“ heißt nie
   „gibt es nicht“.
 - **Abrufe nur über `schulwegplaene.abruf`** (robots.txt nach RFC 9309, Crawl-delay). Recherche (`suchen`,
@@ -38,8 +39,10 @@ Diese Datei = die Regeln, die in jeder Session gelten.
   er sich: `VERSION` dort und in `js/data/modell.js` erhöhen, `tests/unit/daten.js` und
   `tests/unit/vertrag.test.js` mitziehen.
 - **Keine Namen einzelner Beschäftigter** in Daten, Doku oder Issues.
+- **OpenStreetMap nur als Auszug** vom Spiegel der GWDG, gefiltert mit osmium. Overpass nicht belasten.
 - **Ohne API-Schlüssel:** Hintergrund OpenFreeMap (lokale `public/style.json`), Relief Mapterhorn, Suche Photon,
-  Schulen Overpass. Die Karte wartet auf `style.load`, nicht auf `load`, und muss ohne Hintergrundkarte laufen.
+  Gemeinden BKG (Quellenangabe in Karte und README). Die Karte wartet auf `style.load`, nicht auf `load`, und
+  muss ohne Hintergrundkarte laufen.
 - **MapLibre** nur über `js/lib/maplibre.js`, wird nicht gebündelt (`vite.config.js`); `appType: "mpa"` bleibt.
 - **`data-tip` nur an ⓘ,** nie an Knöpfen oder Links: Der Tooltip fängt Klicks ab. Bedienelemente bekommen
   `title` und `aria-label`.

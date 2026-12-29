@@ -36,55 +36,43 @@ def site(nur_pruefen: NurPruefen = False) -> None:
 
 
 @app.command()
+def stammdaten(nur_grenzen: Annotated[bool, typer.Option(
+        help="die Schulen nicht neu holen, nur neu zuordnen")] = False) -> None:
+    """Alle Gemeinden, Kreise und Schulen in Deutschland holen -> pipeline/osm/ und
+    pipeline/suche/kommunen.csv. Lädt rund 4,5 GB, am besten in GitHub Actions."""
+    from schulwegplaene import abruf
+    from schulwegplaene import stammdaten as stamm
+
+    stamm.hole(Pfade(), lambda t: print(t, flush=True), nur_grenzen)
+    for zeile in abruf.bericht():
+        typer.echo(zeile)
+
+
+@app.command()
 def verorten(kommune: Annotated[list[str] | None, typer.Option(help="nur diese (Code)")] = None,
-             neu: Annotated[bool, typer.Option(help="OpenStreetMap neu abfragen")] = False,
-             ohne_netz: Annotated[bool, typer.Option(
-                 help="nur mit den Schullisten, die schon in pipeline/osm/ liegen")] = False,
              ) -> None:
-    """Schulen über OpenStreetMap verorten -> pipeline/lagen/ (Exit-Code 1: Abruf gescheitert)."""
-    from schulwegplaene import abruf, suche
+    """Schulen über OpenStreetMap verorten -> pipeline/lagen/."""
+    from schulwegplaene import suche
 
     pfade = Pfade()
-    je = Counter(p.kommune for p in plaene(pfade))
+    je: dict[str, list] = defaultdict(list)
+    for p in plaene(pfade):
+        je[p.kommune].append(p)
     gemeinden = suche.lies_liste(pfade)
-    # Mit --kommune auch ohne Planliste: Die Schulliste hilft beim Suchen der Pläne
-    dran = [k for c, k in kommunen(pfade).items() if (c in kommune if kommune else je[c])]
-    da = {k.code for k in dran if (pfade.osm / f"{k.code}.csv").is_file()}
-    if ohne_netz:
-        dran = [k for k in dran if k.code in da]
-    fehlt = [k for k in dran if neu or k.code not in da] if not ohne_netz else []
-    for i in range(0, len(fehlt), verorten_.JE_ABFRAGE):
-        gruppe = fehlt[i:i + verorten_.JE_ABFRAGE]
-        try:
-            schulen = verorten_.hole_osm(gruppe)
-        except RuntimeError as e:
-            typer.echo(f"FEHLER {e}")
+    for code, k in kommunen(pfade).items():
+        if not je[code] or (kommune and code not in kommune):
             continue
-        for k in gruppe:
-            if k.code in schulen:
-                verorten_.schreibe_osm(pfade.osm / f"{k.code}.csv", schulen[k.code])
-        typer.echo(f"OpenStreetMap: {len(schulen)} von {len(gruppe)} Kommunen, "
-                   f"{sum(map(len, schulen.values()))} Schulen")
-    gescheitert = False
-    for k in dran:
-        code, datei = k.code, pfade.osm / f"{k.code}.csv"
-        if not datei.is_file():
-            typer.echo(f"FEHLER {k.name}: keine Schulen aus OpenStreetMap")
-            gescheitert = True
-            continue
-        kandidaten = verorten_.lies_kandidaten(datei)
-        meine = [p for p in plaene(pfade) if p.kommune == code]
-        e = verorten_.verorte(meine, kandidaten, k.name, _mitten(k, gemeinden))
-        if meine:
-            verorten_.schreibe(pfade, code, e)
+        schulen = verorten_.schulen_in(pfade, k)
+        e = verorten_.verorte(je[code], schulen, k.name, _mitten(k, gemeinden))
+        verorten_.schreibe(pfade, code, e)
         typer.echo(f"{k.name}: {len(e.treffer) - len(e.offen)} von {len(e.treffer)} Schulen "
-                   f"verortet ({len(kandidaten)} in OpenStreetMap)")
+                   f"verortet ({len(schulen)} in OpenStreetMap)")
         for t in e.offen:
             typer.echo(f"  offen: {t.schule} {t.zusatz}".rstrip()
                        + (f" – {t.naechster}" if t.naechster else ""))
-    for zeile in abruf.bericht():
-        typer.echo(zeile)
-    raise typer.Exit(int(gescheitert))
+    for datei in pfade.lagen.glob("*.csv"):
+        if not je[datei.stem]:
+            datei.unlink()  # die Kommune hat keine Pläne mehr
 
 
 def _mitten(k: Kommune, gemeinden: list) -> dict[str, tuple[float, float]] | None:
@@ -108,10 +96,9 @@ def schulabgleich() -> None:
     n = Counter()
     typer.echo("art;kommune;schule;zusatz;osm;name_osm;amtlich;guete")
     for code, k in kommunen(pfade).items():
-        datei = pfade.osm / f"{code}.csv"
-        if not je[code] or not datei.is_file():
+        if not je[code]:
             continue
-        for v in abgleich.vorschlaege(je[code], verorten_.lies_kandidaten(datei), amtlich, k.name,
+        for v in abgleich.vorschlaege(je[code], verorten_.schulen_in(pfade, k), amtlich, k.name,
                                       _mitten(k, gemeinden)):
             n[v.art] += 1
             typer.echo(";".join((v.art, code, v.schule, v.zusatz, v.osm, v.name_osm, v.amtlich,
@@ -125,6 +112,8 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
             hoechstens: Annotated[int, typer.Option(help="nur so viele, zum Ausprobieren")] = 0,
             nochmal: Annotated[bool, typer.Option(
                 help="nur Schulen, deren Webseite beim letzten Mal nicht antwortete")] = False,
+            neu: Annotated[bool, typer.Option(
+                help="nur Schulen, die noch nicht dran waren")] = False,
             ) -> None:
     """Webseiten der Schulen dieser Länder durchsuchen -> pipeline/suche/schulen/."""
     from schulwegplaene import schulabgleich as abgleich
@@ -133,16 +122,16 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
     pfade = Pfade()
     kommunal = {suche._pfad(z.webseite)[0] for z in suche.lies_liste(pfade) if z.webseite}
     liste = [s for s in schulseiten.schulen(abgleich.hole(), kommunal) if s.land in land]
-    if nochmal:
+    if nochmal or neu:
         protokoll = schulseiten.lies_protokoll(pfade)
-        liste = [s for s in liste
-                 if protokoll.get(s.osm, {}).get("ergebnis") == "nicht_erreichbar"]
+        dran = {"nicht_erreichbar"} if nochmal else {None}
+        liste = [s for s in liste if protokoll.get(s.osm, {}).get("ergebnis") in dran]
     liste = liste[:hoechstens] if hoechstens else liste
     typer.echo(f"{len(liste)} Schulen mit eigener Webseite in {', '.join(land)}")
     funde = schulseiten.durchsuche_alle(
         liste, 60 if nochmal else 80, lambda t: print(t, flush=True),
         schulseiten.durchsuche_geduldig if nochmal else schulseiten.durchsuche)
-    schulseiten.schreibe(pfade, funde, ergaenze=nochmal)
+    schulseiten.schreibe(pfade, funde, ergaenze=nochmal or neu)
     for grund, n in Counter(f.grund for f in funde if f.grund).most_common(25):
         typer.echo(f"  {n} {grund}")
     n = Counter(f.ergebnis for f in funde)
@@ -176,20 +165,6 @@ def uebernehmen(woher: Annotated[str, typer.Argument(help="schulen | kommunen")]
 
 
 @app.command()
-def kommunenliste(ab: Annotated[int, typer.Option(help="Gemeinden ab so vielen Einwohnern")] = 1,
-                  ) -> None:
-    """Gemeinden, Kreise und Gemeindeverbände mit Webseite aus Wikidata ->
-    pipeline/suche/kommunen.csv."""
-    from schulwegplaene import suche
-
-    ziele = suche.kommunenliste(ab)
-    suche.schreibe_liste(Pfade(), ziele)
-    n = Counter(len(z.ags) for z in ziele)
-    typer.echo(f"{n[8]} Gemeinden, {n[5]} Kreise, {n[9]} Gemeindeverbände, "
-               f"{sum(not z.webseite for z in ziele)} ohne Webseite")
-
-
-@app.command()
 def suchen(ab: Annotated[int, typer.Option(help="ab so vielen Einwohnern")] = 20000,
            bis: Annotated[int, typer.Option(help="unter so vielen Einwohnern")] = 100_000_000,
            land: Annotated[list[str] | None, typer.Option(help="nur diese Länder (Kürzel)")] = None,
@@ -204,9 +179,8 @@ def suchen(ab: Annotated[int, typer.Option(help="ab so vielen Einwohnern")] = 20
 
     pfade = Pfade()
     liste, protokoll = suche.lies_liste(pfade), suche.lies_protokoll(pfade)
-    schon = set() if neu else {
-        ags for ags, z in protokoll.items()
-        if not (nochmal and z["ergebnis"] in ("nichts", "nicht_erreichbar"))}
+    offen = {"ohne_webseite"} | ({"nichts", "nicht_erreichbar"} if nochmal else set())
+    schon = set() if neu else {ags for ags, z in protokoll.items() if z["ergebnis"] not in offen}
     laender = {LAENDER[x] for x in land or []}
     ziele = [z for z in liste if ab <= z.einwohner < bis and z.ags not in schon
              and (not laender or z.ags[:2] in laender)]

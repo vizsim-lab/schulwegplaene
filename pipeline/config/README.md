@@ -63,7 +63,7 @@ erlaubt), `pdf_gesperrt`, `ganz_gesperrt`, `bot_pruefung`, `nicht_erreichbar`, `
   Liste.
 - **`osm`:** feste Lage, wo der Abgleich über den Namen nichts oder etwas Falsches findet: die Kennung
   aus OpenStreetMap (`way/123`), bei mehreren Schulen je Schule eine, durch `|` getrennt. `-` heißt:
-  dort nicht zu finden, keine Lage raten. Vorschläge nennt der Bericht von „Schulen verorten“.
+  dort nicht zu finden, keine Lage raten. Alle Schulen stehen in `osm/<LAND>.csv`.
 
 | `stand_aus` | Bedeutung |
 |---|---|
@@ -78,6 +78,5 @@ erlaubt), `pdf_gesperrt`, `ganz_gesperrt`, `bot_pruefung`, `nicht_erreichbar`, `
 ## Eine Kommune ergänzen
 
 1. Eintrag in `kommunen/<LAND>.yaml`, Planliste in `plaene/<code>.csv`.
-2. Workflow „Schulen verorten“ mit dem Code starten, er bringt `osm/<code>.csv` und
-   `lagen/<code>.csv`. Zeilen mit `guete` unter 1 ansehen.
+2. `uv run schulwegplaene verorten` schreibt `lagen/<code>.csv`. Zeilen mit `guete` unter 1 ansehen.
 3. `uv run schulwegplaene site`, dann `uv run pytest`.

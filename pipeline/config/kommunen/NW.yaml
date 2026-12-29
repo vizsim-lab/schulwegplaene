@@ -925,7 +925,7 @@
   recherche: 2026-12-29
   robots: erlaubt
   hinweis: >-
-    Gefunden auf der Webseite der Schule.
+    Die Stadt hat einen Plan für Altenhundem, zwei weitere stehen auf der Webseite der Schule.
 
 - code: siegen
   ags: "05970040"
@@ -1140,3 +1140,15 @@
   hinweis: >-
     Die Stadt nennt sie Kinderstadtpläne: einer je Stadtteil, mit Begleitheft. Laut Stadt ersetzen
     sie die üblichen Schulwegpläne.
+
+- code: havixbeck
+  ags: "05558020"
+  name: Havixbeck
+  lage: [7.4144, 51.9759]
+  zugang: plaene_online
+  umfang: 1
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Ein Plan der Baumberge-Schule als Faltblatt, dazu laut Faltblatt ein digitaler Plan auf der
+    Webseite der Gemeinde.

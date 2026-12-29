@@ -130,9 +130,11 @@
   ags: "12069304"
   name: Kleinmachnow
   lage: [13.2203, 52.4036]
-  zugang: pruefen
+  zugang: plaene_online
   recherche: 2026-12-29
-  robots: erlaubt
+  robots: pdf_gesperrt
   liste: https://www.kleinmachnow.de/Kleinmachnow/Aktuelles/Neue-Elternhaltestellen-an-der-Eigenherd-Schule-Mehr-Sicherheit-auf-dem-Schulweg.php?ModID=255&FID=3692.46831.1
+  umfang: 3
   hinweis: >-
-    Laut Gemeinde kamen 2024 überarbeitete Pläne heraus. Im Netz sind sie nicht zu finden.
+    Ein Plan je Grundschule. Laut Gemeinde kamen 2024 überarbeitete Pläne heraus; ob es diese sind,
+    sagt die Webseite nicht.

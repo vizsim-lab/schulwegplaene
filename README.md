@@ -17,9 +17,9 @@ Original, das Datum und woher es stammt.
 - **Zeitraum:** wie viele Pläne aus welchem Jahr stammen, mit Filter.
 - **Suche** nach Schule, Ort oder Adresse, **CSV** der gezeigten Pläne, Oberfläche auf Deutsch und Englisch.
 
-Ende 2026 sind es 2.921 Pläne aus 827 Kommunen und Kreisen. Durchsucht sind die Webseiten von
-4.815 Kommunen und rund 21.000 Schulen, darunter alle Kommunen ab 5.000 Einwohnern. Vollständig ist die
-Sammlung trotzdem nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt.
+Ende 2026 sind es 2.977 Pläne aus 838 Kommunen und Kreisen. Durchsucht sind die Webseiten fast aller
+Gemeinden und Kreise in Deutschland und von rund 21.000 Schulen. Vollständig ist die Sammlung trotzdem
+nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt.
 
 ## Mehr dazu
 
@@ -47,6 +47,9 @@ genügen.
 - **Sammlung** (Links, Namen, Jahre in `pipeline/config/`): Eine Lizenz ist noch nicht festgelegt.
 - **Lage der Schulen** (`pipeline/osm/`, `pipeline/lagen/`): © OpenStreetMap-Mitwirkende,
   [ODbL](https://opendatacommons.org/licenses/odbl/), zum Teil gefunden mit dem
-  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). Lage der Kommunen: GeoNames (CC BY 4.0) und
-  Wikidata (CC0).
+  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org).
+- **Kommunen** (`pipeline/suche/kommunen.csv`): Schlüssel, Einwohnerzahl und Sitz der Verwaltung © BKG (2026)
+  [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), Daten verändert,
+  [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf); Namen
+  und Webseiten aus Wikidata (CC0). Ihre Lage in der Karte kommt zum Teil von GeoNames (CC BY 4.0).
 - Hintergrundkarte © OpenStreetMap-Mitwirkende, OpenFreeMap; Relief: Mapterhorn.

@@ -1,8 +1,8 @@
 """Schulen verorten: Lage aus OpenStreetMap -> pipeline/lagen/<code>.csv.
 
-Die Kommunen nennen zu ihren Plänen meist nur den Namen der Schule. Je Kommune liegen alle Schulen
-aus OpenStreetMap in pipeline/osm/<code>.csv (`hole_osm`: eine Abfrage bei Overpass, nur wenn die
-Datei fehlt oder mit `--neu`). `verorte` ordnet sie zu, ohne Netz:
+Die Kommunen nennen zu ihren Plänen meist nur den Namen der Schule. Alle Schulen aus OpenStreetMap
+liegen je Land in pipeline/osm/<LAND>.csv, mit dem Schlüssel ihrer Gemeinde (geholt von
+`stammdaten`). `verorte` ordnet sie zu, ohne Netz:
 
 1. feste Zuordnung in der Planliste (Spalte `osm`), wo der Abgleich danebenliegt; „-“ heißt: in
    OpenStreetMap nicht zu finden, keine Lage raten
@@ -14,31 +14,23 @@ die in OpenStreetMap zu einer anderen Gemeinde gehören oder weit weg liegen, z�
 
 Unsicheres bleibt ohne Lage. Dann steht der nächstbeste Name dabei, damit man ihn von Hand prüfen
 kann. Lagen sind Daten von OpenStreetMap (ODbL) und tragen ihre Kennung dort (`osm`).
-
-Abrufe nur über `schulwegplaene.abruf` (robots.txt, Crawl-delay). overpass-api.de sperrt `/api/` für
-Robots, darum die Server unten (wie in vizsim-lab/zaehlkarte, werkzeuge/geokodiere_moers.py).
 """
 
 from __future__ import annotations
 
 import csv
 import re
-import time
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
+from functools import cache
 from math import cos, hypot, radians
 from pathlib import Path
 
-from schulwegplaene.config import Kommune, Pfade, Plan
+from schulwegplaene.config import LAENDER, Kommune, Pfade, Plan
 
-SERVER = ["https://overpass.private.coffee/api/interpreter",
-          "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
-JE_ABFRAGE = 12  # Kommunen in einer Abfrage
-JE_ABFRAGE_PUNKTE = 40
-VERSUCHE = 4  # mit 30, 60, 90 Sekunden Pause, wenn alle Server überlastet sind
 SPALTEN = ("schule", "zusatz", "lon", "lat", "aus", "guete", "osm", "name_osm")
-SPALTEN_OSM = ("osm", "namen", "lon", "lat", "strasse", "nummer", "grundschule", "ort")
+SPALTEN_OSM = ("ars", "osm", "namen", "lon", "lat", "strasse", "nummer", "grundschule", "ort")
 SICHER = 0.75  # ab dieser Ähnlichkeit gilt ein Name als derselbe
 ABSTAND = 0.08  # so viel besser als der zweitbeste muss er sein (außer am selben Ort)
 SELBER_ORT = 350.0  # Meter: Schulgelände und Gebäude, zwei Schulen auf einem Campus
@@ -73,6 +65,7 @@ class Kandidat:
     nummer: str = ""
     grundschule: bool = False
     ort: str = ""  # addr:city
+    ars: str = ""  # Regionalschlüssel der Gemeinde, in der sie liegt
 
 
 @dataclass
@@ -281,159 +274,38 @@ def verorte(plaene: Iterable[Plan], kandidaten: list[Kandidat], ort: str = "",
     return e
 
 
-# ---- OpenStreetMap ----
-
-GEMEINDE_TAG, VERBAND_TAG = "de:amtlicher_gemeindeschluessel", "de:regionalschluessel"
-
-
-def _schluessel(k: Kommune) -> list[tuple[str, str]]:
-    """Der amtliche Schlüssel, wie er in OSM stehen kann, als (Tag, Wert): kreisfreie Städte mal mit
-    fünf, mal mit acht Ziffern. Gemeindeverbände haben nur einen Regionalschlüssel, mit neun
-    Ziffern oder auf zwölf aufgefüllt."""
-    kern = k.ags
-    if len(kern) == 9:
-        return [(VERBAND_TAG, kern), (VERBAND_TAG, kern + "000")]
-    while len(kern) > 2 and kern.endswith("000"):
-        kern = kern[:-3]
-    formen = [kern + "000" * n for n in range(3)]
-    return [(GEMEINDE_TAG, a) for a in formen if len(a) in (2, 5, 8)]
-
-
-def abfrage(kommunen: Iterable[Kommune]) -> str:
-    """Alle Schulen dieser Kommunen und Kreise. Die Antwort nennt jedes Gebiet und dahinter seine
-    Schulen, so sind sie zuzuordnen."""
-    gebiete = "".join(f'area["{tag}"="{a}"];' for k in kommunen for tag, a in _schluessel(k))
-    return (f"[out:json][timeout:180];({gebiete})->.alle;foreach.alle->.a(.a out tags;"
-            'nwr["amenity"="school"](area.a);out center tags;);')
-
-
-def _kandidat(e: dict) -> Kandidat | None:
-    tags = e.get("tags", {})
-    namen = [tags[t] for t in ("name", "official_name", "alt_name", "short_name", "loc_name",
-                               "old_name") if tags.get(t)]
-    namen = tuple(dict.fromkeys(n.strip() for x in namen for n in x.split(";") if n.strip()))
-    ort = e if "lat" in e else e.get("center", {})
-    if not namen or "lat" not in ort:
-        return None
-    art = f"{tags.get('school:de', '')} {namen[0]}".lower()
-    return Kandidat(
-        f"{e['type']}/{e['id']}", namen, ort["lon"], ort["lat"], tags.get("addr:street", ""),
-        tags.get("addr:housenumber", ""),
-        "grundschule" in art or "1" in tags.get("isced:level", "").split(";"),
-        tags.get("addr:city", ""))
-
-
-def lies_osm(daten: dict, kommunen: Iterable[Kommune]) -> dict[str, list[Kandidat]]:
-    """Antwort von Overpass -> Schulen je Code."""
-    code = {a: k.code for k in kommunen for _, a in _schluessel(k)}
-    raus: dict[str, dict[str, Kandidat]] = {}
-    hier: dict[str, Kandidat] = {}
-    for e in daten.get("elements", []):
-        if e["type"] == "area":
-            hier = raus.setdefault(next(code[a] for tag in (GEMEINDE_TAG, VERBAND_TAG)
-                                        if (a := e["tags"].get(tag)) in code), {})
-        elif k := _kandidat(e):
-            hier[k.osm] = k
-    return {c: list(ks.values()) for c, ks in raus.items() if ks}
-
-
-def _overpass(abfrage: str, pruefe, pause: float = 5.0):
-    """Antwort von Overpass durch `pruefe`, das bei einer leeren ValueError wirft. Sind alle Server
-    überlastet, mehrmals mit Pause."""
-    from schulwegplaene import abruf
-
-    for versuch in range(VERSUCHE):
-        for server in list(SERVER):
-            try:
-                daten = abruf.hole(server, daten={"data": abfrage}, timeout=240).json()
-                if daten.get("remark", "").startswith("runtime error"):
-                    raise ValueError(daten["remark"])
-                ergebnis = pruefe(daten)
-                SERVER.sort(key=lambda s, gut=server: s != gut)  # wer antwortet, kommt zuerst
-                time.sleep(pause)  # Overpass ist ein Gemeinschaftsdienst
-                return ergebnis
-            except Exception as e:  # noqa: BLE001 – nächster Server
-                print(f"  {server.split('/')[2]}: {type(e).__name__} {e}"[:120], flush=True)
-        if versuch < VERSUCHE - 1:
-            time.sleep(30 * (versuch + 1))
-    raise RuntimeError("kein Server hat geantwortet")
-
-
-def hole_osm(kommunen: list[Kommune]) -> dict[str, list[Kandidat]]:
-    """Alle Schulen dieser Kommunen von Overpass, je Code. Wer in der Antwort fehlt, fehlt auch
-    hier."""
-    def pruefe(daten: dict) -> dict[str, list[Kandidat]]:
-        if not (je := lies_osm(daten, kommunen)):
-            raise ValueError("keine Schulen in der Antwort")
-        return je
-
-    try:
-        return _overpass(abfrage(kommunen), pruefe)
-    except RuntimeError as e:
-        raise RuntimeError(f"{e}, es fehlen: {', '.join(k.code for k in kommunen)}") from e
-
-
-def abfrage_gemeinden(punkte: Iterable[tuple[str, float, float]]) -> str:
-    """Je Punkt (Kennung, Länge, Breite) erst die Kennung, dann die Gebiete mit amtlichem Schlüssel,
-    in denen er liegt."""
-    return "[out:json][timeout:180];" + "".join(
-        f'make punkt id="{osm}";out;is_in({lat},{lon})->.a;'
-        'area.a["de:amtlicher_gemeindeschluessel"];out tags;' for osm, lon, lat in punkte)
-
-
-def lies_gemeinden(daten: dict) -> dict[str, tuple[str, str]]:
-    """Kennung -> (amtlicher Gemeindeschlüssel mit acht Ziffern, Name)."""
-    je: dict[str, list[tuple[str, str]]] = {}
-    hier: list[tuple[str, str]] = []
-    for e in daten.get("elements", []):
-        tags = e.get("tags", {})
-        if e["type"] == "punkt":
-            hier = je.setdefault(tags["id"], [])
-        elif (ags := tags.get("de:amtlicher_gemeindeschluessel", "")).isdigit():
-            hier.append((ags, tags.get("name", "")))
-    raus = {}
-    for osm, gebiete in je.items():
-        # Gemeinden haben acht Ziffern; kreisfreie Städte stehen manchmal nur mit fünf da
-        if acht := [g for g in gebiete if len(g[0]) == 8]:
-            raus[osm] = max(acht)
-        elif fuenf := [g for g in gebiete if len(g[0]) == 5]:
-            raus[osm] = (fuenf[0][0] + "000", fuenf[0][1])
-    return raus
-
-
-def hole_gemeinden(punkte: list[tuple[str, float, float]]) -> dict[str, tuple[str, str]]:
-    """In welcher Gemeinde liegt welche Schule? `JE_ABFRAGE_PUNKTE` Punkte je Abfrage."""
-    def pruefe(daten: dict) -> dict[str, tuple[str, str]]:
-        if not (je := lies_gemeinden(daten)):
-            raise ValueError("keine Gemeinden in der Antwort")
-        return je
-
-    raus: dict[str, tuple[str, str]] = {}
-    for i in range(0, len(punkte), JE_ABFRAGE_PUNKTE):
-        try:
-            raus |= _overpass(abfrage_gemeinden(punkte[i:i + JE_ABFRAGE_PUNKTE]), pruefe)
-        except RuntimeError as e:
-            print(f"FEHLER {e}, es fehlen {JE_ABFRAGE_PUNKTE} Punkte ab {punkte[i][0]}", flush=True)
-    return raus
-
-
 # ---- Dateien ----
 
-def schreibe_osm(pfad: Path, kandidaten: list[Kandidat]) -> None:
-    pfad.parent.mkdir(parents=True, exist_ok=True)
-    with pfad.open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, delimiter=";", lineterminator="\n")
-        w.writerow(SPALTEN_OSM)
-        for k in sorted(kandidaten, key=lambda k: (k.namen[0], k.osm)):
-            w.writerow([k.osm, " | ".join(k.namen), f"{k.lon:.6f}", f"{k.lat:.6f}", k.strasse,
-                        k.nummer, int(k.grundschule), k.ort])
+def gemeindeschluessel(ars: str) -> str:
+    """Amtlicher Gemeindeschlüssel (8 Ziffern) aus dem Regionalschlüssel (12): ohne den Verband."""
+    return ars[:5] + ars[9:]
 
 
-def lies_kandidaten(pfad: Path) -> list[Kandidat]:
+@cache
+def _lies_schulen(pfad: Path) -> tuple[Kandidat, ...]:
+    if not pfad.is_file():
+        return ()
     with pfad.open(encoding="utf-8", newline="") as f:
-        return [Kandidat(z["osm"], tuple(z["namen"].split(" | ")), float(z["lon"]), float(z["lat"]),
-                         z["strasse"], z["nummer"], z["grundschule"] == "1", z.get("ort") or "")
-                for z in csv.DictReader(f, delimiter=";")]
+        return tuple(Kandidat(z["osm"], tuple(z["namen"].split(" | ")), float(z["lon"]),
+                              float(z["lat"]), z["strasse"], z["nummer"], z["grundschule"] == "1",
+                              z["ort"], z["ars"]) for z in csv.DictReader(f, delimiter=";"))
+
+
+def schulen_im_land(pfade: Pfade, land: str) -> tuple[Kandidat, ...]:
+    return _lies_schulen(pfade.osm / f"{land}.csv")
+
+
+def schulen_in(pfade: Pfade, k: Kommune) -> list[Kandidat]:
+    """Die Schulen einer Gemeinde (8 Ziffern), eines Kreises (5) oder eines Verbands (9)."""
+    alle = schulen_im_land(pfade, k.land)
+    if len(k.ags) == 8:
+        return [s for s in alle if gemeindeschluessel(s.ars) == k.ags]
+    return [s for s in alle if s.ars.startswith(k.ags)]
+
+
+def alle_schulen(pfade: Pfade) -> Iterable[Kandidat]:
+    for land in LAENDER:
+        yield from schulen_im_land(pfade, land)
 
 
 def schreibe(pfade: Pfade, code: str, ergebnis: Ergebnis) -> Path:

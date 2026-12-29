@@ -3,7 +3,7 @@
 - `pipeline/config/` – von Hand gepflegt, die einzige Quellenliste (Aufbau: config/README.md):
   `kommunen/<LAND>.yaml` mit einem Eintrag je Kommune oder Kreis, `plaene/<code>.csv` mit den Plänen
   einer Kommune, dazu `robots.yaml`
-- `pipeline/osm/<code>.csv` – alle Schulen der Kommune in OpenStreetMap, geholt von `verorten`
+- `pipeline/osm/<LAND>.csv` – alle Schulen in OpenStreetMap, geholt von `stammdaten`
 - `pipeline/lagen/<code>.csv` – Lage der Schulen mit Plan, erzeugt von `verorten`
 - `pipeline/suche/` – wo schon gesucht wurde: Liste der Kommunen, Protokoll, Funde (`suchen`)
 - `public/data/` – die Kartendaten (im Git; Vite kopiert `public/` unverändert nach `dist/`)
@@ -43,7 +43,8 @@ TRENNER = " | "  # mehrere Schulen in einem Plan
 CODE = re.compile(r"[a-z][a-z0-9_]*")  # Code einer Kommune, steckt in geteilten Links
 STAND = re.compile(r"\d{4}(-\d{2}(-\d{2})?)?")  # JJJJ, JJJJ-MM oder JJJJ-MM-TT
 # Links auf eine Datei, auch ohne Endung: So liefern verbreitete Redaktionssysteme sie aus
-DATEI = re.compile(r"\.(?:pdf|jpe?g|png)(?:$|[?#&])|[?&](?:download|wpdmdl)=\d|/dlc\.php\?file=|"
+DATEI = re.compile(r"\.(?:pdf|docx?|jpe?g|png)(?:$|[?#&])|[?&](?:download|wpdmdl)=\d|"
+                   r"/dlc\.php\?file=|/loaddocument\.phtml\?|"
                    r"/(?:ceasy/resource|download_file|downloads/datei)/", re.I)
 OSM = re.compile(r"(node|way|relation)/\d+|-")  # „-“: nicht in OpenStreetMap
 

@@ -13,7 +13,7 @@ schule;zusatz;lon;lat;aus;guete;osm;name_osm
 30. Grundschule „Am Hechtpark“;;13.746405;51.077017;name;1.00;way/285044408;30. Grundschule „Am Hechtpark“
 32. Grundschule „Sieben Schwaben“;;13.813006;51.042659;name;1.00;way/47436955;"32. Grundschule ""Sieben Schwaben"""
 33. Grundschule;;13.805464;51.027156;name;1.00;way/729484776;33. Grundschule
-35. Grundschule „Heinrich Graf von Bünau“;;13.698059;51.042057;name;1.00;way/385099149;35. Grundschule Dresden „Heinrich Graf von Bünau“
+35. Grundschule „Heinrich Graf von Bünau“;;13.698059;51.042056;name;1.00;way/385099149;35. Grundschule Dresden „Heinrich Graf von Bünau“
 37. Grundschule;;13.689048;51.043558;fest;1.00;way/224245805;37. Grundschule & 36. Oberschule Dresden
 39. Grundschule;;13.702916;51.028207;adresse;0.27;way/32526225;39. Grundschule „Fritz Schulze“
 41. Grundschule „Elbtalkinder“;;13.705097;51.080672;name;1.00;way/27485459;41. Grundschule „Elbtalkinder“
@@ -36,7 +36,7 @@ schule;zusatz;lon;lat;aus;guete;osm;name_osm
 75. Grundschule;;13.667837;51.059955;name;1.00;way/252342168;75. Grundschule
 76. Grundschule;;13.669156;51.063908;name;1.00;way/14039788;76. Grundschule Dresden
 77. Grundschule „An den Seegärten“;;13.652817;51.081569;name;1.00;way/116542547;77. Grundschule „An den Seegärten“
-80. Grundschule „An der Windbergbahn“;;13.691220;51.011235;name;1.00;way/222787086;80. Grundschule „An der Windbergbahn“
+80. Grundschule „An der Windbergbahn“;;13.691220;51.011236;name;1.00;way/222787086;80. Grundschule „An der Windbergbahn“
 81. Grundschule „Robert Weber“;;;;;0.00;;
 82. Grundschule „Am Königswald“;;;;;0.00;;
 84. Grundschule „In der Gartenstadt“;;13.755926;51.113553;name;1.00;way/815838946;"84. Grundschule ""In der Gartenstadt"""
@@ -44,13 +44,13 @@ schule;zusatz;lon;lat;aus;guete;osm;name_osm
 88. Grundschule;;13.845171;51.028026;fest;1.00;way/1241463085;Baustelle 88. Grundschule
 89. Grundschule;;13.824776;50.999764;name;1.00;way/242027454;89. Grundschule
 90. Grundschule;;13.834682;50.988551;name;1.00;way/187822170;90. Grundschule
-91. Grundschule „Am Sand“;;13.854791;51.000188;name;1.00;way/60066072;91. Grundschule „Am Sand“
+91. Grundschule „Am Sand“;;13.854792;51.000188;name;1.00;way/60066072;91. Grundschule „Am Sand“
 92. Grundschule „An der Aue“;;13.843859;51.003682;name;1.00;way/61434331;"92. Grundschule ""An der Aue"""
-93. Grundschule;;13.815306;51.014564;name;1.00;way/887678903;93. Grundschule Dresden
+93. Grundschule;;13.815306;51.014565;name;1.00;way/887678903;93. Grundschule Dresden
 95. Grundschule „Caroline Neuber“;;13.829600;51.028746;name;1.00;way/356573906;"95. Grundschule ""Caroline Neuber"""
 96. Grundschule „Am Froschtunnel“;;13.795051;51.030968;fest;1.00;way/87775391;96. Grundschule
 102. Grundschule „Johanna“;;13.766165;51.055714;name;1.00;way/252482036;102. Grundschule „Johanna“
-103. Grundschule „Unterm Regenbogen“;;13.762410;51.065956;name;1.00;way/211660188;103. Grundschule Dresden „Unterm Regenbogen“
+103. Grundschule „Unterm Regenbogen“;;13.762410;51.065955;name;1.00;way/211660188;103. Grundschule Dresden „Unterm Regenbogen“
 106. Grundschule;;13.720831;51.090540;name;1.00;way/340010291;106. Grundschule
 108. Grundschule „Sonnenblumenschule“;;13.783301;51.037892;name;0.83;way/155635941;107. Oberschule + 108. Grundschule „Sonnenblumenschule“
 113. Grundschule „Canaletto“;;13.758877;51.047006;name;1.00;way/232633244;113. Grundschule „Canaletto“

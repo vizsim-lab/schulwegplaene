@@ -5,36 +5,37 @@ Warum. Was gerade fehlt, sagt `uv run schulwegplaene offen`.
 
 ## Wie weit die Sammlung ist
 
-2.921 Pläne aus 827 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
+2.977 Pläne aus 838 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
 
-- **Kommunen:** 4.815 Webseiten, nämlich alle 3.234 Städte, Gemeinden und Kreise ab 5.000 Einwohnern, 687
-  kleinere Gemeinden in Baden-Württemberg und Hessen und 894 Verbandsgemeinden, Samtgemeinden, Ämter und
-  Verwaltungsgemeinschaften. 406 ließen sich nicht lesen: 237 antworteten nicht, 108 sperren Claude, 61
-  sperren alle Robots.
-- **Schulen:** 20.937 eigene Webseiten, die Adressen nennt der
-  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). 2.763 antworteten nicht, 404 sperren
+- **Kommunen:** alle 10.747 Gemeinden, 294 Landkreise und die 843 Gemeindeverbände mit eigener Webseite.
+  2.778 Gemeinden haben keine eigene, sondern stehen bei ihrem Verband, bei 28 ist keine bekannt. 647
+  Webseiten ließen sich nicht lesen: 405 antworteten nicht, 149 sperren Claude, 93 sperren alle Robots.
+- **Schulen:** 20.935 eigene Webseiten, die Adressen nennt der
+  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). 2.769 antworteten nicht, 404 sperren
   Robots.
 
 | Land | in der Karte | Pläne | Kommunen durchsucht | nicht lesbar | Schulen durchsucht | nicht lesbar |
 |---|---|---|---|---|---|---|
-| Baden-Württemberg | 442 | 1.392 | 1.131 | 32 | 2.707 | 342 |
-| Nordrhein-Westfalen | 100 | 388 | 423 | 85 | 4.938 | 637 |
-| Hessen | 115 | 326 | 446 | 34 | 1.737 | 573 |
-| Bayern | 50 | 225 | 902 | 99 | 2.085 | 311 |
-| Niedersachsen | 36 | 220 | 493 | 17 | 2.584 | 279 |
-| Sachsen | 14 | 129 | 217 | 32 | 1.298 | 125 |
-| Schleswig-Holstein | 36 | 83 | 195 | 8 | 712 | 72 |
+| Baden-Württemberg | 446 | 1.433 | 1.150 | 25 | 2.707 | 342 |
+| Nordrhein-Westfalen | 101 | 390 | 427 | 87 | 4.938 | 640 |
+| Hessen | 116 | 327 | 442 | 31 | 1.737 | 573 |
+| Bayern | 53 | 228 | 2.398 | 197 | 2.083 | 312 |
+| Niedersachsen | 36 | 220 | 1.088 | 42 | 2.584 | 281 |
+| Sachsen | 14 | 129 | 479 | 42 | 1.298 | 125 |
+| Schleswig-Holstein | 36 | 83 | 1.198 | 24 | 712 | 72 |
 | Berlin | 1 | 81 | 1 | 0 | 919 | 121 |
-| Rheinland-Pfalz | 9 | 31 | 319 | 21 | 1.039 | 141 |
-| Brandenburg | 12 | 25 | 190 | 7 | 686 | 83 |
-| Mecklenburg-Vorpommern | 4 | 11 | 132 | 11 | 496 | 54 |
+| Rheinland-Pfalz | 11 | 37 | 2.453 | 110 | 1.039 | 141 |
+| Brandenburg | 12 | 28 | 477 | 12 | 686 | 83 |
+| Mecklenburg-Vorpommern | 4 | 11 | 806 | 13 | 496 | 54 |
 | Saarland | 1 | 4 | 58 | 7 | 260 | 26 |
 | Hamburg | 1 | 2 | 1 | 1 | 449 | 27 |
-| Thüringen | 3 | 2 | 173 | 18 | 594 | 233 |
+| Thüringen | 3 | 2 | 657 | 25 | 594 | 233 |
 | Bremen | 1 | 1 | 2 | 1 | 195 | 107 |
-| Sachsen-Anhalt | 2 | 1 | 132 | 33 | 238 | 36 |
+| Sachsen-Anhalt | 2 | 1 | 247 | 30 | 238 | 36 |
 
-Dass Baden-Württemberg vorn liegt, passt zur Rechtslage: Dort sind Schulwegpläne Pflicht.
+Dass Baden-Württemberg vorn liegt, passt zur Rechtslage: Dort sind Schulwegpläne Pflicht. Am deutlichsten
+ist das bei Gemeinden unter 5.000 Einwohnern: In Baden-Württemberg haben wir bei 130 von 565 einen Plan
+gefunden, im übrigen Deutschland bei 29 von 7.247.
 
 ## Warum es keine fertige Liste gibt
 
@@ -107,9 +108,14 @@ Gesucht wird „Schulweg“ in Adressen, Links und Titeln. Für die Kommunen hä
 [`protokoll.csv`](../pipeline/suche/protokoll.csv) fest, was dabei herauskam, auch wo nichts gefunden wurde.
 Die Funde selbst liegen auf den Branches `daten/suche` und `daten/schulen`.
 
-Was beim ersten Mal nicht antwortete, bekam einen zweiten Versuch. Kommunen ab 10.000 Einwohnern ohne Treffer
-liefen ein zweites Mal mit doppelt so vielen Abrufen. Das lohnt sich: Oberhausen, Marburg und Rudersberg kamen
-erst dabei heraus.
+Was beim ersten Mal nicht antwortete, bekam einen zweiten Versuch. Kommunen ab 5.000 Einwohnern ohne Treffer
+liefen ein zweites Mal mit doppelt so vielen Abrufen. Bei denen ab 10.000 lohnte sich das: Oberhausen, Marburg
+und Rudersberg kamen erst dabei heraus. Bei den kleineren brachte es nur noch Iffezheim.
+
+Viele kleine Gemeinden haben keine eigene Webseite, sondern eine Unterseite bei ihrem Verband. Jede Webseite
+kommt nur einmal dran, im Protokoll steht bei den anderen `mitgesucht`. Nicht als Treffer zählen die
+Behördenwegweiser der Länder, die überall denselben Text über Schulwegpläne zeigen, und Ergebnisseiten, die
+nur das Suchwort wiederholen.
 
 Was die Läufe nicht sehen: Seiten, die ihren Inhalt erst mit JavaScript laden, Suchen, die nur per POST
 gehen, Pläne, die nur als Bild in einer Seite stehen, und solche, die anders heißen. Königsbrunn nennt seinen
@@ -117,18 +123,22 @@ gehen, Pläne, die nur als Bild in einer Seite stehen, und solche, die anders he
 
 Als Nächstes lohnen sich:
 
-- der gründlichere Durchgang für Kommunen mit 5.000 bis 10.000 Einwohnern („Kommunen durchsuchen“, `nochmal`)
 - die Kommunen, die sich nicht lesen ließen (`ergebnis` im Protokoll), von Hand, zuerst die großen: Hagen,
   Bremerhaven, Recklinghausen, Delmenhorst, Gladbeck, Bocholt, Schwäbisch Gmünd
+- der Ordner des Hochtaunuskreises mit den Plänen seiner Schulen, den Robots nicht öffnen dürfen
 - die Großstädte ohne Fund: Köln, Duisburg, Münster und Augsburg hat auch eine Websuche nicht ergeben
 - Kommunen, deren Liste gefunden, aber noch nicht einzeln erfasst ist (`uv run schulwegplaene offen`)
 
 ## Lage
 
-- **Schulen:** OpenStreetMap über Overpass, je Kommune eine Liste in `pipeline/osm/` (ODbL).
+- **Schulen:** alle rund 32.400 mit Namen aus OpenStreetMap, je Land eine Liste in `pipeline/osm/` (ODbL). Jede
+  hat den Schlüssel der Gemeinde, in deren Grenzen sie liegt.
 - **Schulen, deren Name in OpenStreetMap nicht reicht:** Der
   [Schulabgleich](https://schulabgleich.osm-verkehrswende.org)
   ([Quelltext](https://github.com/osmberlin/osm-schulabgleich)) ordnet amtliche Schuldaten den Objekten in
   OpenStreetMap zu. Daraus kommen Vorschläge für die Spalte `osm`. Übernommen wird nur die Kennung: Die
   gemischte Datei hat laut dem Projekt keine klare Lizenz.
-- **Kommunen:** Lage aus GeoNames und Wikidata, Einwohnerzahl aus Wikidata (CC0).
+- **Gemeinden, Kreise und Verbände:** Grenzen, Schlüssel und Einwohnerzahlen aus den Verwaltungsgebieten
+  1:250 000 des Bundesamts für Kartographie und Geodäsie (Gebietsstand 1. Januar 2026, Einwohner
+  31. Dezember 2025; © BKG, dl-de/by-2-0), Webseiten und Namen aus Wikidata (CC0). 28 Gemeinden haben dort
+  keine Webseite, die meisten im Norden und Osten.

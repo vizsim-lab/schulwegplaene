@@ -2,6 +2,8 @@
 const REPO = "https://github.com/vizsim-lab/schulwegplaene/issues/new?template=";
 export const MELDEN = `${REPO}plan-melden.yml`;
 export const ENTFERNEN = `${REPO}link-entfernen.yml`;
+/** Quellennachweis, den das BKG für seine Verwaltungsgebiete verlangt */
+export const BKG = "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf";
 
 const ZEICHEN = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 /** Fremder Text (Namen, Hinweise, Links aus den Daten) nur so ins HTML. */
