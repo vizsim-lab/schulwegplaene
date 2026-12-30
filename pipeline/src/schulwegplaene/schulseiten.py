@@ -30,6 +30,7 @@ from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass, field, replace
 from datetime import date
+from pathlib import Path
 
 import lxml.etree
 
@@ -455,11 +456,15 @@ def lies_protokoll(pfade: Pfade) -> dict[str, dict]:
 
 def schreibe(pfade: Pfade, funde: list[Fund], ergaenze: bool = False) -> None:
     """Funde je Land ablegen, Protokoll fortschreiben. Mit `ergaenze` bleiben die Funde der Schulen
-    stehen, die in diesem Lauf nicht dran waren, soweit sie noch durch die Filter kommen."""
+    stehen, die in diesem Lauf nicht dran waren, soweit sie noch durch die Filter kommen. Antwortet
+    eine Webseite diesmal nicht, gilt weiter, was früher dort zu lesen war."""
     ordner = pfade.suche / "schulen"
     ordner.mkdir(parents=True, exist_ok=True)
-    dran = {f.osm for f in funde}
     protokoll = lies_protokoll(pfade)
+    if ergaenze:
+        funde = [f for f in funde if f.ergebnis != "nicht_erreichbar" or protokoll.get(
+            f.osm, {}).get("ergebnis") not in ("treffer", "nichts")]
+    dran = {f.osm for f in funde}
     protokoll |= {f.osm: {k: getattr(f, k) for k in PROTOKOLL} for f in funde}
     for land in {f.land for f in funde}:
         datei = ordner / f"{land}.json"
@@ -481,6 +486,25 @@ def schreibe(pfade: Pfade, funde: list[Fund], ergaenze: bool = False) -> None:
         w = csv.DictWriter(aus, PROTOKOLL, delimiter=";", lineterminator="\n")
         w.writeheader()
         w.writerows(sorted(protokoll.values(), key=lambda z: (z["land"], z["osm"])))
+
+
+def aus_lauf(pfade: Pfade, lauf: Path) -> int:
+    """Funde und Protokoll eines anderen Laufs (Ordner `schulen`) dazunehmen, etwa aus dem
+    öffentlichen Repo: alle Schulen, die dort dran waren. Liefert ihre Zahl."""
+    bisher = lies_protokoll(pfade)
+    seiten = {(f["osm"], f["land"]): f for d in lauf.glob("*.json")
+              for f in json.loads(d.read_text("utf-8"))}
+    funde = []
+    with (lauf / "protokoll.csv").open(encoding="utf-8", newline="") as ein:
+        for z in csv.DictReader(ein, delimiter=";"):
+            if z == bisher.get(z["osm"]) and (z["osm"], z["land"]) not in seiten:
+                continue
+            f = seiten.get((z["osm"], z["land"])) or {"name": "", "lon": 0.0, "lat": 0.0}
+            if z["ergebnis"] == "treffer" and "seiten" not in f:
+                continue  # ein älterer Fund, den der Lauf nur aus dem Protokoll kennt
+            funde.append(Fund(**f | z | {"seiten": [Seite(**s) for s in f.get("seiten", [])]}))
+    schreibe(pfade, funde, ergaenze=True)
+    return len(funde)
 
 
 def lies_funde(pfade: Pfade) -> list[dict]:

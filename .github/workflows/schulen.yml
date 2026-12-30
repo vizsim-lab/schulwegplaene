@@ -7,6 +7,10 @@
 #
 # Je Schule höchstens neun Abrufe mit Pause, nur was robots.txt erlaubt. Läuft Ende September mit allen
 # Ländern, dann stehen die Pläne für das neue Schuljahr im Netz, und von Hand.
+#
+# Im öffentlichen Repo kosten Läufe keine Minuten, darum geht es von Hand auch dort. Was gefunden
+# wurde, hat aber noch niemand auf Namen durchgesehen: Statt auf einen Branch kommt es verschlüsselt
+# in ein Artefakt (Zertifikat werkzeuge/funde.pem). Wie es weitergeht, steht in docs/ENTWICKLUNG.md.
 name: Schulseiten durchsuchen
 
 on:
@@ -54,7 +58,9 @@ defaults:
 jobs:
   schulen:
     # Was hier entsteht, sieht erst jemand durch, bevor es öffentlich wird
-    if: ${{ endsWith(github.repository, '-intern') }}
+    if: ${{ endsWith(github.repository, '-intern') || github.event_name == 'workflow_dispatch' }}
+    env:
+      INTERN: ${{ endsWith(github.repository, '-intern') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 330
     steps:
@@ -72,6 +78,8 @@ jobs:
             && git archive FETCH_HEAD pipeline/suche/schulwebseiten.csv | tar x || echo "Keine Links."
           git fetch -q origin daten/spuren \
             && git archive FETCH_HEAD pipeline/suche/spuren | tar x || echo "Keine Spuren."
+          # Ins Artefakt gehört nur, was dieser Lauf findet; das Protokoll bleibt, es wird gebraucht
+          if [ "$INTERN" != "true" ]; then rm -f pipeline/suche/schulen/*.json pipeline/suche/schulen/.json; fi
       - name: Durchsuchen
         working-directory: pipeline
         env:
@@ -98,7 +106,20 @@ jobs:
       - name: Gemeinden zuordnen
         working-directory: pipeline
         run: uv run schulwegplaene gemeinden || echo "::warning::Nicht alle Schulen zugeordnet"
+      - name: Verschlüsseln
+        if: ${{ env.INTERN != 'true' }}
+        run: |
+          tar cz pipeline/suche/schulen | openssl cms -encrypt -stream -binary -aes-256-cbc \
+            -outform DER -out "$RUNNER_TEMP/funde.cms" -recip werkzeuge/funde.pem
+      - uses: actions/upload-artifact@v7
+        if: ${{ env.INTERN != 'true' }}
+        with:
+          name: funde
+          path: ${{ runner.temp }}/funde.cms
+          retention-days: 14
+          if-no-files-found: error
       - name: Auf den Branch legen
+        if: ${{ env.INTERN == 'true' }}
         env:
           LAENDER: ${{ github.event_name == 'schedule' && 'BW BY BE BB HB HH HE MV NI NW RP SL SN ST SH TH' || inputs.laender }}
         run: |

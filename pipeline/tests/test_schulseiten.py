@@ -167,6 +167,32 @@ def test_zweiter_versuch_hebt_die_anderen_funde_auf(tmp_path):
     assert s.lies_protokoll(pfade)["way/2"]["ergebnis"] == "treffer"
 
 
+def test_was_diesmal_nicht_antwortet_behaelt_seinen_fund(tmp_path):
+    pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
+    s.schreibe(pfade, [s.Fund("way/1", "Nordschule", 9.1, 48.1, "BW", "treffer", "2026-12-29",
+                              [s.Seite("https://x.example", "Schulwegplan")])])
+    s.schreibe(pfade, [s.Fund("way/1", "Nordschule", 9.1, 48.1, "BW", "nicht_erreichbar",
+                              "2026-12-30", [], "503")], ergaenze=True)
+    assert [f["osm"] for f in s.lies_funde(pfade)] == ["way/1"]
+    assert s.lies_protokoll(pfade)["way/1"]["ergebnis"] == "treffer"
+
+
+def test_funde_aus_dem_anderen_repo(tmp_path):
+    """Dort liegen nur die Funde dieses Laufs, das Protokoll kennt auch die älteren."""
+    hier, dort = (Pfade(pipeline=tmp_path / o, repo=tmp_path / o) for o in ("hier", "dort"))
+    seite = [s.Seite("https://x.example", "Schulwegplan")]
+    alt = [s.Fund("way/1", "Nordschule", 9.1, 48.1, "BW", "treffer", "2026-12-29", seite),
+           s.Fund("way/2", "Südschule", 9.1, 48.1, "BY", "nichts", "2026-12-29")]
+    for pfade in (hier, dort):
+        s.schreibe(pfade, alt)
+    (dort.suche / "schulen/BW.json").unlink()
+    s.schreibe(dort, [s.Fund("way/2", "Südschule", 9.1, 48.1, "BY", "treffer", "2026-12-30",
+                             seite)], ergaenze=True)
+    assert s.aus_lauf(hier, dort.suche / "schulen") == 1
+    assert [f["osm"] for f in s.lies_funde(hier)] == ["way/1", "way/2"]
+    assert s.lies_protokoll(hier)["way/2"]["gesucht"] == "2026-12-30"
+
+
 def test_alte_funde_ohne_brauchbare_seite_fallen_heraus(tmp_path):
     pfade = Pfade(pipeline=tmp_path, repo=tmp_path)
     s.schreibe(pfade, [s.Fund("way/1", "Nordschule", 9.1, 48.1, "BW", "treffer", "2026-12-29", [

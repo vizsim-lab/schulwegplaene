@@ -76,6 +76,20 @@ Suchen heben frühere Funde auf, die übrigen Läufe ersetzen ihren Branch: erst
 starten. In die Karte kommt nichts von allein, übernehmen und durchsehen muss ein Mensch. In öffentlichen
 Repos schaltet GitHub Zeitpläne ab, wenn sich dort 60 Tage nichts tut.
 
+**Ohne Minuten zu verbrauchen:** „Schulseiten durchsuchen“ lässt sich von Hand auch im öffentlichen Repo
+starten, dort sind Läufe kostenlos. Die Funde hat dann noch niemand auf Namen durchgesehen, darum landen sie
+nicht auf einem Branch, sondern verschlüsselt im Artefakt `funde` des Laufs. Lesen kann sie nur, wer den
+Schlüssel zu `werkzeuge/funde.pem` hat. Wer ihn nicht hat, macht ein neues Paar und veröffentlicht das neue
+Zertifikat vor dem Lauf:
+
+```bash
+openssl req -x509 -newkey rsa:3072 -nodes -days 3650 -subj "/CN=schulwegplaene Funde" \
+  -keyout ~/funde.key -out werkzeuge/funde.pem      # der Schlüssel gehört nicht ins Repo
+gh run download <Lauf> -R vizsim-lab/schulwegplaene -n funde -D /tmp/lauf
+openssl cms -decrypt -inform DER -in /tmp/lauf/funde.cms -inkey ~/funde.key | tar xz -C /tmp/lauf
+uv run schulwegplaene schulen-ergaenzen /tmp/lauf/pipeline/suche/schulen    # aus pipeline/
+```
+
 Viele Webseiten antworten beim ersten Mal nicht. Dafür gibt es einen zweiten Versuch, der auch andere
 Schreibweisen der Adresse probiert: `unfertig` bei den Kommunen, `nochmal` bei den Schulen. `nochmal` bei
 den Kommunen geht zusätzlich alle ohne Treffer gründlicher durch.
