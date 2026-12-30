@@ -103,7 +103,7 @@ def _lade(url: str, ziel: Path) -> Path:
     raise AssertionError
 
 
-def _hole_ebenen(url: str) -> dict[str, list[Gebiet]]:
+def hole_ebenen(url: str) -> dict[str, list[Gebiet]]:
     with tempfile.TemporaryDirectory() as t:
         with zipfile.ZipFile(_lade(url, Path(t) / "vg250.zip")) as z:
             name = next(n for n in z.namelist() if n.lower().endswith(".gpkg"))
@@ -114,9 +114,9 @@ def _hole_ebenen(url: str) -> dict[str, list[Gebiet]]:
 def hole_grenzen() -> dict[str, list[Gebiet]]:
     """Gemeinden, Verwaltungsgemeinschaften und Kreise mit Grenzen und Einwohnerzahl. Was sich zum
     1. Januar geändert hat, steht ohne Einwohnerzahl da."""
-    leute = {g.ars: g.einwohner for ebene in _hole_ebenen(VG250_EW).values() for g in ebene}
+    leute = {g.ars: g.einwohner for ebene in hole_ebenen(VG250_EW).values() for g in ebene}
     return {e: [replace(g, einwohner=leute.get(g.ars, 0)) for g in gebiete]
-            for e, gebiete in _hole_ebenen(VG250).items()}
+            for e, gebiete in hole_ebenen(VG250).items()}
 
 
 def gemeinde_je_punkt(punkte: list[tuple[float, float]], gemeinden: list[Gebiet]

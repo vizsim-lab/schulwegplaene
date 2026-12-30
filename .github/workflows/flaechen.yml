@@ -1,0 +1,46 @@
+# Flächen holen: vereinfachte Grenzen der Gemeinden und Kreise vom BKG für die Ansicht „Abdeckung“
+# (pipeline/src/schulwegplaene/flaechen.py). Das Ergebnis liegt danach auf dem Branch daten/flaechen:
+#
+#   git checkout origin/daten/flaechen -- public/data/flaechen.json
+#
+# Nur von Hand, einmal im Jahr nach einem neuen Gebietsstand. Es sind amtliche Grenzen ohne Namen von
+# Personen, darum darf der Lauf auch im öffentlichen Repo auf einen Branch schreiben, dort kostet er nichts.
+name: Flächen holen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flaechen
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  flaechen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+          cache-dependency-glob: pipeline/uv.lock
+      - working-directory: pipeline
+        run: |
+          uv sync --locked
+          uv run schulwegplaene flaechen | tee -a "$GITHUB_STEP_SUMMARY"
+          gzip -k -c ../public/data/flaechen.json | wc -c
+      - name: Auf den Branch legen
+        run: |
+          git checkout -q --orphan ergebnis && git reset -q
+          git add -f public/data/flaechen.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Flächen der Gemeinden und Kreise ($(date -u +%F))"
+          git push --force origin HEAD:refs/heads/daten/flaechen
+          echo "Branch: \`daten/flaechen\`" >> "$GITHUB_STEP_SUMMARY"

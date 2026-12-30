@@ -70,7 +70,7 @@ def test_gebietsstand_vom_januar_einwohner_vom_dezember(gpkg, monkeypatch):
     db.commit()
     db.close()
     neu = {e: s.lies_ebene(gpkg, e) for e in s.EBENEN}
-    monkeypatch.setattr(s, "_hole_ebenen", lambda url: alt if url == s.VG250_EW else neu)
+    monkeypatch.setattr(s, "hole_ebenen", lambda url: alt if url == s.VG250_EW else neu)
     assert [(g.schluessel, g.einwohner) for g in s.hole_grenzen()["gem"]] == [
         ("08117001", 900), ("08117009", 0), ("08117999", 0)]
 

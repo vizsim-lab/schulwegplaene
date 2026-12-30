@@ -50,6 +50,15 @@ def stammdaten(nur_grenzen: Annotated[bool, typer.Option(
 
 
 @app.command()
+def flaechen() -> None:
+    """Vereinfachte Grenzen der Gemeinden und Kreise vom BKG -> public/data/flaechen.json."""
+    from schulwegplaene import flaechen as flaechen_
+
+    ziel = flaechen_.hole(Pfade())
+    typer.echo(f"{ziel.name}: {ziel.stat().st_size / 1000:.0f} kB")
+
+
+@app.command()
 def verorten(kommune: Annotated[list[str] | None, typer.Option(help="nur diese (Code)")] = None,
              ) -> None:
     """Schulen über OpenStreetMap verorten -> pipeline/lagen/."""
