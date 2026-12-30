@@ -390,7 +390,9 @@ def test_ohne_schule_bleibt_intern(tmp_path):
     """Webseiten ohne Land sind keiner Schule zugeordnet, der Ort aus dem Impressum ist Notiz."""
     ordner = tmp_path / "suche" / "schulen"
     ordner.mkdir(parents=True)
-    fund = {"osm": "web/a.de", "name": "A", "ort": "72135 Musterstadt", "seiten": []}
+    fund = {"osm": "web/a.de", "name": "A", "ort": "72135 Musterstadt", "seiten": [
+        {"url": STADT, "titel": "", "text": [], "links": [
+            {"text": "Vortrag.pdf | Beispiel (Büro) Plan", "url": STADT + "/vortrag.pdf"}]}]}
     for name in (".json", "BW.json"):
         (ordner / name).write_text(json.dumps([fund]), "utf-8")
     (ordner / "protokoll.csv").write_text(
@@ -399,7 +401,8 @@ def test_ohne_schule_bleibt_intern(tmp_path):
     assert suche.funde_oeffentlich(tmp_path / "suche", ziel) == 2
     assert not (ziel / "schulen" / ".json").exists()
     assert "partei" not in (ziel / "schulen" / "protokoll.csv").read_text("utf-8")
-    assert "ort" not in json.loads((ziel / "schulen" / "BW.json").read_text("utf-8"))[0]
+    fund = json.loads((ziel / "schulen" / "BW.json").read_text("utf-8"))[0]
+    assert "ort" not in fund and fund["seiten"][0]["links"][0]["text"] == "Vortrag.pdf"
 
 
 def test_protokoll_im_repo_nennt_keine_personen(tmp_path):

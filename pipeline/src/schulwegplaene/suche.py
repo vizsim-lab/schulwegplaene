@@ -789,10 +789,13 @@ def _ohne_personen(adressen: Iterable[str]) -> list[str]:
 
 def _oeffentlich(fund: dict) -> dict:
     """Ein Fund, wie er veröffentlicht wird: Seiten mit Titel und Links. Textauszüge bleiben intern,
-    dort stehen am ehesten noch Namen, die kein Filter kennt."""
-    seiten = [{"url": s["url"], "titel": s["titel"],
-               "links": [{"text": x["text"], "url": x["url"]} for x in s["links"]]}
-              for s in ohne_namen(fund["seiten"])]
+    dort stehen am ehesten noch Namen, die kein Filter kennt. Auch die Suche einer Webseite liefert
+    welche, sie stehen im Linktext hinter „ | “."""
+    kurz = [{"url": s["url"], "titel": s["titel"],
+             "links": [x | {"text": x["text"].split(" | ")[0]} for x in s["links"]]}
+            for s in fund["seiten"]]
+    seiten = [s | {"links": [{"text": x["text"], "url": x["url"]} for x in s["links"]]}
+              for s in ohne_namen(kurz)]
     return {k: v for k, v in fund.items() if k not in ("adressen", "notiz", "ort")
             } | {"seiten": seiten}
 
