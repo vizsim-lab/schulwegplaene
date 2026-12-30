@@ -1,0 +1,47 @@
+{
+ "ags": "05374048",
+ "name": "Wiehl",
+ "einwohner": 25213,
+ "webseite": "https://www.wiehl.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wiehl.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Bielstein",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Bielstein.pdf"
+    },
+    {
+     "text": "Schulwegplan Oberwiehl",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Oberwiehl.pdf"
+    },
+    {
+     "text": "Schulwegplan Drabenderhöhe",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Drabenderh%F6he.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wiehl.de/buerger/mobilitaet/sichere-schulwege/",
+   "titel": "Stadt Wiehl :: Sichere Schulwege durch schulisches Mobilitätsmanagement",
+   "links": [
+    {
+     "text": "Schulwegplan Bielstein",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Bielstein.pdf"
+    },
+    {
+     "text": "Schulwegplan Drabenderhöhe",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Drabenderh%F6he.pdf"
+    },
+    {
+     "text": "Schulwegplan Oberwiehl",
+     "url": "https://www.wiehl.de/dateien/2026/SWP%20Oberwiehl.pdf"
+    }
+   ]
+  }
+ ]
+}

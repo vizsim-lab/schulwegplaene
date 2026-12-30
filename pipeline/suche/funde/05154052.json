@@ -1,0 +1,33 @@
+{
+ "ags": "05154052",
+ "name": "Straelen",
+ "einwohner": 16454,
+ "webseite": "https://www.straelen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.straelen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.straelen.de/bildung-soziales/bildung/schulen/schulwegeplan-holt.pdf?cid=7tv"
+    },
+    {
+     "text": "",
+     "url": "https://www.straelen.de/bildung-soziales/bildung/schulen/schulwegeplan-herongen.pdf?cid=7ts"
+    },
+    {
+     "text": "",
+     "url": "https://www.straelen.de/bildung-soziales/bildung/schulen/schulwegeplan-straelen.pdf?cid=7ty"
+    },
+    {
+     "text": "",
+     "url": "https://www.straelen.de/bildung-soziales/bildung/schulen/schulwegsicherung.pdf?cid=7u1"
+    }
+   ]
+  }
+ ]
+}

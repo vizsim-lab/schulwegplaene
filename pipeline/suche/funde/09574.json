@@ -1,0 +1,49 @@
+{
+ "ags": "09574",
+ "name": "Landkreis Nürnberger Land",
+ "einwohner": 168282,
+ "webseite": "http://www.nuernberger-land.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.nuernberger-land.de/serviceleistungen/schulweg",
+   "titel": "Schulweg - Landkreis Nürnberger Land",
+   "links": [
+    {
+     "text": "Kostenfreiheit des Schulwegs",
+     "url": "https://www.nuernberger-land.de/serviceleistungen/schule-bildung-beruf/standard-titel"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nuernberger-land.de/serviceleistungen/schule-bildung-beruf/standard-titel",
+   "titel": "Kostenfreiheit des Schulwegs - Landkreis Nürnberger Land",
+   "links": [
+    {
+     "text": "Bestätigung des gewöhnlichen Aufenthaltsortes",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/serviceleistungen/SG_41/Erklaerung_zum_gewoehnlichen_Aufenthalt_fuer_den_Vollzug_des_Gesetzes_ueber_die_Kostenfreiheit_des_Schulweges.pdf"
+    },
+    {
+     "text": "Herunterladen",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/serviceleistungen/SG_41/Erklaerung_zum_gewoehnlichen_Aufenthalt_fuer_den_Vollzug_des_Gesetzes_ueber_die_Kostenfreiheit_des_Schulweges.pdf"
+    },
+    {
+     "text": "Schulwegbefoerderung.pdf (nuernberger-land.de)",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/weitere_Seiten/Datenschutz/A_4/41/Schulwegbefoerderung.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nuernberger-land.de/serviceleistungen/schule-bildung-beruf/schule/schulweg",
+   "titel": "Schulweg - Landkreis Nürnberger Land",
+   "links": [
+    {
+     "text": "Kostenfreiheit des Schulwegs",
+     "url": "https://www.nuernberger-land.de/serviceleistungen/schule-bildung-beruf/standard-titel"
+    }
+   ]
+  }
+ ]
+}

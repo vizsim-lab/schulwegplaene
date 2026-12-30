@@ -1,0 +1,21 @@
+{
+ "ags": "15089005",
+ "name": "Alsleben",
+ "einwohner": 2518,
+ "webseite": "https://www.alsleben-saale-online.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.alsleben-saale-online.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "als PDF",
+     "url": "https://www.alsleben-saale-online.de/images/content/rathaus_online/PDF/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

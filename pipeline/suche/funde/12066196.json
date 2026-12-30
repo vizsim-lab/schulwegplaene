@@ -1,0 +1,25 @@
+{
+ "ags": "12066196",
+ "name": "Lübbenau/Spreewald",
+ "einwohner": 15729,
+ "webseite": "https://www.luebbenau-spreewald.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.luebbenau-spreewald.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hinweise zur Schulwegsicherung 250904_Informationsschreiben",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/9548dce483809bc22c3ecbc5d1ecd1d542284/250904_Informationsschreiben.pdf"
+    },
+    {
+     "text": "hier A4_Schulweg_Klimaschutz_kurz",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/9548dce483809bc22c3ecbc5d1ecd1d542284/A4_Schulweg_Klimaschutz_kurz.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "ags": "01056050",
+ "name": "Wedel",
+ "einwohner": 34939,
+ "webseite": "https://www.wedel.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wedel.de/kultur-bildung/bildungseinrichtungen/schulen/moorwegschule",
+   "titel": "Stadt Wedel: Moorwegschule",
+   "links": [
+    {
+     "text": "Der Schulwegplan",
+     "url": "https://www.wedel.de/fileadmin/user_upload/media/pdf/Kultur_und-Bildung/Schulen/Schulbezirke_Moorweg_Schule_detailplan_juni2023.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wedel.de/kultur-bildung/bildungseinrichtungen/schulen/altstadt-schule",
+   "titel": "Stadt Wedel: Altstadt-Schule",
+   "links": [
+    {
+     "text": "Der Schulwegplan",
+     "url": "https://www.wedel.de/fileadmin/user_upload/media/pdf/Kultur_und-Bildung/Schulen/Schulbezirke_Altstadt_Schule_Wedel_detailplan_juni2023.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wedel.de/newsletter/ausfall-ampelanlage-auf-schulweg-kreuzung",
+   "titel": "Stadt Wedel: Ausfall Ampelanlage auf Schulweg-Kreuzung",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.wedel.de/stadt-wedel/newsdetail/ausfall-ampelanlage-auf-schulweg-kreuzung"
+    },
+    {
+     "text": "Den ganzen Artikel lesen",
+     "url": "https://www.wedel.de/stadt-wedel/newsdetail/ausfall-ampelanlage-auf-schulweg-kreuzung"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wedel.de/rathaus-politik/newsdetail/ausfall-ampelanlage-auf-schulweg-kreuzung",
+   "titel": "Stadt Wedel: Ausfall Ampelanlage auf Schulweg-Kreuzung",
+   "links": []
+  }
+ ]
+}

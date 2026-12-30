@@ -1,0 +1,21 @@
+{
+ "ags": "08118071",
+ "name": "Tamm",
+ "einwohner": 12245,
+ "webseite": "http://www.tamm.org/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.tamm.org/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier Leitet Herunterladen der Datei ein",
+     "url": "https://www.tamm.org/fileadmin/Dateien/Dateien/Schulen/Schulwegplan_2024-2025_mit_Symbol_UEberwegen.pdf"
+    }
+   ]
+  }
+ ]
+}

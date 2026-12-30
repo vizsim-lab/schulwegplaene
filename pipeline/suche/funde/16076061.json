@@ -1,0 +1,21 @@
+{
+ "ags": "16076061",
+ "name": "Ronneburg",
+ "einwohner": 4918,
+ "webseite": "https://ronneburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://ronneburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg – Broschüre",
+     "url": "https://ronneburg.de/wp-content/uploads/2015/04/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

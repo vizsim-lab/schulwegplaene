@@ -1,0 +1,26 @@
+{
+ "ags": "033585403",
+ "name": "Samtgemeinde Schwarmstedt",
+ "einwohner": 13130,
+ "webseite": "http://www.schwarmstedt.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.schwarmstedt.de/medien/bilder/sicherer_schulweg_logo.gif?20260702073738",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.schwarmstedt.de/joomla/index.php/buerger/oeffentliche-einrichtungen/schulen-sg?id=47",
+   "titel": "",
+   "links": [
+    {
+     "text": "sicheren Schulweg in Schwarmstedt",
+     "url": "https://www.schwarmstedt.de/joomla/index.php/buerger/oeffentliche-einrichtungen/schulen-sg?id=47"
+    }
+   ]
+  }
+ ]
+}

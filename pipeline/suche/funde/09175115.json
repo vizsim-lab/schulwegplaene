@@ -1,0 +1,71 @@
+{
+ "ags": "09175115",
+ "name": "Ebersberg",
+ "einwohner": 12340,
+ "webseite": "https://www.ebersberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ebersberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg Initiates file download",
+     "url": "https://www.ebersberg.de/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ebersberg.de/energie-klima-umwelt/umweltstation",
+   "titel": "Ebersberg: Umweltstation & Museum",
+   "links": [
+    {
+     "text": "Sicherer Schulweg",
+     "url": "https://www.ebersberg.de/energie-klima-umwelt/umweltstation"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3956&cHash=d31b81145197c9a151c846df475d1e46",
+   "titel": "Ebersberg: Index",
+   "links": [
+    {
+     "text": "Schulweg",
+     "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3956&cHash=d31b81145197c9a151c846df475d1e46"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3989&cHash=2071bf515c1e9c1d483e17fba8d51fbc",
+   "titel": "Ebersberg: Index",
+   "links": [
+    {
+     "text": "Schulwegdienste",
+     "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3989&cHash=2071bf515c1e9c1d483e17fba8d51fbc"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3980&cHash=e5282ca94bd75493fe5f5dcaba3abee5",
+   "titel": "Ebersberg: Index",
+   "links": [
+    {
+     "text": "Schulweghelfer",
+     "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3980&cHash=e5282ca94bd75493fe5f5dcaba3abee5"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3998&cHash=12f66a084c65e65b2fd1f9fdc395b608",
+   "titel": "Ebersberg: Index",
+   "links": [
+    {
+     "text": "Schulwegsicherheit",
+     "url": "https://www.ebersberg.de/index?tx_ebersberg23_azkeyword%5Bkeyword%5D=3998&cHash=12f66a084c65e65b2fd1f9fdc395b608"
+    }
+   ]
+  }
+ ]
+}

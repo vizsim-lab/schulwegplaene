@@ -1,0 +1,33 @@
+{
+ "ags": "08327025",
+ "name": "Immendingen",
+ "einwohner": 6635,
+ "webseite": "http://www.immendingen.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.immendingen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.immendingen.de/site/Immendingen-2020/get/documents_E-748137405/immendingen/Immendingen_Datenquellen/MItteilungsblatt%20KW%2037%20-%202024.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.immendingen.de/site/Immendingen-2020/get/documents_E671902506/immendingen/Immendingen_Datenquellen/Mitteilungsblatt/Mitteilungsblatt_KW38-2023.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.immendingen.de/site/Immendingen-2020/get/documents_E-2147322902/immendingen/Immendingen_Datenquellen/Mitteilungsblatt/Mitteilungsblatt_KW36-2023.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.immendingen.de/site/Immendingen-2020/get/documents_E869968443/immendingen/Immendingen_Datenquellen/Mitteilungsblatt/MItteilungsblatt%20KW%2037%20-%202024.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "ags": "03361",
+ "name": "Landkreis Verden",
+ "einwohner": 138895,
+ "webseite": "https://www.landkreis-verden.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-verden.de/formulare/fs.php?id=20600-900010094-20600",
+   "titel": "",
+   "links": [
+    {
+     "text": "Antrag auf Erstattung von Fahrtkosten für den Schulweg mit öffentlichem Linienverkehr",
+     "url": "https://www.landkreis-verden.de/formulare/fs.php?id=20600-900010094-20600"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-verden.de/formulare/fs.php?id=20600-900010095-20600",
+   "titel": "",
+   "links": [
+    {
+     "text": "Antrag auf Erstattung von Fahrtkosten für den Schulweg mit eigenem Kraftfahrzeug",
+     "url": "https://www.landkreis-verden.de/formulare/fs.php?id=20600-900010095-20600"
+    }
+   ]
+  }
+ ]
+}

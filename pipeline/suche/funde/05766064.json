@@ -1,0 +1,81 @@
+{
+ "ags": "05766064",
+ "name": "Schlangen",
+ "einwohner": 9249,
+ "webseite": "https://www.gemeinde-schlangen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.zu-fuss-zur-schule.de/",
+   "titel": "Zu Fuß zur Schule und zum Kindergarten - Jetzt mitmachen!",
+   "links": [
+    {
+     "text": "Jetzt Aktion einreichen",
+     "url": "https://www.zu-fuss-zur-schule.de/jetzt-aktion-einreichen/"
+    },
+    {
+     "text": "Jetzt mitmachen",
+     "url": "https://www.zu-fuss-zur-schule.de/jetzt-aktion-einreichen/"
+    },
+    {
+     "text": "Über die Aktionstage",
+     "url": "https://www.zu-fuss-zur-schule.de/die-aktionstage/"
+    },
+    {
+     "text": "mehr erfahren",
+     "url": "https://www.zu-fuss-zur-schule.de/die-aktionstage/"
+    },
+    {
+     "text": "Materialien entdecken Externer Link zur Materialbestellung",
+     "url": "https://shop.vcd.org/zu-Fuss-zur-Schule/"
+    },
+    {
+     "text": "mehr erfahren",
+     "url": "https://www.zu-fuss-zur-schule.de/ueber-uns/"
+    },
+    {
+     "text": "mehr erfahren",
+     "url": "https://www.zu-fuss-zur-schule.de/die-aktionstage/aktionsideen/"
+    },
+    {
+     "text": "mehr erfahren",
+     "url": "https://www.zu-fuss-zur-schule.de/die-aktionstage/wettbewerb/"
+    }
+   ]
+  },
+  {
+   "url": "http://www.gemeinde-schlangen.de/gemeinde/leben-in-schlangen/umwelt/schulstrasse.php",
+   "titel": "Verkehrsversuch Schulstraße – Gemeinde Schlangen",
+   "links": [
+    {
+     "text": "Elterntaxi: Besser nicht mit dem Auto zur Schule - Informationen vom ADAC Öffnet eine externe Webseite",
+     "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/elterntaxi-hol-bringzonen/"
+    },
+    {
+     "text": "Aktionstage \"Zu Fuß zur Schule\" Öffnet eine externe Webseite",
+     "url": "https://www.zu-fuss-zur-schule.de/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/elterntaxi-hol-bringzonen/",
+   "titel": "Elterntaxi: Besser nicht mit dem Auto zur Schule",
+   "links": [
+    {
+     "text": "sicherste Schulweg",
+     "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/kinder-als-fussgaenger/"
+    },
+    {
+     "text": "Schulbus",
+     "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/kinder-als-mitfahrer-im-bus/"
+    },
+    {
+     "text": "PDF downloaden",
+     "url": "https://assets.adac.de/image/upload/v1690974223/ADAC-Regionalclubs/NRW/PDFs/Verkehr%20und%20Sicherheit/Flyer_ADAC_Aktivit%C3%A4ten_Schulwegsicherheit_beeoka.pdf"
+    }
+   ]
+  }
+ ]
+}

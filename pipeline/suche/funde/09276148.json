@@ -1,0 +1,89 @@
+{
+ "ags": "09276148",
+ "name": "Zwiesel",
+ "einwohner": 9078,
+ "webseite": "http://www.zwiesel.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.zwiesel.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.zwiesel.de/media/user_upload/Schulwegplan_2005.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.zwiesel.de/fileadmin/_migrated/content_uploads/Schulwegplan_2005.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.zwiesel.de/media/user_upload/der_sichere_Schulweg.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.zwiesel.de/fileadmin/_migrated/content_uploads/der_sichere_Schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/schulwegeplan.html",
+   "titel": "Schulwegeplan",
+   "links": [
+    {
+     "text": "Hilfe Hilfe",
+     "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/datenschutzerklaerung.html"
+    },
+    {
+     "text": "Datenschutz {f:translate(key:'cookie.consent.privacy_policy')",
+     "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/datenschutzerklaerung.html"
+    },
+    {
+     "text": "Impressum Impressum",
+     "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/impressum.html"
+    },
+    {
+     "text": "Grundschule Zwiesel Grundschule Zwiesel",
+     "url": "https://grundschule.zwiesel.de/"
+    },
+    {
+     "text": "Aktuelles",
+     "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/aktuelles.html"
+    },
+    {
+     "text": "Bildergalerie",
+     "url": "https://grundschule.zwiesel.de/grundschule-zwiesel/unsere-schule/bildergalerie.html"
+    },
+    {
+     "text": "www.zufusszurschule.de",
+     "url": "http://www.zufusszurschule.de"
+    },
+    {
+     "text": "Schulwegplan.jpg Typ: jpg",
+     "url": "https://grundschule.zwiesel.de/media/user_upload/Schulwegplan.jpg"
+    },
+    {
+     "text": "der_sichere_Schulweg.pdf Typ: pdf",
+     "url": "https://grundschule.zwiesel.de/media/user_upload/der_sichere_Schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.zwiesel.de/stadt-und-buerger/leben-arbeiten-wohnen/schulen-schulweg-bildung.html",
+   "titel": "Schule, Schulweg & Bildung",
+   "links": [
+    {
+     "text": "Schulwegplan_2005.pdf Größe: 944 KB Typ: pdf",
+     "url": "https://www.zwiesel.de/fileadmin/_migrated/content_uploads/Schulwegplan_2005.pdf"
+    },
+    {
+     "text": "der_sichere_Schulweg.pdf Größe: 5 MB Typ: pdf",
+     "url": "https://www.zwiesel.de/fileadmin/_migrated/content_uploads/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

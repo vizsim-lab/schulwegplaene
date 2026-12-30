@@ -1,0 +1,47 @@
+{
+ "ags": "08225075",
+ "name": "Osterburken",
+ "einwohner": 6572,
+ "webseite": "http://www.osterburken.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.osterburken.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.osterburken.de/fileadmin/Dateien/Bilder/Schulen/Schulwegplan/SchulwegplaeneOsterburken.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.osterburken.de/leben-wohnen/schulen-bildung/schulwegplan",
+   "titel": "Schulwegplan: Stadt Osterburken",
+   "links": [
+    {
+     "text": "Zur Suche",
+     "url": "https://www.osterburken.de/index.php?id=16"
+    },
+    {
+     "text": "Schulen & Bildung Schulen & Bildung",
+     "url": "https://www.osterburken.de/leben-wohnen/schulen-bildung/gemeinschaftsschule"
+    },
+    {
+     "text": "",
+     "url": "https://www.osterburken.de/fileadmin/Dateien/Bilder/Schulen/Schulwegplan/SchulwegplaeneOsterburken.pdf"
+    },
+    {
+     "text": "hier",
+     "url": "https://umap.openstreetmap.de/de/map/schulwege-osterburken_60732"
+    },
+    {
+     "text": "https://umap.openstreetmap.de/de/map/schulwege-osterburken_60732",
+     "url": "https://umap.openstreetmap.de/de/map/schulwege-osterburken_60732"
+    }
+   ]
+  }
+ ]
+}

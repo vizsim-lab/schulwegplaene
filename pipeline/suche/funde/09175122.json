@@ -1,0 +1,31 @@
+{
+ "ags": "09175122",
+ "name": "Grafing bei München",
+ "einwohner": 13930,
+ "webseite": "https://www.grafing.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.grundschule-grafing.de/info-abc/schulweg",
+   "titel": "Schulweg - Info-ABC - Grundschule Grafing",
+   "links": [
+    {
+     "text": "(1,92 MB) Schulwegplan Schulwegplan öffnen",
+     "url": "https://www.grundschule-grafing.de/_Resources/Persistent/4/f/9/3/4f93f26a88759cad9bb4d1e711f0231794c43086/Schulwegplan.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.grafing.de/rathaus-service/aktuelles/archiv/2025/aenderung-des-schulweges",
+   "titel": "Änderung des Schulweges  - 2025 - Archiv - Aktuelles - Rathaus & Service - Stadt Grafing",
+   "links": []
+  },
+  {
+   "url": "https://www.grafing.de/rathaus-service/aktuelles/archiv/2024/umleitung-bahnhofsplatz-umleitungsplan-fuer-den-schulweg-zur-grund-und-mittelschule-sowie-zur-johann-comenius-schule",
+   "titel": "UMLEITUNG BAHNHOFSPLATZ -  UMLEITUNGSPLAN FÜR DEN SCHULWEG ZUR GRUND- UND MITTELSCHULE SOWIE ZUR JOHANN-COMENIUS-SCHULE - 2024 - Archiv - Aktuelles - Rathaus & Service - Stadt Grafing",
+   "links": []
+  }
+ ]
+}

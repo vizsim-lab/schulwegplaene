@@ -1,0 +1,39 @@
+{
+ "ags": "010535323",
+ "name": "Amt Hohe Elbgeest",
+ "einwohner": 0,
+ "webseite": "http://www.amt-hohe-elbgeest.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.amt-hohe-elbgeest.de/Aktuelles/Sicherheit-auf-dem-Schulweg.php?object=tx,2610.28937.1",
+   "titel": "Aktuelles / Amt Hohe Elbgeest",
+   "links": []
+  },
+  {
+   "url": "https://www.amt-hohe-elbgeest.de/Aktuelles/Vollsperrung-vom-03-14-11-Schulweg-zwischen-Hausnummer-8-und-KiTa.php?ModID=255&FID=2610.62709.1",
+   "titel": "Vollsperrung vom 03 - 14.11.: Schulweg zwischen Hausnummer 8 und KiTa / Amt Hohe Elbgeest",
+   "links": [
+    {
+     "text": "VZ-Plan Schulweg 03.11.2025 »",
+     "url": "https://www.amt-hohe-elbgeest.de/media/custom/2610_5167_1.PDF?1760525325"
+    },
+    {
+     "text": "Schulweg Escheburg Baufeldbereich »",
+     "url": "https://www.amt-hohe-elbgeest.de/media/custom/2610_5166_1.PDF?1760525262"
+    },
+    {
+     "text": "Lageplan Schulweg »",
+     "url": "https://www.amt-hohe-elbgeest.de/media/custom/2610_5165_1.PDF?1760525220"
+    }
+   ]
+  },
+  {
+   "url": "https://www.amt-hohe-elbgeest.de/Aktuelles/Vollsperrung-Schulweg-zwischen-Hausnummer-8-und-KiTa-verl%C3%A4ngert-bis-17-11-2025-07-30-Uhr.php?ModID=255&FID=2610.63033.1",
+   "titel": "Vollsperrung Schulweg zwischen Hausnummer 8 und KiTa verlängert bis 17.11.2025, 07:30 Uhr / Amt Hohe Elbgeest",
+   "links": []
+  }
+ ]
+}

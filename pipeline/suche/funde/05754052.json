@@ -1,0 +1,21 @@
+{
+ "ags": "05754052",
+ "name": "Werther",
+ "einwohner": 11001,
+ "webseite": "https://www.stadt-werther.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.stadt-werther.de/leben/klimaschutz-energie/werther-laeuft",
+   "titel": "Werther läuft - Stadt Werther",
+   "links": []
+  },
+  {
+   "url": "https://www.stadt-werther.de/leben/bildung-soziales/schulen/gemeinschaftsgrundschule-werther-langenheide",
+   "titel": "Gemeinschaftsgrundschule Werther-Langenheide - Stadt Werther",
+   "links": []
+  }
+ ]
+}

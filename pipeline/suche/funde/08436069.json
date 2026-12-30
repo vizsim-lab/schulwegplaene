@@ -1,0 +1,39 @@
+{
+ "ags": "08436069",
+ "name": "Schlier",
+ "einwohner": 4049,
+ "webseite": "http://www.schlier.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.schlier.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Schlier PDF-Dokument4,49 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.schlier.de/fileadmin/Dateien/Webseite/Dateien/Formulare_Rathaus/Schule/Schulwegplan_Schlier_10.2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Unterankenreute PDF-Dokument4,69 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.schlier.de/fileadmin/Dateien/Webseite/Dateien/Formulare_Rathaus/Schule/Schulwegplan_Unterankenreute_01.2023.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schlier.de/familie-soziales/schulen/sicherer-schulweg",
+   "titel": "Sicherer Schulweg: Gemeinde Schlier",
+   "links": [
+    {
+     "text": "Schulwegplan Schlier PDF-Dokument4,49 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.schlier.de/fileadmin/Dateien/Webseite/Dateien/Formulare_Rathaus/Schule/Schulwegplan_Schlier_10.2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Unterankenreute PDF-Dokument4,69 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.schlier.de/fileadmin/Dateien/Webseite/Dateien/Formulare_Rathaus/Schule/Schulwegplan_Unterankenreute_01.2023.pdf"
+    }
+   ]
+  }
+ ]
+}

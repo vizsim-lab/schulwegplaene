@@ -1,0 +1,58 @@
+{
+ "ags": "09184147",
+ "name": "Unterföhring",
+ "einwohner": 11729,
+ "webseite": "https://www.unterfoehring.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.unterfoehring.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier Schulwegplan 2026/2027 (PDF)",
+     "url": "https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/Schulwegplan_2026_2027.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.unterfoehring.de/aktuelles/schulweg-anleitung.html",
+   "titel": "Kostenfreiheit des Schulweges - Gemeinde Unterföhring",
+   "links": [
+    {
+     "text": "Elternbrief Elternbrief",
+     "url": "https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/202606_Elternbrief_Schulweg-Anleitung_Chipkarten.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.unterfoehring.de/aktuelles/schulwegplan-2026-2027.html",
+   "titel": "Sicherer Schulstart in Unterföhring - Gemeinde Unterföhring",
+   "links": [
+    {
+     "text": "Schulwegplan Schulwegplan 2026/2027 (PDF)",
+     "url": "https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/Schulwegplan_2026_2027.pdf"
+    },
+    {
+     "text": "Schulwegplan 2026/2027",
+     "url": "https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/Schulwegplan_2026_2027.pdf"
+    },
+    {
+     "text": "hier Schulwegplan 2026/2027 (PDF)",
+     "url": "https://www.unterfoehring.de/files/content/rathaus-buergerservice/news/schule/Schulwegplan_2026_2027.pdf"
+    },
+    {
+     "text": "Schulweghelfende gesucht Schulweghelfende gesucht",
+     "url": "https://www.unterfoehring.de/aktuelles/neue-schulwege-fuer-unsere-grundschueler-an-der-bahnhofstrasse.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.unterfoehring.de/aktuelles/neue-schulwege-fuer-unsere-grundschueler-an-der-bahnhofstrasse.html",
+   "titel": "Schulweghelfer gesucht - Gemeinde Unterföhring",
+   "links": []
+  }
+ ]
+}

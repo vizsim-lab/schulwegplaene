@@ -1,0 +1,21 @@
+{
+ "ags": "09761000",
+ "name": "Augsburg",
+ "einwohner": 301786,
+ "webseite": "https://www.augsburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.verkehrswacht.de/schulwegtraining/",
+   "titel": "Schulwegtraining – Deutsche Verkehrswacht",
+   "links": [
+    {
+     "text": "Schulweg",
+     "url": "https://www.verkehrswacht.de/category/themen/schulweg/"
+    }
+   ]
+  }
+ ]
+}

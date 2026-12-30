@@ -1,0 +1,35 @@
+{
+ "ags": "06436003",
+ "name": "Eschborn",
+ "einwohner": 22478,
+ "webseite": "https://www.eschborn.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eschborn.de/rathaus/verwaltung/service-a-bis-z/dienstleistung?tx_civserv2_detailservice%5Baction%5D=show&tx_civserv2_detailservice%5Bcontroller%5D=Service&tx_civserv2_detailservice%5Bservice%5D=329&cHash=d7416c1269cee95480c9c2017a071dc0",
+   "titel": "www.eschborn.de: Dienstleistung",
+   "links": [
+    {
+     "text": "Eschborn Schulwegplan Eschborn",
+     "url": "https://www.eschborn.de/fileadmin/eschborn/Bilder/Leben-in-Eschborn/Schulen_und_Bildung/Schulwegeplan_Eschborn_2021.pdf"
+    },
+    {
+     "text": "Niederhöchstadt",
+     "url": "https://www.eschborn.de/fileadmin/eschborn/Bilder/Leben-in-Eschborn/Schulen_und_Bildung/Schulwegeplan_Niederhoechstadt_2021.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.eschborn.de/aktuelles/detail/News/mehr-sicherheit-auf-dem-schulweg",
+   "titel": "www.eschborn.de: Mehr Sicherheit auf dem Schulweg",
+   "links": []
+  },
+  {
+   "url": "https://www.eschborn.de/aktuelles/detail/News/schulweg-soll-dauerhaft-sicherer-werden",
+   "titel": "www.eschborn.de: Schulweg soll dauerhaft sicherer werden",
+   "links": []
+  }
+ ]
+}

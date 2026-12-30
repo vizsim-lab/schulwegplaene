@@ -1,0 +1,21 @@
+{
+ "ags": "08317075",
+ "name": "Meißenheim",
+ "einwohner": 4177,
+ "webseite": "http://www.meissenheim.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.meissenheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan",
+     "url": "https://meissenheim.de/wp-content/uploads/Schulwegeplan-Meissenheim.pdf"
+    }
+   ]
+  }
+ ]
+}

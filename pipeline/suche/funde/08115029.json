@@ -1,0 +1,31 @@
+{
+ "ags": "08115029",
+ "name": "Magstadt",
+ "einwohner": 9427,
+ "webseite": "https://www.magstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.magstadt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hinweis - Schulwegeplan",
+     "url": "https://www.magstadt.de/fileadmin/Dateien/Cross7/Startseite/Leben/Bildung_%26_Betreuung/Schule/Hinweis-Schulwegeplan-2024.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://umap.openstreetmap.de/de/map/schulwegeplan-magstadt_99214?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true&datalayers=0f0dea66-9e01-4f99-808e-4d4d0dcc3c4d",
+   "titel": "Schulwegeplan Magstadt - uMap - Online map creator",
+   "links": []
+  },
+  {
+   "url": "https://umap.openstreetmap.de/de/map/schulwegeplan-magstadt_99214?scaleControl=false&miniMap=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true&datalayers=58a89fd3-5f3e-41cf-8432-a9e0d8974686",
+   "titel": "Schulwegeplan Magstadt - uMap - Online map creator",
+   "links": []
+  }
+ ]
+}

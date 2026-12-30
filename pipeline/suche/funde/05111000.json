@@ -1,0 +1,21 @@
+{
+ "ags": "05111000",
+ "name": "Düsseldorf",
+ "einwohner": 619444,
+ "webseite": "https://www.duesseldorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.duesseldorf.de/schulen/uebersicht-nach-themen-von-a-z/schulweg",
+   "titel": "Schulweg - Landeshauptstadt Düsseldorf",
+   "links": [
+    {
+     "text": "Schulwegpläne Schulwegpläne",
+     "url": "https://www.duesseldorf.de/verkehrsmanagement/verkehrssicherheit/"
+    }
+   ]
+  }
+ ]
+}

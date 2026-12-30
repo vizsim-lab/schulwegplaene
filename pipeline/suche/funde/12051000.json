@@ -1,0 +1,29 @@
+{
+ "ags": "12051000",
+ "name": "Brandenburg an der Havel",
+ "einwohner": 73945,
+ "webseite": "https://www.stadt-brandenburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-brandenburg.de/leben/verkehrssicherheit/schulwegsicherheit",
+   "titel": "Sichere Schulwege in Brandenburg - Stadt Brandenburg an der Havel",
+   "links": [
+    {
+     "text": "Schulwegplan der Georg-Klingenberg-Schule",
+     "url": "https://umap.openstreetmap.de/de/map/schulwegplan-der-georg-klingenberg-schule_121137"
+    },
+    {
+     "text": "Schulwegpass",
+     "url": "https://www.stadt-brandenburg.de/fileadmin/pdf/36/Verkehrssicherheit/Schulwegpass.pdf"
+    },
+    {
+     "text": "Checkliste",
+     "url": "https://www.stadt-brandenburg.de/fileadmin/pdf/36/Verkehrssicherheit/Checkliste_Schulwegpass.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "09774198",
+ "name": "Ziemetshausen",
+ "einwohner": 3177,
+ "webseite": "http://www.ziemetshausen.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ziemetshausen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Broschüre: Der sichere Schulweg Broschüre: Der sichere Schulweg",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/broschuere_der_sichere_schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

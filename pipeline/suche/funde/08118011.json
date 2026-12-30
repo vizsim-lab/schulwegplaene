@@ -1,0 +1,56 @@
+{
+ "ags": "08118011",
+ "name": "Ditzingen",
+ "einwohner": 22551,
+ "webseite": "https://www.ditzingen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ditzingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Ditzingen Öffnet die PDF-Datei Schulwegplan Ditzingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/Schulwegplan_Ditzingen_.pdf"
+    },
+    {
+     "text": "Schulwegplan Heimerdingen Öffnet die PDF-Datei Schulwegplan Heimerdingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/SchulwegeplanHeim08_2025.pdf"
+    },
+    {
+     "text": "Schulwegplan Hirschlanden und Schöckingen Öffnet die PDF-Datei Schulwegplan Hirschlanden und Schöckingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/SchulwegeplanHila-Schock_08_2025.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schulwegtrainer.de/",
+   "titel": "Schulwegtrainer",
+   "links": []
+  },
+  {
+   "url": "https://www.ditzingen.de/leben-wohnen/familien/sicherer-schulweg-1",
+   "titel": "Sicherer Schulweg - Ditzingen",
+   "links": [
+    {
+     "text": "Schulwegplan Ditzingen Öffnet die PDF-Datei Schulwegplan Ditzingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/Schulwegplan_Ditzingen_.pdf"
+    },
+    {
+     "text": "Schulwegplan Heimerdingen Öffnet die PDF-Datei Schulwegplan Heimerdingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/SchulwegeplanHeim08_2025.pdf"
+    },
+    {
+     "text": "Schulwegplan Hirschlanden und Schöckingen Öffnet die PDF-Datei Schulwegplan Hirschlanden und Schöckingen in einem neuen Fenster",
+     "url": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Wohnen/Familien/Sicherer_Schulweg/SchulwegeplanHila-Schock_08_2025.pdf"
+    },
+    {
+     "text": "https://www.schulwegtrainer.de Öffnet externen Link in einem neuen Fenster",
+     "url": "https://www.schulwegtrainer.de"
+    }
+   ]
+  }
+ ]
+}

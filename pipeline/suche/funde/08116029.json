@@ -1,0 +1,21 @@
+{
+ "ags": "08116029",
+ "name": "Holzmaden",
+ "einwohner": 2249,
+ "webseite": "http://www.holzmaden.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.holzmaden.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan (PDF-Dokument, 2,10 MB, 03.06.2024) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.holzmaden.de/fileadmin/Dateien/Website/Dateien/Ortsplan/Schulwegplan_A3.pdf"
+    }
+   ]
+  }
+ ]
+}

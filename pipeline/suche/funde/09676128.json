@@ -1,0 +1,31 @@
+{
+ "ags": "09676128",
+ "name": "Hausen",
+ "einwohner": 1836,
+ "webseite": "http://www.hausen-spessart.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.hausen-spessart.de/hausen/aktuelles/schulweghelfer-gesucht/",
+   "titel": "Schulweghelfer gesucht | Gemeinde Hausen",
+   "links": []
+  },
+  {
+   "url": "https://www.hausen-spessart.de/hausen/aktuelles/schulweg-bauabschnitt-ii/",
+   "titel": "Schulweg Bauabschnitt II | Gemeinde Hausen",
+   "links": []
+  },
+  {
+   "url": "https://www.hausen-spessart.de/hausen/aktuelles/bekanntmachung-des-zeitpunkts-der-unanfechtbarkeit-des-beschlusses-zur-vereinfachten-umlegung-schulweg-bauabschnitt-ii/",
+   "titel": "Bekanntmachung des Zeitpunkts der Unanfechtbarkeit des Beschlusses zur vereinfachten Umlegung „Schulweg Bauabschnitt II“ | Gemeinde Hausen",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.hausen-spessart.de/media/82783/bekanntmachung_unanfechtbarkeit.pdf"
+    }
+   ]
+  }
+ ]
+}

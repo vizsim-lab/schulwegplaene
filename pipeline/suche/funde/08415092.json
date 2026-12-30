@@ -1,0 +1,29 @@
+{
+ "ags": "08415092",
+ "name": "Lichtenstein",
+ "einwohner": 9158,
+ "webseite": "http://www.gemeinde-lichtenstein.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.gemeinde-lichtenstein.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der Schulwegeplan PDF-Dokument86,64 KB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.gemeinde-lichtenstein.de/fileadmin/Dateien/Website_Buerger/Dateien/Schule/Schulwegeplan.pdf"
+    },
+    {
+     "text": "Sichere Schulwege - Karte zum Herunterladen PDF-Dokument4,19 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.gemeinde-lichtenstein.de/fileadmin/Dateien/Website_Buerger/Dateien/Schule/Sichere_Schulwege.pdf"
+    },
+    {
+     "text": "Sichere Schulwege zur Lichtensteinhalle - Karte zum Herunterladen PDF-Dokument1,01 MB Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.gemeinde-lichtenstein.de/fileadmin/Dateien/Website_Buerger/Dateien/Schule/Schulwege_zur_Lichtensteinhalle.pdf"
+    }
+   ]
+  }
+ ]
+}

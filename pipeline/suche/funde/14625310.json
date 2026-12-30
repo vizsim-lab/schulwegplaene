@@ -1,0 +1,26 @@
+{
+ "ags": "14625310",
+ "name": "Lauta",
+ "einwohner": 7681,
+ "webseite": "https://www.lauta.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.lauta.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg - Informationen und Tipps für Eltern",
+     "url": "https://www.lauta.de/files/inhalte/pdf/Sonstiges-dauerhaft/Der%20sichere%20Schulweg%20-%20Tipps%20und%20Informationen%20fuer%20Eltern.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

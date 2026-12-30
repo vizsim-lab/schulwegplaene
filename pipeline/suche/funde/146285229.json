@@ -1,0 +1,21 @@
+{
+ "ags": "146285229",
+ "name": "Verwaltungsgemeinschaft Pirna",
+ "einwohner": 42012,
+ "webseite": "http://www.pirna.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://gis.pirna.de/portalserver/index.html",
+   "titel": "GajaMatrix GeoPortal",
+   "links": [
+    {
+     "text": "Schulwegeplan",
+     "url": "http://gis.pirna.de/portalserver/index.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "ags": "06436001",
+ "name": "Bad Soden am Taunus",
+ "einwohner": 23096,
+ "webseite": "https://www.bad-soden.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bad-soden.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.bad-soden.de/pdfs/flyer-broschueren/badsoden-schulwegeplan.pdf?cid=wk8"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bad-soden.de/stadt/kinder-senioren/kinder/schulen/schulwegeplan/",
+   "titel": "Schulwegeplan | Bad Soden am Taunus",
+   "links": [
+    {
+     "text": "Download Schulwegeplan Springe zu PDF-Datei „BadSoden_Schulwegeplan.pdf“",
+     "url": "https://www.bad-soden.de/pdfs/flyer-broschueren/badsoden-schulwegeplan.pdf?cid=wk8"
+    }
+   ]
+  }
+ ]
+}

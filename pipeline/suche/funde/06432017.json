@@ -1,0 +1,31 @@
+{
+ "ags": "06432017",
+ "name": "Otzberg",
+ "einwohner": 6291,
+ "webseite": "https://www.otzberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.otzberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Informationen über den sicheren Schulweg Springe zu PDF-Datei „Der_sichere_Schulweg.pdf“",
+     "url": "https://www.otzberg.de/dokumente/informationen/der-sichere-schulweg.pdf?cid=10j"
+    }
+   ]
+  },
+  {
+   "url": "https://www.otzberg.de/kalender/2025/2025-03-23-der-alte-schulweg-rund-um-hobbach-wanderung-des-owk-otzberg/",
+   "titel": "\"Der alte Schulweg\" - rund um Hobbach - Wanderung des OWK-Otzberg | Gemeinde Otzberg",
+   "links": [
+    {
+     "text": "Termin exportieren (ICS) Termin exportieren (ICS)",
+     "url": "https://www.otzberg.de/kalender/2025/2025-03-23-der-alte-schulweg-rund-um-hobbach-wanderung-des-owk-otzberg/events.ics?eventId=24670"
+    }
+   ]
+  }
+ ]
+}

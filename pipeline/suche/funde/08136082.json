@@ -1,0 +1,25 @@
+{
+ "ags": "08136082",
+ "name": "Westhausen",
+ "einwohner": 6131,
+ "webseite": "http://www.westhausen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.westhausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Radverkehr PDF-Dokument1,02 MB11.08.2025 Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.westhausen.de/fileadmin/Website/Dateien/Verkehr_und_Mobilit%C3%A4t/Schulwegeplan_Rad.pdf"
+    },
+    {
+     "text": "Schulwegplan Fußverkehr PDF-Dokument756,38 KB11.08.2025 Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.westhausen.de/fileadmin/Website/Dateien/Verkehr_und_Mobilit%C3%A4t/Schulwegeplan_Fussverkehr.pdf"
+    }
+   ]
+  }
+ ]
+}

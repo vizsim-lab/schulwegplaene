@@ -1,0 +1,44 @@
+{
+ "ags": "09177",
+ "name": "Landkreis Erding",
+ "einwohner": 140456,
+ "webseite": "http://www.landkreis-erding.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.landkreis-erding.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Sicheres Busfahren Hinweise und Tipps für den sicheren Schulweg mit dem Bus (PDF) Öffne Pdf in neuem Fenster",
+     "url": "https://www.landkreis-erding.de/media/27321/2025_busfahren.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.km.bayern.de/lernen/schularten/grundschule/einschulung-und-schulwegsicherheit",
+   "titel": "Einschulung und Schulwegsicherheit | Grundschule | Schularten | Bayerisches Staatsministerium für Unterricht und Kultus",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://www.km.bayern.de/lernen/schularten/grundschule/einschulung-und-schulwegsicherheit/sprachstandserhebungen"
+    },
+    {
+     "text": "Schulwegpläne",
+     "url": "https://cloud-4.edupage.org/cloud?z%3AaBLvKhWt75zEEKNLgGIVjAccIaWFiNiB5XvuhjuoemvyzrMr6R8ZsoQ61RK86C%2Fe"
+    },
+    {
+     "text": "Sicherheit auf dem Schulweg - Verkehrssicherheitsarbeit und SchulwegdiensteGemBek vom 8. Juni 2005gesetze-bayern.de",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266"
+    }
+   ]
+  },
+  {
+   "url": "https://www.km.bayern.de/lernen/schularten/grundschule/einschulung-und-schulwegsicherheit/sprachstandserhebungen",
+   "titel": "Sprachstandserhebungen | Einschulung und Schulwegsicherheit | Grundschule | Schularten | Bayerisches Staatsministerium für Unterricht und Kultus",
+   "links": []
+  }
+ ]
+}

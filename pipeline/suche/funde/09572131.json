@@ -1,0 +1,21 @@
+{
+ "ags": "09572131",
+ "name": "Heroldsberg",
+ "einwohner": 8241,
+ "webseite": "http://www.heroldsberg.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.heroldsberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://www.heroldsberg.de/wp-content/uploads/2024/07/2024-07_Sicherer-Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

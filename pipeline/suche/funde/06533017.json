@@ -1,0 +1,21 @@
+{
+ "ags": "06533017",
+ "name": "Weilburg",
+ "einwohner": 13019,
+ "webseite": "https://www.weilburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.weilburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.weilburg.de/fileadmin/weilburg/downloads/kompakt/2023/20230422-MH_Kompakt-WB-komwb.08-Kompakt_Weilburg.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "08435059",
+ "name": "Überlingen",
+ "einwohner": 22799,
+ "webseite": "https://www.ueberlingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ueberlingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan",
+     "url": "https://cms.ueberlingen.de/mediamanager/2022/08/burgbergschule-dina0.pdf"
+    }
+   ]
+  }
+ ]
+}

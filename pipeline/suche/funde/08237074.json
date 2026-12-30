@@ -1,0 +1,33 @@
+{
+ "ags": "08237074",
+ "name": "Waldachtal",
+ "einwohner": 6314,
+ "webseite": "http://www.waldachtal.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.waldachtal.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.waldachtal.de/fileadmin/Dateien/Cross7/Root/de/Bildung_und_Soziales/Schule%2C_Ausbildung/Grundschule_Waldachtal/Schulwegplan_2025_-_2026_Tumlingen.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldachtal.de/fileadmin/Dateien/Cross7/Root/de/Bildung_und_Soziales/Schule%2C_Ausbildung/Grundschule_Waldachtal/Schulwegplan_2024_-_2025_Lutzenhardt.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldachtal.de/fileadmin/Dateien/Cross7/Root/de/Bildung_und_Soziales/Schule%2C_Ausbildung/Grundschule_Waldachtal/Schulwegplan_2024_-_2025_Cresbach-1765357597.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldachtal.de/fileadmin/Dateien/Cross7/Root/de/Bildung_und_Soziales/Schule%2C_Ausbildung/Grundschule_Waldachtal/Schulwegplan_2024_-_2025_Horschweiler-1765357597.pdf"
+    }
+   ]
+  }
+ ]
+}

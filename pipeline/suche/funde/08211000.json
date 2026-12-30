@@ -1,0 +1,71 @@
+{
+ "ags": "08211000",
+ "name": "Baden-Baden",
+ "einwohner": 56952,
+ "webseite": "https://www.baden-baden.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.baden-baden.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E-291037037/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20MLG.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E1945964764/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20RWG.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E-714817613/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Realschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E-1480049154/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20P%C3%A4dagogium.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E543827374/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Louis-Lepoix-Schule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E472796143/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Grundschule%20Vincenti.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E1381664311/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Grundschule%20Neuweier.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E474827944/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Grundschule%20Sandweier.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/documents_E2046433096/baden-baden/Dateien/Leben%20%26%20Lernen/Familie%20%26%20Bildung/Schulen/Schulwegeplan%20Grundschule%20Steinbach.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.baden-baden.de/leben-und-lernen/familie-und-bildung/schulen/gymnasien?QUERYSTRING=Schulwegplan",
+   "titel": "Gymnasien | Baden-Baden",
+   "links": [
+    {
+     "text": "Schulwegeplan Gymnasium Hohenbaden (PDF",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/params_E-892670293_Dattachment/3853002/Schulwegeplan%20Gymnasium%20Hohenbaden.pdf"
+    },
+    {
+     "text": "Schulwegeplan MLG (PDF",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/params_E-291037037_Dattachment/3847032/Schulwegeplan%20MLG.pdf"
+    },
+    {
+     "text": "Schulwegeplan RWG (PDF",
+     "url": "https://www.baden-baden.de/site/Baden-Baden/get/params_E1945964764_Dattachment/3853006/Schulwegeplan%20RWG.pdf"
+    }
+   ]
+  }
+ ]
+}

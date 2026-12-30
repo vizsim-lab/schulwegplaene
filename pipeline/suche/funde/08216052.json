@@ -1,0 +1,31 @@
+{
+ "ags": "08216052",
+ "name": "Steinmauern",
+ "einwohner": 3198,
+ "webseite": "https://www.steinmauern.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.steinmauern.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Flyer Schulwegekonzept",
+     "url": "https://www.steinmauern.de/wp-content/uploads/sites/3/2023/05/Flyer-Schulwegekonzept.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.steinmauern.de/bildung-soziales/bildung-betreuung/schule-betreuung/schulwegekonzept/",
+   "titel": "Schulwegekonzept - Steinmauern",
+   "links": [
+    {
+     "text": "Flyer Schulwegekonzept",
+     "url": "https://www.steinmauern.de/wp-content/uploads/sites/3/2023/05/Flyer-Schulwegekonzept.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "ags": "08426045",
+ "name": "Ertingen",
+ "einwohner": 5375,
+ "webseite": "http://www.ertingen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ertingen.de/leben/schulen-schuelerhaus-schulwegplan",
+   "titel": "Schulen, Schülerhaus & Schulwegplan - Gemeinde Ertingen",
+   "links": [
+    {
+     "text": "Schulwegplan Ertingen",
+     "url": "https://www.ertingen.de/fileadmin/Dateien/Cross7/Startseite/Leben/Kommunale_Schulkindbetreuung/Schulwegplan_Ertingen_Anderungsversuch_STAND_Juni_2025.pdf"
+    },
+    {
+     "text": "Schulwegplan Binzwangen",
+     "url": "https://www.ertingen.de/fileadmin/Dateien/Cross7/Startseite/Leben/Kommunale_Schulkindbetreuung/Schulwegplan_Binzwangen_Anderungsversuch_STAND_Juni_2025.pdf"
+    },
+    {
+     "text": "Schulwegplan Erisdorf",
+     "url": "https://www.ertingen.de/fileadmin/Dateien/Cross7/Startseite/Leben/Kommunale_Schulkindbetreuung/Schulwegplan_Erisdorf_Anderungsversuch_STAND_Juni_2025.pdf"
+    }
+   ]
+  }
+ ]
+}

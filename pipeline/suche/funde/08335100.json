@@ -1,0 +1,36 @@
+{
+ "ags": "08335100",
+ "name": "Rielasingen-Worblingen",
+ "einwohner": 12353,
+ "webseite": "https://www.rielasingen-worblingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rielasingen-worblingen.de/mitteilung/Schulwegeplaene-Sicher-unterwegs-auf-dem-Schulweg-article3358",
+   "titel": "Schulwegepläne – Sicher unterwegs auf dem Schulweg | Gemeinde Rielasingen-Worblingen",
+   "links": [
+    {
+     "text": "aktuelle Projekte Hier geht es zu den Projekten der Gemeinde",
+     "url": "https://www.rielasingen-worblingen.de/Wirtschaft-und-Wohnen/Aktuelle-Projekte/Schulwegekonzeption-project3220"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rielasingen-worblingen.de/projekt/Schulwegekonzeption-project3220",
+   "titel": "Schulwegekonzeption | Gemeinde Rielasingen-Worblingen",
+   "links": [
+    {
+     "text": "Präsentation Soziales Bildung und Generationen (PPTX)",
+     "url": "https://www.rielasingen-worblingen.de/resources/02%20Datenobjekte/Projekte/Schulwegekonzeption/Pr%C3%A4sentation%20Soziales%20Bildung%20und%20Generationen.pptx"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rielasingen-worblingen.de/mitteilung/Sicherheit-auf-dem-Schulweg-article3099",
+   "titel": "Sicherheit auf dem Schulweg | Gemeinde Rielasingen-Worblingen",
+   "links": []
+  }
+ ]
+}

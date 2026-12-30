@@ -1,0 +1,21 @@
+{
+ "ags": "08415080",
+ "name": "Wannweil",
+ "einwohner": 5312,
+ "webseite": "http://www.wannweil.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.wannweil.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan",
+     "url": "https://wannweil.de/wp-content/uploads/2021/01/schulwegplan-wannweil-toegelplan.pdf"
+    }
+   ]
+  }
+ ]
+}

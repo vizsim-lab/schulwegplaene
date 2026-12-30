@@ -1,0 +1,21 @@
+{
+ "ags": "09377154",
+ "name": "Tirschenreuth",
+ "einwohner": 8467,
+ "webseite": "http://www.stadt-tirschenreuth.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.stadt-tirschenreuth.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Ratgeber \"Der sichere Schulweg\" Der sichere Schulweg - Stadt Tirschenreuth",
+     "url": "https://www.stadt-tirschenreuth.de/fileadmin_stadt/user_upload/Leben_in_Tirschenreuth/bildung/Der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

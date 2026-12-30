@@ -1,0 +1,34 @@
+{
+ "ags": "08119001",
+ "name": "Alfdorf",
+ "einwohner": 7237,
+ "webseite": "https://www.alfdorf.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.alfdorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Alfdorf (PDF-Dokument, 6,51 MB, 12.08.2025) Schulwegeplan Alfdorf (Schlossgartenschule Alfdorf) - Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.alfdorf.de/fileadmin/Website/Dateien/Schulen/Schulwegekonzept_Lageplan_Alfdorf_2025.pdf"
+    },
+    {
+     "text": "Schulwegeplan Pfahlbronn (PDF-Dokument, 3,80 MB, 12.08.2025) Schulwegeplan Pfahlbronn (Schule im Lindengarten Pfahlbronn) - Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.alfdorf.de/fileadmin/Website/Dateien/Schulen/Schulwegekonzept_Lageplan_Pfahlbronn_2025.pdf"
+    },
+    {
+     "text": "Schulwegeplan Hellershof (PDF-Dokument, 1,23 MB, 12.08.2025) Schulwegeplan Hellershof (Grundschule Hellershof) - Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.alfdorf.de/fileadmin/Website/Dateien/Schulen/Schulwegekonzept_Lageplan_Hellershof_2025.pdf"
+    }
+   ]
+  },
+  {
+   "url": "http://www.schulwegtrainer.de/",
+   "titel": "Wartungsarbeiten - Maintenance",
+   "links": []
+  }
+ ]
+}

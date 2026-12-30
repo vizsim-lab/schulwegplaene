@@ -1,0 +1,21 @@
+{
+ "ags": "16063105",
+ "name": "Eisenach",
+ "einwohner": 40505,
+ "webseite": "https://www.eisenach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eisenach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan",
+     "url": "https://www.eisenach.de/fileadmin/files_db/Stadtportraet/Bildung/Schulwegplan_Oststadtschule.pdf"
+    }
+   ]
+  }
+ ]
+}

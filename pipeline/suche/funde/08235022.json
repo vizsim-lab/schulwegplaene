@@ -1,0 +1,21 @@
+{
+ "ags": "08235022",
+ "name": "Egenhausen",
+ "einwohner": 2090,
+ "webseite": "http://www.egenhausen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.egenhausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan (PDF)",
+     "url": "https://egenhausen.de/wp-content/uploads/2023/09/Schulwegplan-final-2023.pdf"
+    }
+   ]
+  }
+ ]
+}

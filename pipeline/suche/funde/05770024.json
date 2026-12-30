@@ -1,0 +1,30 @@
+{
+ "ags": "05770024",
+ "name": "Minden",
+ "einwohner": 83598,
+ "webseite": "https://www.minden.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.minden.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.minden.de/dokumente/Flyer_Plakate/260205-gs-aw-schulwegflyer.pdf?cid=1dxd"
+    },
+    {
+     "text": "",
+     "url": "https://www.minden.de/dokumente/Flyer_Plakate/schulwegflyer-gs-am-wiehen-02-2026.pdf?cid=1ddd"
+    }
+   ]
+  },
+  {
+   "url": "https://www.minden.de/aktuelles/pressearchiv/2022/september/sicherer-weg-zur-schule-neuer-zebrastreifen-an-der-dankerser-strasse/",
+   "titel": "Sicherer Weg zur Schule: Neuer Zebrastreifen an der Dankerser Straße | Stadt Minden – Die Stadt mit dem Plus",
+   "links": []
+  }
+ ]
+}

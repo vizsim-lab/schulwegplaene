@@ -1,0 +1,30 @@
+{
+ "ags": "05162",
+ "name": "Rhein-Kreis Neuss",
+ "einwohner": 452001,
+ "webseite": "https://www.rhein-kreis-neuss.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rhein-kreis-neuss.de/de/verwaltung-politik/aemterliste/jugendamt/themen/sicherer-schulweg/",
+   "titel": "Rhein-Kreis Neuss: Sicherer Schulweg",
+   "links": [
+    {
+     "text": "Weitere Hinweise \"Der sichere Schulweg\" der Polizei NRW",
+     "url": "https://polizei.nrw/artikel/der-sichere-schulweg"
+    },
+    {
+     "text": "Schulwegsicherheit (ADAC)",
+     "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rhein-kreis-neuss.de/de/verwaltung-politik/nachrichten/pressemeldungen-aus-dem-jahr-2022/veranstaltungen-zur-europaeischen-mobilitaetswoche-im-rhein-kreis-neuss-vom-autofreien-schulweg-bis-hin-zur-natur-fahrradtour/",
+   "titel": "Rhein-Kreis Neuss: Veranstaltungen zur europäischen Mobilitätswoche im Rhein-Kreis Neuss: Vom autofreien Schulweg bis hin zur Natur-Fahrradtour",
+   "links": []
+  }
+ ]
+}

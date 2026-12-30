@@ -1,0 +1,26 @@
+{
+ "ags": "09277",
+ "name": "Landkreis Rottal-Inn",
+ "einwohner": 104013,
+ "webseite": "https://www.rottal-inn.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rottal-inn.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Infoflyer \"Sicher unterwegs auf dem Schulweg\"",
+     "url": "https://www.rottal-inn.de/fileadmin/rottal-inn/Dateien/Strasse_und_Verkehr/20260708_Flyer_Schulwegsicherheit_web.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schulantrag.de/anmeldung/swonline/ssl/antrag-start-01.asp?l=00409277000&AntrSchKein=1",
+   "titel": "SchulantragOnline www.schulantrag.de Schulweg Online Anmeldung, Schulantrag Online im Internet, die intelligente E-Government Lösung von Güntner-IT, eGovernment",
+   "links": []
+  }
+ ]
+}

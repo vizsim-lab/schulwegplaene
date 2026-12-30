@@ -1,0 +1,45 @@
+{
+ "ags": "08115053",
+ "name": "Jettingen",
+ "einwohner": 8064,
+ "webseite": "https://www.jettingen.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.jettingen.de/de/Fuer-Jung-und-Alt/Bildung-und-Betreuung/Schulen/Schulwegeplan",
+   "titel": "Schulwegeplan | Gemeinde Jettingen",
+   "links": [
+    {
+     "text": "Anfahrt/Routing Externer Link: Google Maps",
+     "url": "https://www.google.de/maps/dir/?api=1&destination=48.576085%2C8.776014"
+    },
+    {
+     "text": "Fahrplanauskunft Externer Link: Elektronische Fahrauskunft BW",
+     "url": "https://www.efa-bw.de/nvbw/XSLT_TRIP_REQUEST2?language=de&sessionID=0&type_destination=any&name_destination=Marktplatz++5+71131+Jettingen"
+    },
+    {
+     "text": "Anfahrt/Routing Externer Link: Google Maps",
+     "url": "https://www.google.de/maps/dir/?api=1&destination=48.564596%2C8.781032"
+    },
+    {
+     "text": "Fahrplanauskunft Externer Link: Elektronische Fahrauskunft BW",
+     "url": "https://www.efa-bw.de/nvbw/XSLT_TRIP_REQUEST2?language=de&sessionID=0&type_destination=any&name_destination=Schulstra%DFe+26+71131+Jettingen"
+    },
+    {
+     "text": "Schulen",
+     "url": "https://www.jettingen.de/de/Fuer-Jung-und-Alt/Bildung-und-Betreuung/Schulen"
+    },
+    {
+     "text": "hier Schulwegpläne",
+     "url": "https://www.jettingen.de/ceasy/resource/?id=3605&download=1"
+    },
+    {
+     "text": "Karte anzeigen",
+     "url": "https://www.jettingen.de/karte"
+    }
+   ]
+  }
+ ]
+}

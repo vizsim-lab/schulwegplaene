@@ -1,0 +1,39 @@
+{
+ "ags": "09663000",
+ "name": "Würzburg",
+ "einwohner": 133753,
+ "webseite": "https://www.wuerzburg.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wuerzburg.de/themen/kultur-bildung-kulturangebot/schulverwaltung/fachbereich-schule/aktuelles/402904.Der-Schulwegplan---ein-Angebot-fuer-Wuerzburger-Grundschulen.html",
+   "titel": "Themen | Kultur und Bildung | Schulverwaltung | Fachbereich Schule - Aktuelles",
+   "links": [
+    {
+     "text": "Schulverwaltung Schnellzugriff zur Seite: Schulverwaltung",
+     "url": "https://www.wuerzburg.de/themen/kultur-bildung-kulturangebot/schulverwaltung"
+    },
+    {
+     "text": "Stadtplan Externer Link: Stadtplan",
+     "url": "https://geostadtplan.wuerzburg.de/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wuerzburg.de/themen/kultur-bildung-kulturangebot/schulverwaltung/fachbereich-schule/aktuelles/404898.Leonhard-Frank-Grundschule-Erste-Schulwegplaene-erarbeitet---Sicher-zur-Schule-und-sicher-wieder-nach-Hause.html",
+   "titel": "Themen | Kultur und Bildung | Schulverwaltung | Fachbereich Schule - Aktuelles",
+   "links": [
+    {
+     "text": "Schulverwaltung Schnellzugriff zur Seite: Schulverwaltung",
+     "url": "https://www.wuerzburg.de/themen/kultur-bildung-kulturangebot/schulverwaltung"
+    },
+    {
+     "text": "Stadtplan Externer Link: Stadtplan",
+     "url": "https://geostadtplan.wuerzburg.de/"
+    }
+   ]
+  }
+ ]
+}

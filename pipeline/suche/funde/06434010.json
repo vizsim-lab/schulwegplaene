@@ -1,0 +1,62 @@
+{
+ "ags": "06434010",
+ "name": "Steinbach (Taunus)",
+ "einwohner": 10827,
+ "webseite": "https://www.stadt-steinbach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-steinbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/laufbus-flyer.pdf?cid=m4x"
+    },
+    {
+     "text": "",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/umleitung-schulweg-herzbergstrasse.pdf?cid=i7t"
+    },
+    {
+     "text": "",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/schulwegeplan-2026-mit-aenderungen-laufbus.pdf?cid=m4b"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/",
+   "titel": "Schulwegeplan | Startseite",
+   "links": [
+    {
+     "text": "Flyer Springe zu PDF-Datei „Laufbus Flyer“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/laufbus-flyer.pdf?cid=m4x"
+    },
+    {
+     "text": "Schulwegeplan 2026 Springe zu PDF-Datei „Schulwegeplan 2026, mit Änderungen Laufbus.pdf“",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/schulwegeplan-2026-mit-aenderungen-laufbus.pdf?cid=m4b"
+    },
+    {
+     "text": "Flyer Laufbus Springe zu PDF-Datei „Laufbus Flyer“",
+     "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/laufbus-flyer.pdf?cid=m4x"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-steinbach.de/rathaus/veroeffentlichungen/pressemitteilungen/2021/schulwegeplan/",
+   "titel": "Neuer Schulwegeplan zur Einschulung | Startseite",
+   "links": [
+    {
+     "text": "www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan Springe zu www.stadt-steinbach.de (Sie verlassen hiermit das Webangebot \"Startseite\". Für die folgende Seite ist der Betreiber von \"Startseite\" nicht verantwortlich.)",
+     "url": "http://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-steinbach.de/rathaus/veroeffentlichungen/pressemitteilungen/2020/schulwegsicherheit/",
+   "titel": "Schulvorfahrt mit mehr Sicherheit | Startseite",
+   "links": []
+  }
+ ]
+}

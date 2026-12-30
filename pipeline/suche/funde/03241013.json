@@ -1,0 +1,73 @@
+{
+ "ags": "03241013",
+ "name": "Pattensen",
+ "einwohner": 14699,
+ "webseite": "https://www.pattensen.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.pattensen.de/Login?returnurl=%2FHome%2Fs%2FSchulwegplan",
+   "titel": "Benutzeranmeldung",
+   "links": [
+    {
+     "text": "abbrechen",
+     "url": "https://www.pattensen.de/Home/s/Schulwegplan"
+    },
+    {
+     "text": "registrieren",
+     "url": "https://www.pattensen.de/Register?returnurl=%2fHome%2fs%2fSchulwegplan"
+    },
+    {
+     "text": "Kennwort zurücksetzen",
+     "url": "https://www.pattensen.de/Home/ctl/SendPassword?returnurl=%2fHome%2fs%2fSchulwegplan"
+    },
+    {
+     "text": "Planen + Bauen",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen"
+    },
+    {
+     "text": "Bauleitplanung",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Bauleitplanung"
+    },
+    {
+     "text": "Bauleitplanverfahren",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Bauleitplanverfahren"
+    },
+    {
+     "text": "Flächennutzungsplan",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Flächennutzungsplan"
+    },
+    {
+     "text": "Bebauungspläne",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Bebauungspläne"
+    },
+    {
+     "text": "ISEK",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/ISEK"
+    },
+    {
+     "text": "Sanierung Altstadt",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Sanierung-Altstadt"
+    },
+    {
+     "text": "Neubaugebiete",
+     "url": "https://www.pattensen.de/Bürger-Familie/Planen-Bauen/Neubaugebiete"
+    },
+    {
+     "text": "Kommunale Wärmeplanung",
+     "url": "https://www.pattensen.de/Bürger-Familie/Wohnen-Leben/Kommunale-Wärmeplanung"
+    },
+    {
+     "text": "Schulen",
+     "url": "https://www.pattensen.de/Bürger-Familie/Bildung-Kinderbetreuung/Schulen"
+    },
+    {
+     "text": "Leine-Volkshochschule",
+     "url": "https://www.pattensen.de/Bürger-Familie/Bildung-Kinderbetreuung/Leine-Volkshochschule"
+    }
+   ]
+  }
+ ]
+}

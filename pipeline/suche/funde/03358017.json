@@ -1,0 +1,31 @@
+{
+ "ags": "03358017",
+ "name": "Neuenkirchen",
+ "einwohner": 5319,
+ "webseite": "https://www.dasneuenkirchen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.dasneuenkirchen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.dasneuenkirchen.de/de/aktuelles/sicherer-schulweg-gelbe-fuesse/presseportal-pol-hk-heidekreis-sicherer-schulweg-gemeinsam-gut-6330878.pdf?cid=n6g"
+    }
+   ]
+  },
+  {
+   "url": "https://www.dasneuenkirchen.de/de/aktuelles/sicherer-schulweg-gelbe-fuesse/",
+   "titel": "Sicherer Schulweg - gelbe Füsse | Neuenkirchen",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://www.dasneuenkirchen.de/de/aktuelles/sicherer-schulweg-gelbe-fuesse/presseportal-pol-hk-heidekreis-sicherer-schulweg-gemeinsam-gut-6330878.pdf?cid=n6g"
+    }
+   ]
+  }
+ ]
+}

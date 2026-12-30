@@ -1,0 +1,21 @@
+{
+ "ags": "11000000",
+ "name": "Berlin",
+ "einwohner": 3700577,
+ "webseite": "https://www.berlin.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.berlin.de/sen/uvk/verkehr/verkehrspolitik/verkehrssicherheit/projekte/mobilitaets-und-verkehrserziehung/",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulweg­sicherheit",
+     "url": "https://www.berlin.de/sen/uvk/verkehr/verkehrspolitik/verkehrssicherheit/projekte/mobilitaets-und-verkehrserziehung/"
+    }
+   ]
+  }
+ ]
+}

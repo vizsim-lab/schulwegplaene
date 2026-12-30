@@ -1,0 +1,57 @@
+{
+ "ags": "05558024",
+ "name": "Lüdinghausen",
+ "einwohner": 25039,
+ "webseite": "https://www.luedinghausen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.luedinghausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Marienschule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Marienschule_Luedinghausen_06-2021_web.pdf"
+    },
+    {
+     "text": "Schulwegplan Ludgerischule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Ludgerischule_Luedinghausen_06-2021_web.pdf"
+    },
+    {
+     "text": "Schulwegplan Ostwallschule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Ostwallschule_Luedinghausen_06-2021_web.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.luedinghausen.de/familie-kultur-soziales/einrichtungen/schulen-in-luedinghausen/schulwegsicherungsplaene-der-grundschulen.html",
+   "titel": "Schulwegsicherungspläne der Grundschulen | Stadt Lüdinghausen",
+   "links": [
+    {
+     "text": "Schulwegplan Ludgerischule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Ludgerischule_Luedinghausen_06-2021_web.pdf"
+    },
+    {
+     "text": "Schulwegplan Marienschule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Marienschule_Luedinghausen_06-2021_web.pdf"
+    },
+    {
+     "text": "Schulwegplan Ostwallschule Lüdinghausen",
+     "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Ostwallschule_Luedinghausen_06-2021_web.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.luedinghausen.de/stadt-luedinghausen/aktuelle-meldungen/artikel/sicherheit-auf-dem-schulweg-staerken.html",
+   "titel": "Sicherheit auf dem Schulweg stärken | Stadt Lüdinghausen",
+   "links": [
+    {
+     "text": "Schulwegsicherungspläne der Grundschulen Schulwegsicherungspläne der Grundschulen",
+     "url": "https://www.luedinghausen.de/familie-kultur-soziales/einrichtungen/schulen-in-luedinghausen/schulwegsicherungsplaene-der-grundschulen.html"
+    }
+   ]
+  }
+ ]
+}

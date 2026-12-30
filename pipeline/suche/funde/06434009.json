@@ -1,0 +1,26 @@
+{
+ "ags": "06434009",
+ "name": "Schmitten im Taunus",
+ "einwohner": 9361,
+ "webseite": "https://www.schmitten.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.schmitten.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Springe zu PDF-Datei „SWP_Reifenberg_final.pdf“",
+     "url": "https://www.schmitten.de/leben-wohnen/familie-kinder-jugendliche/schulen/swp-reifenberg-final.pdf?cid=52p"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schmitten.de/rathaus-politik/veroeffentlichungen/nachrichten-aktuelles/neue-schranke-fuer-sicheren-schulweg/",
+   "titel": "Neue Schranke für sicheren Schulweg | Gemeinde Schmitten",
+   "links": []
+  }
+ ]
+}

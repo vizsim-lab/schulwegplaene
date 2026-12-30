@@ -1,0 +1,48 @@
+{
+ "ags": "09171",
+ "name": "Landkreis Altötting",
+ "einwohner": 113775,
+ "webseite": "https://www.lra-aoe.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://formulare.lra-aoe.de/frontend-server/form/provide/558/",
+   "titel": "Antrag Kostenfreiheit des Schulwegs eigenes Kfz",
+   "links": []
+  },
+  {
+   "url": "https://www.ck-dataservices.de/formoffice/mXEtQVCbzYXMifUkxGlD5vVGDL6qbKv3__displayinfopage.front?client=lkr-aoe&fid=11420&_f_=4644A",
+   "titel": "Antrag Kostenfreiheit des Schulwegs eigener PKW",
+   "links": []
+  },
+  {
+   "url": "https://www.lra-aoe.de/bauen-wohnen/liegenschafts-und-schulverwaltung/schuelerbefoerderung/",
+   "titel": "Schülerbeförderung – Information und … - Landratsamt Altötting",
+   "links": [
+    {
+     "text": "Schüler­beförderungWann der Landkreis die Schülerbeförderung übernimmt, wie Sie die Kostenfreiheit des Schulwegs beantragen und Regeln für den sicheren Schulweg.",
+     "url": "https://www.lra-aoe.de/bauen-wohnen/liegenschafts-und-schulverwaltung/schuelerbefoerderung/"
+    },
+    {
+     "text": "Antrag Kostenfreiheit des Schulwegs eigener PKW",
+     "url": "https://www.ck-dataservices.de/formoffice/get.front?client=lkr-aoe&form=3044"
+    },
+    {
+     "text": "Erfassungsbogen Kostenfreiheit des Schulweges",
+     "url": "https://www.schulantrag.de/anmeldung/swonline/ssl/antrag-start-01.asp?l=00409171000&AntrSchKein=1"
+    },
+    {
+     "text": "Online-Antrag auf Kostenfreiheit des Schulwegs bei Nutzung des eigenen KFZ",
+     "url": "https://formulare.lra-aoe.de/frontend-server/form/provide/558/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schulantrag.de/anmeldung/swonline/ssl/antrag-start-01.asp?l=00409171000&AntrSchKein=1",
+   "titel": "SchulantragOnline www.schulantrag.de Schulweg Online Anmeldung, Schulantrag Online im Internet, die intelligente E-Government Lösung von Güntner-IT, eGovernment",
+   "links": []
+  }
+ ]
+}

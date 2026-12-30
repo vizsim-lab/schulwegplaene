@@ -1,0 +1,21 @@
+{
+ "ags": "08216009",
+ "name": "Durmersheim",
+ "einwohner": 11747,
+ "webseite": "http://www.durmersheim.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.durmersheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "(PDF-Download)",
+     "url": "https://www.durmersheim.de/web/Schulwegeplan_Friedrichschule.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "ags": "03351023",
+ "name": "Wietze",
+ "einwohner": 7363,
+ "webseite": "https://www.wietze.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wietze.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.wietze.de/news/2024/schulweg-auf-probe/cebus-flyer-probefahrt-24-druck-neu.pdf?cid=g1a"
+    },
+    {
+     "text": "",
+     "url": "https://www.wietze.de/news/2025/schulweg-auf-probe/cebus-probefahrt-flyer-ma-erz-25-druck.pdf?cid=ilv"
+    },
+    {
+     "text": "",
+     "url": "https://www.wietze.de/news/2022/cebus-probefahrt-2022/2022-06-13-cebus-pressemitteilung-schulweg-auf-probe.pdf?cid=bkd"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wietze.de/news/2023/schulweg-auf-probe/",
+   "titel": "CeBus Pressemitteilung: Schulweg auf Probe | Gemeinde Wietze",
+   "links": []
+  },
+  {
+   "url": "https://www.wietze.de/news/2024/schulweg-auf-probe/",
+   "titel": "Schulweg auf Probe - mit CeBus die künftige Busfahrt zur Schule ausprobieren | Gemeinde Wietze",
+   "links": [
+    {
+     "text": "Gutschein als Download Springe zu PDF-Datei „CeBus_Flyer_Probefahrt_Februar_24.indd“",
+     "url": "https://www.wietze.de/news/2024/schulweg-auf-probe/cebus-flyer-probefahrt-24-druck-neu.pdf?cid=g1a"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wietze.de/news/2025/schulweg-auf-probe/",
+   "titel": "CeBus lädt künftige Fahrschüler zur kostenlosen Probefahrt ein | Gemeinde Wietze",
+   "links": [
+    {
+     "text": "Kostenloses Ticket zum Ausdrucken Springe zu PDF-Datei „CeBus_Flyer_Probefahrt_März_25.indd“",
+     "url": "https://www.wietze.de/news/2025/schulweg-auf-probe/cebus-probefahrt-flyer-ma-erz-25-druck.pdf?cid=ilv"
+    }
+   ]
+  }
+ ]
+}

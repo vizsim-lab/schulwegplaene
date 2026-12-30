@@ -1,0 +1,47 @@
+{
+ "ags": "05382004",
+ "name": "Alfter",
+ "einwohner": 23766,
+ "webseite": "https://www.alfter.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.alfter.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Steckbrief L1 Öffnet die Datei zum Download in neuem Fenster",
+     "url": "https://www.alfter.de/fileadmin/redaktion/downloads/Bauen-Wohnen/Mobilit%C3%A4t/Steckbriefe/2023-10-09_L1_Schulwegsicherheit.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://ggs-oedekoven.de/schulwegeplan/",
+   "titel": "Schulwegplan - GGS Oedekoven",
+   "links": [
+    {
+     "text": "Schulwegplan (als PDF)",
+     "url": "https://ggs-oedekoven.de/wp-content/uploads/2025/07/Einschulungsmappe_2025_7a-b_SchulwegplanGGS_Gemeinde-Alfter-Stand-Mai-2025.pdf"
+    },
+    {
+     "text": "Schuljahr 2023/24",
+     "url": "https://ggs-oedekoven.de/category/schuljahr-2023-24/"
+    },
+    {
+     "text": "Schuljahr 2024/25",
+     "url": "https://ggs-oedekoven.de/category/schuljahr-2024-25/"
+    },
+    {
+     "text": "Schuljahr 2025/26",
+     "url": "https://ggs-oedekoven.de/category/schuljahr-2025-26/"
+    },
+    {
+     "text": "Schuljahr 2026/27",
+     "url": "https://ggs-oedekoven.de/category/schuljahr-2026-27/"
+    }
+   ]
+  }
+ ]
+}

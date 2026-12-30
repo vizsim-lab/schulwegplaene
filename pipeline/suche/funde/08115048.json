@@ -1,0 +1,21 @@
+{
+ "ags": "08115048",
+ "name": "Waldenbuch",
+ "einwohner": 8740,
+ "webseite": "http://www.waldenbuch.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.waldenbuch.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.waldenbuch.de/site/Waldenbuch-Internet/get/documents_E-564586963/waldenbuch/Waldenbuch_Bildergalerie/Nachhaltigkeitsb%C3%BCro/Fahrrad2019/KW16_ADFCFahrradTest_ErgWaldenbuch.pdf"
+    }
+   ]
+  }
+ ]
+}

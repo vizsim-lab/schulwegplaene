@@ -1,0 +1,25 @@
+{
+ "ags": "08317051",
+ "name": "Hornberg",
+ "einwohner": 4157,
+ "webseite": "http://www.hornberg.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.hornberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.hornberg.de/ceasy/resource/3245?download=1"
+    },
+    {
+     "text": "",
+     "url": "https://www.hornberg.de/ceasy/resource/3721?download=1"
+    }
+   ]
+  }
+ ]
+}

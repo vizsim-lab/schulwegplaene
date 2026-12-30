@@ -1,0 +1,39 @@
+{
+ "ags": "010545488",
+ "name": "Amt Föhr-Amrum",
+ "einwohner": 0,
+ "webseite": "https://www.amt-foehr-amrum.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.amt-foehr-amrum.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Legende zum Schulwegeplan",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/87d04a8a1ca2c75ad04587faa555bb16147581/Legende_rhs_swp.pdf"
+    },
+    {
+     "text": "Schulwegeplan Rüm-Hart-Schule",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/87d04a8a1ca2c75ad04587faa555bb16147581/RHS_Schulwegeplan_Stand_10_2024.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.amtfa.de/seite/740836/schulwegsicherung.html",
+   "titel": "Schulwegeplan Rüm-Hart-Schule - Amt Föhr-Amrum",
+   "links": [
+    {
+     "text": "Schulwegeplan Rüm-Hart-Schule",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/87d04a8a1ca2c75ad04587faa555bb16147581/RHS_Schulwegeplan_Stand_10_2024.pdf"
+    },
+    {
+     "text": "Legende zum Schulwegeplan",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/87d04a8a1ca2c75ad04587faa555bb16147581/Legende_rhs_swp.pdf"
+    }
+   ]
+  }
+ ]
+}

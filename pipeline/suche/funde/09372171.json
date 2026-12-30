@@ -1,0 +1,21 @@
+{
+ "ags": "09372171",
+ "name": "Waldmünchen",
+ "einwohner": 6533,
+ "webseite": "http://www.waldmuenchen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.waldmuenchen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Achtung: hier finden Sie das Formular zur Erstattung der Kfz-Kosten für die Beförderung auf dem Schulweg zum Download (PDF-Datei)!",
+     "url": "https://www.waldmuenchen.de/fileadmin/Dateien/Website/Dateien/Bildung_Schulen/Kfz_Erstattungsantrag.pdf"
+    }
+   ]
+  }
+ ]
+}

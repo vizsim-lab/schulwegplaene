@@ -1,0 +1,21 @@
+{
+ "ags": "08226058",
+ "name": "Neidenstein",
+ "einwohner": 1759,
+ "webseite": "http://www.neidenstein.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.neidenstein.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan (PDF) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.neidenstein.de/fileadmin/Dateien/Website/Men%C3%BC_Reiter/Leben_Wohnen/Bildung/210913_Schulwegeplan_komplett.pdf"
+    }
+   ]
+  }
+ ]
+}

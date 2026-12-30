@@ -1,0 +1,34 @@
+{
+ "ags": "05382056",
+ "name": "Sankt Augustin",
+ "einwohner": 56033,
+ "webseite": "https://www.sankt-augustin.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.sankt-augustin.de/tag/schulweg/",
+   "titel": "Schulweg Archive - Stadt Sankt Augustin",
+   "links": []
+  },
+  {
+   "url": "https://www.sankt-augustin.de/tag/sicherer-schulweg/",
+   "titel": "Sicherer Schulweg Archive - Stadt Sankt Augustin",
+   "links": [
+    {
+     "text": "Ferienkurs „Sicherer Schulweg“ im Jugendzentrum Juheisa",
+     "url": "https://www.sankt-augustin.de/veranstaltungen/ferienkurs-sicherer-schulweg-im-jugendzentrum-juheisa/"
+    },
+    {
+     "text": "Ferienkurs „Sicherer Schulweg“ im Jugendzentrum Juheisa Ferienkurs „Sicherer Schulweg“ im Jugendzentrum Juheisa",
+     "url": "https://www.sankt-augustin.de/veranstaltungen/ferienkurs-sicherer-schulweg-im-jugendzentrum-juheisa/"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.sankt-augustin.de/veranstaltungen/ferienkurs-sicherer-schulweg-im-jugendzentrum-juheisa/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "08116036",
+ "name": "Kohlberg",
+ "einwohner": 2253,
+ "webseite": "http://www.kohlberg.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.kohlberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan (PDF-Dokument, 1,27 MB, 12.12.2020) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.kohlberg.de/fileadmin/Dateien/Webseite/Bilder/Schule/Schulwegeplan.pdf"
+    }
+   ]
+  }
+ ]
+}

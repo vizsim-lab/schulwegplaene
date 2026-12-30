@@ -1,0 +1,39 @@
+{
+ "ags": "08216005",
+ "name": "Bietigheim",
+ "einwohner": 6473,
+ "webseite": "http://www.bietigheim.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.bietigheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Flyer \"Sicher mit Hardty\"",
+     "url": "https://www.bietigheim.de/web/Schulwegeplan_Flyer_ueberarbeitet.pdf"
+    },
+    {
+     "text": "Schulwegeplanung - Erläuterungskonzept",
+     "url": "https://www.bietigheim.de/web/Schulwegeplanung_Erlaeuterungskonzept.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bietigheim.de/web/leben_familie_schulen_schulwegekonzept.html",
+   "titel": "Bietigheim",
+   "links": [
+    {
+     "text": "Schulwegeplanung - Erläuterungskonzept",
+     "url": "https://www.bietigheim.de/web/Schulwegeplanung_Erlaeuterungskonzept.pdf"
+    },
+    {
+     "text": "Flyer \"Sicher mit Hardty\"",
+     "url": "https://www.bietigheim.de/web/Schulwegeplan_Flyer_ueberarbeitet.pdf"
+    }
+   ]
+  }
+ ]
+}

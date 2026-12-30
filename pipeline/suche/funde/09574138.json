@@ -1,0 +1,44 @@
+{
+ "ags": "09574138",
+ "name": "Lauf an der Pegnitz",
+ "einwohner": 25754,
+ "webseite": "http://www.lauf.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.nuernberger-land.de/serviceleistungen/schule-bildung-beruf/standard-titel",
+   "titel": "Kostenfreiheit des Schulwegs - Landkreis Nürnberger Land",
+   "links": [
+    {
+     "text": "Bestätigung des gewöhnlichen Aufenthaltsortes",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/serviceleistungen/SG_41/Erklaerung_zum_gewoehnlichen_Aufenthalt_fuer_den_Vollzug_des_Gesetzes_ueber_die_Kostenfreiheit_des_Schulweges.pdf"
+    },
+    {
+     "text": "Herunterladen",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/serviceleistungen/SG_41/Erklaerung_zum_gewoehnlichen_Aufenthalt_fuer_den_Vollzug_des_Gesetzes_ueber_die_Kostenfreiheit_des_Schulweges.pdf"
+    },
+    {
+     "text": "Schulwegbefoerderung.pdf (nuernberger-land.de)",
+     "url": "https://www.nuernberger-land.de/fileadmin/user_upload/weitere_Seiten/Datenschutz/A_4/41/Schulwegbefoerderung.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://lauf.de/aktuelles/neuigkeiten/schulweg-in-lauf-rechts-wird-sicherer",
+   "titel": "Schulweg in Lauf rechts wird sicherer",
+   "links": []
+  },
+  {
+   "url": "https://lauf.de/aktuelles/neuigkeiten/sicherer-schulweg-%C3%BCber-die-heldenwiese",
+   "titel": "Sicherer Schulweg über die Heldenwiese",
+   "links": []
+  },
+  {
+   "url": "https://lauf.de/aktuelles/neuigkeiten/zwei-ampeln-f%C3%BCr-sicheren-und-attraktiven-schulweg",
+   "titel": "Zwei Ampeln für sicheren und attraktiven Schulweg",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "ags": "06431020",
+ "name": "Viernheim",
+ "einwohner": 34285,
+ "webseite": "https://www.viernheim.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.viernheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Leitet Herunterladen der Datei ein",
+     "url": "https://www.viernheim.de/fileadmin/content/02-Leben_Bauen_Bildung/03-Bildungsst%C3%A4tten/03-Schulen%20in%20Viernheim/Schulen/Schulwegeplan_Albert-Schweitzer-Schule.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.viernheim.de/?file:60169",
+   "titel": "www.viernheim.de | www.viernheim.de",
+   "links": [
+    {
+     "text": "Schulwegeplan Leitet Herunterladen der Datei ein",
+     "url": "https://www.viernheim.de/?file:60169"
+    }
+   ]
+  },
+  {
+   "url": "https://www.viernheim.de/?file:61418",
+   "titel": "www.viernheim.de | www.viernheim.de",
+   "links": [
+    {
+     "text": "Schulwegeplan Leitet Herunterladen der Datei ein",
+     "url": "https://www.viernheim.de/?file:61418"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "ags": "08436064",
+ "name": "Ravensburg",
+ "einwohner": 50549,
+ "webseite": "https://www.ravensburg.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ravensburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "[PDF] Schulwegpläne Schulen St. Konrad",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_St-Konrad.pdf"
+    },
+    {
+     "text": "[PDF] Schulwegpläne Waldorfschule Ravensburg",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_Waldorfschule.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleOberzell_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleOberzell_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleSchmalegg_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleSchmalegg_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleNeuwiesen_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleNeuwiesen_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleKuppelnau_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleKuppelnau_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleWeissenau_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleWeissenau_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleWeststadt_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleWeststadt_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_StefanRahlGrundschule_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_StefanRahlGrundschule_2026.pdf"
+    },
+    {
+     "text": "[PDF] Gehschulwegplan_GrundschuleStChristina_2026",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleStChristina_2026.pdf"
+    },
+    {
+     "text": "[PDF] Schulwegpläne Theresia Gerhardinger Schule, Klösterle Ravensburg",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_Theresia-Gerhardinger-Schule-Kloesterle.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ravensburg.de/rv/bildung-betreuung/schulen/schulwegplan.php",
+   "titel": "Schulwegplan | Stadt Ravensburg",
+   "links": [
+    {
+     "text": "Downloadcenter",
+     "url": "https://www.ravensburg.de/rv/kultur-freizeit-einkaufen/stadtbuecherei/downloadcenter.php"
+    },
+    {
+     "text": "Schulwegplan Kuppelnauschule PDF Schulwegplan Kuppelnauschule",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleKuppelnau_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Neuwiesenschule PDF Schulwegplan Neuwiesenschule",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleNeuwiesen_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Schulen St. Christina PDF Schulwegplan Schulen St. Christina",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleStChristina_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Weststadtschule PDF Schulwegplan Weststadtschule",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleWeststadt_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Weißenau PDF Schulwegplan Grundschule Weißenau",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleWeissenau_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Stefan-Rahl-Schule PDF Schulwegplan Stefan-Rahl-Schule",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_StefanRahlGrundschule_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Oberzell PDF Schulwegplan Grundschule Oberzell",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleOberzell_2026.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Schmalegg PDF Schulwegplan Grundschule Schmalegg",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Gehschulwegplan_GrundschuleSchmalegg_2026.pdf"
+    },
+    {
+     "text": "Schulwegpläne Klösterle",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_Theresia-Gerhardinger-Schule-Kloesterle.pdf"
+    },
+    {
+     "text": "Schulwegplan Schulen St. Konrad",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_St-Konrad.pdf"
+    },
+    {
+     "text": "Schulwegplan Waldorfschule",
+     "url": "https://www.ravensburg.de/rv-wAssets/pdf/bildung-betreuung/Schulwegplan_Waldorfschule.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ravensburg.de/rv/aktuelles/2026/sicherer-schulweg-zum-schulstart.php",
+   "titel": "Sicher und selbstständig ins neue Schuljahr | Stadt Ravensburg",
+   "links": [
+    {
+     "text": "Schulwegpläne",
+     "url": "https://www.ravensburg.de/rv/bildung-betreuung/schulen/schulwegplan.php"
+    },
+    {
+     "text": "www.ravensburg.de/schulwegplan Link zum Schulwegplan",
+     "url": "https://www.ravensburg.de/rv/bildung-betreuung/schulen/schulwegplan.php"
+    }
+   ]
+  }
+ ]
+}

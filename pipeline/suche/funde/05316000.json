@@ -1,0 +1,46 @@
+{
+ "ags": "05316000",
+ "name": "Leverkusen",
+ "einwohner": 168299,
+ "webseite": "https://www.leverkusen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/april/schulwegsicherungskonzept",
+   "titel": "Stadt legt Schulwegsicherungs­konzept vor | Stadt Leverkusen",
+   "links": [
+    {
+     "text": "Ratsinformationssystem (Öffnet in einem neuen Tab) Schulwegsicherungskonzept",
+     "url": "https://ris.leverkusen.de/vo0050.asp?__kvonr=16417"
+    }
+   ]
+  },
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/januar/aktion-schulwegsicherung",
+   "titel": "Kontrollaktion für mehr Sicherheit auf dem Schulweg | Stadt Leverkusen",
+   "links": []
+  },
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/februar/bilanz-schulwegkontrollen",
+   "titel": "Schulwegsicherung: Bilanz zur Aktionswoche | Stadt Leverkusen",
+   "links": []
+  },
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/september/bilanz-schulwegsicherung-26",
+   "titel": "Schulwegsicherung: Bilanz zur Aktionswoche | Stadt Leverkusen",
+   "links": []
+  },
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/februar/bilanz-aktionswoche-schulwege",
+   "titel": "Schulwegsicherung: Bilanz zur Aktionswoche | Stadt Leverkusen",
+   "links": []
+  },
+  {
+   "url": "https://www.leverkusen.de/pressemodul/pressemitteilungen/august/kontrollaktion-schulwegsicherheit",
+   "titel": "Kontrollen für mehr Sicherheit auf dem Schulweg | Stadt Leverkusen",
+   "links": []
+  }
+ ]
+}

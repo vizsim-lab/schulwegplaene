@@ -1,0 +1,25 @@
+{
+ "ags": "14626085",
+ "name": "Ebersbach-Neugersdorf",
+ "einwohner": 10749,
+ "webseite": "https://www.ebersbach-neugersdorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ebersbach-neugersdorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan_Ebersbach_-_Jahn-GS.pdf 1 MB",
+     "url": "https://www.ebersbach-neugersdorf.de/fileadmin/user_upload_stadt/allgemein/Familie/Bildung/Schulwegplan_Ebersbach_-_Jahn-GS.pdf"
+    },
+    {
+     "text": "Schulwegplan_Neugersdorf-_Fichte-GS.pdf 1 MB",
+     "url": "https://www.ebersbach-neugersdorf.de/fileadmin/user_upload_stadt/allgemein/Familie/Bildung/Schulwegplan_Neugersdorf-_Fichte-GS.pdf"
+    }
+   ]
+  }
+ ]
+}

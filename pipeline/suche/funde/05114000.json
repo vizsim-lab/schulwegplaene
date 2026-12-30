@@ -1,0 +1,41 @@
+{
+ "ags": "05114000",
+ "name": "Krefeld",
+ "einwohner": 230738,
+ "webseite": "https://www.krefeld.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.krefeld.de/sicherheit-auf-schulwegen",
+   "titel": "Sicherheit auf Schulwegen | Krefeld",
+   "links": [
+    {
+     "text": "Über WhatsApp teilen",
+     "url": "https://wa.me?text=Stadt%20Krefeld%20-%20Link%3A%20https://www.krefeld.de/sicherheit-auf-schulwegen"
+    }
+   ]
+  },
+  {
+   "url": "https://www.krefeld.de/schulweg-soll-sicherer-werden",
+   "titel": "Schulweg soll sicherer werden | Krefeld",
+   "links": [
+    {
+     "text": "Über WhatsApp teilen",
+     "url": "https://wa.me?text=Stadt%20Krefeld%20-%20Link%3A%20https://www.krefeld.de/schulweg-soll-sicherer-werden"
+    }
+   ]
+  },
+  {
+   "url": "https://www.krefeld.de/vorlagen-fuer-mehr-sicherheit-auf-schulwegen",
+   "titel": "Vorlagen für mehr Sicherheit auf Schulwegen | Krefeld",
+   "links": [
+    {
+     "text": "Über WhatsApp teilen",
+     "url": "https://wa.me?text=Stadt%20Krefeld%20-%20Link%3A%20https://www.krefeld.de/vorlagen-fuer-mehr-sicherheit-auf-schulwegen"
+    }
+   ]
+  }
+ ]
+}

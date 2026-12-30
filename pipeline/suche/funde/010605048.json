@@ -1,0 +1,21 @@
+{
+ "ags": "010605048",
+ "name": "Amt Kisdorf",
+ "einwohner": 10629,
+ "webseite": "https://www.amt-kisdorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.amt-kisdorf.de/buergerservice/was-erledige-ich-wo?tx_nwsjurisdictionfindersh_pi1%5Baction%5D=show&tx_nwsjurisdictionfindersh_pi1%5Bcontroller%5D=Services&tx_nwsjurisdictionfindersh_pi1%5Bsvid%5D=1461&cHash=b579b03bb55226495e251a4208ef3ab7",
+   "titel": "Amt Kisdorf | Was erledige ich wo?",
+   "links": [
+    {
+     "text": "Schulwegsicherheit",
+     "url": "https://www.amt-kisdorf.de/buergerservice/was-erledige-ich-wo?tx_nwsjurisdictionfindersh_pi1%5Baction%5D=show&tx_nwsjurisdictionfindersh_pi1%5Bcontroller%5D=Services&tx_nwsjurisdictionfindersh_pi1%5Bsvid%5D=1461&cHash=b579b03bb55226495e251a4208ef3ab7"
+    }
+   ]
+  }
+ ]
+}

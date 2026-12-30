@@ -1,0 +1,21 @@
+{
+ "ags": "08117060",
+ "name": "Zell unter Aichelberg",
+ "einwohner": 3102,
+ "webseite": "http://www.zell-u-a.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.zell-u-a.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan",
+     "url": "https://zellua.de/fileadmin/media/downloads/sichererschulwegkarte.pdf"
+    }
+   ]
+  }
+ ]
+}

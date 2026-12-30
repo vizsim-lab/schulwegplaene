@@ -1,0 +1,33 @@
+{
+ "ags": "06435019",
+ "name": "Maintal",
+ "einwohner": 39130,
+ "webseite": "https://www.maintal.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.maintal.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Bischofsheim Externer Link zur PDF-Datei Schulwegeplan Bischofsheim",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/2016_schulwegeplan_bischofsheim.pdf"
+    },
+    {
+     "text": "Schulwegeplan Wachenbuchen Externer Link zur PDF-Datei Schulwegeplan Wachenbuchen",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6236c6e60be5d8704f4bef5cae29a6fc_wachenbuchen_2008.pdf"
+    },
+    {
+     "text": "Schulwegeplan Dörnigheim Externer Link zur PDF-Datei Schulwegeplan Dörnigheim",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/55d694770b8198d58114e64e7a66c865_schulwege_doernigheim_2011.pdf"
+    },
+    {
+     "text": "Schulwegeplan Hochstadt Externer Link zur PDF-Datei Schulwegeplan Hochstadt",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/8f74b2a02acb46276bfde4edaf30666b99276/schulwegplan_hochstadt.pdf"
+    }
+   ]
+  }
+ ]
+}

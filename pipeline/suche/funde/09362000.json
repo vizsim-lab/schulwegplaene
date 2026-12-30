@@ -1,0 +1,57 @@
+{
+ "ags": "09362000",
+ "name": "Regensburg",
+ "einwohner": 151517,
+ "webseite": "https://www.regensburg.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.regensburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Keilberg",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-keilberg-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Konradschule",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-konradschule-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Napoleonstein",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-napoleonstein-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Pestalozzigrundschule",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-pestalozzischule-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Gerhardingerschule",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-gerhardingerschule-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Schwabelweis",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-schule-schwabelweis-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Burgweinting",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-schule-burgweinting-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan von der Tann Schule",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-von-der-tann-schule-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Königswiesen",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-schule-koenigswiesen-2022-2023.pdf"
+    },
+    {
+     "text": "Schulwegplan Kreuzschule",
+     "url": "https://www.regensburg.de/fm/RBG_INTER1S_VM.a.253.de/r_upload/schulwegplan-kreuzschule-im-alten-jahnstadion-2022-2023.pdf"
+    }
+   ]
+  }
+ ]
+}

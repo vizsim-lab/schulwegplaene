@@ -1,0 +1,35 @@
+{
+ "ags": "09671122",
+ "name": "Großostheim",
+ "einwohner": 15762,
+ "webseite": "https://grossostheim.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://grossostheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "weiterlesen",
+     "url": "https://grossostheim.de/media/Projektbilder+und+Dokumente/Mobilit%C3%A4tskonzept/Schlussbericht/Ver%C3%B6ffentlichung+Schlussbericht+Mobilit%C3%A4tskonzept.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266-13",
+   "titel": "4. Einrichtung von Schulwegdiensten - Bürgerservice",
+   "links": [
+    {
+     "text": "Sicherheit auf dem Schulweg – Verkehrssicherheitsarbeit und Schulwegdienste",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266"
+    },
+    {
+     "text": "3. Durchführung von Elternversammlungen über Schulwegsicherheit und richtige Verkehrserziehung in den Klassen der Grund- und Hauptschulen, Förderzentren, Realschulen und Gymnasien",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266-7"
+    }
+   ]
+  }
+ ]
+}

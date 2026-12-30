@@ -1,0 +1,39 @@
+{
+ "ags": "08317118",
+ "name": "Sasbachwalden",
+ "einwohner": 2601,
+ "webseite": "http://www.gemeinde-sasbachwalden.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.gemeinde-sasbachwalden.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan 2018",
+     "url": "https://www.gemeinde-sasbachwalden.de/content/download/7762/58289/version/1/file/Schulwegplan+2018.pdf"
+    },
+    {
+     "text": "Der sichere Schulweg",
+     "url": "https://www.gemeinde-sasbachwalden.de/content/download/5092/41075/version/1/file/Der+sichere+Schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gemeinde-sasbachwalden.de/Leben-Wohnen/Kinder-Jugend/Der-sichere-Schulweg",
+   "titel": "Der sichere Schulweg | Gemeinde Sasbachwalden",
+   "links": [
+    {
+     "text": "Schulwegplan 2018",
+     "url": "https://www.gemeinde-sasbachwalden.de/content/download/7762/58289/version/1/file/Schulwegplan+2018.pdf"
+    },
+    {
+     "text": "Der sichere Schulweg",
+     "url": "https://www.gemeinde-sasbachwalden.de/content/download/5092/41075/version/1/file/Der+sichere+Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

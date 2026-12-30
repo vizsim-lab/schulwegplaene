@@ -1,0 +1,25 @@
+{
+ "ags": "08226096",
+ "name": "Weinheim",
+ "einwohner": 45919,
+ "webseite": "http://www.weinheim.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.weinheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.weinheim.de/site/WeinheimRoot/get/documents_E-863993332/weinheim/Dateien/Amt_61/Verkehrsplanung/Weinheim_mobil/03_2026-06-30_8.1_8.3_Ma%C3%9Fnahmensteckbriefe_f%C3%BCr_Bericht_final_.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.weinheim.de/site/WeinheimRoot/get/documents_E232412053/weinheim/Dateien/Amt_61/Verkehrsplanung/Weinheim_mobil/Dokumentation/2025-02-17_Ma%C3%9Fnahmensteckbriefe_f%C3%BCr_Online-Beteiligung__Vollst%C3%A4ndig.pdf"
+    }
+   ]
+  }
+ ]
+}

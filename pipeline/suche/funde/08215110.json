@@ -1,0 +1,55 @@
+{
+ "ags": "08215110",
+ "name": "Waldbronn",
+ "einwohner": 13799,
+ "webseite": "https://www.waldbronn.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.waldbronn.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/documents_E-721272069/waldbronn/Dateien/Dokumente/Faltblatt%20Schulwegeplan%202026%202027.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/documents_E1183070888/waldbronn/Dateien/Dokumente/Schulwegeplan%20Anne-Frank-Schule%202026-2027.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/documents_E-793959935/waldbronn/Dateien/Dokumente/Faltblatt%20Schulwegeplan%20Waldschule%20Etzenrot%202026-2027.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/documents_E-344594197/waldbronn/Dateien/Dokumente/17_09_18%20Schulwegeplan%20Schulzentrum%20Karlsbad%20Faltblatt.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.waldbronn.de/gemeindeleben/kinder--jugend-2/schulen--hortbetreuung?QUERYSTRING=Schulwegplan",
+   "titel": "Schulen & Hortbetreuung | Waldbronn",
+   "links": [
+    {
+     "text": "Faltblatt Schulwegeplan 2026 2027 (PDF",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/params_E-721272069_Dattachment/3583434/Faltblatt%20Schulwegeplan%202026%202027.pdf"
+    },
+    {
+     "text": "Schulwegeplan Anne-Frank-Schule 2026-2027 (PDF",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/params_E1183070888_Dattachment/3583436/Schulwegeplan%20Anne-Frank-Schule%202026-2027.pdf"
+    },
+    {
+     "text": "Faltblatt Schulwegeplan Waldschule Etzenrot 2026-2027 (PDF",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/params_E-793959935_Dattachment/3583438/Faltblatt%20Schulwegeplan%20Waldschule%20Etzenrot%202026-2027.pdf"
+    },
+    {
+     "text": "17 09 18 Schulwegeplan Schulzentrum Karlsbad Faltblatt (PDF",
+     "url": "https://www.waldbronn.de/site/Waldbronn/get/params_E-344594197_Dattachment/3583456/17_09_18%20Schulwegeplan%20Schulzentrum%20Karlsbad%20Faltblatt.pdf"
+    }
+   ]
+  }
+ ]
+}

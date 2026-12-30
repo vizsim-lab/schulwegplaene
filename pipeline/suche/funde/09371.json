@@ -1,0 +1,31 @@
+{
+ "ags": "09371",
+ "name": "Landkreis Amberg-Sulzbach",
+ "einwohner": 103788,
+ "webseite": "http://www.kreis-as.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.kreis-as.de/redirect.phtml?extlink=1&La=1&url_fid=3132.852.1",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulwegbeförderung und Kosten https://www.bayernportal.de/dokumente/leistung/70441618... Externer Link",
+     "url": "https://www.kreis-as.de/redirect.phtml?extlink=1&La=1&url_fid=3132.852.1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kreis-as.de/Verwaltung-Politik/Landratsamt/Dienstleistungen/Sch%C3%BClerbef%C3%B6rderung-Beantragung-der-Kostenfreiheit-des-Schulweges.php?ModID=10&FID=3131.46.1",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges / Willkommen im Landkreis Amberg Sulzbach",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG) Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  }
+ ]
+}

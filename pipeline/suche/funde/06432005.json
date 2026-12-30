@@ -1,0 +1,25 @@
+{
+ "ags": "06432005",
+ "name": "Eppertshausen",
+ "einwohner": 6398,
+ "webseite": "https://www.eppertshausen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eppertshausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan 2 MB",
+     "url": "https://eppertshausen.de/wp-content/uploads/2026/03/Schulwegeplan-2016.pdf"
+    },
+    {
+     "text": "Schulwegeplan Rückseite 203 KB",
+     "url": "https://eppertshausen.de/wp-content/uploads/2026/03/Schulwegeplan-Rueckseite-2016.docx.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "ags": "05382060",
+ "name": "Siegburg",
+ "einwohner": 42204,
+ "webseite": "https://siegburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://siegburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-bcn.pdf?cid=1mjd"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-ggs-nord.pdf?cid=2oys"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-ggs-kaldauen.pdf?cid=1mip"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-ggs-wolsdorf.pdf?cid=2oyv"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-ggs-stallberg.pdf?cid=1mjv"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-anno-gymnasium.pdf?cid=1mim"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-adolf-kolping-schule.pdf?cid=1mij"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-gymnasium-siegburg-alleestrasse.pdf?cid=1miv"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-hans-alfred-keller-schule-haus-1.pdf?cid=1mj4"
+    },
+    {
+     "text": "",
+     "url": "https://siegburg.de/medien/dokumente/schulwegplan-hans-alfred-keller-schule-haus-2.pdf?cid=1mja"
+    }
+   ]
+  },
+  {
+   "url": "https://siegburg.de/stadtleben-aktuelles/aktuelles/nachrichten/2025/februar/sichere-re-schulwege/",
+   "titel": "Sichere(re) Schulwege | Kreisstadt Siegburg",
+   "links": [
+    {
+     "text": "Feedback-Formular Springe zu Feedback Dokument „Feedback“",
+     "url": "https://siegburg.de/feedback/?referer=https://siegburg.de/stadtleben-aktuelles/aktuelles/nachrichten/2025/februar/sichere-re-schulwege/"
+    }
+   ]
+  },
+  {
+   "url": "https://siegburg.de/stadtleben-aktuelles/aktuelles/nachrichten/2024/juli/junge-stirbt-bei-schulwegunfall/",
+   "titel": "Junge stirbt bei Schulwegunfall | Kreisstadt Siegburg",
+   "links": [
+    {
+     "text": "Feedback-Formular Springe zu Feedback Dokument „Feedback“",
+     "url": "https://siegburg.de/feedback/?referer=https://siegburg.de/stadtleben-aktuelles/aktuelles/nachrichten/2024/juli/junge-stirbt-bei-schulwegunfall/"
+    }
+   ]
+  }
+ ]
+}

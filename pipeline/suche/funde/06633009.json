@@ -1,0 +1,31 @@
+{
+ "ags": "06633009",
+ "name": "Fuldatal",
+ "einwohner": 12714,
+ "webseite": "https://www.fuldatal.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.fuldatal.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.fuldatal.de/rathaus-politik/verwaltung/bauen/bebauungsplaene/simmershausen/b-plan-nr-4-schulweg-bereich-schoene-aussicht/4.pdf?cid=qy"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fuldatal.de/rathaus-politik/verwaltung/bauen/bebauungsplaene/simmershausen/b-plan-nr-4-schulweg-bereich-schoene-aussicht/",
+   "titel": "B-Plan Nr. 4 \"Schulweg\" (Bereich \"Schöne Aussicht\") | Gemeinde Fuldatal",
+   "links": []
+  },
+  {
+   "url": "https://www.fuldatal.de/artikel/pressemitteilungen/2025/10/aktionstage-zu-fuss-zur-schule/",
+   "titel": "Aktionstage „Zu Fuß zur Schule“ der Ludwig-Emil-Grimm-Schule | Gemeinde Fuldatal",
+   "links": []
+  }
+ ]
+}

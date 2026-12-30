@@ -1,0 +1,21 @@
+{
+ "ags": "08235079",
+ "name": "Bad Wildbad",
+ "einwohner": 10359,
+ "webseite": "https://www.bad-wildbad.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bad-wildbad.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Enztal-Gymnasiums PDF Schulwegplan Enztal-Gymnasiums",
+     "url": "https://www.bad-wildbad.de/tools/downloads/?brancheneintraege=23"
+    }
+   ]
+  }
+ ]
+}

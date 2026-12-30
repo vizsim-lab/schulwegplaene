@@ -1,0 +1,45 @@
+{
+ "ags": "09179145",
+ "name": "Puchheim",
+ "einwohner": 20896,
+ "webseite": "https://www.puchheim.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.puchheim.de/schulwegplan",
+   "titel": "Schulwegpläne - Stadt Puchheim",
+   "links": [
+    {
+     "text": "Grundschule am Gernerplatz Grundschule am Gernerplatz (externer Link)",
+     "url": "https://grundschule-gernerplatz.de/"
+    },
+    {
+     "text": "Grundschule Süd Grundschule Süd (externer Link)",
+     "url": "https://www.grundschule-puchheim-sued.de/"
+    },
+    {
+     "text": "Schulwegplan Grundschule am Gernerplatz",
+     "url": "https://www.puchheim.de/puchheim/web.nsf/gfx/med_fdih-dq9jal_4c3f26/$file/Schulwegplan_Grundschule_Gernerplatz_Flyer.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Süd",
+     "url": "https://www.puchheim.de/puchheim/web.nsf/gfx/med_fdih-dq9jak_4c3f15/$file/Schulwegplan_Grundschule%20Süd_Flyer.pdf"
+    },
+    {
+     "text": "Schulwegplan Arabisch",
+     "url": "https://www.puchheim.de/puchheim/web.nsf/gfx/med_fdih-derelm_3af750/$file/Schulwegplan_Arabisch.pdf"
+    },
+    {
+     "text": "Schulwegplan Englisch",
+     "url": "https://www.puchheim.de/puchheim/web.nsf/gfx/med_fdih-dq9jaj_4c3f05/$file/Schulwegplan_Englisch.pdf"
+    },
+    {
+     "text": "Schulwegplan Ukrainisch",
+     "url": "https://www.puchheim.de/puchheim/web.nsf/gfx/med_fdih-dq9jam_4c3f3e/$file/Schulwegplan_Ukrainisch.pdf"
+    }
+   ]
+  }
+ ]
+}

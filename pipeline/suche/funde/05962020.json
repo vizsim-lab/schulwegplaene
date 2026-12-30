@@ -1,0 +1,25 @@
+{
+ "ags": "05962020",
+ "name": "Herscheid",
+ "einwohner": 6679,
+ "webseite": "https://www.herscheid.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.herscheid.de/rathaus-service/citkobuerger/dienstleistungen?tx_citkoegovservicelight_dienstleistungen%5Baction%5D=show&tx_citkoegovservicelight_dienstleistungen%5Bdienstleistungen%5D=83&cHash=a0a487d1b3d0e2012eda2b7736746c73",
+   "titel": "Schulwegplan - herscheid.de",
+   "links": [
+    {
+     "text": "Schulwegplan",
+     "url": "https://www.herscheid.de/fileadmin/user_upload/Schulwegplan1.pdf"
+    },
+    {
+     "text": "finden Sie hier.",
+     "url": "https://www.herscheid.de/fileadmin/user_upload/GS_Rahlenberg_Erklaerung_Zeichen_.pdf"
+    }
+   ]
+  }
+ ]
+}

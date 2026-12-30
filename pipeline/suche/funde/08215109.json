@@ -1,0 +1,41 @@
+{
+ "ags": "08215109",
+ "name": "Stutensee",
+ "einwohner": 25422,
+ "webseite": "https://www.stutensee.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stutensee.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan_Theodor-Heuss-Grundschule Büchig (PDF) Schulwegplan Büchig",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1186&download=1"
+    },
+    {
+     "text": "Schulwegeplan_Pestalozzi Grundschule Blankenloch (PDF) Schulwegplan Blankenloch",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1188&download=1"
+    },
+    {
+     "text": "Schulwegeplan Erich Kästner Realschule (PDF) Radschulwegplan EKRS",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1267&download=1"
+    },
+    {
+     "text": "Schulwegeplan_Friedrich-Magnus-Grundschule Friedrichstal (PDF) Schulwegplan Friedrichstal",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1187&download=1"
+    },
+    {
+     "text": "Schulwegeplan_Richard-Hecht-Grundschule Spöck (PDF) Schulwegplan Spöck",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1189&download=1"
+    },
+    {
+     "text": "Schulwegeplan_Drais-Grundschule Staffort (PDF) Schulwegplan Staffort",
+     "url": "https://www.stutensee.de/ceasy/resource/?id=1190&download=1"
+    }
+   ]
+  }
+ ]
+}

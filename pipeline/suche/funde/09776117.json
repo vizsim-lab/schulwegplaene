@@ -1,0 +1,31 @@
+{
+ "ags": "09776117",
+ "name": "Lindenberg im Allgäu",
+ "einwohner": 11572,
+ "webseite": "http://www.lindenberg.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.lindenberg.de/stadt-verwaltung/bildung-betreuung",
+   "titel": "Bildung & Betreuung: Stadt Lindenberg",
+   "links": [
+    {
+     "text": "Schulweghelfer werden",
+     "url": "https://www.lindenberg.de/stadt-verwaltung/bildung-betreuung"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lindenberg.de/stadt-verwaltung/partizipation-ehrenamt",
+   "titel": "Partizipation & Ehrenamt: Stadt Lindenberg",
+   "links": [
+    {
+     "text": "Schulweghelfer werden",
+     "url": "https://www.lindenberg.de/stadt-verwaltung/partizipation-ehrenamt"
+    }
+   ]
+  }
+ ]
+}

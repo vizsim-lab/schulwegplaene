@@ -1,0 +1,34 @@
+{
+ "ags": "07338025",
+ "name": "Schifferstadt",
+ "einwohner": 21392,
+ "webseite": "https://www.schifferstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.schifferstadt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Springe zu PDF-Datei „2022-05-Schulweg GS Nord.pdf“",
+     "url": "https://www.schifferstadt.de/bilder/pdf/schulen/2022-05-schulweg-gs-nord.pdf?cid=c2p"
+    },
+    {
+     "text": "",
+     "url": "https://www.schifferstadt.de/bilder/pdf/schulen/2022-05-schulweg-gs-sued.pdf?cid=c2m"
+    },
+    {
+     "text": "",
+     "url": "https://www.schifferstadt.de/bilder/pdf/schulen/2022-05-schulweg-schulzentrum.pdf?cid=c2j"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schifferstadt.de/rathaus/aktuelles/2026/august/sicherer-schulweg-ordnungsbehoerde-verstaerkt-kontrollen-vor-grundschulen/",
+   "titel": "Sicherer Schulweg: Ordnungsbehörde verstärkt Kontrollen vor Grundschulen | Stadtverwaltung Schifferstadt",
+   "links": []
+  }
+ ]
+}

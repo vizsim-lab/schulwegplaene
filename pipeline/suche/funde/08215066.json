@@ -1,0 +1,21 @@
+{
+ "ags": "08215066",
+ "name": "Philippsburg",
+ "einwohner": 13765,
+ "webseite": "https://www.philippsburg.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.philippsburg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan des Campus Philippsburg (PDF)",
+     "url": "https://www.philippsburg.de/files/philippsburg/leben/schulen/Schul-und-Radwegeplan.pdf"
+    }
+   ]
+  }
+ ]
+}

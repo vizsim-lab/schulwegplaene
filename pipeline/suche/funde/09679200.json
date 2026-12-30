@@ -1,0 +1,21 @@
+{
+ "ags": "09679200",
+ "name": "Leinach",
+ "einwohner": 3245,
+ "webseite": "http://www.leinach.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.leinach.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweghelferdienst 2023-2024",
+     "url": "https://schule.leinach.de/wp-content/uploads/2023/03/Schulweghelferdienst-2023.pdf"
+    }
+   ]
+  }
+ ]
+}

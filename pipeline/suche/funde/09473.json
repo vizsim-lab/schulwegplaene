@@ -1,0 +1,31 @@
+{
+ "ags": "09473",
+ "name": "Landkreis Coburg",
+ "einwohner": 83687,
+ "webseite": "http://www.landkreis-coburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-coburg.de/formulare/form/provide/455/",
+   "titel": "Erstattung Fahrtkosten",
+   "links": [
+    {
+     "text": "Kostenfreiheit Schulweg – Antrag auf Erstattung der notwendigen Fahrtkosten bei Benutzung öffentlicher Verkehrsmittel",
+     "url": "https://www.landkreis-coburg.de/formulare/form/provide/455/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-coburg.de/leben/schule-bildung-kultur-sport/schule-bildung/schule",
+   "titel": "Schule – Landkreis Coburg",
+   "links": [
+    {
+     "text": "Schülerbeförderung – Kostenfreiheit des Schulweges Finden Sie heraus, ob Ihr Kind anspruchsberechtigt ist und wie Sie einen Antrag auf Kostenfreiheit erhalten und einreichen. Zur Schülerbeförderung",
+     "url": "https://www.landkreis-coburg.de/leben/schule-bildung-kultur-sport/schule-bildung/schule"
+    }
+   ]
+  }
+ ]
+}

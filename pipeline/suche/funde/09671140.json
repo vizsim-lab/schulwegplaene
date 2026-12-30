@@ -1,0 +1,31 @@
+{
+ "ags": "09671140",
+ "name": "Mainaschaff",
+ "einwohner": 8627,
+ "webseite": "https://www.mainaschaff.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.mainaschaff.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "zum Flyer (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.mainaschaff.de/fileadmin/Dateien/Website/Dateien/03_Bildung-Betreuung/Schulwegflyer_Deutsch.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mainaschaff.de/bildung-betreuung/schulen/sichere-schulwege-in-mainaschaff",
+   "titel": "Sichere Schulwege in Mainaschaff | Gemeinde Mainaschaff",
+   "links": [
+    {
+     "text": "zum Flyer (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.mainaschaff.de/fileadmin/Dateien/Website/Dateien/03_Bildung-Betreuung/Schulwegflyer_Deutsch.pdf"
+    }
+   ]
+  }
+ ]
+}

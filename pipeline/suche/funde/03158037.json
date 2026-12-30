@@ -1,0 +1,93 @@
+{
+ "ags": "03158037",
+ "name": "Wolfenbüttel",
+ "einwohner": 52511,
+ "webseite": "https://www.wolfenbuettel.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wolfenbuettel.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Radschulwegplan für die Leibniz-Realschule",
+     "url": "https://www.wolfenbuettel.de/media/custom/2093_6812_1.PDF?1586860340"
+    },
+    {
+     "text": "Radschulwegplan Theodor-Heuss-Gymnasium",
+     "url": "https://www.wolfenbuettel.de/media/custom/2672_7299_1.PDF?1586860295"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wolfenbuettel.de/B%C3%BCrgerservice/Presse-und-%C3%96ffentlichkeitsarbeit/Pressemitteilungen/Radschulwegpl%C3%A4ne.php?ModID=255&FID=2672.15185.1",
+   "titel": "Radschulwegpläne / Stadt Wolfenbüttel",
+   "links": [
+    {
+     "text": "Stadtkarte",
+     "url": "https://www.wolfenbuettel.de/Stadtleben/Die-Stadt/Stadtkarte/"
+    },
+    {
+     "text": "Datei in neuem Fenster öffnen: Radschulwegplan Theodor-Heuss-Gymnasium",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2672.7299.1&Ext=PDF"
+    },
+    {
+     "text": "(Dateiformat,-größe und Barrierefreiheit: PDF, 448 kB, nicht barrierefrei) PDF-Dokument in neuem Fenster öffnen: Radschulwegplan Theodor-Heuss-Gymnasium",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2672.7299.1&Ext=PDF"
+    },
+    {
+     "text": "Datei in neuem Fenster öffnen: Radschulwegplan für die Leibniz-Realschule",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2093.6812.1&Ext=PDF"
+    },
+    {
+     "text": "(Dateiformat,-größe und Barrierefreiheit: PDF, 2.9 MB, nicht barrierefrei) PDF-Dokument in neuem Fenster öffnen: Radschulwegplan für die Leibniz-Realschule",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2093.6812.1&Ext=PDF"
+    },
+    {
+     "text": "",
+     "url": "https://www.wolfenbuettel.de/media/rss/Pressemitteilungen.xml"
+    },
+    {
+     "text": "RSS-Feed",
+     "url": "http://www.wolfenbuettel.de/media/rss/Pressemitteilungen.xml"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wolfenbuettel.de/B%C3%BCrgerservice/Presse-und-%C3%96ffentlichkeitsarbeit/Pressemitteilungen/Die-Leibniz-Realschule-hat-jetzt-einen-Radschulwegplan.php?ModID=255&FID=2672.15187.1",
+   "titel": "Die Leibniz-Realschule hat jetzt einen Radschulwegplan / Stadt Wolfenbüttel",
+   "links": [
+    {
+     "text": "Stadtkarte",
+     "url": "https://www.wolfenbuettel.de/Stadtleben/Die-Stadt/Stadtkarte/"
+    },
+    {
+     "text": "Datei in neuem Fenster öffnen: Radschulwegplan für die Leibniz-Realschule",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2093.6812.1&Ext=PDF"
+    },
+    {
+     "text": "(Dateiformat,-größe und Barrierefreiheit: PDF, 2.9 MB, nicht barrierefrei) PDF-Dokument in neuem Fenster öffnen: Radschulwegplan für die Leibniz-Realschule",
+     "url": "https://www.wolfenbuettel.de/loadDocument.phtml?FID=2093.6812.1&Ext=PDF"
+    },
+    {
+     "text": "Karte anzeigen Karte anzeigen",
+     "url": "https://www.wolfenbuettel.de/?NavID=2672.309&oid=9,2672.43.1"
+    },
+    {
+     "text": "Visitenkarte exportieren Adresse als Visitenkarte exportieren",
+     "url": "https://www.wolfenbuettel.de/output/options.php?call=vcard&ModID=9&La=1&FID=2672.43.1"
+    },
+    {
+     "text": "",
+     "url": "https://www.wolfenbuettel.de/media/rss/Pressemitteilungen.xml"
+    },
+    {
+     "text": "RSS-Feed",
+     "url": "http://www.wolfenbuettel.de/media/rss/Pressemitteilungen.xml"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "05762032",
+ "name": "Steinheim",
+ "einwohner": 12000,
+ "webseite": "https://www.steinheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.steinheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Datenschutzgrundverordnung - Informationsblatt im Zuge der Ausstellung von Schulweg-Tickets und Monats-Tickets",
+     "url": "https://www.steinheim.de/loadDocument.phtml?ObjSvrID=2207&ObjID=4348&ObjLa=1&Ext=PDF"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "ags": "09473175",
+ "name": "Weitramsdorf",
+ "einwohner": 4999,
+ "webseite": "https://weitramsdorf.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.weitramsdorf.de/rathaus-service/buergerservice/dienstleistungen/bayern-3880/schuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges: Gemeinde Weitramsdorf",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  },
+  {
+   "url": "https://www.weitramsdorf.de/rathaus-service/aktuelles/neuigkeiten/304/gemeinsam-fuer-einen-sicheren-schulweg",
+   "titel": "Gemeinsam für einen sicheren Schulweg: Gemeinde Weitramsdorf",
+   "links": []
+  },
+  {
+   "url": "https://www.weitramsdorf.de/rathaus-service/aktuelles/neuigkeiten/38/sicherheit-des-schulwegs-wurde-verbessert",
+   "titel": "Sicherheit des Schulwegs wurde verbessert: Gemeinde Weitramsdorf",
+   "links": []
+  }
+ ]
+}

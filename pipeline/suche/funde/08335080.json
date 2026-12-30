@@ -1,0 +1,57 @@
+{
+ "ags": "08335080",
+ "name": "Tengen",
+ "einwohner": 4776,
+ "webseite": "http://www.tengen.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.tengen.de/leben+in+tengen/bildung/schulwegeplaene",
+   "titel": "Schulwegepläne | Tengen",
+   "links": [
+    {
+     "text": "anmelden",
+     "url": "https://www.tengen.de/auth/index.html?secure=true&url=%2Fleben+in+tengen%2Fbildung%2Fschulwegeplaene"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E-1275863787_Dattachment/2061416/Schulwegeplan%20BEUREN.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E941894166_Dattachment/2061417/Schulwegeplan%20BLUMENFELD.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E-1135315177_Dattachment/2061418/Schulwegeplan%20B%C3%9CSSLINGEN.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E1082442776_Dattachment/2061419/Schulwegeplan%20TALHEIM.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E1549658838_Dattachment/2061420/Schulwegeplan%20TENGEN.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E-527550505_Dattachment/2061421/Schulwegeplan%20UTTENHOFEN.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E1690207448_Dattachment/2061422/Schulwegeplan%20WATTERDINGEN.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E-387001895_Dattachment/2061423/Schulwegeplan%20WEIL.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.tengen.de/site/Tengen/get/params_E-1292333169_Dattachment/2061424/Schulwegeplan%20WIECHS.pdf"
+    }
+   ]
+  }
+ ]
+}

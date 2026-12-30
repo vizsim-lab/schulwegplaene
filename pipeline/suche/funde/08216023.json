@@ -1,0 +1,25 @@
+{
+ "ags": "08216023",
+ "name": "Iffezheim",
+ "einwohner": 5186,
+ "webseite": "http://www.iffezheim.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.iffezheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweg",
+     "url": "https://www.iffezheim.de/site/Iffezheim-2019/get/documents_E1645780145/iffezheim/Dateien/Schulweg%20Grundschule.pdf"
+    },
+    {
+     "text": "Schulweg",
+     "url": "https://www.iffezheim.de/site/Iffezheim-2019/get/documents_E-730944647/iffezheim/Dateien/Schulweg%20Maria-Gress-Schule.pdf"
+    }
+   ]
+  }
+ ]
+}

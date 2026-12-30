@@ -1,0 +1,25 @@
+{
+ "ags": "08116046",
+ "name": "Neuffen",
+ "einwohner": 6176,
+ "webseite": "http://www.neuffen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.neuffen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Bildform (PDF-Dokument, 1.021,76 KB) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.neuffen.de/fileadmin/Dateien/Administrator/Bilder/Leben_Wohnen/Schulwegplan_neu_Schuljahr_2024-2025.pdf"
+    },
+    {
+     "text": "Textform (PDF-Dokument, 42,62 KB) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.neuffen.de/fileadmin/Dateien/Administrator/Bilder/Leben_Wohnen/Schulwegplan_neu_-_Textteil_-_Schuljahr_20242025.pdf"
+    }
+   ]
+  }
+ ]
+}

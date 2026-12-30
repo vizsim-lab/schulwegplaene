@@ -1,0 +1,30 @@
+{
+ "ags": "09189114",
+ "name": "Chieming",
+ "einwohner": 4781,
+ "webseite": "https://chieming.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG",
+   "titel": "SchKfrG: Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7) - Bürgerse",
+   "links": []
+  },
+  {
+   "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten",
+   "titel": "Rechtliche Fragen und Antworten | Bayerisches Staatsministerium für Unterricht und Kultus",
+   "links": [
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    },
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (SchKfrG)gesetze-bayern.de",
+     "url": "http://www.gesetze-bayern.de/Content/Document/BaySchulKostG/true"
+    }
+   ]
+  }
+ ]
+}

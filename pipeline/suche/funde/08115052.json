@@ -1,0 +1,25 @@
+{
+ "ags": "08115052",
+ "name": "Weissach",
+ "einwohner": 7749,
+ "webseite": "http://www.weissach.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.weissach.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "[mehr] Zum Suchergebnis \"A3_Schulwegplan_Flacht.pdf\"",
+     "url": "https://www.weissach.de/fileadmin/Dateien/Dateien/02_Hauptamt/SG_Ordnung/A3_Schulwegplan_Flacht.pdf"
+    },
+    {
+     "text": "[mehr] Zum Suchergebnis \"Schulwegplan_FPS_Weissach_2026.pdf\"",
+     "url": "https://www.weissach.de/fileadmin/Dateien/Dateien/02_Hauptamt/SG_Ordnung/Schulwegplan_FPS_Weissach_2026.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ags": "05166028",
+ "name": "Tönisvorst",
+ "einwohner": 29296,
+ "webseite": "https://www.toenisvorst.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.toenisvorst.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.toenisvorst.de/system/files/2026-07/Schulwegplan%20Vorst.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.toenisvorst.de/system/files/2026-07/Schulwegplan%20St.T%C3%B6nis.pdf"
+    }
+   ]
+  }
+ ]
+}

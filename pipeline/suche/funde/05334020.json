@@ -1,0 +1,45 @@
+{
+ "ags": "05334020",
+ "name": "Monschau",
+ "einwohner": 12303,
+ "webseite": "https://www.monschau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.monschau.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-hoefen-stand-2022.pdf?cid=3rj"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-konzen-stand-2022.pdf?cid=3rs"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-monschau-stand-2022.pdf?cid=3ry"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-kalterherberg-stand-2022.pdf?cid=3rp"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-muetzenich-stand-04.2025.pdf?cid=3s1"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-rohren-widdau-stand-2022.pdf?cid=3s4"
+    },
+    {
+     "text": "",
+     "url": "https://www.monschau.de/pdf/schulwegplaene/schulwegplan-imgenbroich-stand-07.2024.pdf?cid=3rm"
+    }
+   ]
+  }
+ ]
+}

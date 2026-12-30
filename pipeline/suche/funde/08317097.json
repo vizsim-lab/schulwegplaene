@@ -1,0 +1,56 @@
+{
+ "ags": "08317097",
+ "name": "Ohlsbach",
+ "einwohner": 3356,
+ "webseite": "https://www.ohlsbach.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ohlsbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Ohlsbach Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Endfassung_Flyer_Internet.pdf"
+    },
+    {
+     "text": "Auswertung der Schüler- und Elternbefragung 2018 Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Diagramm_Fragebogen.pdf"
+    },
+    {
+     "text": "Verkehrskonzept Sicherer Schulweg Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Verkehrskonzept_-_sicherer_Schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.ohlsbach.de/de/leben-wohnen/verkehrskonzepte/der-sichere-schulweg",
+   "titel": "Gemeinde Ohlsbach | Der sichere Schulweg |",
+   "links": [
+    {
+     "text": "Schulweg-Ratgeber \"Kindersicherheit auf dem Weg zur Schule\" Öffnet externen Link im aktuellen Fenster",
+     "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/"
+    },
+    {
+     "text": "Schulwegplan Ohlsbach Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Endfassung_Flyer_Internet.pdf"
+    },
+    {
+     "text": "Verkehrskonzept Sicherer Schulweg Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Verkehrskonzept_-_sicherer_Schulweg.pdf"
+    },
+    {
+     "text": "Auswertung der Schüler- und Elternbefragung 2018 Leitet Herunterladen der Datei ein",
+     "url": "https://www.ohlsbach.de/fileadmin/Dateien/Dateien/Buergerbuero/Ordnungsamt/Sicherer_Schulweg/Diagramm_Fragebogen.pdf"
+    }
+   ]
+  }
+ ]
+}

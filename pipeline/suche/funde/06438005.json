@@ -1,0 +1,33 @@
+{
+ "ags": "06438005",
+ "name": "Heusenstamm",
+ "einwohner": 19397,
+ "webseite": "https://www.heusenstamm.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.heusenstamm.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan der Adalbert-Stifter-Schule [pdf, 1.382 KB]",
+     "url": "https://www.heusenstamm.de/Portals/0/Resources/6760/Downloads/ASS-Schulwegeplan-2019.pdf"
+    },
+    {
+     "text": "Schulwegeplan der Matthias-Claudius-Schule [pdf, 1.153 KB]",
+     "url": "https://www.heusenstamm.de/Portals/0/Resources/6760/Downloads/MCS-Schulwegeplan-2023.pdf"
+    },
+    {
+     "text": "Schulwegeplan der Otto-Hahn-Schule [pdf, 8.691 KB]",
+     "url": "https://www.heusenstamm.de/Portals/0/Resources/6760/Downloads/OHS-Schulwegeplan-2023.pdf"
+    },
+    {
+     "text": "Schulwegeplan der Lindenschule [pdf, 425 KB]",
+     "url": "https://www.heusenstamm.de/Portals/0/Resources/6760/Downloads/Neue-Grundschule-Schulwegeplan-2024.pdf"
+    }
+   ]
+  }
+ ]
+}

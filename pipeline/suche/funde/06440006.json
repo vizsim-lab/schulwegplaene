@@ -1,0 +1,26 @@
+{
+ "ags": "06440006",
+ "name": "Echzell",
+ "einwohner": 5484,
+ "webseite": "https://www.echzell.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.echzell.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der Sichere SchulwegSicher ins neue Schuljahr! Springe zu PDF-Datei „Ratgeber Der sichere Schulweg.pdf“",
+     "url": "https://www.echzell.de/leben-wohnen/kinder-und-jugend/schulen-und-bildung/ratgeber-der-sichere-schulweg.pdf?cid=r1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.echzell.de/verwaltung-politik/veroeffentlichungen/news/pressemitteilung-schulweg/",
+   "titel": "Trockenen Fußes zur Schule | Gemeinde Echzell",
+   "links": []
+  }
+ ]
+}

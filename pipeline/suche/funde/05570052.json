@@ -1,0 +1,33 @@
+{
+ "ags": "05570052",
+ "name": "Warendorf",
+ "einwohner": 37705,
+ "webseite": "https://www.warendorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.warendorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.warendorf.de/de/bauen/Stadtplanung/ortsteile/freckenhorst/241021-bericht-freckenhorst.pdf?cid=bp1"
+    },
+    {
+     "text": "Mobilitätskonzept Warendorf",
+     "url": "https://www.warendorf.de/de/stadt/mobilitaet/konzepte-und-planungen/mobilitaetskonzept/endbericht-mobilitaetskonzept.pdf?cid=en7"
+    },
+    {
+     "text": "Zielkonzept Warendorf",
+     "url": "https://www.warendorf.de/de/stadt/mobilitaet/konzepte-und-planungen/mobilitaetskonzept/zielkonzept-inkl-erlaeuterung.pdf?cid=76d"
+    },
+    {
+     "text": "Zwischenbericht Warendorf",
+     "url": "https://www.warendorf.de/de/stadt/mobilitaet/konzepte-und-planungen/mobilitaetskonzept/zwischenbericht-warendorf-ueberarbeitet-final.pdf?cid=76g"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ags": "08127099",
+ "name": "Wolpertshausen",
+ "einwohner": 2358,
+ "webseite": "https://www.wolpertshausen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wolpertshausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Übersichtsplan zum sicheren Schulweg (PDF-Dokument, 1,65 MB, 20.02.2026) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.wolpertshausen.de/fileadmin/Dateien/Dateien/Schule/_Schulwegplan-2000-10-2024.pdf"
+    },
+    {
+     "text": "Gefahrenstellen (PDF-Dokument, 872,06 KB, 27.11.2018) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.wolpertshausen.de/fileadmin/Dateien/Dateien/Schule/Gefahrenstellen_sicherer_Schulweg__30.10.2018.pdf"
+    }
+   ]
+  }
+ ]
+}

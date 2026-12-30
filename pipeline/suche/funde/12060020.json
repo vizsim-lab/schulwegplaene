@@ -1,0 +1,71 @@
+{
+ "ags": "12060020",
+ "name": "Bernau bei Berlin",
+ "einwohner": 44706,
+ "webseite": "https://www.bernau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bernau.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan für die Georg-Rollenhagen-Grundschule Schulwegplan für die Georg-Rollenhagen-Grundschule runterladen",
+     "url": "https://www.bernau.de/visioncontent/mediendatenbank/schulwegplan_georg-rollenhagen-grundschule0.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bernau.de/de/mein-bernau/bildung-soziales/schule-bildung/artikel-oberschule-am-rollberg-mit-grundschulteil.html",
+   "titel": "Schule am Kirschgarten",
+   "links": [
+    {
+     "text": "Schule am KirschgartenNeuer Schulweg 1016321 Bernau bei Berlin mehr erfahren",
+     "url": "https://www.bernau.de/de/mein-bernau/bildung-soziales/schule-bildung/artikel-oberschule-am-rollberg-mit-grundschulteil.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bernau.de/de/mein-bernau/bildung-soziales/schule-bildung/artikel-oberschule-am-rollberg-mit-grundschulteil2.html",
+   "titel": "Schule am Kirschgarten",
+   "links": [
+    {
+     "text": "Schule am KirschgartenNeuer Schulweg 1016321 Bernau bei Berlin mehr erfahren",
+     "url": "https://www.bernau.de/de/mein-bernau/bildung-soziales/schule-bildung/artikel-oberschule-am-rollberg-mit-grundschulteil2.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bernau.de/de/staedtebau-wirtschaft/bernau-im-bau/tiefbau/artikel-elternhaltestellen-und-schulwegsicherung-im-blumenhag.html",
+   "titel": "Elternhaltestellen und Schulwegsicherung im Blumenhag",
+   "links": [
+    {
+     "text": "Sperrung Blumenhag, Notweg Sperrung Blumenhag, Notweg runterladen",
+     "url": "https://www.bernau.de/visioncontent/mediendatenbank/notweg_schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-alles-ausser-elterntaxi-mehr-bewegung-auf-dem-schulweg.html",
+   "titel": "Alles außer Elterntaxi: Mehr Bewegung auf dem Schulweg",
+   "links": []
+  },
+  {
+   "url": "https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-sicherer_schulweg_erstes_banner_achtung_schulanfang_bitte_ruecksicht_angebracht.html",
+   "titel": "Sicherer Schulweg – erstes Banner „Achtung Schulanfang – Bitte Rücksicht!“ angebracht",
+   "links": []
+  },
+  {
+   "url": "https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-neue-lichtsignalanlage-am-knotenpunkt-ladeburger-chaussee-neuer-schulweg-in-betrieb-genommen.html",
+   "titel": "Neue Lichtsignalanlage am Knotenpunkt Ladeburger Dreieck in Betrieb genommen",
+   "links": [
+    {
+     "text": "Seit 6. März gibt es an der Ladeburger Chaussee in Höhe des Neuen Schulwegs eine Lichtsignalanlage, die rund um die Uhr in Betrieb sein wird. Fotos: Stadt Bernau/…",
+     "url": "https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-neue-lichtsignalanlage-am-knotenpunkt-ladeburger-chaussee-neuer-schulweg-in-betrieb-genommen.html"
+    }
+   ]
+  }
+ ]
+}

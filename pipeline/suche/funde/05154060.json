@@ -1,0 +1,25 @@
+{
+ "ags": "05154060",
+ "name": "Wachtendonk",
+ "einwohner": 8154,
+ "webseite": "https://www.wachtendonk.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.wachtendonk.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.wachtendonk.de/rathaus-buergerservice/finanzen/haushaltsplan/haushaltsplan-2022.pdf?cid=5za"
+    },
+    {
+     "text": "",
+     "url": "https://www.wachtendonk.de/leben-soziales/umwelt-klima-mobilitaet/mobilitaet/mobilitaetskonzept/20230725-mobilitaetskonzept.pdf?cid=ijg"
+    }
+   ]
+  }
+ ]
+}

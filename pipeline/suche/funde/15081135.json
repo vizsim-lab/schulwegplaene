@@ -1,0 +1,31 @@
+{
+ "ags": "15081135",
+ "name": "Gardelegen",
+ "einwohner": 21661,
+ "webseite": "https://www.gardelegen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gardelegen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg",
+     "url": "https://www.gardelegen.de/output/download.php?fid=3524.504.1.PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gardelegen.de/index.php?object=tx,3524.3.1&ModID=6&FID=3524.504.1",
+   "titel": "Der sichere Schulweg / Hansestadt Gardelegen",
+   "links": [
+    {
+     "text": "PDF-Dokument PDF-Dokument in neuem Fenster öffnen: Der sichere Schulweg",
+     "url": "https://www.gardelegen.de/output/download.php?fid=3524.504.1.PDF"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "ags": "09187120",
+ "name": "Brannenburg",
+ "einwohner": 6584,
+ "webseite": "http://www.gemeinde-brannenburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gemeinde-brannenburg.de/schulwegplaene-fuer-brannenburg-veroeffentlicht/",
+   "titel": "Schulwegpläne für Brannenburg veröffentlicht - Gemeinde Brannenburg",
+   "links": [
+    {
+     "text": "Allgemeine Infos → Schule → Sicher zur Schule",
+     "url": "https://www.gemeinde-brannenburg.de/info/sicher-zur-schule/"
+    },
+    {
+     "text": "Schulwegplan Dorf und Umgebung",
+     "url": "https://www.gemeinde-brannenburg.de/download/7647/?tmstv=1798517120"
+    },
+    {
+     "text": "Schulwegplan Kirchplatz, Bahnhof und Weidach",
+     "url": "https://www.gemeinde-brannenburg.de/download/7650/?tmstv=1798517120"
+    },
+    {
+     "text": "Schulwegplan Biberstraße, Milbing und Thann",
+     "url": "https://www.gemeinde-brannenburg.de/download/7653/?tmstv=1798517120"
+    }
+   ]
+  }
+ ]
+}

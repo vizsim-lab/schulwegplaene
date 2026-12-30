@@ -1,0 +1,41 @@
+{
+ "ags": "05913000",
+ "name": "Dortmund",
+ "einwohner": 600880,
+ "webseite": "https://www.dortmund.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/reflektierende-nachhaltige-schnapparmbaender-erobern-schulwege.html",
+   "titel": "Reflektierende, nachhaltige Schnapparmbänder erobern Schulwege | dortmund.de",
+   "links": []
+  },
+  {
+   "url": "https://www.dortmund.de/newsroom/nachrichten/stadt-ruft-zur-teilnahme-an-fahrrad-wettbewerb-fuer-nachhaltigen-schulweg-auf.html",
+   "titel": "Stadt ruft zur Teilnahme an Fahrrad-Wettbewerb für nachhaltigen Schulweg auf | dortmund.de",
+   "links": []
+  },
+  {
+   "url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/smarte-ampel-technik-an-der-weingartenstrasse-macht-den-schulweg-sicherer.html",
+   "titel": "Smarte Ampel-Technik an der Weingartenstraße macht den Schulweg sicherer | dortmund.de",
+   "links": []
+  },
+  {
+   "url": "https://www.dortmund.de/newsroom/presse-mitteilungen/%E2%80%9Ebike-to-school-fahrrad-wettbewerb-fuer-einen-nachhaltigen-schulweg-startet-am-montag.html",
+   "titel": "„Bike to School“: Fahrrad-Wettbewerb für einen nachhaltigen Schulweg startet am Montag | dortmund.de",
+   "links": []
+  },
+  {
+   "url": "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/programm-so-laeuft-das-setzt-auf-sichere-schulwege-und-umweltbewusste-fortbewegung.html",
+   "titel": "Programm \"So läuft das!\" setzt auf sichere Schulwege und umweltbewusste Fortbewegung | dortmund.de",
+   "links": []
+  },
+  {
+   "url": "https://www.dortmund.de/newsroom/presse-mitteilungen/schulstrassen-zeigen-wirkung-schulweg-wird-sicherer-selbststaendigkeit-der-kinder-waechst-2.html",
+   "titel": "Schulstraßen zeigen Wirkung: Schulweg wird sicherer, Selbstständigkeit der Kinder wächst | dortmund.de",
+   "links": []
+  }
+ ]
+}

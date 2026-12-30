@@ -1,0 +1,26 @@
+{
+ "ags": "06440003",
+ "name": "Bad Vilbel",
+ "einwohner": 35886,
+ "webseite": "https://www.bad-vilbel.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bad-vilbel.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.bad-vilbel.de/rathaus-politik/aktuelles/pressemitteilungen/2026/mai/bruecke-unterer-steg-in-massenheim-wird-erneuert-umleitung-fuer-schulweg-eingerichtet/baumassnahme-unterersteg-massenheim-bis-2026-06-08.pdf?cid=4dk"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bad-vilbel.de/rathaus-politik/aktuelles/pressemitteilungen/2026/mai/bruecke-unterer-steg-in-massenheim-wird-erneuert-umleitung-fuer-schulweg-eingerichtet/",
+   "titel": "Brücke Unterer Steg in Massenheim wird erneuert – Umleitung für Schulweg eingerichtet | Stadt Bad Vilbel",
+   "links": []
+  }
+ ]
+}

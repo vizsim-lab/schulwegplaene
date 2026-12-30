@@ -1,0 +1,21 @@
+{
+ "ags": "03403000",
+ "name": "Oldenburg",
+ "einwohner": 177055,
+ "webseite": "https://www.oldenburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://serviceportal.oldenburg.de/?ruri=%2Fbuergerservice%2Fdienstleistungen%2Fschulwegsicherheit-900000306-0.html%3FmyMedium%3D1%26amp%3Bauswahl%3D0%26vs%3D1",
+   "titel": "Serviceportal Stadt Oldenburg",
+   "links": [
+    {
+     "text": "Zur aufgerufenen Seite »",
+     "url": "https://serviceportal.oldenburg.de/buergerservice/dienstleistungen/schulwegsicherheit-900000306-0.html?myMedium=1&amp%3Bauswahl=0&vs=1"
+    }
+   ]
+  }
+ ]
+}

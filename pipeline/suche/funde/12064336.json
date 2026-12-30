@@ -1,0 +1,40 @@
+{
+ "ags": "12064336",
+ "name": "Neuenhagen bei Berlin",
+ "einwohner": 19295,
+ "webseite": "https://www.neuenhagen-bei-berlin.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.neuenhagen-bei-berlin.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.neuenhagen-bei-berlin.de/startseite-de/familie-soziales/schulen/nhg-schulwegeplan2025-i20-26quer.pdf?cid=t6j"
+    },
+    {
+     "text": "",
+     "url": "https://www.neuenhagen-bei-berlin.de/startseite-de/familie-soziales/schulen/nhg-schulwegeplan2025-i20-31-a4quer-251205.pdf?cid=ua7"
+    }
+   ]
+  },
+  {
+   "url": "https://www.neuenhagen-bei-berlin.de/startseite-de/aktuelles/2025/september-2025/neuer-schulwegplan-veroeffentlicht/",
+   "titel": "Neuer Schulwegplan veröffentlicht | Gemeinde Neuenhagen bei Berlin",
+   "links": [
+    {
+     "text": " Plan digital anschauen Springe zu PDF-Datei „nhg_schulwegeplan2025_i20_26quer.pdf“",
+     "url": "https://www.neuenhagen-bei-berlin.de/startseite-de/familie-soziales/schulen/nhg-schulwegeplan2025-i20-26quer.pdf?cid=t6j"
+    }
+   ]
+  },
+  {
+   "url": "https://www.neuenhagen-bei-berlin.de/startseite-de/aktuelles/archiv/2023/geschwindigkeitskontrolle-auf-dem-schulweg/",
+   "titel": "Geschwindigkeitskontrolle auf dem Schulweg | Gemeinde Neuenhagen bei Berlin",
+   "links": []
+  }
+ ]
+}

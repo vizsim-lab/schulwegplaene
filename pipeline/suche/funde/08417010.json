@@ -1,0 +1,25 @@
+{
+ "ags": "08417010",
+ "name": "Bitz",
+ "einwohner": 3822,
+ "webseite": "https://www.bitz.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bitz.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplanung Schulwegeplanung",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/745bc9a34405a14eda7d9c55294680bf215077/schulwegplanhomepage.pdf"
+    },
+    {
+     "text": "Beschreibung mit Bildern Beschreibung mit Bildern",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/745bc9a34405a14eda7d9c55294680bf215077/schulwege_bildertext.pdf"
+    }
+   ]
+  }
+ ]
+}

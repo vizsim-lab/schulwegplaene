@@ -1,0 +1,21 @@
+{
+ "ags": "09176153",
+ "name": "Pförring",
+ "einwohner": 4100,
+ "webseite": "http://www.pfoerring.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.pfoerring.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Sicher auf dem Schulweg",
+     "url": "https://pfoerring.de/wp-content/uploads/KUVB_Flyer_Schulbeginner_230117.pdf"
+    }
+   ]
+  }
+ ]
+}

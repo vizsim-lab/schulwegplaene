@@ -1,0 +1,25 @@
+{
+ "ags": "08116042",
+ "name": "Neckartenzlingen",
+ "einwohner": 6222,
+ "webseite": "https://www.neckartenzlingen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.neckartenzlingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "aktuellen Schulwegeplan (PDF-Dokument, 4,49 MB, 13.06.2025) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.neckartenzlingen.de/fileadmin/Dateien/Neckartenzlingen/Dateien/Schulzentrum/Schulwegeplan_Neckartenzlingen_2018_06_14.pdf"
+    },
+    {
+     "text": "aktuellen Radschulwegeplan (PDF-Dokument, 5,43 MB, 13.06.2025) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.neckartenzlingen.de/fileadmin/Dateien/Neckartenzlingen/Dateien/Schulzentrum/Schulradwegeplan_Schulzentrum_Neckartenzlingen_2018.pdf"
+    }
+   ]
+  }
+ ]
+}

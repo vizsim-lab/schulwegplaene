@@ -1,0 +1,29 @@
+{
+ "ags": "09175135",
+ "name": "Poing",
+ "einwohner": 16593,
+ "webseite": "https://www.poing.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.poing.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.poing.de/fileadmin/eigene_dateien/03_Generationen_Bildung/Schuelerbefoerderung/Schulwegsbrosch%C3%BCren_26/Schulwegplan-2026_Bergfeld_.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.poing.de/fileadmin/eigene_dateien/03_Generationen_Bildung/Schuelerbefoerderung/Schulwegsbrosch%C3%BCren_26/Schulwegplan-2026-KarlSittler_.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.poing.de/fileadmin/eigene_dateien/03_Generationen_Bildung/Schuelerbefoerderung/Schulwegsbrosch%C3%BCren_26/Schulwegplan-2026_Anni-Pickert_.pdf"
+    }
+   ]
+  }
+ ]
+}

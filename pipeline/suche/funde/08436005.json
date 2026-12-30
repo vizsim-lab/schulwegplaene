@@ -1,0 +1,21 @@
+{
+ "ags": "08436005",
+ "name": "Altshausen",
+ "einwohner": 3991,
+ "webseite": "https://www.altshausen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.altshausen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Leitet Herunterladen der Datei ein",
+     "url": "https://www.altshausen.de/fileadmin/Dateien/Dateien/Leben_und_Wohnen/2023-10_Schulwegeplan.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "05378004",
+ "name": "Bergisch Gladbach",
+ "einwohner": 111174,
+ "webseite": "https://www.bergischgladbach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bergischgladbach.de/schulwegplaene.aspx",
+   "titel": "Schulwegpläne – Stadt Bergisch Gladbach",
+   "links": [
+    {
+     "text": "Hier",
+     "url": "https://www.bergischgladbach.de/Schulwege"
+    }
+   ]
+  }
+ ]
+}

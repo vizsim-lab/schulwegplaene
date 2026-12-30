@@ -1,0 +1,25 @@
+{
+ "ags": "05774032",
+ "name": "Paderborn",
+ "einwohner": 155906,
+ "webseite": "https://www.paderborn.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.paderborn.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.paderborn.de/microsite/gs_thune/walking-bus/Schulwegplan_GSThune2023.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.paderborn.de/microsite/gs_thune/elterninfos/materialien-zum-download.php.media/308714/Schulwegplan_GGSThune.pdf"
+    }
+   ]
+  }
+ ]
+}

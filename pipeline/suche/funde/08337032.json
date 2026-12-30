@@ -1,0 +1,21 @@
+{
+ "ags": "08337032",
+ "name": "Dogern",
+ "einwohner": 2236,
+ "webseite": "http://www.dogern.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.dogern.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan 2022",
+     "url": "https://www.dogern.de/fileadmin/Dateien/Leben_Wohnen/Grundschule/7_Schulwegeplan_Grundschule_Dogern_2022_01.pdf"
+    }
+   ]
+  }
+ ]
+}

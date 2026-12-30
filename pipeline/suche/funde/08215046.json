@@ -1,0 +1,55 @@
+{
+ "ags": "08215046",
+ "name": "Malsch",
+ "einwohner": 14728,
+ "webseite": "http://www.malsch.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.malsch.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Johann-Peter-Hebel-Schule (PDF / 479 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E139007230/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan_JPHS.pdf"
+    },
+    {
+     "text": "Schulwegplan Hans-Thoma-Schule (PDF / 522 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E-1715388188/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan_HTS.pdf"
+    },
+    {
+     "text": "Schulwegplan Mahlbergschule (PDF / 312 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E-756972087/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan%20V%C3%B6lkersbach%20Mahlbergschule.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Waldprechtsweier JPH Schule (PDF / 290 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E1877383489/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Grundschule%20Waldprechtsweier/Schulwegplan_Waldprechtsweier%20JPH%20Schule_09-2019.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.malsch.de/gemeinde/betreuung-bildung/schulen-in-malsch?QUERYSTRING=Schulwegplan",
+   "titel": "Schulen in Malsch | Malsch",
+   "links": [
+    {
+     "text": "Schulwegplan Hans-Thoma-Schule (PDF / 522 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E-1715388188/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan_HTS.pdf"
+    },
+    {
+     "text": "Schulwegplan Johann-Peter-Hebel-Schule (PDF / 479 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E139007230/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan_JPHS.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Waldprechtsweier JPH Schule (PDF / 290 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E1877383489/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Grundschule%20Waldprechtsweier/Schulwegplan_Waldprechtsweier%20JPH%20Schule_09-2019.pdf"
+    },
+    {
+     "text": "Schulwegplan Mahlbergschule (PDF / 312 KB)",
+     "url": "https://www.malsch.de/site/Malsch-2022/get/documents_E-756972087/malsch/Dateien/Homepage2023/Schulen%20und%20Kinderg%C3%A4rten/Schulwegplan%20V%C3%B6lkersbach%20Mahlbergschule.pdf"
+    }
+   ]
+  }
+ ]
+}

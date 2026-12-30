@@ -1,0 +1,63 @@
+{
+ "ags": "08117051",
+ "name": "Uhingen",
+ "einwohner": 14203,
+ "webseite": "https://www.uhingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.uhingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20Sparwiesen.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Hieberschule%20Filseckschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Haldenberg-Realschule%202026.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20im%20Nassachtal.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20am%20Lindach%20Holzhausen.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.uhingen.de/schulen",
+   "titel": "Schulen | Stadt Uhingen",
+   "links": [
+    {
+     "text": "Schulwegplan Grundschule am Lindach",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20am%20Lindach%20Holzhausen.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule im Nassachtal",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20im%20Nassachtal.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Sparwiesen",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Grundschule%20Sparwiesen.pdf"
+    },
+    {
+     "text": "Schulwegplan Haldenberg-Realschule",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Haldenberg-Realschule%202026.pdf"
+    },
+    {
+     "text": "Schulwegplan Hieberschule Filseckschule",
+     "url": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Hauptamt/Bildung/Schulen/Schulwegplan%20Hieberschule%20Filseckschule.pdf"
+    }
+   ]
+  }
+ ]
+}

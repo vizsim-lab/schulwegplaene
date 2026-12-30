@@ -1,0 +1,39 @@
+{
+ "ags": "09562000",
+ "name": "Erlangen",
+ "einwohner": 116450,
+ "webseite": "https://www.erlangen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://erlangen.de/aktuelles/schulweg",
+   "titel": "Informationen zum Schulweg für Grundschüler*innen | Stadt Erlangen",
+   "links": [
+    {
+     "text": "Schulwegpläne",
+     "url": "https://geodaten.erlangen.de/schulwege/"
+    },
+    {
+     "text": "Schulweghelfer*innen",
+     "url": "https://erlangen.de/aktuelles/schulweghelfer"
+    },
+    {
+     "text": "Zu Fuß zur Schule",
+     "url": "https://erlangen.de/aktuelles/zu-fuss-zur-schule"
+    }
+   ]
+  },
+  {
+   "url": "https://erlangen.de/aktuelles/schulweghelfer",
+   "titel": "Schulweghelfer*innen | Stadt Erlangen",
+   "links": [
+    {
+     "text": "Engagementfinder",
+     "url": "https://engagiert-in-erlangen.de/engagementfinder/angebot/332418/schulweghelfer-in"
+    }
+   ]
+  }
+ ]
+}

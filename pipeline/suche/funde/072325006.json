@@ -1,0 +1,33 @@
+{
+ "ags": "072325006",
+ "name": "Verbandsgemeinde Prüm",
+ "einwohner": 21350,
+ "webseite": "https://www.pruem.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.pruem.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.pruem.de/verbandsgemeinde-orte/klimaschutz/08-20190312-doku.pdf?cid=bv"
+    },
+    {
+     "text": "",
+     "url": "https://www.pruem.de/verbandsgemeinde-orte/klimaschutz/08-20190312-praesentation.pdf?cid=by"
+    },
+    {
+     "text": "",
+     "url": "https://www.pruem.de/verbandsgemeinde-orte/klimaschutz/integriertes-klimaschutzkonzept-der-vg-pruem/08-20190312-doku.pdf?cid=bv"
+    },
+    {
+     "text": "",
+     "url": "https://www.pruem.de/verbandsgemeinde-orte/klimaschutz/integriertes-klimaschutzkonzept-der-vg-pruem/08-20190312-praesentation.pdf?cid=by"
+    }
+   ]
+  }
+ ]
+}

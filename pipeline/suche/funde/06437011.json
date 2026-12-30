@@ -1,0 +1,41 @@
+{
+ "ags": "06437011",
+ "name": "Michelstadt",
+ "einwohner": 15197,
+ "webseite": "https://www.michelstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.michelstadt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweg-Ratgeber der Stadt Michelstadt, PDF (öffnet in neuem Tab)",
+     "url": "https://www.michelstadt.de/api/v1/downloads/aktuelles/2"
+    }
+   ]
+  },
+  {
+   "url": "https://www.michelstadt.de/schulwegratgeber/schulweg-ratgeber-id_17/",
+   "titel": "Stadt Michelstadt: Schulweg-Ratgeber",
+   "links": [
+    {
+     "text": "Schulweg-Ratgeber der Stadt Michelstadt, PDF (öffnet in neuem Tab)",
+     "url": "https://www.michelstadt.de/api/v1/downloads/aktuelles/2"
+    }
+   ]
+  },
+  {
+   "url": "https://www.michelstadt.de/schulwegratgeber/schulweg-ratgeber-id_17/",
+   "titel": "Stadt Michelstadt: Schulweg-Ratgeber",
+   "links": [
+    {
+     "text": "Schulweg-Ratgeber der Stadt Michelstadt, PDF (öffnet in neuem Tab)",
+     "url": "https://www.michelstadt.de/api/v1/downloads/aktuelles/2"
+    }
+   ]
+  }
+ ]
+}

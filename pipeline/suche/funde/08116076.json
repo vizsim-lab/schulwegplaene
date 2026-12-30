@@ -1,0 +1,41 @@
+{
+ "ags": "08116076",
+ "name": "Aichwald",
+ "einwohner": 7291,
+ "webseite": "http://www.gemeinde-aichwald.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.gemeinde-aichwald.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Aichelberg Schulwege Aichelberg",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E1851588/25225375/Schulwege_Aichelberg_2023_09_01.pdf"
+    },
+    {
+     "text": "Schanbach Schulwege Schanbach",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E-62739973/25225372/Schulwege_Schanbach_2023_09_01.pdf"
+    },
+    {
+     "text": "Aichschieß Schulwege Aichschieß",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E1795896500/25225374/Schulwege_Aichschie%C3%9F_2023_09_01.pdf"
+    },
+    {
+     "text": "Schanbach Schulwege Schanbach",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E223565234/15082755/15538002/15538015/15099622/25225359/25225372/Schulwege_Schanbach_2023_09_01.pdf"
+    },
+    {
+     "text": "Aichelberg Schulwege Aichelberg",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E288156795/15082755/15538002/15538015/15099622/25225359/25225375/Schulwege_Aichelberg_2023_09_01.pdf"
+    },
+    {
+     "text": "Aichschieß Schulwege Aichschieß",
+     "url": "https://www.aichwald.de/site/Aichwald-Responsive/get/params_E2082201707/15082755/15538002/15538015/15099622/25225359/25225374/Schulwege_Aichschie%C3%9F_2023_09_01.pdf"
+    }
+   ]
+  }
+ ]
+}

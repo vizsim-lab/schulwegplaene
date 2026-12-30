@@ -1,0 +1,31 @@
+{
+ "ags": "09179",
+ "name": "Landkreis Fürstenfeldbruck",
+ "einwohner": 218580,
+ "webseite": "https://www.lra-ffb.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://lra-ffb.ticket-by.de/SLV.Portal/?vu=FFB",
+   "titel": "LAGIS SLV - Portal",
+   "links": [
+    {
+     "text": "Link zum Online-Antrag auf Kostenfreiheit des Schulweges",
+     "url": "https://lra-ffb.ticket-by.de"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG/true",
+   "titel": "SchKfrG: Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7) - Bürgerse",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  }
+ ]
+}

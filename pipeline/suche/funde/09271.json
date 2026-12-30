@@ -1,0 +1,31 @@
+{
+ "ags": "09271",
+ "name": "Landkreis Deggendorf",
+ "einwohner": 121886,
+ "webseite": "http://www.landkreis-deggendorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://schulweg.per-antrag.de/deggendorf/forms/pkw",
+   "titel": "Antragswesen - Kostenfreiheit des Schulweges",
+   "links": []
+  },
+  {
+   "url": "https://schulweg.per-antrag.de/deggendorf/forms/erstattung",
+   "titel": "Antragswesen - Kostenfreiheit des Schulweges",
+   "links": []
+  },
+  {
+   "url": "https://www.schulantrag.de/anmeldung/swonline/ssl/antrag-start-01.asp",
+   "titel": "SchulantragOnline www.schulantrag.de Schulweg Online Anmeldung, Schulantrag Online im Internet, die intelligente E-Government Lösung von Güntner-IT, eGovernment",
+   "links": []
+  },
+  {
+   "url": "https://www.schulantrag.de/anmeldung/swonline/ssl/antrag-start-01.asp?Sch=&L=00409271000&AntrSchKein=1&AntrAmtKein=",
+   "titel": "SchulantragOnline www.schulantrag.de Schulweg Online Anmeldung, Schulantrag Online im Internet, die intelligente E-Government Lösung von Güntner-IT, eGovernment",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "08116005",
+ "name": "Altdorf",
+ "einwohner": 1704,
+ "webseite": "https://altdorf-es.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://altdorf-es.de/aktuelles/schulwegplan/",
+   "titel": "Schulwegplan – Altdorf",
+   "links": [
+    {
+     "text": "Schulwegplan",
+     "url": "https://altdorf-es.de/wp-content/uploads/2024/08/SchulwegeplanAltdorf.2024pdf.pdf"
+    }
+   ]
+  }
+ ]
+}

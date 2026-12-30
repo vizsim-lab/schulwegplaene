@@ -1,0 +1,31 @@
+{
+ "ags": "06634016",
+ "name": "Neuental",
+ "einwohner": 3019,
+ "webseite": "https://www.neuental.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.neuental.de/nachrichten-lesen/fit-fuer-den-schulweg.html",
+   "titel": "Verkehrssicherheit - Fit für den Schulweg - Gemeinde Neuental",
+   "links": []
+  },
+  {
+   "url": "https://www.neuental.de/nachrichten-lesen/fit-fuer-den-schulweg-in-lummerland.html",
+   "titel": "Fit für den Schulweg in Lummerland - Gemeinde Neuental",
+   "links": []
+  },
+  {
+   "url": "https://www.neuental.de/nachrichten-lesen/fit-fuer-den-schulweg-in-der-kita-lummerland.html",
+   "titel": "Fit für den Schulweg in der Kita Lummerland - Gemeinde Neuental",
+   "links": []
+  },
+  {
+   "url": "https://www.neuental.de/nachrichten-lesen/besuch-der-verkehrswacht-fit-fuer-den-schulweg.html",
+   "titel": "Besuch der Verkehrswacht - Fit für den Schulweg - Gemeinde Neuental",
+   "links": []
+  }
+ ]
+}

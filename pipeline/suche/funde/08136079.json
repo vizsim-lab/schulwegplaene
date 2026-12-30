@@ -1,0 +1,26 @@
+{
+ "ags": "08136079",
+ "name": "Waldstetten",
+ "einwohner": 7018,
+ "webseite": "https://www.waldstetten.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.waldstetten.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.waldstetten.de/fileadmin/Dateien/Dateien/PDF/der_sichere_Schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "http://www.schulwegtrainer.de/",
+   "titel": "Wartungsarbeiten - Maintenance",
+   "links": []
+  }
+ ]
+}

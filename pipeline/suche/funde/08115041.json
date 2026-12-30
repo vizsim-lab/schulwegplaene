@@ -1,0 +1,55 @@
+{
+ "ags": "08115041",
+ "name": "Renningen",
+ "einwohner": 18728,
+ "webseite": "https://www.renningen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.renningen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-malmsheim-radfahrer.pdf?cid=1swa"
+    },
+    {
+     "text": "",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-renningen-radfahrer.pdf?cid=1sw7"
+    },
+    {
+     "text": "",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-malmsheim-fussgaenger.pdf?cid=1swd"
+    },
+    {
+     "text": "",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-renningen-fussgaenger.pdf?cid=1sw4"
+    }
+   ]
+  },
+  {
+   "url": "https://www.renningen.de/renninger-in/bildungsportal/schulen/schulwege/",
+   "titel": "Schulwege | Renningen",
+   "links": [
+    {
+     "text": "Schulwegpläne Renningen Springe zu PDF-Datei „2026_Schulwegplan Renningen_Fußgänger.pdf“",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-renningen-fussgaenger.pdf?cid=1sw4"
+    },
+    {
+     "text": "Schulwegpläne Malmsheim Springe zu PDF-Datei „2026_Schulwegplan Malmsheim_Fußgänger.pdf“",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-malmsheim-fussgaenger.pdf?cid=1swd"
+    },
+    {
+     "text": "RADSCHULWEGPLAN MALMSHEIM Springe zu PDF-Datei „2026_Schulwegplan Malmsheim_Radfahrer.pdf“",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-malmsheim-radfahrer.pdf?cid=1swa"
+    },
+    {
+     "text": "RADSCHULWEGPLAN RENNINGEN Springe zu PDF-Datei „2026_Schulwegplan Renningen_Radfahrer.pdf“",
+     "url": "https://www.renningen.de/dokumente/bildungsportal/2026-schulwegplan-renningen-radfahrer.pdf?cid=1sw7"
+    }
+   ]
+  }
+ ]
+}

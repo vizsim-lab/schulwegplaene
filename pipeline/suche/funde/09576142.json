@@ -1,0 +1,25 @@
+{
+ "ags": "09576142",
+ "name": "Rohr",
+ "einwohner": 3724,
+ "webseite": "http://www.rohr-mfr.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rohr-mfr.de/rathaus-service/buergerdienste/leistungen?tx_hwbuergerserviceportal_leistungen%5Baction%5D=show&tx_hwbuergerserviceportal_leistungen%5Bcontroller%5D=Leistung&tx_hwbuergerserviceportal_leistungen%5Bleistung%5D=bayern-3880%2Fschuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges&cHash=10e8ee6230d8f53efdf9b0195edd1552",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges: Gemeinde Rohr in Mittelfranken",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

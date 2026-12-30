@@ -1,0 +1,29 @@
+{
+ "ags": "08127009",
+ "name": "Braunsbach",
+ "einwohner": 2462,
+ "webseite": "http://www.braunsbach.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.braunsbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan-Eins (JPEG-Bilddatei, 2,36 MB, 11.03.2025) Leitet das Herunterladen der JPEG-Bilddatei ein",
+     "url": "https://www.braunsbach.de/fileadmin/Dateien/Website_2021/Dateien/Leben_Wohnen/Schule/Schulwegplan-Eins352.jpg"
+    },
+    {
+     "text": "Schulwegplan-Zwei (JPEG-Bilddatei, 2,05 MB, 11.03.2025) Leitet das Herunterladen der JPEG-Bilddatei ein",
+     "url": "https://www.braunsbach.de/fileadmin/Dateien/Website_2021/Dateien/Leben_Wohnen/Schule/Schulwegplan-Zwei353.jpg"
+    },
+    {
+     "text": "Schulwegplan-Zeichenerklärung (PDF-Dokument, 144,63 KB, 11.03.2025) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.braunsbach.de/fileadmin/Dateien/Website_2021/Dateien/Leben_Wohnen/Schule/Schulwegplan_Zeichenerkl%C3%A4rung.pdf"
+    }
+   ]
+  }
+ ]
+}

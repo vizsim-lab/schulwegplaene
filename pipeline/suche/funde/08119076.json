@@ -1,0 +1,43 @@
+{
+ "ags": "08119076",
+ "name": "Urbach",
+ "einwohner": 9176,
+ "webseite": "https://www.urbach.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.urbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.urbach.de/site/Urbach-2023/get/params_E445632852/25641759/Schulwegplan_2025_Wittumschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.urbach.de/site/Urbach-2023/get/params_E-719901924/25641767/Schulwegplan_2025_Atriumschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.urbach.de/site/Urbach-2023/get/documents_E-111874925/urbach/Bildergalerie/Bildung%26Betreuung/Schulwegplan_Atriumschule201.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.urbach.de/site/Urbach-2023/get/documents_E-1514089418/urbach/Bildergalerie/Bildung%26Betreuung/Schulwegplan_Wittumschule201.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.urbach.de/23023533?QUERYSTRING=Schulwegplan",
+   "titel": "Atriumschule | Urbach",
+   "links": [
+    {
+     "text": "Schulwegplan (PDF / 1,9 MB)",
+     "url": "https://www.urbach.de/site/Urbach-2023/get/params_E823731312/23478590/Schulwegplan_2020_Atriumschule.pdf"
+    }
+   ]
+  }
+ ]
+}

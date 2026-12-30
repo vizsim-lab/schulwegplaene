@@ -1,0 +1,41 @@
+{
+ "ags": "08336069",
+ "name": "Rheinfelden",
+ "einwohner": 34788,
+ "webseite": "https://www.rheinfelden.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rheinfelden.de/Schulwegplaene",
+   "titel": "Schulwegpläne  | Stadt Rheinfelden",
+   "links": [
+    {
+     "text": "Bitte klicken Sie hier, um zu den Schulen zu gelangen.",
+     "url": "https://www.rheinfelden.de/schulen"
+    },
+    {
+     "text": "Radschulwegplan",
+     "url": "https://www.rheinfelden.de/resources/02%20Datenobjekte/PDF/Adressen/Schulen/Gesamt_Radschulwegpl%C3%A4ne_2019.pdf/Gesamt-Radschulwegeplaene_2019.pdf"
+    },
+    {
+     "text": "…",
+     "url": "https://www.rheinfelden.de/Schulwegplaene"
+    },
+    {
+     "text": "Direkt zuSchulsozialarbeit",
+     "url": "https://www.rheinfelden.de/Bildung-Soziales/Schulen/Schulsozialarbeit"
+    },
+    {
+     "text": "Direkt zuAngebote in den Schulferien",
+     "url": "https://www.rheinfelden.de/ferienprogramm"
+    },
+    {
+     "text": "Direkt zuGesamtelternbeirat",
+     "url": "https://www.rheinfelden.de/Bildung-Soziales/Schulen/Gesamtelternbeirat-Schulen"
+    }
+   ]
+  }
+ ]
+}

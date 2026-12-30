@@ -1,0 +1,21 @@
+{
+ "ags": "01054088",
+ "name": "Niebüll",
+ "einwohner": 10122,
+ "webseite": "https://www.niebuell.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.niebuell.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Alwin-Lensch-Schule mit Gefahrenpunkte",
+     "url": "https://www.niebuell.de/fileadmin/user_upload/Lebenswert/Schulen/Stadt_Nieb%C3%BCll_Stadtkarte_Verkehrshinweise.pdf"
+    }
+   ]
+  }
+ ]
+}

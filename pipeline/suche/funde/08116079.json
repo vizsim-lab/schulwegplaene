@@ -1,0 +1,29 @@
+{
+ "ags": "08116079",
+ "name": "Lenningen",
+ "einwohner": 7884,
+ "webseite": "http://www.lenningen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.lenningen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schopfloch (PDF-Dokument, 1,10 MB, 09.01.2018) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.lenningen.de/fileadmin/Dateien/Dateien/Schulwege/Schulwegplan_Schopfloch_2018.pdf"
+    },
+    {
+     "text": "Unterlenningen/Brucken (PDF-Dokument, 1,34 MB, 09.01.2018) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.lenningen.de/fileadmin/Dateien/Dateien/Schulwege/Schulwegplan_Unterlenningen_Brucken_2018.pdf"
+    },
+    {
+     "text": "Oberlenningen (PDF-Dokument, 3,49 MB, 28.08.2024) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.lenningen.de/fileadmin/Dateien/_Leben_und_Wohnen/_Schulen_u._Betreuung/2024_Schulweg_Oberlenningen.pdf"
+    }
+   ]
+  }
+ ]
+}

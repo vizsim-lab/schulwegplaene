@@ -1,0 +1,31 @@
+{
+ "ags": "09184135",
+ "name": "Oberschleißheim",
+ "einwohner": 11926,
+ "webseite": "https://www.oberschleissheim.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.oberschleissheim.de/schulwegplan-berglwaldschule",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.oberschleissheim.de/schulwegplan-grundschule-parksiedlung",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.oberschleissheim.de/schulwegplan-berglwaldschule?suche=Schulwegplan",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.oberschleissheim.de/schulwegplan-grundschule-parksiedlung?suche=Schulwegplan",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

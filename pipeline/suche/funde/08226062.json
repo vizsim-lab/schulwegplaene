@@ -1,0 +1,25 @@
+{
+ "ags": "08226062",
+ "name": "Oftersheim",
+ "einwohner": 12165,
+ "webseite": "https://www.oftersheim.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.oftersheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Friedrich-Ebert-Schule (PDF,1,7 MB)",
+     "url": "https://www.oftersheim.de/site/Oftersheim/get/documents_E-808789828/oftersheim/Dateien/Schulen/Schulwegeplan/20161220-115404_schulwegeplan%20FES.pdf"
+    },
+    {
+     "text": "Schulwegeplan Theodor-Heuss-Schule (PDF,1,9 MB)",
+     "url": "https://www.oftersheim.de/site/Oftersheim/get/documents_E1191669094/oftersheim/Dateien/Schulen/Schulwegeplan/20161220-112651_160509_schuw_plan_ths_oftersheim_.pdf"
+    }
+   ]
+  }
+ ]
+}

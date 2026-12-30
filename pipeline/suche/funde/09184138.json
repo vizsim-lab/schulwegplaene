@@ -1,0 +1,31 @@
+{
+ "ags": "09184138",
+ "name": "Planegg",
+ "einwohner": 11043,
+ "webseite": "https://www.planegg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG/true",
+   "titel": "SchKfrG: Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7) - Bürgerse",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  },
+  {
+   "url": "https://www.planegg.de/aktuelles/schulwegshelfer-in-martinsried-dringend-gesucht",
+   "titel": "Schulwegshelfer in Martinsried dringend gesucht! - Aktuelles - Gemeinde Planegg",
+   "links": []
+  },
+  {
+   "url": "https://www.planegg.de/aktuelles/dringend-schulweghelferinnen-und-helfer-in-martinsried-gesucht",
+   "titel": "Dringend Schulweghelferinnen - und helfer in Martinsried gesucht! - Aktuelles - Gemeinde Planegg",
+   "links": []
+  }
+ ]
+}

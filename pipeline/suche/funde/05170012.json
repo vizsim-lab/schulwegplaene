@@ -1,0 +1,33 @@
+{
+ "ags": "05170012",
+ "name": "Hamminkeln",
+ "einwohner": 26839,
+ "webseite": "https://www.hamminkeln.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.hamminkeln.de/dienstleistungen/schulbus-schulweg",
+   "titel": "Schulbus/ Schulweg | Stadt Hamminkeln",
+   "links": [
+    {
+     "text": "Schulwegplan 2026 - Brünen (PDF 5.24 MB)",
+     "url": "https://www.hamminkeln.de/system/files/2026-06/Schulwegplan%20BN%202026.pdf"
+    },
+    {
+     "text": "Schulwegplan 2026 - Dingden (PDF 1.47 MB)",
+     "url": "https://www.hamminkeln.de/system/files/2026-06/Schulwegplan%20DD%202026.pdf"
+    },
+    {
+     "text": "Schulwegplan 2026 - Mehrhoog (PDF 2.08 MB)",
+     "url": "https://www.hamminkeln.de/system/files/2026-06/Schulwegplan%20MH%202026.pdf"
+    },
+    {
+     "text": "Schulwegplan 2026 - Hamminkeln & Ringenberg (3.81 MB)",
+     "url": "https://www.hamminkeln.de/system/files/2026-06/Schulwegplan%20HA%202026.pdf"
+    }
+   ]
+  }
+ ]
+}

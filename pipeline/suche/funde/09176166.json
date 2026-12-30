@@ -1,0 +1,21 @@
+{
+ "ags": "09176166",
+ "name": "Wellheim",
+ "einwohner": 2725,
+ "webseite": "http://www.wellheim.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.wellheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.wellheim.de/include/download.php?file=data/docs/satzungen/ortsabrundungssatzungen/konstein-ortsabrundungssatzung-schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

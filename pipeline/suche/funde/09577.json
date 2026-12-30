@@ -1,0 +1,31 @@
+{
+ "ags": "09577",
+ "name": "Landkreis Weißenburg-Gunzenhausen",
+ "einwohner": 94208,
+ "webseite": "https://www.landkreis-wug.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-wug.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Merkblatt - Kostenfreiheit des Schulweges - Stand: Januar 2026 (138,6 KB)",
+     "url": "https://www.landkreis-wug.de/timm/download.php?file=data/lk_docs/landratsamt/kommunales/merkblatt-kostenfreiheit-des-schulweges-stand-januar-2026.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-wug.de/kommunales/kostenfreiheit-schuelerbefoerderung/",
+   "titel": "Kostenfreiheit des Schulweges & … - Landratsamt Weißenburg-Gunzenhausen",
+   "links": [
+    {
+     "text": "Merkblatt - Kostenfreiheit des Schulweges - Stand: Januar 2026 (138,6 KB)",
+     "url": "https://www.landkreis-wug.de/timm/download.php?file=data/lk_docs/landratsamt/kommunales/merkblatt-kostenfreiheit-des-schulweges-stand-januar-2026.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "ags": "12067440",
+ "name": "Schöneiche bei Berlin",
+ "einwohner": 12997,
+ "webseite": "https://www.schoeneiche-bei-berlin.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.schoeneiche-bei-berlin.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Flyer",
+     "url": "https://www.schoeneiche-bei-berlin.de/files/uploads/Wegweiser/Kinder%20und%20Jugendliche/Schulen/20250717%20Schulwegplan.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.schoeneiche-bei-berlin.de/files/uploads/Wegweiser/Kinder%20und%20Jugendliche/Schulen/20250717%20Schulwegplan1.JPG"
+    },
+    {
+     "text": "",
+     "url": "https://www.schoeneiche-bei-berlin.de/files/uploads/Wegweiser/Kinder%20und%20Jugendliche/Schulen/20250717%20Schulwegplan2.JPG"
+    }
+   ]
+  }
+ ]
+}

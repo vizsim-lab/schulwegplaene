@@ -1,0 +1,45 @@
+{
+ "ags": "08317151",
+ "name": "Neuried",
+ "einwohner": 9980,
+ "webseite": "https://www.neuried.net/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gs-ichenheim.de/index.php/schulwegeplan",
+   "titel": "Grundschule Ichenheim - Schulwegeplan",
+   "links": [
+    {
+     "text": "Grundschule Ichenheim",
+     "url": "https://www.gs-ichenheim.de/"
+    },
+    {
+     "text": "Aktuelles",
+     "url": "https://www.gs-ichenheim.de/index.php/aktuelles-aus-der-schule"
+    },
+    {
+     "text": "Schulsanitätsdienst",
+     "url": "https://www.gs-ichenheim.de/index.php/schulsanitaetsdienst"
+    },
+    {
+     "text": "Unsere Schule",
+     "url": "https://www.gs-ichenheim.de/index.php/unsere-schule"
+    },
+    {
+     "text": "Ganztagesschule 2026/27",
+     "url": "https://www.gs-ichenheim.de/index.php/ganztagesschule-ab-2026-2027"
+    },
+    {
+     "text": "Jugendbegleiterschule",
+     "url": "https://www.gs-ichenheim.de/index.php/jugendbegleiterschule"
+    },
+    {
+     "text": "Schulwegeplan Grundschule Ichenheim",
+     "url": "https://www.gs-ichenheim.de/images/Schulwegeplan_GS_IH.pdf"
+    }
+   ]
+  }
+ ]
+}

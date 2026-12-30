@@ -1,0 +1,55 @@
+{
+ "ags": "08117044",
+ "name": "Schlierbach",
+ "einwohner": 3876,
+ "webseite": "http://www.schlierbach.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.schlierbach.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeempfehlung (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Schulwegempfehlung_Plan.pdf"
+    },
+    {
+     "text": "Bild in Orginalgröße anzeigen",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Bilder/Fertige_Schulwegempfehlung_der_Gemeinde_Schlierbach.jpg"
+    },
+    {
+     "text": "Handout mit Erläuterungen zur Schulwegeempfehlung (PDF-Datei) Öffnet in neuem Fenster",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Schulwegeempfehlung-1.pdf"
+    },
+    {
+     "text": "Hier geht´s zum zugehörigen Handout mit Erläuterungen zur Schulwegeempfehlung (PDF-Datei). Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Handout_Schulwegeempfehlung_-_Homepage_2026.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schlierbach.de/leben-wohnen/schulen/schulwegeempfehlung",
+   "titel": "Schulwegeempfehlung: Schlierbach",
+   "links": [
+    {
+     "text": "Bild in Orginalgröße anzeigen",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Bilder/Fertige_Schulwegempfehlung_der_Gemeinde_Schlierbach.jpg"
+    },
+    {
+     "text": "Hier geht´s zum zugehörigen Handout mit Erläuterungen zur Schulwegeempfehlung (PDF-Datei). Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Handout_Schulwegeempfehlung_-_Homepage_2026.pdf"
+    },
+    {
+     "text": "Schulwegeempfehlung (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Schulwegempfehlung_Plan.pdf"
+    },
+    {
+     "text": "Handout mit Erläuterungen zur Schulwegeempfehlung (PDF-Datei) Öffnet in neuem Fenster",
+     "url": "https://www.schlierbach.de/fileadmin/Dateien/Website/Dateien/Schulwegeempfehlung-1.pdf"
+    }
+   ]
+  }
+ ]
+}

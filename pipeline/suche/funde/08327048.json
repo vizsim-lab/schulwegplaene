@@ -1,0 +1,21 @@
+{
+ "ags": "08327048",
+ "name": "Talheim",
+ "einwohner": 1331,
+ "webseite": "http://gemeinde-talheim.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://gemeinde-talheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Grundschule Talheim",
+     "url": "https://gemeinde-talheim.de/fileadmin/data/gemeinde-talheim.de/Downloads/Schulwegeplan_Grundschule_Talheim_2024.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "ags": "08136018",
+ "name": "Ellenberg",
+ "einwohner": 1819,
+ "webseite": "http://www.ellenberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ellenberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hier finden Sie den Schulwegplan - vorübergehender Weg ist in rot gekennzeichnet Schulweg vorübergehend",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3629ecb60a25f10dc09c8f2b9923d570246162/Schulwegplaner_waehrend_Bauphase.jpg"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ellenberg.de/fotos/2/244481/schulwegtraining-der-erstklaessler",
+   "titel": "Schulwegtraining der Erstklässler - Gemeinde Ellenberg",
+   "links": []
+  },
+  {
+   "url": "https://www.ellenberg.de/news/1/1312055/nachrichten/schulwegtraining-der-erstklaessler.html",
+   "titel": "Schulwegtraining der Erstklässler - Gemeinde Ellenberg",
+   "links": []
+  }
+ ]
+}

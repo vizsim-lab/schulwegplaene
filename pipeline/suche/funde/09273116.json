@@ -1,0 +1,39 @@
+{
+ "ags": "09273116",
+ "name": "Bad Abbach",
+ "einwohner": 12427,
+ "webseite": "http://www.bad-abbach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.bad-abbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweghelfer gesucht!",
+     "url": "https://www.bad-abbach.de/pdf/schulen/plakat_schuelerlotsen.pdf"
+    },
+    {
+     "text": "Übersichtsplan Schulweghelfer",
+     "url": "https://www.bad-abbach.de/pdf/schulen/schuelerlotsen_din-a4-plan.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bad-abbach.de/leben/kinderundjugend/schuelerlotsen/",
+   "titel": "Schülerlotsen - Markt Bad Abbach",
+   "links": [
+    {
+     "text": "Übersichtsplan Schulweghelfer",
+     "url": "https://www.bad-abbach.de/pdf/schulen/schuelerlotsen_din-a4-plan.pdf"
+    },
+    {
+     "text": "Schulweghelfer gesucht!",
+     "url": "https://www.bad-abbach.de/pdf/schulen/plakat_schuelerlotsen.pdf"
+    }
+   ]
+  }
+ ]
+}

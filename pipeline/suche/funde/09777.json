@@ -1,0 +1,39 @@
+{
+ "ags": "09777",
+ "name": "Landkreis Ostallgäu",
+ "einwohner": 142065,
+ "webseite": "http://www.ostallgaeu.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ostallgaeu.de/bildung-soziales/soziale-leistungen#c392",
+   "titel": "Soziale … - Landratsamt Ostallgäu",
+   "links": [
+    {
+     "text": "www.ostallgaeu.de/schulweg",
+     "url": "http://www.ostallgaeu.de/schulweg"
+    },
+    {
+     "text": "Schülerbeförderung - Beantragung der Kostenfreiheit des Schulweges Schülerbeförderung - Beantragung der Kostenfreiheit des Schulweges",
+     "url": "https://www.ostallgaeu.de/buerger-service/serviceportal/dienstleistung/schuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ostallgaeu.de/buerger-service/serviceportal/dienstleistung/schuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges",
+   "titel": "Schülerbeförderung - Beantragung der Kostenfreiheit des … - Landratsamt Ostallgäu",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "ags": "08115042",
+ "name": "Rutesheim",
+ "einwohner": 11047,
+ "webseite": "http://www.rutesheim.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.rutesheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan (PDF)",
+     "url": "https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/params_E922454658/18812412/Schulwegplan2026.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/documents_E1818266428/rutesheim/dictionaries/Amtsblatt/2024/Rutesheim_2024_36.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/documents_E1510594145/rutesheim/dictionaries/Amtsblatt/2023/Rutesheim_2023_36.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/documents_E1807487406/rutesheim/dictionaries/Amtsblatt/2023/Rutesheim_2023_05.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.rutesheim.de/site/Rutesheim-Internet-2021/get/documents_E-1267630087/rutesheim/dictionaries/Amtsblatt/2025/Rutesheim_2025_37.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "05162004",
+ "name": "Dormagen",
+ "einwohner": 63619,
+ "webseite": "https://www.dormagen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.dormagen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "herunterladen",
+     "url": "https://www.dormagen.de/fileadmin/civserv/pdf-dateien/fachbereich_5/schulen/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

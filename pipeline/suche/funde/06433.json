@@ -1,0 +1,21 @@
+{
+ "ags": "06433",
+ "name": "Landkreis Groß-Gerau",
+ "einwohner": 266042,
+ "webseite": "https://www.kreisgg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.kreisgg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.kreisgg.de/fileadmin/Jugend_und_Schule/Schulverwaltung/Schulwegplan_Gernsheim_Schule.pdf"
+    }
+   ]
+  }
+ ]
+}

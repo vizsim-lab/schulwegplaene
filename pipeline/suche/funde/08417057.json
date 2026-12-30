@@ -1,0 +1,25 @@
+{
+ "ags": "08417057",
+ "name": "Schömberg",
+ "einwohner": 4790,
+ "webseite": "http://www.stadt-schoemberg.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.stadt-schoemberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://www.stadt-schoemberg.de/fileadmin/BENUTZERDATEN/Einrichtungen/Sonstige_Einrichtungen/Schulwegeplan2016.pdf"
+    },
+    {
+     "text": "hier",
+     "url": "https://www.stadt-schoemberg.de/fileadmin/BENUTZERDATEN/Einrichtungen/Sonstige_Einrichtungen/Tipps_Schulwegeplan2016.pdf"
+    }
+   ]
+  }
+ ]
+}

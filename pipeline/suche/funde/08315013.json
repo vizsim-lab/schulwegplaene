@@ -1,0 +1,33 @@
+{
+ "ags": "08315013",
+ "name": "Bötzingen",
+ "einwohner": 5517,
+ "webseite": "https://boetzingen.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://boetzingen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://boetzingen.de/site/Boetzingen/get/documents_E888761660/boetzingen/Dateien/Nachrichtenblatt/2022/NBL-KW35-2022.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://boetzingen.de/site/Boetzingen/get/documents_E-64388569/boetzingen/Dateien/Nachrichtenblatt/2023/NBL-KW36-2023.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://boetzingen.de/site/Boetzingen/get/documents_E1038462252/boetzingen/Dateien/Nachrichtenblatt/2025/NBL-KW36-2025.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://boetzingen.de/site/Boetzingen/get/documents_E-457557321/boetzingen/Dateien/Nachrichtenblatt/2022/NBL-KW36-2022.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "ags": "095745528",
+ "name": "Verwaltungsgemeinschaft Happurg",
+ "einwohner": 4635,
+ "webseite": "http://www.happurg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.km.bayern.de/lernen/inhalte/verkehrserziehung",
+   "titel": "Verkehrserziehung | Inhalte | Bayerisches Staatsministerium für Unterricht und Kultus",
+   "links": [
+    {
+     "text": "Hinweise zur Schulwegsicherheit und Verkehrserziehung",
+     "url": "https://www.km.bayern.de/lernen/inhalte/verkehrserziehung"
+    },
+    {
+     "text": "Schulweg",
+     "url": "https://www.km.bayern.de/lernen/schularten/grundschule/einschulung-und-schulwegsicherheit"
+    }
+   ]
+  },
+  {
+   "url": "https://www.happurg.de/rathaus/digitales-rathaus/alle-dienstleistungen-a-z/bayern-3880/schuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges: Gemeinde Happurg",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

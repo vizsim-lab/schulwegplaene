@@ -1,0 +1,26 @@
+{
+ "ags": "03459032",
+ "name": "Voltlage",
+ "einwohner": 1779,
+ "webseite": "http://www.voltlage.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.neuenkirchen-os.de/familie-bildung/bildung-integration/schulen/schulwegsicherheit/",
+   "titel": "Schulwegsicherheit | Samtgemeinde Neuenkirchen",
+   "links": [
+    {
+     "text": "DAPARTO Schulweg-Ratgeber - Homepage Ratgeber Sicherer Schulweg (https://www.daparto.de/info/sicherer-schulweg-ratgeber/)",
+     "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/"
+    }
+   ]
+  }
+ ]
+}

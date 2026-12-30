@@ -1,0 +1,21 @@
+{
+ "ags": "08117029",
+ "name": "Hattenhofen",
+ "einwohner": 2966,
+ "webseite": "http://www.hattenhofen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.hattenhofen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hier Leitet Herunterladen der Datei ein",
+     "url": "https://www.hattenhofen.de/fileadmin/Dateien/Dateien/Hattenhofen/Schule/Schulwegplan_2020.pdf"
+    }
+   ]
+  }
+ ]
+}

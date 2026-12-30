@@ -1,0 +1,25 @@
+{
+ "ags": "08125005",
+ "name": "Bad Friedrichshall",
+ "einwohner": 19910,
+ "webseite": "http://www.friedrichshall.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.friedrichshall.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.friedrichshall.de/fileadmin/Dateien/Dateien/Rathaus_online/1454596_ergebnisse.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.friedrichshall.de/fileadmin/Dateien/Ordner/Mobilitaet/Abschlussbericht_BadFriedrichshall_Juli_2022.pdf"
+    }
+   ]
+  }
+ ]
+}

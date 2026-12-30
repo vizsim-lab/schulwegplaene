@@ -1,0 +1,21 @@
+{
+ "ags": "09187128",
+ "name": "Bad Endorf",
+ "einwohner": 8207,
+ "webseite": "https://bad-endorf.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://bad-endorf.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Folie 1 - Bad Endorf",
+     "url": "https://www.bad-endorf.de/bad-endorf.de/buerger-und-rathaus/aktuelles/neuigkeiten/buergerinformation/neue-bau--projekte-des-marktes-bad-endorf/praesentation_schulwegplanung_bgw_24.06.2019.pdf"
+    }
+   ]
+  }
+ ]
+}

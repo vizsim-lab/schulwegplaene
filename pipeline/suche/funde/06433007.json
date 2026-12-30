@@ -1,0 +1,39 @@
+{
+ "ags": "06433007",
+ "name": "Kelsterbach",
+ "einwohner": 16762,
+ "webseite": "https://kelsterbach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://kelsterbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Karl-Treutel-Schule: Datei in neuem Fenster öffnen Datei in neuem Fenster öffnen",
+     "url": "https://kelsterbach.de/loadDocument.phtml?FID=3950.1209.1&Ext=PDF"
+    },
+    {
+     "text": "Schulwegplan Bürgermeister-Hardt-Schule: Datei in neuem Fenster öffnen Datei in neuem Fenster öffnen",
+     "url": "https://kelsterbach.de/loadDocument.phtml?FID=3950.1208.1&Ext=PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://kelsterbach.de/Rathaus-B%C3%BCrgerservice/Dienstleistungen/Schulwegsicherheit.php?ModID=10&FID=3950.1196.1",
+   "titel": "Schulwegsicherheit / Stadt Kelsterbach",
+   "links": [
+    {
+     "text": "Schulwegplan Karl-Treutel-Schule (PDF, 15.5 MB) Datei in neuem Fenster öffnen",
+     "url": "https://kelsterbach.de/loadDocument.phtml?FID=3950.1209.1&Ext=PDF"
+    },
+    {
+     "text": "Schulwegplan Bürgermeister-Hardt-Schule (PDF, 8.9 MB) Datei in neuem Fenster öffnen",
+     "url": "https://kelsterbach.de/loadDocument.phtml?FID=3950.1208.1&Ext=PDF"
+    }
+   ]
+  }
+ ]
+}

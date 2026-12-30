@@ -1,0 +1,30 @@
+{
+ "ags": "09376",
+ "name": "Landkreis Schwandorf",
+ "einwohner": 149363,
+ "webseite": "http://www.landkreis-schwandorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-schwandorf.de/Quicknavigation/Kostenfreiheit-des-Schulwegs.php?object=tx,1913.9793.1",
+   "titel": "Quicknavigation / Willkommen im Landkreis Schwandorf",
+   "links": []
+  },
+  {
+   "url": "https://www.landkreis-schwandorf.de/B%C3%BCrgerservice/Was-erledige-ich-wo-/Sch%C3%BClerbef%C3%B6rderung-Beantragung-der-Kostenfreiheit-des-Schulweges.php?ModID=10&FID=3300.1933.1",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges / Willkommen im Landkreis Schwandorf",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG) Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

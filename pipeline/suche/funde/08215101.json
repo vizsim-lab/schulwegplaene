@@ -1,0 +1,21 @@
+{
+ "ags": "08215101",
+ "name": "Pfinztal",
+ "einwohner": 18291,
+ "webseite": "http://www.pfinztal.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.pfinztal.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Die aktuellen Schulwegepläne finden Sie hier (PDF)",
+     "url": "https://pfinztal.de/wp-content/uploads/2025/11/Sammelmappe_Pfinztal_Schulwegekonzept_Fortschreibung-2022_Plaene01-12.pdf"
+    }
+   ]
+  }
+ ]
+}

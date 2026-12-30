@@ -1,0 +1,66 @@
+{
+ "ags": "06431013",
+ "name": "Lampertheim",
+ "einwohner": 32395,
+ "webseite": "https://www.lampertheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php",
+   "titel": "Sicherer Schulweg/Grüne Meile - Stadt Lampertheim",
+   "links": []
+  },
+  {
+   "url": "https://www.lampertheim.de/de/aktuelles/meldungen/sauberhafter-Schulweg.php",
+   "titel": "Zigarettenkippen und Plastikverpackungen als größtes Ärgernis - Stadt Lampertheim",
+   "links": [
+    {
+     "text": "Sicherer Schulweg/Grüne Meile",
+     "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lampertheim.de/de/aktuelles/meldungen/Sicherer-Schulweg-Pestalozzischule.php",
+   "titel": "Sicherer Schulweg für Schülerinnen und Schüler der Pestalozzischule - Stadt Lampertheim",
+   "links": [
+    {
+     "text": "Sicherer Schulweg/Grüne Meile",
+     "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lampertheim.de/de/veranstaltungen/termine/extern/sauberhafter-schulweg_1676007437.php",
+   "titel": "Sauberhafter Schulweg - Stadt Lampertheim",
+   "links": [
+    {
+     "text": "Sicherer Schulweg/Grüne Meile",
+     "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lampertheim.de/de/veranstaltungen/termine/extern/sauberhafter-schulweg_1768206164.php",
+   "titel": "sauberhafter Schulweg - Stadt Lampertheim",
+   "links": [
+    {
+     "text": "Sicherer Schulweg/Grüne Meile",
+     "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lampertheim.de/de/aktuelles/meldungen/2026-10-08-14-49-50-Modernisierte-Ampelanlage-in-der-Buerstaedter-Strasse-erhoeht-Schulwegsicherheit.php",
+   "titel": "Modernisierte Ampelanlage in der Bürstädter Straße erhöht Schulwegsicherheit - Stadt Lampertheim",
+   "links": [
+    {
+     "text": "Sicherer Schulweg/Grüne Meile",
+     "url": "https://www.lampertheim.de/de/lampertheim/unsere-stadt-fuer/familien/familien-sicherer-schulweg-gruene-meile.php"
+    }
+   ]
+  }
+ ]
+}

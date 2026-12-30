@@ -1,0 +1,26 @@
+{
+ "ags": "08119",
+ "name": "Rems-Murr-Kreis",
+ "einwohner": 438873,
+ "webseite": "https://www.rems-murr-kreis.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rems-murr-kreis.de/themen-und-anliegen/jugend-und-bildung/schulweg",
+   "titel": "Schulweg | Rems-Murr-Kreis",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.rems-murr-kreis.de/auth/index.html?secure=true&url=%2Fthemen-und-anliegen%2Fjugend-und-bildung%2Fschulweg"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rems-murr-kreis.de/auth/login.html?secure=true&url=%2Fthemen-und-anliegen%2Fjugend-und-bildung%2Fschulweg",
+   "titel": "Schulweg | Rems-Murr-Kreis",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ags": "09573111",
+ "name": "Ammerndorf",
+ "einwohner": 1994,
+ "webseite": "http://www.ammerndorf.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ammerndorf.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "\"Der sichere Schulweg\"",
+     "url": "https://www.ammerndorf.de/files/Der_sichere_Schulweg.pdf"
+    },
+    {
+     "text": "\"Der sichere Schulweg\"",
+     "url": "https://www.ammerndorf.de/files/Der_sichere_Schulweg_q9qxkskl.pdf"
+    }
+   ]
+  }
+ ]
+}

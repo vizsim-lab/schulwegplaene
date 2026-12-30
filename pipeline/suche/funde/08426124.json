@@ -1,0 +1,21 @@
+{
+ "ags": "08426124",
+ "name": "Uttenweiler",
+ "einwohner": 3749,
+ "webseite": "https://www.uttenweiler.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.uttenweiler.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan PDF Schulwegplan",
+     "url": "https://cms.uttenweiler.de/tools/downloads/?brancheneintraege=11"
+    }
+   ]
+  }
+ ]
+}

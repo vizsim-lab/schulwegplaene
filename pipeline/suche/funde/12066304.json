@@ -1,0 +1,50 @@
+{
+ "ags": "12066304",
+ "name": "Senftenberg",
+ "einwohner": 23147,
+ "webseite": "https://www.senftenberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.senftenberg.de/schulwegplan/",
+   "titel": "schulwegplan",
+   "links": [
+    {
+     "text": "Seite als PDF Seite als PDF generieren",
+     "url": "https://www.senftenberg.de/output/pdfexport.php?cssfile=/layout/senftenberg/pdf-gen4&pdfvers=21"
+    },
+    {
+     "text": "Grundschulen",
+     "url": "https://www.senftenberg.de/Bildung-Kultur/Grundschulen/"
+    },
+    {
+     "text": "Förderschulen",
+     "url": "https://www.senftenberg.de/Bildung-Kultur/F%C3%B6rderschulen/"
+    },
+    {
+     "text": "Oberschulen",
+     "url": "https://www.senftenberg.de/Bildung-Kultur/Oberschulen/"
+    },
+    {
+     "text": "Gymnasium",
+     "url": "https://www.senftenberg.de/Bildung-Kultur/Gymnasium/"
+    },
+    {
+     "text": "Anreise + Stadtplan",
+     "url": "https://www.senftenberg.de/Tourismus/Anreise-Stadtplan/"
+    },
+    {
+     "text": "Planungs- und Baurecht",
+     "url": "https://www.senftenberg.de/Rathaus/Planungs-und-Baurecht/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.senftenberg.de/Rathaus/Presseservice/Aktuelle-Pressemitteilungen/Schulwegsicherung-Regenbogengrundschule-Senftenberg.php?ModID=255&FID=2779.28756.1",
+   "titel": "Schulwegsicherung Regenbogen-Grundschule Senftenberg",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "ags": "08436011",
+ "name": "Baienfurt",
+ "einwohner": 7403,
+ "webseite": "http://www.baienfurt.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.baienfurt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.baienfurt.de/resources/01%20Website/Unterseiten/Unsere%20Gemeinde/Mobilit%C3%A4t%20und%20Verkehr/Schulwegplan%20der%20Gemeinde%20Baienfurt.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.baienfurt.de/resources/01%20Website/Unterseiten/Unsere%20Gemeinde/Mobilit%C3%A4t%20und%20Verkehr/Radschulwegplan%20der%20Gemeinde%20Baienfurt.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.baienfurt.de/Unsere-Gemeinde/Mobilitaet-Verkehr",
+   "titel": "Mobilität & Verkehr | Gemeinde Baienfurt",
+   "links": [
+    {
+     "text": "Schulwegplan der Gemeinde Baienfurt (PDF) PDF Download Schulwegplan der Gemeinde Baienfurt",
+     "url": "https://www.baienfurt.de/resources/01%20Website/Unterseiten/Unsere%20Gemeinde/Mobilit%C3%A4t%20und%20Verkehr/Schulwegplan%20der%20Gemeinde%20Baienfurt.pdf"
+    },
+    {
+     "text": "Radschulwegplan der Gemeinde Baienfurt (PDF) PDF Download Radschulwegplan der Gemeinde Baienfurt",
+     "url": "https://www.baienfurt.de/resources/01%20Website/Unterseiten/Unsere%20Gemeinde/Mobilit%C3%A4t%20und%20Verkehr/Radschulwegplan%20der%20Gemeinde%20Baienfurt.pdf"
+    }
+   ]
+  }
+ ]
+}

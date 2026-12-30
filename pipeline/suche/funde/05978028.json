@@ -1,0 +1,65 @@
+{
+ "ags": "05978028",
+ "name": "Schwerte",
+ "einwohner": 45794,
+ "webseite": "https://www.schwerte.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.schwerte.de/familie-bildung-soziales/bildung/schulen/schulwegeplaene",
+   "titel": "Schulwegepläne",
+   "links": [
+    {
+     "text": "Winterdienst",
+     "url": "https://geoportal.datenplattform.schwerte.de/portal/?MAPS=%7b%22center%22:%5b400515,5700196%5d,%22mode%22:%222D%22,%22zoom%22:3%7d&MENU=%7b%22main%22:%7b%22currentComponent%22:%22root%22%7d,%22secondary%22:%7b%22currentComponent%22:%22root%22%7d%7d&LAYERS=%5b%7b%22id%22:%22basemap%22,%22visibility%22:true%7d,%7b%22id%22:%22dtk100%22,%22visibility%22:true%7d,%7b%22id%22:%22dtk50%22,%22visibility%22:true%7d,%7b%22id%22:%22dtk25%22,%22visibility%22:true%7d,%7b%22id%22:%22p10%22,%22visibility%22:true%7d,%7b%22id%22:%22abk%22,%22visibility%22:true%7d,%7b%22id%22:%22winterdienst%22,%22visibility%22:true%7d,%7b%22id%22:%22stadtgrenze%22,%22visibility%22:true%7d,%7b%22id%22:%22wetterstationen%22,%22visibility%22:true%7d%5d"
+    },
+    {
+     "text": "Schulen Schulen",
+     "url": "https://www.schwerte.de/familie-bildung-soziales/bildung/schulen"
+    },
+    {
+     "text": "Offene Ganztagsschulen Offene Ganztagsschulen",
+     "url": "https://www.schwerte.de/familie-bildung-soziales/bildung/offene-ganztagsschulen"
+    },
+    {
+     "text": "Erst stehen - dann sehen - dann gehen ist das Einmaleins des Straßenquerens",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/Schulwegplan.gif"
+    },
+    {
+     "text": "Sicher zur Schule mit Paul und Pauline!",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/Schulweg_aufgepasst.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Albert-Schweitzer-Schule",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_AlbertSchweitzerSchule.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Ev. Grundschule Ergste",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_EvGrundschuleErgste.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Friedrich-Kayser-Schule",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_FriedrichKayserSchule.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Grundschule Villigst",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_GrundschuleVilligst.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Heideschule",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Heideschule.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Lenningskampschule",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Lenningskampschule.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Reichshofschule",
+     "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Reichshofschule.pdf"
+    }
+   ]
+  }
+ ]
+}

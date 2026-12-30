@@ -1,0 +1,21 @@
+{
+ "ags": "096795655",
+ "name": "Verwaltungsgemeinschaft Hettstadt",
+ "einwohner": 0,
+ "webseite": "https://www.hettstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.apg-info.de/schulwegkostenfreiheit/landkreiswuerzburg/index.html",
+   "titel": "Wohnort Landkreis Würzburg",
+   "links": [
+    {
+     "text": "schulweg.apg-info.de",
+     "url": "https://schulweg.apg-info.de"
+    }
+   ]
+  }
+ ]
+}

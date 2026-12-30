@@ -1,0 +1,25 @@
+{
+ "ags": "06439",
+ "name": "Rheingau-Taunus-Kreis",
+ "einwohner": 185359,
+ "webseite": "https://www.rheingau-taunus.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rheingau-taunus.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Mobilitätskonzept RTK",
+     "url": "https://www.rheingau-taunus.de/fileadmin/forms/kreisentwicklung/Mobilitaet/mobilitaetskonzept_rtk_2021.pdf"
+    },
+    {
+     "text": "SGB II - Hinweise und Antrag",
+     "url": "https://www.rheingau-taunus.de/fileadmin/forms/Ukraine/Sozialleistungen_nach_SGB_II/Formulare/sgb2_antrag_ukraine.pdf"
+    }
+   ]
+  }
+ ]
+}

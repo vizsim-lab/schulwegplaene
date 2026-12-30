@@ -1,0 +1,30 @@
+{
+ "ags": "09671111",
+ "name": "Alzenau",
+ "einwohner": 17968,
+ "webseite": "https://www.alzenau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/B%C3%BCrgerservice/Dienstleistungen-von-A-Z/Schulwegsicherheit.php?ModID=10&FID=2413.459.1",
+   "titel": "Schulwegsicherheit / Stadt Alzenau",
+   "links": []
+  },
+  {
+   "url": "https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/B%C3%BCrgerservice/Dienstleistungen-von-A-Z/Sch%C3%BClerbef%C3%B6rderung-Beantragung-der-Kostenfreiheit-des-Schulweges.php?ModID=10&FID=2413.23.1",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges / Stadt Alzenau",
+   "links": [
+    {
+     "text": "[Landratsamt Aschaffenburg] Antragstellung zur Schülerbeförderung Externer Link",
+     "url": "https://www.schulweg.landkreis-aschaffenburg.de/"
+    },
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG) Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  }
+ ]
+}

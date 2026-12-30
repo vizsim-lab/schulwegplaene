@@ -1,0 +1,63 @@
+{
+ "ags": "08336082",
+ "name": "Schwörstadt",
+ "einwohner": 2578,
+ "webseite": "http://www.schwoerstadt.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.schwoerstadt.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-2000011240/schwoerstadt/Objekte/10%20Bildung/Schulwegeplan%20-%20Begleitschreiben.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-652658266/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Dossenbach.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-1031196093/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Schwoerstadt.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E1094672450/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Niederdossenbach.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://schwoerstadt.de/bildung/schule+am+heidenstein/schulwegeplan",
+   "titel": "Schulwegeplan | Schwörstadt",
+   "links": [
+    {
+     "text": "",
+     "url": "https://schwoerstadt.de/auth/index.html?secure=true&url=%2Fbildung%2Fschule+am+heidenstein%2Fschulwegeplan"
+    },
+    {
+     "text": "Schulwegeplan Schwörstadt (PDF|254 KB) Schulwegeplan Schwörstadt Stand 09.07.2019",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-1031196093/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Schwoerstadt.pdf"
+    },
+    {
+     "text": "Schulwegeplan Dossenbach (PDF|177 KB) Schulwegeplan Dossenbach Stand 09.07.2019",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-652658266/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Dossenbach.pdf"
+    },
+    {
+     "text": "Schulwegeplan Niederdossenbach (PDF|160 KB) Schulwegeplan Niederdossenbach Stand 09.07.2019",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E1094672450/schwoerstadt/Objekte/10%20Bildung/19.07.09_-_Endfassung_Schulweg_Niederdossenbach.pdf"
+    },
+    {
+     "text": "Schulwegeplan - Begleitschreiben (PDF|510 KB) Schulwegeplan - Begleitschreiben",
+     "url": "https://schwoerstadt.de/site/Schwoerstadt_Internet/get/documents_E-2000011240/schwoerstadt/Objekte/10%20Bildung/Schulwegeplan%20-%20Begleitschreiben.pdf"
+    },
+    {
+     "text": "Fahrplanauskunft Fahrplanauskunft anzeigen",
+     "url": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Hauptstra%C3%9Fe+107%2C+Schw%C3%B6rstadt"
+    }
+   ]
+  }
+ ]
+}

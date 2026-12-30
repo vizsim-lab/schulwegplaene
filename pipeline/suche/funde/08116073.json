@@ -1,0 +1,25 @@
+{
+ "ags": "08116073",
+ "name": "Wolfschlugen",
+ "einwohner": 6224,
+ "webseite": "https://www.wolfschlugen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wolfschlugen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan (PDF-Dokument, 926,93 KB) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.wolfschlugen.de/fileadmin/Dateien/Dateien_Gemeinde/Dateien/Schulen/Schulwege_Wolfschlugen.pdf"
+    },
+    {
+     "text": "Hinweise zum sicheren Schulweg (PDF-Dokument, 238,81 KB) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.wolfschlugen.de/fileadmin/Dateien/Dateien_Gemeinde/Dateien/Schulen/Wolfschlugen_Schulwege_Hinweise.pdf"
+    }
+   ]
+  }
+ ]
+}

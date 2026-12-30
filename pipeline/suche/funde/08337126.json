@@ -1,0 +1,37 @@
+{
+ "ags": "08337126",
+ "name": "Waldshut-Tiengen",
+ "einwohner": 25084,
+ "webseite": "https://www.waldshut-tiengen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.waldshut-tiengen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegempfehlung Schulwegempfehlung",
+     "url": "https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/Schulwegempfehlung_Hans-Thoma-Schule.pdf"
+    },
+    {
+     "text": "Schulwegempfehlung",
+     "url": "https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/Schulwegempfehlung_Theodor-Heuss-Schule.pdf"
+    },
+    {
+     "text": "Schulwegempfehlung",
+     "url": "https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/Schulwegempfehlung_Heinrich-Hansjakob-Schule.pdf"
+    },
+    {
+     "text": "Schulwegempfehlung",
+     "url": "https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/Schulwegempfehlung_Christliche_Schule_Hochrhein.pdf"
+    },
+    {
+     "text": "Schulwegempfehlung",
+     "url": "https://www.waldshut-tiengen.de/fileadmin/Dateien/Dateien/Buerger/KIJURE/Schulweg/Schulwegempfehlung_Grund-_und_Werkrealschule_Gurtweil.pdf"
+    }
+   ]
+  }
+ ]
+}

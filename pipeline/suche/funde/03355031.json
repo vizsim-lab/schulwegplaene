@@ -1,0 +1,26 @@
+{
+ "ags": "03355031",
+ "name": "Reppenstedt",
+ "einwohner": 7029,
+ "webseite": "http://www.reppenstedt.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gellersen.de/ResourceImage.aspx?raid=26405",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulweg-Ratgeber: Sicher auf dem Weg zur Schule (0,22 MB / pdf)",
+     "url": "https://www.gellersen.de/ResourceImage.aspx?raid=26405"
+    }
+   ]
+  },
+  {
+   "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

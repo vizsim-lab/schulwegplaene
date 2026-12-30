@@ -1,0 +1,21 @@
+{
+ "ags": "08127062",
+ "name": "Oberrot",
+ "einwohner": 3537,
+ "webseite": "http://www.oberrot.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.oberrot.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan (PDF) Leitet Herunterladen der Datei ein",
+     "url": "https://www.oberrot.de/fileadmin/Dateien/Dateien/Buerger/Schulwegeplan_2018.pdf"
+    }
+   ]
+  }
+ ]
+}

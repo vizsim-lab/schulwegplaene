@@ -1,0 +1,31 @@
+{
+ "ags": "03151009",
+ "name": "Gifhorn",
+ "einwohner": 42816,
+ "webseite": "https://www.stadt-gifhorn.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-gifhorn.de/politik-verwaltung/aktuelles/aktuelles-details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2712&cHash=6f0027a0638d0fb06511fb6d374ea953",
+   "titel": "Die Zebrastreifen sind da: Stadt Gifhorn",
+   "links": [
+    {
+     "text": "Fußgängerüberwege stärken Sicherheit auf Gifhorns Schulwegen Die Zebrastreifen sind da",
+     "url": "https://www.stadt-gifhorn.de/politik-verwaltung/aktuelles/aktuelles-details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2712&cHash=6f0027a0638d0fb06511fb6d374ea953"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-gifhorn.de/politik-verwaltung/aktuelles/aktuelles-details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2556&cHash=9c46a6af2422e1bcdf0a2dfd79aa264d",
+   "titel": "Sicherer Schulweg in Gamsen: Stadt Gifhorn",
+   "links": []
+  },
+  {
+   "url": "https://www.stadt-gifhorn.de/politik-verwaltung/aktuelles/aktuelles-details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2437&cHash=1a95c139a29f3130b144c70aae81f79b",
+   "titel": "Sichere Schulwege in Gifhorn: Stadt Gifhorn",
+   "links": []
+  }
+ ]
+}

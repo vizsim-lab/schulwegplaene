@@ -1,0 +1,31 @@
+{
+ "ags": "01058050",
+ "name": "Felde",
+ "einwohner": 2079,
+ "webseite": "http://www.felde.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.amt-achterwehr.de/verwaltung/was-erledige-ich-wo/leistungen/ansicht/ort/24109/Melsdorf/vorgang/schulwegsicherheit-1461/",
+   "titel": "Was erledige ich wo | Amt Achterwehr",
+   "links": []
+  },
+  {
+   "url": "https://www.amt-achterwehr.de/verwaltung/was-erledige-ich-wo/leistungen/ansicht/ort/24107/Quarnbek/vorgang/schulwegsicherheit-1461/",
+   "titel": "Was erledige ich wo | Amt Achterwehr",
+   "links": []
+  },
+  {
+   "url": "https://www.amt-achterwehr.de/verwaltung/was-erledige-ich-wo/leistungen/ansicht/ort/24239/Achterwehr/vorgang/schulwegsicherheit-1461/",
+   "titel": "Was erledige ich wo | Amt Achterwehr",
+   "links": []
+  },
+  {
+   "url": "https://www.amt-achterwehr.de/verwaltung/was-erledige-ich-wo/leistungen/ansicht/ort/24796/Krummwisch/vorgang/schulwegsicherheit-1461/",
+   "titel": "Was erledige ich wo | Amt Achterwehr",
+   "links": []
+  }
+ ]
+}

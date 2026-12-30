@@ -1,0 +1,39 @@
+{
+ "ags": "08416023",
+ "name": "Kusterdingen",
+ "einwohner": 9094,
+ "webseite": "https://www.kusterdingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.kusterdingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "[PDF] ALS_-_Schulwege.pdf https://www.kusterdingen.de/ceasy/resource/?download=1&id=2236 [64994] Score: 1.812893258427 Dateigröße: 1.246 KB",
+     "url": "https://www.kusterdingen.de/ceasy/resource/?download=1&id=2236"
+    },
+    {
+     "text": "[PDF] Haertenschule_-_Schulwege_Maehringen.pdf https://www.kusterdingen.de/ceasy/resource/?download=1&id=2237 [64995] Score: 1.812893258427 Dateigröße: 715 KB",
+     "url": "https://www.kusterdingen.de/ceasy/resource/?download=1&id=2237"
+    },
+    {
+     "text": "[PDF] Haertenschule_-_Schulwege_Wankheim.pdf https://www.kusterdingen.de/ceasy/resource/?download=1&id=2238 [64996] Score: 1.812893258427 Dateigröße: 879 KB",
+     "url": "https://www.kusterdingen.de/ceasy/resource/?download=1&id=2238"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kusterdingen.de/ceasy/resource/2180",
+   "titel": "",
+   "links": [
+    {
+     "text": "[PDF] 004_2019_Stellungnahme_der_Elternschaft_zur_Schulwegeplanung_2018_19.pdf https://www.kusterdingen.de/ceasy/resource/2180 [64463] Score: 5.4386797752809 Dateigröße: 47 KB",
+     "url": "https://www.kusterdingen.de/ceasy/resource/2180"
+    }
+   ]
+  }
+ ]
+}

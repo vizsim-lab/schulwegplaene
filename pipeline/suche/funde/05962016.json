@@ -1,0 +1,41 @@
+{
+ "ags": "05962016",
+ "name": "Hemer",
+ "einwohner": 34722,
+ "webseite": "https://www.hemer.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.hemer.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan der Wulfertschule Schulwegplan der Wulfertschule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Wulfert.pdf"
+    },
+    {
+     "text": "Schulwegplan der Woesteschule Schulwegplan der Woesteschule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Woesteschule.pdf"
+    },
+    {
+     "text": "Schulwegplan der Oesetalschule Schulwegplan der Oesetalschule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Oesetalschule.pdf"
+    },
+    {
+     "text": "Schulwegplan der Brabeckschule Schulwegplan der Brabeckschule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Brabeckschule.pdf"
+    },
+    {
+     "text": "Schulwegplan der Ihmerter Schule Schulwegplan der Ihmerter Schule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Ihmerter_Schule.pdf"
+    },
+    {
+     "text": "Schulwegplan der Deilinghofener Schule Schulwegplan der Deilinghofener Schule",
+     "url": "https://www.hemer.de/fileadmin/user_upload/Dokumente/Fachbereich_5_-_Bauen/Schulwegplan_Deilinghofen_mit_H_B_Zonen_2024.pdf"
+    }
+   ]
+  }
+ ]
+}

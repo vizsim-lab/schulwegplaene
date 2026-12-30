@@ -1,0 +1,31 @@
+{
+ "ags": "08136019",
+ "name": "Ellwangen",
+ "einwohner": 24589,
+ "webseite": "http://www.ellwangen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ellwangen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hier können Sie die Schulwegpläne einsehen (3,9 MB) (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.ellwangen.de/fileadmin/Dateien/PDF_Dateien/Buerger_-_Kultur/Schulwege-Ellwangen.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ellwangen.de/buerger/bildung-betreuung/schulen-bildung/schulen/schulwege-ellwangen",
+   "titel": "Schulwege Ellwangen | Stadt Ellwangen",
+   "links": [
+    {
+     "text": "Hier können Sie die Schulwegpläne einsehen (3,9 MB) (PDF-Datei) Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.ellwangen.de/fileadmin/Dateien/PDF_Dateien/Buerger_-_Kultur/Schulwege-Ellwangen.pdf"
+    }
+   ]
+  }
+ ]
+}

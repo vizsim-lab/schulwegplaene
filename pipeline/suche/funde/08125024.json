@@ -1,0 +1,40 @@
+{
+ "ags": "08125024",
+ "name": "Ellhofen",
+ "einwohner": 3962,
+ "webseite": "https://www.ellhofen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ellhofen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier (bitte klicken) Springe zu PDF-Datei „Infoblatt Schülerinnen und Schüler“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.ellhofen.de/leben-wohnen/schulen/schulweg-ueben-leicht-gemacht/ukbw-infoblatt-schuelerinnen-und-schueler-2022.pdf?cid=1n2y"
+    }
+   ]
+  },
+  {
+   "url": "http://www.schulwegtrainer.de/",
+   "titel": "Wartungsarbeiten - Maintenance",
+   "links": []
+  },
+  {
+   "url": "https://www.ellhofen.de/leben-wohnen/schulen/schulweg-ueben-leicht-gemacht/",
+   "titel": "Schulweg üben leicht gemacht | Gemeinde Ellhofen",
+   "links": [
+    {
+     "text": "www.schulwegtrainer.de Springe zu www.schulwegtrainer.de (Sie verlassen hiermit das Webangebot \"Gemeinde Ellhofen\". Für die folgende Seite ist der Betreiber von \"Gemeinde Ellhofen\" nicht verantwortlich.)",
+     "url": "http://www.schulwegtrainer.de/"
+    },
+    {
+     "text": "hier (bitte klicken) Springe zu PDF-Datei „Infoblatt Schülerinnen und Schüler“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.ellhofen.de/leben-wohnen/schulen/schulweg-ueben-leicht-gemacht/ukbw-infoblatt-schuelerinnen-und-schueler-2022.pdf?cid=1n2y"
+    }
+   ]
+  }
+ ]
+}

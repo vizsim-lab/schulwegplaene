@@ -1,0 +1,58 @@
+{
+ "ags": "12069304",
+ "name": "Kleinmachnow",
+ "einwohner": 19174,
+ "webseite": "https://www.kleinmachnow.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.kleinmachnow.de/index.php?object=tx,3692.3.1&ModID=6&FID=3692.5999.1",
+   "titel": "Schulweg-Plan Grundschule Auf dem Seeberg / Gemeinde Kleinmachnow",
+   "links": [
+    {
+     "text": "PDF-Dokument PDF-Dokument in neuem Fenster öffnen: Schulweg-Plan Grundschule Auf dem Seeberg",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.5999.1.PDF"
+    },
+    {
+     "text": "",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.5999.1.PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kleinmachnow.de/index.php?object=tx,3692.3.1&ModID=6&FID=3692.6001.1",
+   "titel": "Schulweg-Plan Steinweg-Schule / Gemeinde Kleinmachnow",
+   "links": [
+    {
+     "text": "PDF-Dokument PDF-Dokument in neuem Fenster öffnen: Schulweg-Plan Steinweg-Schule",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.6001.1.PDF"
+    },
+    {
+     "text": "",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.6001.1.PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kleinmachnow.de/index.php?object=tx,3692.3.1&ModID=6&FID=3692.6000.1",
+   "titel": "Schulweg-Plan Eigenherd-Schule / Gemeinde Kleinmachnow",
+   "links": [
+    {
+     "text": "PDF-Dokument PDF-Dokument in neuem Fenster öffnen: Schulweg-Plan Eigenherd-Schule",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.6000.1.PDF"
+    },
+    {
+     "text": "",
+     "url": "https://www.kleinmachnow.de/output/download.php?fid=3692.6000.1.PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kleinmachnow.de/Kleinmachnow/Aktuelles/Neue-Elternhaltestellen-an-der-Eigenherd-Schule-Mehr-Sicherheit-auf-dem-Schulweg.php?ModID=255&FID=3692.46831.1",
+   "titel": "Neue Elternhaltestellen an der Eigenherd-Schule: Mehr Sicherheit auf dem Schulweg / Gemeinde Kleinmachnow",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "09774121",
+ "name": "Burgau",
+ "einwohner": 10677,
+ "webseite": "https://www.burgau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.burgau.de/Online-Buergerbuero/Leistung-Service?view=publish&item=service&id=2727",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges | Stadt Burgau",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  }
+ ]
+}

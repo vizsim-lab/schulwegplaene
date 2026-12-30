@@ -1,0 +1,73 @@
+{
+ "ags": "05962040",
+ "name": "Menden (Sauerland)",
+ "einwohner": 52121,
+ "webseite": "https://www.menden.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.menden.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.menden.de/fileadmin/user_upload/0-Hausweit/Projekte/Schulwegplaene/SWP-Menden-Josefschule_FINAL.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.menden.de/fileadmin/user_upload/0-Hausweit/Projekte/Schulwegplaene/SWP-Nikolaus-Gross-Schule2019.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/Josefschule_Menden/SWP-Menden-Josefschule_FINAL.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.menden.de/leben-in-menden/kultur-bildung/schulen/schuelerbefoerderung/schulwegplaene",
+   "titel": "Schulwegpläne: Stadt Menden",
+   "links": [
+    {
+     "text": "Die digitalen Schulwegpläne können Sie hier einsehen.",
+     "url": "https://storymaps.arcgis.com/stories/fda7c65180754cdf847233ee8caaca51"
+    },
+    {
+     "text": "Hier können Sie den digitalen Schulwegplan einsehen",
+     "url": "https://storymaps.arcgis.com/stories/fda7c65180754cdf847233ee8caaca51"
+    },
+    {
+     "text": "Hier können Sie sich den gesamten Schulwegplan als PDF-Datei herunterladen",
+     "url": "https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/Bodelschwinghschule/SWP-Bodelschwinghschule.pdf"
+    },
+    {
+     "text": "Hier können Sie sich den gesamten Schulwegplan als PDF-Datei herunterladen",
+     "url": "https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/Josefschule_Lendringsen/SWP-Lendringsen-Josefschule_2020.FINAL.pdf"
+    },
+    {
+     "text": "Hier können Sie den gesamten Schulwegplan als PDF-Datei herunterladen.",
+     "url": "https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/Josefschule_Menden/SWP-Menden-Josefschule_FINAL.pdf"
+    },
+    {
+     "text": "Hier können Sie den gesamten Schulwegplan als PDF-Datei herunterladen.",
+     "url": "https://www.menden.de/fileadmin/user_upload/Leben_in_Menden/Schulen/Schulwegplaene/Nikolaus_Gross_Schule/SWP-Nikolaus-Gross-Schule2019.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.menden.de/aktuelles/detailseite/digitale-schulwegplaene-mehr-sicherheit-fuer-grundschulkinder",
+   "titel": "Digitale Schulwegpläne: Mehr Sicherheit für Grundschulkinder: Stadt Menden",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://www.menden.de/leben-in-menden/kultur-bildung/schulen/schuelerbefoerderung/schulwegplaene"
+    },
+    {
+     "text": "",
+     "url": "https://www.menden.de/fileadmin/_processed_/2/8/csm_Schulwegplan_StadtMenden_396d5bb274.jpg"
+    }
+   ]
+  }
+ ]
+}

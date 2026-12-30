@@ -1,0 +1,88 @@
+{
+ "ags": "05915000",
+ "name": "Hamm",
+ "einwohner": 179108,
+ "webseite": "https://www.hamm.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.hamm.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Flyer Schulwegticket Link öffnet PDF-Datei mit Informationen zum Schulwegticket",
+     "url": "https://www.hamm.de/fileadmin/user_upload/Medienarchiv_neu/Dokumente/Amt_fuer_schulische_Bildung/Alles_rund_um_Schule/Broschueren/Flyer_Schulwegticket.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hamm.de/schulweg",
+   "titel": "Schulweg | Stadt Hamm",
+   "links": [
+    {
+     "text": "Informationen Schulwegtickets Link öffnet neues Fenster mit Infos zum Thema Schulwegtickets",
+     "url": "https://www.hamm.de/schulweg/schulwegtickets"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hamm.de/schulweg/schulwegtickets",
+   "titel": "Schulwegtickets | Stadt Hamm",
+   "links": [
+    {
+     "text": "Anspruchsvoraussetzungen",
+     "url": "https://www.hamm.de/schulweg"
+    },
+    {
+     "text": "Elternbrief MaxiTicket",
+     "url": "https://www.hamm.de/schulweg/schulwegtickets/maxiticket-elternbriefe"
+    },
+    {
+     "text": "Welche Anspruchsvoraussetzungen gelten?",
+     "url": "https://www.hamm.de/schulweg"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hamm.de/schulweg/schulwegtickets/maxiticket-elternbriefe",
+   "titel": "MaxiTicket Elternbriefe | Stadt Hamm",
+   "links": []
+  },
+  {
+   "url": "https://formular-server.de/JFS/findform?shortname=MPSISSYSTHAM2&formtecid=3&areashortname=hamm",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulwegticket mit Freizeitnutzen (neu) Link öffnet neues Fenster mit Antrag für Schulwegticket mit Freizeitnutzen (neu)",
+     "url": "https://formular-server.de/JFS/findform?shortname=MPSISSYSTHAM2&formtecid=3&areashortname=hamm"
+    }
+   ]
+  },
+  {
+   "url": "https://formular-server.de/JFS/findform?shortname=MPSISSYSTHAM1&formtecid=3&areashortname=hamm",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulwegticket ohne Freizeitnutzen (wie bisher: SchulwegMonatsTicket) Link öffnet neues Fenster mit Antrag für Schulwegticket ohne Freizeitnutzen (neu)",
+     "url": "https://formular-server.de/JFS/findform?shortname=MPSISSYSTHAM1&formtecid=3&areashortname=hamm"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hamm.de/familienrathaus/bildung-staerken/alles-rund-um-schule/informationen-fuer-eltern/finanzielles/schulweg",
+   "titel": "Schulweg | Stadt Hamm",
+   "links": [
+    {
+     "text": "Flyer Schulwegticket Link öffnet PDF-Datei mit Informationen zum Schulwegticket",
+     "url": "https://www.hamm.de/fileadmin/user_upload/Medienarchiv_neu/Dokumente/Amt_fuer_schulische_Bildung/Alles_rund_um_Schule/Broschueren/Flyer_Schulwegticket.pdf"
+    },
+    {
+     "text": "Informationen zu den verschiedenen Schulwegtickets Link öffnet neue Seite mit Informationen zu den verschiedenen Schulwegtickets",
+     "url": "https://www.hamm.de/familienrathaus/bildung-staerken/alles-rund-um-schule/informationen-fuer-eltern/finanzielles/schulweg/schulwegtickets"
+    }
+   ]
+  }
+ ]
+}

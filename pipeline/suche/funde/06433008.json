@@ -1,0 +1,47 @@
+{
+ "ags": "06433008",
+ "name": "Mörfelden-Walldorf",
+ "einwohner": 31441,
+ "webseite": "https://www.moerfelden-walldorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.moerfelden-walldorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/ass.pdf?cid=115y"
+    },
+    {
+     "text": "",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/bks.pdf?cid=115v"
+    },
+    {
+     "text": "",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/was.pdf?cid=115w"
+    },
+    {
+     "text": "",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/waldenser.pdf?cid=115x"
+    }
+   ]
+  },
+  {
+   "url": "https://www.moerfelden-walldorf.de/de/leben/bildung/schulwegeplan/",
+   "titel": "Schulwegeplan | Startseite",
+   "links": [
+    {
+     "text": "Plan Springe zu PDF-Datei „260512_Schulwegeplan-WAS.cdr“",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/was.pdf?cid=115w"
+    },
+    {
+     "text": "Plan Springe zu PDF-Datei „250610_Schulwegeplan-WS.cdr“",
+     "url": "https://www.moerfelden-walldorf.de/pdfs/schulwegeplaene/2026/waldenser.pdf?cid=115x"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "09577179",
+ "name": "Westheim",
+ "einwohner": 1171,
+ "webseite": "http://www.westheim.info",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.westheim.de/index.php/component/finder/?Itemid=435&q=Schulwegplan&id=1563&catid=9",
+   "titel": "Home – Gemeinde Westheim",
+   "links": []
+  },
+  {
+   "url": "https://www.westheim.de/index.php/component/finder/?Itemid=435&q=Schulwegplan&id=1562&catid=9",
+   "titel": "Home – Gemeinde Westheim",
+   "links": []
+  }
+ ]
+}

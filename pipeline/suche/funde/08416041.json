@@ -1,0 +1,25 @@
+{
+ "ags": "08416041",
+ "name": "Tübingen",
+ "einwohner": 92607,
+ "webseite": "https://tuebingen.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.tuebingen.de/40771.html",
+   "titel": "Schulwege - Universitätsstadt Tübingen",
+   "links": [
+    {
+     "text": "Sicherung von Schulwegen",
+     "url": "https://www.tuebingen.de/40771/40773.html"
+    },
+    {
+     "text": "Schulwegepläne",
+     "url": "https://www.tuebingen.de/40771/40774.html"
+    }
+   ]
+  }
+ ]
+}

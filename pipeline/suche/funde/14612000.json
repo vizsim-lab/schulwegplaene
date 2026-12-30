@@ -1,0 +1,37 @@
+{
+ "ags": "14612000",
+ "name": "Dresden",
+ "einwohner": 562764,
+ "webseite": "https://www.dresden.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.dresden.de/de/stadtraum/verkehr/verkehrssicherheit/schulwegsicherheit.php",
+   "titel": "Schulwegsicherheit | Landeshauptstadt Dresden",
+   "links": [
+    {
+     "text": "Seiten der Verkehrswacht",
+     "url": "https://verkehrswacht-dresden.de/schulwege"
+    },
+    {
+     "text": "Verkehrswacht Dresden e.V.",
+     "url": "http://verkehrswacht-dresden.de/schulweghelfer/"
+    },
+    {
+     "text": "hier",
+     "url": "https://www.dresden.de/suche/pressemitteilungen.itl?lang=de&q=Ordnungsamt+Schulweg&pm_list-year=&pm_list-month=&si=10"
+    },
+    {
+     "text": "Aktionstage \"Zu Fuß zur Schule\" (zu-fuss-zur-schule.de)",
+     "url": "https://www.zu-fuss-zur-schule.de/"
+    },
+    {
+     "text": "Aktivitäten der Landeshauptstadt Dresden zur Schulwegsicherheit",
+     "url": "https://www.dresden.de/suche/pressemitteilungen.itl?lang=de&q=Schulwegsicherheit&pm_list-year=&pm_list-month=&si=10"
+    }
+   ]
+  }
+ ]
+}

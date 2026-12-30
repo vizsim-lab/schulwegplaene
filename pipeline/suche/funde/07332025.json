@@ -1,0 +1,29 @@
+{
+ "ags": "07332025",
+ "name": "Haßloch",
+ "einwohner": 20395,
+ "webseite": "http://www.hassloch.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.hassloch.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Ernst-Reuter-Schule",
+     "url": "https://www.hassloch.de/gv_hassloch/Bildung%20&%20Kultur/Schulen/2025%20Schulwegeplan%20ERS.pdf"
+    },
+    {
+     "text": "Schulwegplan Schillerschule",
+     "url": "https://www.hassloch.de/gv_hassloch/Bildung%20&%20Kultur/Schulen/2025%20Schulwegeplan%20Schillerschule.pdf"
+    },
+    {
+     "text": "Schulwegplan Gymnasium, Realschule, Gottlieb-Wenz-Schule",
+     "url": "https://www.hassloch.de/gv_hassloch/Bildung%20&%20Kultur/Schulen/2025%20Schulwegeplan%20HAG%20SPR+%20GW.pdf"
+    }
+   ]
+  }
+ ]
+}

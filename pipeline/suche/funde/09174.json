@@ -1,0 +1,31 @@
+{
+ "ags": "09174",
+ "name": "Landkreis Dachau",
+ "einwohner": 154176,
+ "webseite": "http://www.landkreis-dachau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.landkreis-dachau.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "‌Information zur Kostenfreiheit des Schulweges (Fahrkarte)– nächstgelegene Schule: Datei in neuem Fenster öffnen (PDF, 205 kB) Datei in neuem Fenster öffnen",
+     "url": "https://www.landratsamt-dachau.de/loadDocument.phtml?FID=4225.10321.1&Ext=PDF"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landratsamt-dachau.de/redirect.phtml?extlink=1&La=1&url_fid=4225.2592.1",
+   "titel": "",
+   "links": [
+    {
+     "text": "‌Online-Antrag auf Gewährung von Kostenfreiheit des Schulweges: Externer Link Externer Link",
+     "url": "https://www.landratsamt-dachau.de/redirect.phtml?extlink=1&La=1&url_fid=4225.2592.1"
+    }
+   ]
+  }
+ ]
+}

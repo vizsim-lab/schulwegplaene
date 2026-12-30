@@ -1,0 +1,25 @@
+{
+ "ags": "08337070",
+ "name": "Lottstetten",
+ "einwohner": 2268,
+ "webseite": "http://www.lottstetten.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.lottstetten.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.lottstetten.de/site/Lottstetten-2021/get/documents_E-2080806162/lottstetten/Objekte/Dokumente%20Schule/schulwegplan.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.lottstetten.de/site/Lottstetten-2021/get/documents_E-1934539412/lottstetten/Objekte/Dokumente%20Schule/Schulwegplan2014-15.pdf"
+    }
+   ]
+  }
+ ]
+}

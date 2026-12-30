@@ -1,0 +1,21 @@
+{
+ "ags": "09572143",
+ "name": "Mühlhausen",
+ "einwohner": 1850,
+ "webseite": "http://www.markt-muehlhausen.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.markt-muehlhausen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg",
+     "url": "https://www.markt-muehlhausen.de/wp-content/uploads/2025/08/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

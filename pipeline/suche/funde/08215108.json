@@ -1,0 +1,43 @@
+{
+ "ags": "08215108",
+ "name": "Rheinstetten",
+ "einwohner": 21233,
+ "webseite": "https://www.rheinstetten.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rheinstetten.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.rheinstetten.de/site/Rheinstetten/get/documents_E1829354153/rheinstetten/Rheinstetten-Dateien/Test/schulwegeplan-sj-2026-2027-albert-schweitzer-schule.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rheinstetten.de/bildung-und-soziales/schulen/schulwegplaene",
+   "titel": "Schulwegpläne | Rheinstetten",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.rheinstetten.de/auth/index.html?secure=true&url=%2Fbildung-und-soziales%2Fschulen%2Fschulwegplaene"
+    },
+    {
+     "text": "Schulwegplan Pestalozzischule am Standort Albert-Schweitzer-Schule (PDF|1,7 MB)",
+     "url": "https://www.rheinstetten.de/site/Rheinstetten/get/params_E592538877/1986193/Pestalozzi-Grundschule%20am%20Standort%20Albert-Schweitzer-Schule.pdf"
+    },
+    {
+     "text": "Schulwegplan für die Rheinwaldschule (PDF|1,2 MB)",
+     "url": "https://www.rheinstetten.de/site/Rheinstetten/get/params_E-2108904520/1986199/schulweg-rheinwaldschule.pdf"
+    },
+    {
+     "text": "Schulwegplan für die Schwarzwaldschule (PDF|1,9 MB)",
+     "url": "https://www.rheinstetten.de/site/Rheinstetten/get/params_E-1170169733/1986201/schulweg-schwarzwaldschule.pdf"
+    }
+   ]
+  }
+ ]
+}

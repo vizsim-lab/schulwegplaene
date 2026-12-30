@@ -1,0 +1,25 @@
+{
+ "ags": "08117038",
+ "name": "Rechberghausen",
+ "einwohner": 5427,
+ "webseite": "http://www.rechberghausen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.rechberghausen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Georg-Thierer-Grundschule Leitet Herunterladen der Datei ein",
+     "url": "https://www.rechberghausen.de/fileadmin/Dateien/Dateien/Schulen/Schulwegeplan_Georg-Thierer-Grundschule.pdf"
+    },
+    {
+     "text": "Schurwald Realschule mit Werkrealschule Initiates file download",
+     "url": "https://www.rechberghausen.de/fileadmin/Dateien/Dateien/Leben__Bildung__Soziales/Schurwaldschule_Schulweg2017_WEB.pdf"
+    }
+   ]
+  }
+ ]
+}

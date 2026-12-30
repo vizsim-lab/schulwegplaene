@@ -1,0 +1,197 @@
+{
+ "ags": "08216043",
+ "name": "Rastatt",
+ "einwohner": 50753,
+ "webseite": "https://www.rastatt.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rastatt.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Karlschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E814633686/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_Karl.pdf"
+    },
+    {
+     "text": "Tulla-Gymnasium (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1243681227/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_Tulla.pdf"
+    },
+    {
+     "text": "Anne-Frank-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1937706351/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_AnneFrank.pdf"
+    },
+    {
+     "text": "Josef-Durler-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-202011449/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_JosefDurler.pdf"
+    },
+    {
+     "text": "Karlschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-369458637/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Karlschule.pdf"
+    },
+    {
+     "text": "Grundschule Ottersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-155374658/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Ottersdorf.pdf"
+    },
+    {
+     "text": "August-Renner-Realschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-847692175/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_AugustRenner.pdf"
+    },
+    {
+     "text": "Gustav-Heinemann-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E972439752/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_GustavHeinemann.pdf"
+    },
+    {
+     "text": "Ludwig-Wilhelm-Gymnasium (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1308986209/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_LudwigWilhelm.pdf"
+    },
+    {
+     "text": "Hansjakobschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E409860394/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Hans-Jakob-Schule.pdf"
+    },
+    {
+     "text": "Carl-Schurz-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E889684579/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Carl-Schurz-Schule.pdf"
+    },
+    {
+     "text": "Grundschule Rauental (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E490938512/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule_Rauental.pdf"
+    },
+    {
+     "text": "Grundschule Plittersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E216007014/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule-Plittersdorf.pdf"
+    },
+    {
+     "text": "Gustav-Heinemann-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1840279965/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Gustav-Heinemann-Schule.pdf"
+    },
+    {
+     "text": "Grundschule Niederbühl (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-767090961/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule-Niederb%C3%BChl.pdf"
+    },
+    {
+     "text": "Hans-Thoma-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1212937101/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Hans-Thoma-Schule_Januar_2022.pdf"
+    },
+    {
+     "text": "Johann-Peter-Hebel-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1577204795/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Johann-Peter-Hebel-Schule_2018_03_28.pdf"
+    },
+    {
+     "text": "Grundschule Niederbühl - Einzugsgebiet Förch (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-383088370/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegsempfehlung_Einzugsgebiet_F%C3%B6rch.pdf"
+    },
+    {
+     "text": "Grundschule Ottersdorf - Einzugsgebiet Wintersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-788636720/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegsemfpehlung_Einzugsgebiet_Wintersdorf.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schulwegtrainer.de/",
+   "titel": "Schulwegtrainer",
+   "links": []
+  },
+  {
+   "url": "https://www.rastatt.de/mein-rastatt/bildung/schulen/sicherer-schulweg",
+   "titel": "Sicherer Schulweg | Rastatt",
+   "links": [
+    {
+     "text": "anmelden",
+     "url": "https://www.rastatt.de/auth/index.html?secure=true&url=%2Fmein-rastatt%2Fbildung%2Fschulen%2Fsicherer-schulweg"
+    },
+    {
+     "text": "Original-Bild anzeigen",
+     "url": "https://www.rastatt.de/mein-rastatt/bildung/schulen/sicherer-schulweg"
+    },
+    {
+     "text": "Carl-Schurz-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E889684579/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Carl-Schurz-Schule.pdf"
+    },
+    {
+     "text": "Gustav-Heinemann-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1840279965/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Gustav-Heinemann-Schule.pdf"
+    },
+    {
+     "text": "Hansjakobschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E409860394/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Hans-Jakob-Schule.pdf"
+    },
+    {
+     "text": "Hans-Thoma-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1212937101/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Hans-Thoma-Schule_Januar_2022.pdf"
+    },
+    {
+     "text": "Johann-Peter-Hebel-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1577204795/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Johann-Peter-Hebel-Schule_2018_03_28.pdf"
+    },
+    {
+     "text": "Karlschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-369458637/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Karlschule.pdf"
+    },
+    {
+     "text": "Grundschule Niederbühl - Einzugsgebiet Förch (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-383088370/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegsempfehlung_Einzugsgebiet_F%C3%B6rch.pdf"
+    },
+    {
+     "text": "Grundschule Niederbühl (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-767090961/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule-Niederb%C3%BChl.pdf"
+    },
+    {
+     "text": "Grundschule Rauental (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E490938512/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule_Rauental.pdf"
+    },
+    {
+     "text": "Grundschule Plittersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E216007014/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Grundschule-Plittersdorf.pdf"
+    },
+    {
+     "text": "Grundschule Ottersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-155374658/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegempfehlung_Ottersdorf.pdf"
+    },
+    {
+     "text": "Grundschule Ottersdorf - Einzugsgebiet Wintersdorf (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-788636720/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Schulwegsemfpehlung_Einzugsgebiet_Wintersdorf.pdf"
+    },
+    {
+     "text": "Anne-Frank-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1937706351/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_AnneFrank.pdf"
+    },
+    {
+     "text": "August-Renner-Realschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-847692175/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_AugustRenner.pdf"
+    },
+    {
+     "text": "Gustav-Heinemann-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E972439752/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_GustavHeinemann.pdf"
+    },
+    {
+     "text": "Josef-Durler-Schule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-202011449/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_JosefDurler.pdf"
+    },
+    {
+     "text": "Karlschule (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E814633686/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_Karl.pdf"
+    },
+    {
+     "text": "Ludwig-Wilhelm-Gymnasium (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1308986209/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_LudwigWilhelm.pdf"
+    },
+    {
+     "text": "Tulla-Gymnasium (PDF)",
+     "url": "https://www.rastatt.de/site/Rastatt-Stadt/get/documents_E-1243681227/rastatt/Dateien/PDFs/1.%20Mein%20Rastatt/Bildung/Schulen/sicherer%20Schulweg/Radschulwegeplan_Tulla.pdf"
+    },
+    {
+     "text": "Schulwegtrainer Öffne Website Schulwegtrainer",
+     "url": "https://www.schulwegtrainer.de/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rastatt.de/auth/login.html?secure=true&url=%2Fmein-rastatt%2Fbildung%2Fschulen%2Fsicherer-schulweg",
+   "titel": "Sicherer Schulweg | Rastatt",
+   "links": []
+  }
+ ]
+}

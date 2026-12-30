@@ -1,0 +1,25 @@
+{
+ "ags": "08436049",
+ "name": "Isny im Allgäu",
+ "einwohner": 15015,
+ "webseite": "https://www.isny.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.isny.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Grundschule Beuren-Isny im Allgäu ( 7,33 MB)",
+     "url": "https://storage.tramino.net/isny/924401/schulwegeplan-grundschule-beuren-isny-allgaeu-karte-2018.pdf"
+    },
+    {
+     "text": "Schulwegeplan Externer Link auf tramino.s3.amazonaws.com/s/isny/924401/schulwegeplan-grundschule-beuren-isny-allgaeu-karte-2018.pdf?changed1551971603, Sie verlassen diesen Internetauftritt",
+     "url": "https://tramino.s3.amazonaws.com/s/isny/924401/schulwegeplan-grundschule-beuren-isny-allgaeu-karte-2018.pdf?changed1551971603"
+    }
+   ]
+  }
+ ]
+}

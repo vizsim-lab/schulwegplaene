@@ -1,0 +1,29 @@
+{
+ "ags": "09463000",
+ "name": "Coburg",
+ "einwohner": 40970,
+ "webseite": "https://www.coburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.coburg.de/vv/leistungen/dienstleistungen/Schuelerbefoerderung-Beantragung-der-Erstattung-von-Schulwegkosten.php",
+   "titel": "Schülerbeförderung; Beantragung der Erstattung von Schulwegkosten | Stadt Coburg",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges",
+     "url": "https://www.coburg.de/vv/leistungen/dienstleistungen/Schuelerbefoerderung-Durchfuehrung.php"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs (Öffnet in einem neuen Tab)",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

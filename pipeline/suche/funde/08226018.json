@@ -1,0 +1,39 @@
+{
+ "ags": "08226018",
+ "name": "Eppelheim",
+ "einwohner": 15706,
+ "webseite": "https://www.eppelheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eppelheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.eppelheim.de/resources/02%20Datenobjekte/Adressen%20-%20Ortsteile/Schulwegplan%20Friedrich-Ebert-Schule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.eppelheim.de/resources/02%20Datenobjekte/Adressen%20-%20Ortsteile/Schulwegplan%20Theodor-Heuss-Grundschule.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.eppelheim.de/schulen",
+   "titel": "Schulen | Stadt Eppelheim",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.eppelheim.de/resources/02%20Datenobjekte/Adressen%20-%20Ortsteile/Schulwegplan%20Theodor-Heuss-Grundschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.eppelheim.de/resources/02%20Datenobjekte/Adressen%20-%20Ortsteile/Schulwegplan%20Friedrich-Ebert-Schule.pdf"
+    }
+   ]
+  }
+ ]
+}

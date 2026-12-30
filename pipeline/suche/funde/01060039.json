@@ -1,0 +1,41 @@
+{
+ "ags": "01060039",
+ "name": "Henstedt-Ulzburg",
+ "einwohner": 28345,
+ "webseite": "https://www.henstedt-ulzburg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.henstedt-ulzburg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Erlass \"Straßenbauliche und straßenverkehrsrechtliche Maßnahmen zur Schulwegsicherung\"",
+     "url": "https://www.schleswig-holstein.de/DE/fachinhalte/V/verkehr-sicherheit/Downloads/erlassSchulwegsicherung.html"
+    }
+   ]
+  },
+  {
+   "url": "https://fachportal.lernnetz.de/sh.html",
+   "titel": "Willkommen im Fachportal des IQSH - IQSH Fachportal",
+   "links": [
+    {
+     "text": "Verkehrserziehung und Schulwegsicherung, KMK-Empfehlung zur Verkehrserziehung in der Schule",
+     "url": "https://www.faecher.lernnetz.de/faecherportal/index.php?key=2&wahl=350&auswahl=126"
+    }
+   ]
+  },
+  {
+   "url": "https://www.schleswig-holstein.de/DE/Landesregierung/VII/_startseite/Artikel2018/III/180927_zebra.html",
+   "titel": "",
+   "links": [
+    {
+     "text": "Sicherer Schulweg",
+     "url": "https://www.schleswig-holstein.de/DE/Landesregierung/VII/_startseite/Artikel2018/III/180927_zebra.html"
+    }
+   ]
+  }
+ ]
+}

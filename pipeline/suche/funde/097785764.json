@@ -1,0 +1,25 @@
+{
+ "ags": "097785764",
+ "name": "Verwaltungsgemeinschaft Türkheim",
+ "einwohner": 0,
+ "webseite": "http://www.tuerkheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.tuerkheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.tuerkheim.de/wp-content/uploads/2022/04/Schulwegplan_Grundschule_Tuerkheim.pdf"
+    },
+    {
+     "text": "Schulwegplan Grundschule Türkheim",
+     "url": "https://www.tuerkheim.de/wp-content/uploads/2024/09/Schulwegplan_Grundschule_Tuerkheim-ab-01.09.2024.pdf"
+    }
+   ]
+  }
+ ]
+}

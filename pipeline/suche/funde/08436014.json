@@ -1,0 +1,31 @@
+{
+ "ags": "08436014",
+ "name": "Bergatreute",
+ "einwohner": 3176,
+ "webseite": "http://www.bergatreute.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.bergatreute.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "PDF-Download Schulwegplan 2020 (PDF-Datei) PDF-Download Schulwegplan 2020-Klick leitet Herunterladen der Datei ein - Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.bergatreute.de/fileadmin/Dateien/Bergatreute/Dateien_und_Fotos/Verkehr/Schulwegplan_Lage-3001_2020_2.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bergatreute.de/de/gemeinde-bergatreute/verkehr/schulwegsplan",
+   "titel": "Schulwegsplan: Gemeinde Bergatreute",
+   "links": [
+    {
+     "text": "PDF-Download Schulwegplan 2020 (PDF-Datei) PDF-Download Schulwegplan 2020-Klick leitet Herunterladen der Datei ein - Leitet Herunterladen der PDF-Datei ein",
+     "url": "https://www.bergatreute.de/fileadmin/Dateien/Bergatreute/Dateien_und_Fotos/Verkehr/Schulwegplan_Lage-3001_2020_2.pdf"
+    }
+   ]
+  }
+ ]
+}

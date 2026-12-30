@@ -1,0 +1,31 @@
+{
+ "ags": "15002000",
+ "name": "Halle (Saale)",
+ "einwohner": 226186,
+ "webseite": "https://halle.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://include-st.zfinder.de/IWFileLoader?tsaid_fileId=413196547&tsaid_oeId=193262&",
+   "titel": "",
+   "links": [
+    {
+     "text": "Schulwegeplan",
+     "url": "https://include-st.zfinder.de/IWFileLoader?tsaid_fileId=413196547&tsaid_oeId=193262&"
+    }
+   ]
+  },
+  {
+   "url": "https://halle.de/verwaltung-stadtrat/presseportal/nachrichten/nachricht/drei-jahre-hallescher-fahrradbus-oberbuergermeister-radelt-morgen-bei-schulweg-demo-mit",
+   "titel": "Drei Jahre Hallescher Fahrradbus: Oberbürgermeister radelt morgen bei Schulweg-Demo mit: Halle (Saale) - Händelstadt",
+   "links": []
+  },
+  {
+   "url": "https://halle.de/verwaltung-stadtrat/presseportal/nachrichten/nachricht/zusaetzliche-beschilderung-fuer-sichere-schulwege-am-glauchaer-platz-verkehrsfuehrung-wird-angepasst",
+   "titel": "Zusätzliche Beschilderung für sichere Schulwege am Glauchaer Platz / Verkehrsführung wird angepasst: Halle (Saale) - Händelstadt",
+   "links": []
+  }
+ ]
+}

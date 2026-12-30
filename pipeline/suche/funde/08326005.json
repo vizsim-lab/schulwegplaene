@@ -1,0 +1,33 @@
+{
+ "ags": "08326005",
+ "name": "Blumberg",
+ "einwohner": 9847,
+ "webseite": "https://www.stadt-blumberg.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-blumberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan (PDF-Dokument, 623,38 KB, 04.03.2024) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-blumberg.de/fileadmin/Dateien/Website/PDF/Schulen/Schulwegplan_Fuetzen.pdf"
+    },
+    {
+     "text": "Schulwegplan (PDF-Dokument, 481,55 KB, 04.03.2024) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-blumberg.de/fileadmin/Dateien/Website/PDF/Schulen/Schulwegplan_Riedboehrigen.pdf"
+    },
+    {
+     "text": "Schulwegplan (PDF-Dokument, 472,41 KB, 04.03.2024) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-blumberg.de/fileadmin/Dateien/Website/PDF/Schulen/Schulwegplan_Riedoeschingen.pdf"
+    },
+    {
+     "text": "Schulwegplan (PDF-Dokument, 1,39 MB, 27.05.2026) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-blumberg.de/fileadmin/Dateien/Website/PDF/Schulen/Plan_Schulweg_Final_Seite_1-2_kombiniert.pdf"
+    }
+   ]
+  }
+ ]
+}

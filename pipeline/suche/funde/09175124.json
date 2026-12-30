@@ -1,0 +1,21 @@
+{
+ "ags": "09175124",
+ "name": "Kirchseeon",
+ "einwohner": 10356,
+ "webseite": "http://www.kirchseeon.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.kirchseeon.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der sichere Schulweg",
+     "url": "https://www.kirchseeon.de/wp-content/uploads/2025/06/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

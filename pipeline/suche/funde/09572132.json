@@ -1,0 +1,25 @@
+{
+ "ags": "09572132",
+ "name": "Herzogenaurach",
+ "einwohner": 24312,
+ "webseite": "https://www.herzogenaurach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.herzogenaurach.de/leben/schulen",
+   "titel": "Bildung",
+   "links": [
+    {
+     "text": "Schulwegplan 2026/27 PDF herunterladen",
+     "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Hauptamt/Schulwegplan_2026-2027_ohne_NW-Tor.pdf"
+    },
+    {
+     "text": "Schulwegeplan",
+     "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Hauptamt/Schulwegplan_2026-2027_ohne_NW-Tor.pdf"
+    }
+   ]
+  }
+ ]
+}

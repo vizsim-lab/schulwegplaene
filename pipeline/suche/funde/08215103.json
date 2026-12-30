@@ -1,0 +1,25 @@
+{
+ "ags": "08215103",
+ "name": "Karlsdorf-Neuthard",
+ "einwohner": 10673,
+ "webseite": "https://www.karlsdorf-neuthard.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.karlsdorf-neuthard.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Schönbornschule",
+     "url": "https://www.karlsdorf-neuthard.de/resources/ecics_34.pdf"
+    },
+    {
+     "text": "Schulwegplan Sebastianschule",
+     "url": "https://www.karlsdorf-neuthard.de/resources/ecics_33.pdf"
+    }
+   ]
+  }
+ ]
+}

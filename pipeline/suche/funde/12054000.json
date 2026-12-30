@@ -1,0 +1,55 @@
+{
+ "ags": "12054000",
+ "name": "Potsdam",
+ "einwohner": 185137,
+ "webseite": "https://www.potsdam.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.potsdam.de/de/schulwegsicherungskonzept-2018",
+   "titel": "Schulwegsicherungskonzept 2018 | Landeshauptstadt Potsdam",
+   "links": [
+    {
+     "text": "Schulwegsicherungskonzept 2018 11,8 MB",
+     "url": "https://www.potsdam.de/system/files/documents/schulwegsicherungskonzept_2018_endfassung.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.potsdam.de/de/404-kontrollen-zur-verbesserung-der-sicherheit-auf-den-schulwegen",
+   "titel": "404 | Kontrollen zur Verbesserung der Sicherheit auf den Schulwegen | Landeshauptstadt Potsdam",
+   "links": []
+  },
+  {
+   "url": "https://www.potsdam.de/de/content/ergebnisse-der-elternumfrage-zur-schulwegsicherheit-der-landeshauptstadt-potsdam-0",
+   "titel": "Ergebnisse der Elternumfrage zur Schulwegsicherheit in der Landeshauptstadt Potsdam | Landeshauptstadt Potsdam",
+   "links": [
+    {
+     "text": "Ergebnisse der Elternumfrage zur Schulwegsicherheit",
+     "url": "https://www.potsdam.de/media/168787"
+    },
+    {
+     "text": "Ergebnisse der Elternumfrage zur Schulwegsicherheit in der Landeshauptstadt Potsdam 580,1 KB",
+     "url": "https://www.potsdam.de/system/files/documents/2013_07_31_Umfrage_Schulwegsicherung_2012_internet.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.potsdam.de/de/346-bilanz-der-kontrollen-auf-den-schulwegen-potsdam-zur-verbesserung-der-sicherheit-fuer-das",
+   "titel": "346 | Bilanz der Kontrollen auf den Schulwegen in Potsdam zur Verbesserung der Sicherheit für das Schuljahr 2024/25 | Landeshauptstadt Potsdam",
+   "links": []
+  },
+  {
+   "url": "https://www.potsdam.de/de/302-bilanz-der-kontrollen-auf-den-schulwegen-potsdam-zur-verbesserung-der-sicherheit-im-schuljahr",
+   "titel": "302 | Bilanz der Kontrollen auf den Schulwegen in Potsdam zur Verbesserung der Sicherheit im Schuljahr 2023/24 | Landeshauptstadt Potsdam",
+   "links": []
+  },
+  {
+   "url": "https://www.potsdam.de/de/411-gemeinsam-fuer-die-sicherheit-auf-den-schulwegen-potsdams-zwischenreport-zur-schulwegsicherung",
+   "titel": "411 | Gemeinsam für die Sicherheit auf den Schulwegen Potsdams – Zwischenreport zur Schulwegsicherung | Landeshauptstadt Potsdam",
+   "links": []
+  }
+ ]
+}

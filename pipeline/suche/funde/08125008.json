@@ -1,0 +1,21 @@
+{
+ "ags": "08125008",
+ "name": "Beilstein",
+ "einwohner": 6326,
+ "webseite": "http://www.beilstein.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.beilstein.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hier finden Sie den Schulwegplan",
+     "url": "https://www.beilstein.de/wp-content/uploads/2025/03/Schulwegplan_Langhansschule-003.pdf"
+    }
+   ]
+  }
+ ]
+}

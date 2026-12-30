@@ -1,0 +1,31 @@
+{
+ "ags": "09780125",
+ "name": "Lauben",
+ "einwohner": 3464,
+ "webseite": "http://www.lauben.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.lauben.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://www.mona-allgaeu.de/fileadmin/user_upload/MON_ENTWURF-Schulweginfo_2024_240719-web.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lauben.de/1364-bus-fahrplan-mona",
+   "titel": "Bus-Fahrplan MONA + Schulweginfos - Gemeinde Lauben",
+   "links": [
+    {
+     "text": "PDF",
+     "url": "https://www.mona-allgaeu.de/fileadmin/user_upload/MON_ENTWURF-Schulweginfo_2024_240719-web.pdf"
+    }
+   ]
+  }
+ ]
+}

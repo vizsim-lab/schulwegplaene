@@ -1,0 +1,153 @@
+{
+ "ags": "03103000",
+ "name": "Wolfsburg",
+ "einwohner": 129813,
+ "webseite": "https://www.wolfsburg.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wolfsburg.de/rathaus/stadtverwaltung/01-buergerdienste/schulwegsicherung",
+   "titel": "Schulwegsicherung",
+   "links": [
+    {
+     "text": "PDF Merkblatt Schulwegsicherung Merkblatt Schulwegsicherung (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/merkblatt_schulwegsicherung.pdf"
+    },
+    {
+     "text": "PDF Altstadtschule Vorsfelde Schulwegplan Altstadtschule Vorsfelde (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_altstadt_vorsfelde.pdf"
+    },
+    {
+     "text": "PDF Grundschule Fallersleben - Standorte Am Alten Gut und Schloßplatz Schulwegplan Grundschule Fallersleben - Standorte Am Alten Gut und Schloßplatz (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_fallersleben.pdf"
+    },
+    {
+     "text": "PDF Bunte Grundschule Wolfsburg - Standort Westhagen Schulwegplan Bunte Grundschule Wolfsburg - Standort Westhagen (GS4) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_hc-andersen.pdf"
+    },
+    {
+     "text": "PDF Friedrich-von-Schiller-Schule (GS 3) Schulwegplan Friedrich-von-Schiller-Schule (GS 3) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_schiller.pdf"
+    },
+    {
+     "text": "PDF Grundschule Alt-Wolfsburg (GS 7) und Leonardo-da-Vinci-Schule Schulwegplan Grundschule Alt-Wolfsburg (GS 7) und Leonardo-da-Vinci-Schule (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_alt-wolfsburg.pdf"
+    },
+    {
+     "text": "PDF Grundschule Ehmen-Mörse (Standort Mörse) Schulwegplan Grundschule Ehmen-Mörse (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_ehmen_moerse.pdf"
+    },
+    {
+     "text": "PDF Grundschule Ehmen-Mörse (Standort Ehmen) Schulwegplan Grundschule Ehmen-Mörse Standort Ehmen (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_ehmen_moerse_standort_ehmen.pdf"
+    },
+    {
+     "text": "PDF Grundschule Hasenwinkel in Neindorf Schulwegplan Grundschule Hasenwinkel in Neindorf (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_hasenwinkel.pdf"
+    },
+    {
+     "text": "PDF Grundschule Hattorf Schulwegplan Grundschule Hattorf (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_hattorf.pdf"
+    },
+    {
+     "text": "PDF Grundschule Heiligendorf Schulwegplan Grundschule Heiligendorf (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_heiligendorf.pdf"
+    },
+    {
+     "text": "PDF Grundschule Sülfeld Schulwegplan Grundschule Sülfeld (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_suelfeld.pdf"
+    },
+    {
+     "text": "PDF Grundschule Wendschott Schulwegplan Grundschule Wendschott (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_wendschott.pdf"
+    },
+    {
+     "text": "PDF Grundschule Wohltberg (GS 1) Schulwegplan Grundschule Wohltberg (GS 1) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_wohltberg.pdf"
+    },
+    {
+     "text": "PDF Heidgartenschule Schulwegplan Heidgartenschule (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_heidgarten.pdf"
+    },
+    {
+     "text": "PDF Hellwinkelschule (GS 9) Schulwegplan Hellwinkelschule (GS 9) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_hellwinkel.pdf"
+    },
+    {
+     "text": "PDF Hellwinkelschule - Standort Hehlingen Schulwegplan Hellwinkelschule - Standort Hehlingen (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_hellwinkel_hehlingen.pdf"
+    },
+    {
+     "text": "PDF Käferschule in Reislingen Süd-West (GS 25) Schulwegplan Käferschule in Reislingen Süd-West (GS 25) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_reislingen.pdf"
+    },
+    {
+     "text": "PDF Käferschule - Standort Neuhaus Schulwegplan Käferschule - Standort Neuhaus (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_neuhaus_2011-april.pdf"
+    },
+    {
+     "text": "PDF Laagbergschule (GS 6) Schulwegplan Laagbergschule (GS 6) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_laagberg.pdf"
+    },
+    {
+     "text": "PDF Moorkämpeschule Schulwegplan Moorkämpeschule (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_moorkaempe.pdf"
+    },
+    {
+     "text": "PDF Neue Schule Wolfsburg Schulwegplan Neue Schule Wolfsburg (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_neue_schule.pdf"
+    },
+    {
+     "text": "PDF Regenbogenschule in Westhagen-Nord (GS 22) Schulwegplan Regenbogenschule in Westhagen-Nord (GS 22) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_regenbogen.pdf"
+    },
+    {
+     "text": "PDF Schulwegplan/Haltestellen in Reislingen für die Käferschule in Reislingen Süd-West (GS 25) Schulwegplan Schulwegplan/Haltestellen in Reislingen für die Käferschule in Reislingen Süd-West (GS 25)PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_reislingen.pdf"
+    },
+    {
+     "text": "PDF Waldschule Eichelkamp (GS 10) und Grundschule Eichendorf (GS4) Schulwegplan Waldschule Eichelkamp (GS 10) und Grundschule Eichendorf (GS4) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_eichelkamp.pdf"
+    },
+    {
+     "text": "PDF Freie Waldorfschule und Bunte Grundschule Standort Detmerode Schulwegplan Freie Waldorfschule und Bunte Grundschule Standort Detmerode (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/schulwegplaene/gs_erich-kaestner.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Almke (zur GS Neindorf) Bushaltestellen Almke (zur GS Neindorf) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_almke.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Barnstorf (zur GS 3) Bushaltestellen Barnstorf (zur GS 3) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_barnstorf.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Brackstedt (zur GS 7) Bushaltestellen Brackstedt (zur GS 7) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_brackstedt.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Kästorf (zur GS 7) Bushaltestellen Kästorf (zur GS 7) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_kaestorf.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Rabenberg (zu den GS 1,3,10 und 19) Bushaltestellen Rabenberg (zu den GS 1,3,10 und 19) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_rabenberg.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Sandkamp (zur GS 6) Bushaltestellen Sandkamp (zur GS 6) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_sandkamp.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Velstove (zur GS 7) Bushaltestellen Velstove (zur GS 7) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_velstove.pdf"
+    },
+    {
+     "text": "PDF Bushaltestellen Warmenau ( zur GS 7) Bushaltestellen Warmenau ( zur GS 7) (PDF - öffnet sich in einem neuen Fenster)",
+     "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/schulwegsicherung/haltestellen/hs_warmenau.pdf"
+    }
+   ]
+  }
+ ]
+}

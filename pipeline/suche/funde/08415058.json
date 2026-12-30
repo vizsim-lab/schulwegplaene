@@ -1,0 +1,21 @@
+{
+ "ags": "08415058",
+ "name": "Pfronstetten",
+ "einwohner": 1538,
+ "webseite": "http://www.pfronstetten.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.pfronstetten.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Sichere Schulwege",
+     "url": "https://pfronstetten.de/wp-content/uploads/2026/08/Sichere-Schulwege.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "ags": "09184136",
+ "name": "Ottobrunn",
+ "einwohner": 22729,
+ "webseite": "https://www.ottobrunn.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.ottobrunn.de/bildung-soziales/betreuung-schule/schulen-schulsprengel-schulweg",
+   "titel": "Ottobrunn: Schulen, Schulsprengel, Schulweg",
+   "links": [
+    {
+     "text": "Schulwegplan Grundschule Ottobrunn an der Friedenstraße",
+     "url": "https://formulare.landkreis-muenchen.de/cdm/cfs/eject/gen?MANDANTID=72&FORMID=5979"
+    },
+    {
+     "text": "Schulwegplan Grundschule Ottobrunn an der Lenbachallee",
+     "url": "https://formulare.landkreis-muenchen.de/cdm/cfs/eject/gen?MANDANTID=72&FORMID=5980"
+    },
+    {
+     "text": "Schulwegplan Grundschule Ottobrunn an der Albert-Schweitzer-Straße",
+     "url": "https://formulare.landkreis-muenchen.de/cdm/cfs/eject/gen?MANDANTID=72&FORMID=5981"
+    }
+   ]
+  }
+ ]
+}

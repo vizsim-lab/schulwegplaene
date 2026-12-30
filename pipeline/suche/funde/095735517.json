@@ -1,0 +1,21 @@
+{
+ "ags": "095735517",
+ "name": "Verwaltungsgemeinschaft Veitsbronn",
+ "einwohner": 0,
+ "webseite": "http://www.veitsbronn.de/rathaus",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.veitsbronn.de/rathaus",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der_sichere_Schulweg",
+     "url": "https://veitsbronn.de/wp-content/uploads/sites/4/2024/06/Der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

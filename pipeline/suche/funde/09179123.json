@@ -1,0 +1,33 @@
+{
+ "ags": "09179123",
+ "name": "Germering",
+ "einwohner": 41155,
+ "webseite": "https://www.germering.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.germering.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegflyer_24_Kirchenschule",
+     "url": "https://www.germering.de/germering/site.nsf/gfx/med_isss-d8xl7j_52efb/$file/Germeringer_Schulwegflyer_24_Kirchenschule_FIN_Digital.pdf"
+    },
+    {
+     "text": "Schulwegflyer_24_Kleinfeldschule",
+     "url": "https://www.germering.de/germering/site.nsf/gfx/med_isss-d8xl7u_53a71/$file/Germeringer_Schulwegflyer_24_Kleinfeldschule_FIN_Digital.pdf"
+    },
+    {
+     "text": "Schulwegflyer_24_TheresenGrundschule",
+     "url": "https://www.germering.de/germering/site.nsf/gfx/med_isss-d8xl85_5454a/$file/Germeringer_Schulwegflyer_24_TheresenGrundschule_FIN_Digital.pdf"
+    },
+    {
+     "text": "Schulwegflyer_24_Kerschensteinerschule",
+     "url": "https://www.germering.de/germering/site.nsf/gfx/med_isss-d8xl75_51fe7/$file/Germeringer_Schulwegflyer_24_Kerschensteinerschule_FIN_Digital.pdf"
+    }
+   ]
+  }
+ ]
+}

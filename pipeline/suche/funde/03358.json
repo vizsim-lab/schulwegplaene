@@ -1,0 +1,39 @@
+{
+ "ags": "03358",
+ "name": "Heidekreis",
+ "einwohner": 139641,
+ "webseite": "https://www.heidekreis.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.heidekreis.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Download",
+     "url": "https://www.heidekreis.de/_Resources/Persistent/2/0/5/b/205bb780aa8d73c1f933eeb6fc9672aca7024e9a/Praesentation_GUVH_-_Gemeinsam_fuer_die_Schulwegsicherheit.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.heidekreis.de/themenseiten/kreispraventionsrat/schulwegsicherheit.html",
+   "titel": "Schulwegsicherheit",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.heidekreis.de/_Resources/Persistent/2/0/5/b/205bb780aa8d73c1f933eeb6fc9672aca7024e9a/Praesentation_GUVH_-_Gemeinsam_fuer_die_Schulwegsicherheit.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.heidekreis.de/_Resources/Persistent/0/e/c/3/0ec384139561d8f0e6317cbe6fad077ef262f7d0/Flyer_AK_Schulwegsicherheit_im_KPR.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.heidekreis.de/_Resources/Persistent/b/6/4/7/b6475854ca63a689c3710cbe278ed8d29d24ccbe/Elternbrief_-_Sicherer_Schulweg_2017.pdf"
+    }
+   ]
+  }
+ ]
+}

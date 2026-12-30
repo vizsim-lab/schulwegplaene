@@ -1,0 +1,21 @@
+{
+ "ags": "094745425",
+ "name": "Verwaltungsgemeinschaft Effeltrich",
+ "einwohner": 0,
+ "webseite": "http://www.effeltrich.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.effeltrich.de/rathaus-buerger/aktuelles/schulweghelfer",
+   "titel": "Schulweghelfer - Aktuelles - Rathaus & Bürger - Gemeinde Effeltrich",
+   "links": []
+  },
+  {
+   "url": "https://www.effeltrich.de/account/login?uri=https://www.effeltrich.de/rathaus-buerger/aktuelles/schulweghelfer",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "ags": "05166012",
+ "name": "Kempen",
+ "einwohner": 33897,
+ "webseite": "https://www.kempen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.kempen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan St. Hubert mit Beschreibung (PDF, 243 KB) Schulwegeplan St. Hubert mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-05/2023%20Schulwegeplan%20Beschreibung%20St%20Hubert.pdf"
+    },
+    {
+     "text": "Schulwegeplan Kempen Nord mit Beschreibung (PDF, 277 KB) Schulwegeplan Kempen Nord mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegeplan%20Beschreibung%20Kempen%20Nord.pdf"
+    },
+    {
+     "text": "Schulwegeplan Tönisberg mit Beschreibung (PDF, 225 KB) Schulwegeplan Tönisberg mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegeplan%20Beschreibung%20T%C3%B6nisberg.pdf"
+    },
+    {
+     "text": "Schulwegeplan Kempen Süd mit Beschreibung (PDF, 690 KB) Schulwegeplan Kempen Süd mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegplan%20Beschreibung%20Kempen%20S%C3%BCd.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kempen.de/familie-soziales-gesellschaft/schulen/schulweg",
+   "titel": "Schulweg | Stadt Kempen",
+   "links": [
+    {
+     "text": "Schulwegeplan Kempen Nord mit Beschreibung (PDF, 277 KB) Schulwegeplan Kempen Nord mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegeplan%20Beschreibung%20Kempen%20Nord.pdf"
+    },
+    {
+     "text": "Schulwegeplan Kempen Süd mit Beschreibung (PDF, 690 KB) Schulwegeplan Kempen Süd mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegplan%20Beschreibung%20Kempen%20S%C3%BCd.pdf"
+    },
+    {
+     "text": "Schulwegeplan St. Hubert mit Beschreibung (PDF, 243 KB) Schulwegeplan St. Hubert mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-05/2023%20Schulwegeplan%20Beschreibung%20St%20Hubert.pdf"
+    },
+    {
+     "text": "Schulwegeplan Tönisberg mit Beschreibung (PDF, 225 KB) Schulwegeplan Tönisberg mit Beschreibung als PDF herunterladen",
+     "url": "https://www.kempen.de/system/files/2023-04/2023%20Schulwegeplan%20Beschreibung%20T%C3%B6nisberg.pdf"
+    }
+   ]
+  }
+ ]
+}

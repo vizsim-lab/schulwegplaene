@@ -1,0 +1,37 @@
+{
+ "ags": "08425020",
+ "name": "Blaubeuren",
+ "einwohner": 12669,
+ "webseite": "https://www.blaubeuren.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.blaubeuren.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweg Schulweg Grundschule Asch",
+     "url": "https://www.blaubeuren.de/ceasy/resource/?id=10590&download=1"
+    },
+    {
+     "text": "Schulweg Schulweg Grundschule Blaubeuren 2020/2021",
+     "url": "https://www.blaubeuren.de/ceasy/resource/?id=10939&download=1"
+    },
+    {
+     "text": "Schulweg Schulweg Grundschule Gerhausen 2020/2021",
+     "url": "https://www.blaubeuren.de/ceasy/resource/?id=10940&download=1"
+    },
+    {
+     "text": "Schulweg Schulweg Grundschule Seißen 2020/2021",
+     "url": "https://www.blaubeuren.de/ceasy/resource/?id=10941&download=1"
+    },
+    {
+     "text": "Schulweg Schulweg Schöne-Lau-Schule SBBZ 2020/2021",
+     "url": "https://www.blaubeuren.de/ceasy/resource/?id=10946&download=1"
+    }
+   ]
+  }
+ ]
+}

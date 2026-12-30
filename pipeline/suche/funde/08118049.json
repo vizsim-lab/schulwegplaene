@@ -1,0 +1,21 @@
+{
+ "ags": "08118049",
+ "name": "Marbach am Neckar",
+ "einwohner": 15348,
+ "webseite": "http://www.schillerstadt-marbach.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.schillerstadt-marbach.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier > Schulwegeplan",
+     "url": "https://www.schillerstadt-marbach.de/fileadmin/standard/inhalt/dateien/Schulwegeplan_Marbach_am_Neckar.pdf"
+    }
+   ]
+  }
+ ]
+}

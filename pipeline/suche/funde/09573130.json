@@ -1,0 +1,21 @@
+{
+ "ags": "09573130",
+ "name": "Veitsbronn",
+ "einwohner": 6281,
+ "webseite": "http://www.veitsbronn.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.veitsbronn.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der_sichere_Schulweg",
+     "url": "https://veitsbronn.de/wp-content/uploads/sites/4/2024/06/Der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

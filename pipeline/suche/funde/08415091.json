@@ -1,0 +1,33 @@
+{
+ "ags": "08415091",
+ "name": "Sonnenbühl",
+ "einwohner": 6955,
+ "webseite": "http://www.sonnenbuehl.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.sonnenbuehl.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.sonnenbuehl.de/site/Sonnenbuehl/get/documents_E-1382929246/sonnenbuehl/Sonnenbuehl_Objekte/Amtsbl%C3%A4tter/2020/38_Sonnenbuehl_2020.pdf"
+    },
+    {
+     "text": "sonn_2025_33.indd",
+     "url": "https://www.sonnenbuehl.de/site/Sonnenbuehl/get/documents_E1759378148/sonnenbuehl/Sonnenbuehl_Objekte/Amtsbl%C3%A4tter/2025/33_Sonnenb%C3%BChl%202025.pdf"
+    },
+    {
+     "text": "sonn_2024_36.indd",
+     "url": "https://www.sonnenbuehl.de/site/Sonnenbuehl/get/documents_E2075048303/sonnenbuehl/Sonnenbuehl_Objekte/Amtsbl%C3%A4tter/2024/36_Sonnenb%C3%BChl%202024.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.sonnenbuehl.de/site/Sonnenbuehl/get/documents_E-2027736498/sonnenbuehl/Sonnenbuehl_Objekte/Amtsbl%C3%A4tter/2019/36_Sonnenb%C3%BChl%202019.pdf"
+    }
+   ]
+  }
+ ]
+}

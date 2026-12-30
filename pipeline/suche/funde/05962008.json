@@ -1,0 +1,47 @@
+{
+ "ags": "05962008",
+ "name": "Balve",
+ "einwohner": 11134,
+ "webseite": "https://www.balve.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.balve.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Gemeinschaftsgrundschule St. Johannes Balve (PDF) Leitet Herunterladen der Datei ein",
+     "url": "https://www.balve.de/fileadmin/Dateien/Dateien/Leben_in_Balve/PDF-Dateien_2022/Schulwegplan_Balve_2022-2023_kl.pdf"
+    },
+    {
+     "text": "Städt. Gemeinschaftsgrundschule St. Nikolaus Beckum (PDF) Leitet Herunterladen der Datei ein",
+     "url": "https://www.balve.de/fileadmin/Dateien/Dateien/Leben_in_Balve/PDF-Dateien_2022/Schulwegplan_Beckum_2022-2023_kl.pdf"
+    },
+    {
+     "text": "Kath. Grundschule Drei Könige Garbeck (PDF) Leitet Herunterladen der Datei ein",
+     "url": "https://www.balve.de/fileadmin/Dateien/Dateien/Leben_in_Balve/PDF-Dateien_2022/Schulwegplan_Garbeck_2022-2023_kl.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.balve.de/leben-in-balve/erziehung-und-bildung/schulen/schulwegplan",
+   "titel": "Schulwegplan - Stadt Balve",
+   "links": [
+    {
+     "text": "Schulen Schulen",
+     "url": "https://www.balve.de/leben-in-balve/erziehung-und-bildung/schulen"
+    },
+    {
+     "text": "Berufskollegs nach Klasse 10 Berufskollegs nach Klasse 10",
+     "url": "https://www.balve.de/leben-in-balve/erziehung-und-bildung/schulen/berufskollegs-nach-klasse-10"
+    },
+    {
+     "text": "Volkshochschule Volkshochschule",
+     "url": "https://www.balve.de/leben-in-balve/erziehung-und-bildung/schulen/volkshochschule"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "ags": "08327017",
+ "name": "Frittlingen",
+ "einwohner": 2127,
+ "webseite": "http://www.frittlingen.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.frittlingen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan_Gem_Frittlingen_2021_PLAN Leitet Herunterladen der Datei ein",
+     "url": "https://www.frittlingen.de/fileadmin/Dateien/Dateien/Wohnen_Leben/Leintalschule/Schulwegplan_Gem_Frittlingen_2021_PLAN.pdf"
+    },
+    {
+     "text": "Schulwegplan_Gem_Frittlingen_2021_Flyer Leitet Herunterladen der Datei ein",
+     "url": "https://www.frittlingen.de/fileadmin/Dateien/Dateien/Wohnen_Leben/Leintalschule/Schulwegplan_Gem_Frittlingen_2021_Flyer.pdf"
+    }
+   ]
+  }
+ ]
+}

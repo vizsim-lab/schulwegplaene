@@ -1,0 +1,26 @@
+{
+ "ags": "06532021",
+ "name": "Solms",
+ "einwohner": 13567,
+ "webseite": "https://www.solms.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.solms.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.solms.de/pdf/pdf-zu-artikeln/schulwegeplan.pdf?cid=7lu"
+    }
+   ]
+  },
+  {
+   "url": "https://www.solms.de/artikel/2024/juni/illegale-gruenschnittablagerung-in-einem-flutgraben-im-bereich-schulweg-in-albshausen/",
+   "titel": "Illegale Grünschnittablagerung in einem Flutgraben im Bereich Schulweg in Albshausen | Stadt Solms",
+   "links": []
+  }
+ ]
+}

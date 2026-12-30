@@ -1,0 +1,39 @@
+{
+ "ags": "08316053",
+ "name": "Rheinhausen im Breisgau",
+ "einwohner": 4347,
+ "webseite": "http://www.rheinhausen.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.rheinhausen.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.rheinhausen.de/pb/site/Rheinhausen/get/documents_E1596877281/rheinhausen/Dateien/TOP%2011%20Schulwegeplan.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.rheinhausen.de/pb/site/Rheinhausen/get/documents_E798277327/rheinhausen/Dateien/Schulwegeplan%20optimierte%20Gr%C3%B6%C3%9Fe.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rheinhausen.de/pb/2166402.html?QUERYSTRING=Schulwegplan",
+   "titel": "Gemeinde Rheinhausen: Öffentl. Gemeinderatssitzung vom 22.07.2020",
+   "links": [
+    {
+     "text": "TOP 11 Schulwegeplan",
+     "url": "https://www.rheinhausen.de/pb/site/Rheinhausen/get/documents_E1596877281/rheinhausen/Dateien/TOP%2011%20Schulwegeplan.pdf"
+    },
+    {
+     "text": "Schulwegeplan Optimierte Größe",
+     "url": "https://www.rheinhausen.de/pb/site/Rheinhausen/get/documents_E798277327/rheinhausen/Dateien/Schulwegeplan%20optimierte%20Gr%C3%B6%C3%9Fe.pdf"
+    }
+   ]
+  }
+ ]
+}

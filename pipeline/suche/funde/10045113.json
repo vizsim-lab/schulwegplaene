@@ -1,0 +1,21 @@
+{
+ "ags": "10045113",
+ "name": "Gersheim",
+ "einwohner": 6191,
+ "webseite": "https://gersheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://gersheim.de/leben-in-gersheim/kitas-und-schulen/sicher-auf-dem-schulweg/",
+   "titel": "Sicher auf dem Schulweg! - Gemeinde Gersheim",
+   "links": [
+    {
+     "text": "Infos zur Schulwegsicherheit der Unfallkassen",
+     "url": "https://www.dguv-lug.de/primarstufe/verkehrserziehung/sicher-auf-dem-schulweg/"
+    }
+   ]
+  }
+ ]
+}

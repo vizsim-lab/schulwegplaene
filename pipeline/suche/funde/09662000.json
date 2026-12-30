@@ -1,0 +1,37 @@
+{
+ "ags": "09662000",
+ "name": "Schweinfurt",
+ "einwohner": 54539,
+ "webseite": "https://www.schweinfurt.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.schweinfurt.de/bildung-soziales/bildung/schulen/14844.Schuelerbefoerderung.html",
+   "titel": "Schulen, Schulen in Schweinfurt",
+   "links": [
+    {
+     "text": "Antrag auf Kostenfreiheit des Schulweges",
+     "url": "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_3059/42371_antrag_auf_kostenfreiheit_des_schulweges.pdf"
+    },
+    {
+     "text": "Schulwegplan Auenschule Schulwegplan Auenschule",
+     "url": "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_6474/22496_schulwegplan_auenschule_2020.pdf"
+    },
+    {
+     "text": "2015 Schulwegplan Dr.-Pfeiffer-Grundschule 2015 Schulwegplan Dr.-Pfeiffer-Grundschule",
+     "url": "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_6474/22497_2015_schulwegplan_dr.-pfeiffer-grundschule.pdf"
+    },
+    {
+     "text": "Schulwegplan Friedrich-Rückert-Grundschule Schulwegplan Friedrich-Rückert-Grundschule",
+     "url": "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_6474/22498_schulwegplan-frs-2014.pdf"
+    },
+    {
+     "text": "Schulwegplan Kerschensteiner Schule (2016) Schulwegplan Kerschensteiner Schule (2016)",
+     "url": "https://www.schweinfurt.de/media/www.schweinfurt.de/org/med_6474/24181_schulwegplan_kerschensteiner_schule_2016.pdf"
+    }
+   ]
+  }
+ ]
+}

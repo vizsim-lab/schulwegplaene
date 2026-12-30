@@ -1,0 +1,41 @@
+{
+ "ags": "09374144",
+ "name": "Parkstein",
+ "einwohner": 2441,
+ "webseite": "http://www.parkstein.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.parkstein.de/zuschuesse",
+   "titel": "Zuschüsse - Marktgemeinde Parkstein",
+   "links": [
+    {
+     "text": "Zur aktuellen Richtlinie “Fahrtkostenerstattung”",
+     "url": "https://www.vgem-neustadt.de/mitgliedsgemeinden/markt-parkstein/richtlinie-ueber-die-fahrtkostenerstattung-des-schulwegs-durch-die-marktgemeinde-parkstein"
+    }
+   ]
+  },
+  {
+   "url": "https://www.parkstein.de/allgemein/neue-fussgaengerampel-macht-schulweg-sicherer",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.parkstein.de/allgemein/neun-neue-schulweghelfer-in-burglengenfeld-aktiv",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.parkstein.de/allgemein/gemeinsam-stark-fuer-sichere-schulwege-in-weiden",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.parkstein.de/allgemein/schulwegunfall-in-eschenbach-13-jaehriger-verletzt",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

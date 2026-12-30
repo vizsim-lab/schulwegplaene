@@ -1,0 +1,21 @@
+{
+ "ags": "09471169",
+ "name": "Pettstadt",
+ "einwohner": 2244,
+ "webseite": "https://www.pettstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.pettstadt.de/leben-in-pettstadt/kinderbetreuung-bildung/schulen",
+   "titel": "Pettstadt: Schulen",
+   "links": [
+    {
+     "text": "Flyer “Der sichere Schulweg” Interner Link zum Flyer \"Der sichere Schulweg\"",
+     "url": "https://www.pettstadt.de/fileadmin/Gemeinde/Downloads/Leben_in_Pettstadt/Kinderbetreuung_und_Bildung/Schulen/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

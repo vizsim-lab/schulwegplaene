@@ -1,0 +1,57 @@
+{
+ "ags": "09183148",
+ "name": "Waldkraiburg",
+ "einwohner": 25851,
+ "webseite": "https://www.waldkraiburg.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.waldkraiburg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Stadt Waldkraiburg Pressemitteilung 47/2025 Öffnungszeiten...",
+     "url": "https://www.waldkraiburg.de/cdn/uploads/pm-47-schulwegplaner.pdf"
+    },
+    {
+     "text": "Suchen Sie mit Hilfe des Schulwegplanes gemeinsam den...",
+     "url": "https://www.waldkraiburg.de/cdn/uploads/flyer-goetheschule-2018.pdf"
+    },
+    {
+     "text": "Stadt Waldkraiburg Pressemitteilung 66/2024 Öffnungszeiten...",
+     "url": "https://www.waldkraiburg.de/cdn/uploads/pm-66-auszeichnung-digital-award-2024-schulwegplaner.pdf"
+    },
+    {
+     "text": "Stadt Waldkraiburg Pressemitteilung 13/2024 Öffnungszeiten...",
+     "url": "https://www.waldkraiburg.de/cdn/uploads/pm-13-schulweg-online-portal.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.waldkraiburg.de/startseite/sicherer-schulweg",
+   "titel": "",
+   "links": [
+    {
+     "text": "www.schulwege.de",
+     "url": "http://www.schulwege.de"
+    },
+    {
+     "text": "https://www.schulwege.de/waldkraiburg/",
+     "url": "https://www.schulwege.de/waldkraiburg/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.waldkraiburg.de/stadt-verwaltung/leben-wohnen/bildung/sicherer-schulweg",
+   "titel": "Stadt Waldkraiburg - Sicherer Schulweg",
+   "links": [
+    {
+     "text": "SICHERER SCHULWEG",
+     "url": "https://www.waldkraiburg.de/startseite/sicherer-schulweg"
+    }
+   ]
+  }
+ ]
+}

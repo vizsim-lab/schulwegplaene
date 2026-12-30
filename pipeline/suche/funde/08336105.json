@@ -1,0 +1,33 @@
+{
+ "ags": "08336105",
+ "name": "Grenzach-Wyhlen",
+ "einwohner": 15262,
+ "webseite": "https://www.grenzach-wyhlen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.grenzach-wyhlen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.grenzach-wyhlen.de/resources/01%20Website/Unterseiten/Familie%26Soziales/Schulwegeplanung/Elternbrief%20Lindenschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.grenzach-wyhlen.de/resources/01%20Website/Unterseiten/Familie%26Soziales/Schulwegeplanung/Schulwegplan%20Lindenschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.grenzach-wyhlen.de/resources/01%20Website/Unterseiten/Familie%26Soziales/Schulwegeplanung/Schulwegplan%20B%C3%A4renfelsschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.grenzach-wyhlen.de/resources/01%20Website/Unterseiten/Familie%26Soziales/Schulwegeplanung/Elternbrief%20Schulweg%20B%C3%A4renfelsschule.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "ags": "08325070",
+ "name": "Fluorn-Winzeln",
+ "einwohner": 3025,
+ "webseite": "https://www.fluorn-winzeln.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://fluorn-winzeln.de/adresse/Schulweg-10-SI-Energy-address3990",
+   "titel": "Schulweg 10 - SI Energy | Gemeinde Fluorn-Winzeln",
+   "links": [
+    {
+     "text": "Anfahrt/Route planen Neues Browserfenster: Anfahrt/Route planen",
+     "url": "https://www.google.de/maps/dir/?api=1&destination=Schulweg%2010%2C%2078737%20Fluorn-Winzeln"
+    }
+   ]
+  },
+  {
+   "url": "https://fluorn-winzeln.de/adresse/Schulweg-10-SI-Energy-GmbH-address3956",
+   "titel": "Schulweg 10 - SI Energy GmbH | Gemeinde Fluorn-Winzeln",
+   "links": [
+    {
+     "text": "Anfahrt/Route planen Neues Browserfenster: Anfahrt/Route planen",
+     "url": "https://www.google.de/maps/dir/?api=1&destination=Schulweg%2010%2C%2078737%20Fluorn-Winzeln"
+    }
+   ]
+  }
+ ]
+}

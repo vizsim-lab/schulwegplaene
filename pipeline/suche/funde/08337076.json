@@ -1,0 +1,21 @@
+{
+ "ags": "08337076",
+ "name": "Murg",
+ "einwohner": 7041,
+ "webseite": "https://www.murg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.murg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/4ae5960b1da2f7f87cd30dc345f4b14637272/Brosch_re_Schulwegeplan_GS_Niederhof.pdf"
+    }
+   ]
+  }
+ ]
+}

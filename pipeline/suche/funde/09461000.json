@@ -1,0 +1,36 @@
+{
+ "ags": "09461000",
+ "name": "Bamberg",
+ "einwohner": 77218,
+ "webseite": "https://www.stadt.bamberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt.bamberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "... mit dem dezidierten Wunsch auf die Verwaltung zukommen, einen Schulwegplan zu erstellen, sichern die Expert*innen ihre Unterstützung zu. Hinweisen dürfen wir an dieser Stelle auf die zahlreichen Aktionen zur Schulweg- . sicherheit, die sich in de",
+     "url": "https://www.stadt.bamberg.de/media/custom/3481_1529_1.PDF?1663832528"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt.bamberg.de/Schnellnavigation/Adressen/Sch%C3%BClerlotsen-Schulweghelfer-und-Begleiter.php?ModID=9&FID=332.2388.1",
+   "titel": "Schülerlotsen, Schulweghelfer und Begleiter / Stadt Bamberg",
+   "links": []
+  },
+  {
+   "url": "https://www.stadt.bamberg.de/Schnellnavigation/Suche/Bef%C3%B6rderungsantrag-Kostenfreiheit-des-Schulwegs-.php?object=tx,3481.701.1",
+   "titel": "Beförderungsantrag (Kostenfreiheit des Schulwegs) / Stadt Bamberg",
+   "links": []
+  },
+  {
+   "url": "https://www.stadt.bamberg.de/B%C3%BCrgerservice/Rathaus-Service/Dienstleistungen/Sch%C3%BClerbef%C3%B6rderung-Beantragung-der-Kostenfreiheit-des-Schulweges.php?ModID=10&FID=329.1472.1",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges / Stadt Bamberg",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "ags": "08215007",
+ "name": "Bretten",
+ "einwohner": 30312,
+ "webseite": "https://www.bretten.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bretten.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan der Grundschule Ruit",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Ruit.pdf"
+    },
+    {
+     "text": "Schulwegeplan ESG",
+     "url": "https://www.bretten.de/sites/default/files/press/Schulwegeplan_ESG.pdf"
+    },
+    {
+     "text": "Schulwegeplan Grundschule Bauerbach",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Bauerbach.pdf"
+    },
+    {
+     "text": "Schulwegeplan Grundschule Neibsheim",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Neibsheim.pdf"
+    },
+    {
+     "text": "Schulwegeplan der Grundschule Rinklingen",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Rinklingen.pdf"
+    },
+    {
+     "text": "Schulwegeplan Johann-Peter-Hebel-Schule",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Hebelschule.pdf"
+    },
+    {
+     "text": "Schulwegeplan Schillerschule",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Schillerschule_0.pdf"
+    },
+    {
+     "text": "Schulwegeplan Schwandorf-Grundschule Diedelsheim",
+     "url": "https://www.bretten.de/sites/default/files/press/Pr%C3%A4sentation%20Diedelsheim.pdf"
+    },
+    {
+     "text": "Schulwegeplan Max-Planck-Realschule",
+     "url": "https://www.bretten.de/sites/default/files/Schulwegeplan%20Max-Planck-Realschule.pdf"
+    },
+    {
+     "text": "Schulwegeplan Grundschule Gölshausen",
+     "url": "https://www.bretten.de/sites/default/files/Pr%C3%A4sentation%20G%C3%B6lshausenNeu.pdf"
+    }
+   ]
+  }
+ ]
+}

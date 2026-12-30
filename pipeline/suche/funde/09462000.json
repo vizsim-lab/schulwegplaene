@@ -1,0 +1,46 @@
+{
+ "ags": "09462000",
+ "name": "Bayreuth",
+ "einwohner": 72919,
+ "webseite": "https://www.bayreuth.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bayreuth.de/stadt-sucht-schulweghelfer-innen/",
+   "titel": "Stadt sucht Schulweghelfer/innen - Bayreuth.de",
+   "links": [
+    {
+     "text": "Sicher zur Schule – mit den Schulwegplänen von Polizei und Stadt",
+     "url": "https://www.bayreuth.de/rathaus-buergerservice/bildung-wissen/schulen/sicher-zur-schule/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bayreuth.de/waserledigeichwo/schulwegsicherung/",
+   "titel": "Schulwegsicherung - Bayreuth.de",
+   "links": []
+  },
+  {
+   "url": "https://www.bayreuth.de/stadt-sucht-dringend-schulweghelfer/",
+   "titel": "Stadt sucht dringend Schulweghelfer - Bayreuth.de",
+   "links": []
+  },
+  {
+   "url": "https://www.bayreuth.de/stadt-sucht-dringend-schulweghelfer-innen/",
+   "titel": "Stadt sucht dringend Schulweghelfer - Bayreuth.de",
+   "links": []
+  },
+  {
+   "url": "https://www.bayreuth.de/schulweghelfer-innen-fuer-ihren-einsatz-geehrt/",
+   "titel": "Schulweghelfer/innen für ihren Einsatz geehrt - Bayreuth.de",
+   "links": []
+  },
+  {
+   "url": "https://www.bayreuth.de/waserledigeichwo/kostenfreiheit-des-schulweges/",
+   "titel": "Kostenfreiheit des Schulweges - Bayreuth.de",
+   "links": []
+  }
+ ]
+}

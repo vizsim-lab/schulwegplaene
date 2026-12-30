@@ -1,0 +1,21 @@
+{
+ "ags": "09573126",
+ "name": "Seukendorf",
+ "einwohner": 3124,
+ "webseite": "http://www.seukendorf.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.seukendorf.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Der_sichere_Schulweg",
+     "url": "https://vg-veitsbronn-seukendorf.de/wp-content/uploads/2015/11/Der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

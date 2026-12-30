@@ -1,0 +1,36 @@
+{
+ "ags": "06440004",
+ "name": "Büdingen",
+ "einwohner": 22068,
+ "webseite": "https://www.stadt-buedingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-buedingen.de/index.php?object=tx,3139.3&ModID=6&FID=3139.5323.1",
+   "titel": "Schulwegeplan Baustelle Brunostraße / Familienstadt Büdingen",
+   "links": [
+    {
+     "text": "HTML",
+     "url": "https://www.stadt-buedingen.de/media/custom/3139_5323_1.HTML?1769428208"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-buedingen.de/Kurzmen%C3%BC/Kontrollen-zur-Schulwegsicherung-an-der-Grundschule-B%C3%BCdingen.php?object=tx,3139.12045.1",
+   "titel": "Kurzmenü / Familienstadt Büdingen",
+   "links": []
+  },
+  {
+   "url": "https://www.stadt-buedingen.de/B%C3%BCrgerservice/Aktuelles/Schulwegeplan-Baustelle-Brunostra%C3%9Fe.php?ModID=255&FID=3139.41047.1",
+   "titel": "Pressemitteilung der Ordnungsbehörde der Stadt Büdingen / Familienstadt Büdingen",
+   "links": [
+    {
+     "text": "Bitte klicken Sie hier",
+     "url": "https://www.stadt-buedingen.de/media/custom/3139_5323_1.HTML?1769428208"
+    }
+   ]
+  }
+ ]
+}

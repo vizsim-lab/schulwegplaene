@@ -1,0 +1,50 @@
+{
+ "ags": "10041100",
+ "name": "Saarbrücken",
+ "einwohner": 182859,
+ "webseite": "https://www.saarbruecken.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://mobilitaetsplan.saarbruecken.de/verkehrsplaene/verkehrsentwicklungsplan_2030/verkehrssicherheit/schulwegplanung",
+   "titel": "Schulwegplanung | Mobilitätsplan",
+   "links": [
+    {
+     "text": "Unter dem Punkt Maßnahmen finden Sie einen Überblick darüber, was die Landeshauptstadt bisher umgesetzt hat.",
+     "url": "https://vep.saarbruecken.de/verkehrsplaene/verkehrsentwicklungsplan_2030/verkehrssicherheit/massnahmen_zur_schulwegsicherheit"
+    },
+    {
+     "text": "LHS",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc85f19f8e"
+    },
+    {
+     "text": "Schulwegplan Albert-Schweitzer-Grundschule Schulwegplan Albert-Schweitzer-Grundschule",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc85f19f8e"
+    },
+    {
+     "text": "Download",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc85f19f8e"
+    },
+    {
+     "text": "LHS",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc9146948f"
+    },
+    {
+     "text": "Schulwegplan Grundschule Am Ordensgut Schulwegplan Grundschule Am Ordensgut",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc9146948f"
+    },
+    {
+     "text": "Download",
+     "url": "https://mobilitaetsplan.saarbruecken.de/media/download-6a7dc9146948f"
+    }
+   ]
+  },
+  {
+   "url": "https://mobilitaetsplan.saarbruecken.de/verkehrsplaene/verkehrsentwicklungsplan_2030/verkehrssicherheit/massnahmen_zur_schulwegsicherheit",
+   "titel": "Maßnahmen zur Schulwegsicherheit | Mobilitätsplan",
+   "links": []
+  }
+ ]
+}

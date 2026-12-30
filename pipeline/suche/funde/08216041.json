@@ -1,0 +1,26 @@
+{
+ "ags": "08216041",
+ "name": "Ottersweier",
+ "einwohner": 6351,
+ "webseite": "http://www.ottersweier.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ottersweier.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Den Schulwegplan der Gemeinde Ottersweier finden Sie hier. Leitet Herunterladen der Datei ein",
+     "url": "https://www.ottersweier.de/fileadmin/Dateien/Dateien/Schulen/Schulwegeplan_der_Gemeinde_Ottersweier_-_Stand_Okt.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.daparto.de/info/sicherer-schulweg-ratgeber/",
+   "titel": "",
+   "links": []
+  }
+ ]
+}

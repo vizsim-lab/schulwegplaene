@@ -1,0 +1,36 @@
+{
+ "ags": "12065144",
+ "name": "Hohen Neuendorf",
+ "einwohner": 26819,
+ "webseite": "https://hohen-neuendorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://hohen-neuendorf.de/de/stadt-leben/aktuelles/sichtbar-und-sicher-beim-schulweg",
+   "titel": "Sichtbar und sicher beim Schulweg | Stadt Hohen Neuendorf",
+   "links": []
+  },
+  {
+   "url": "https://hohen-neuendorf.de/de/stadt-leben/aktuelles/schueler-nach-schulwegnutzung-befragt",
+   "titel": "Schüler nach Schulwegnutzung befragt | Stadt Hohen Neuendorf",
+   "links": []
+  },
+  {
+   "url": "https://hohen-neuendorf.de/de/stadt-leben/aktuelles/kleine-adler-untersuchen-schulwegsicherheit",
+   "titel": "„Kleine Adler“ untersuchen Schulwegsicherheit | Stadt Hohen Neuendorf",
+   "links": []
+  },
+  {
+   "url": "https://hohen-neuendorf.de/de/stadt-leben/aktuelles/hohen-neuendorfer-schueler-erkunden-schulwege",
+   "titel": "Hohen Neuendorfer Schüler erkunden Schulwege | Stadt Hohen Neuendorf",
+   "links": [
+    {
+     "text": "vor zwei Jahren",
+     "url": "https://hohen-neuendorf.de/de/stadt-leben/aktuelles/kleine-adler-untersuchen-schulwegsicherheit"
+    }
+   ]
+  }
+ ]
+}

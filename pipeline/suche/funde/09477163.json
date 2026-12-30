@@ -1,0 +1,21 @@
+{
+ "ags": "09477163",
+ "name": "Wirsberg",
+ "einwohner": 1900,
+ "webseite": "https://www.wirsberg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.wirsberg.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "\"Der sichere Schulweg\" Öffnet eine DPF-Datei in einem neuen Fenster",
+     "url": "https://www.wirsberg.de/fileadmin/user_upload/Dateien/Wirtschaft_Bildung/Grund_Mittel_Wirtschaftsschule/der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

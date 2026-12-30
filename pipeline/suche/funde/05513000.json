@@ -1,0 +1,29 @@
+{
+ "ags": "05513000",
+ "name": "Gelsenkirchen",
+ "einwohner": 266199,
+ "webseite": "https://www.gelsenkirchen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.gelsenkirchen.de/de/Bildung/Schulen/Schulweg/",
+   "titel": "www.gelsenkirchen.de - \n\t\t\t\t Schulweg",
+   "links": [
+    {
+     "text": "Schulweg Zur Seite \"Schulweg\"",
+     "url": "https://www.gelsenkirchen.de/de/Bildung/Schulen/Schulweg"
+    },
+    {
+     "text": "Schulweg",
+     "url": "https://www.gelsenkirchen.de/de/Bildung/Schulen/Schulweg/index.aspx"
+    },
+    {
+     "text": "Netzwerk Verkehrssicheres Nordrhein-WestfalenViele nützliche Publikation rund um das Thema \"Sicherheit auf dem Schulweg\" Zum Netzwerk Verkehrssicheres Nordrhein-Westfalen",
+     "url": "http://www.verkehrssicherheit.nrw.de/infothek/publikationen/index.php"
+    }
+   ]
+  }
+ ]
+}

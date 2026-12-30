@@ -1,0 +1,66 @@
+{
+ "ags": "09187",
+ "name": "Landkreis Rosenheim",
+ "einwohner": 190104,
+ "webseite": "http://www.landkreis-rosenheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-rosenheim.de/ein-stueck-mehr-schulwegsicherheit-im-landkreis/",
+   "titel": "Ein Stück mehr Schulwegsicherheit im … - Landratsamt Rosenheim",
+   "links": []
+  },
+  {
+   "url": "https://www.landkreis-rosenheim.de/wpfd_file/antrag-kostenfreier-schulweg-privat-eigenes-kfz/",
+   "titel": "Antrag kostenfreier Schulweg privat eigenes KFZ - Landratsamt Rosenheim",
+   "links": [
+    {
+     "text": "Aktion Online-Antrag",
+     "url": "https://www.landkreis-rosenheim.de/download/3294/schuelerbefoerderung-online-antraege/33327/antrag-kostenfreier-schulweg-privat-eigenes-kfz.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-rosenheim.de/wpfd_file/4-antrag-kostenfreier-schulweg-privat-eigenes-kfz/",
+   "titel": "4 - Antrag kostenfreier Schulweg privat eigenes KFZ - Landratsamt Rosenheim",
+   "links": [
+    {
+     "text": "Aktion Online-Antrag",
+     "url": "https://www.landkreis-rosenheim.de/download/883/schuelerbefoerderung/10545/4-antrag-kostenfreier-schulweg-privat-eigenes-kfz.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-rosenheim.de/wpfd_file/1-erfassungsbogen-antrag-auf-kostenfreiheit-des-schulwegs/",
+   "titel": "1-Erfassungsbogen Antrag auf Kostenfreiheit des … - Landratsamt Rosenheim",
+   "links": [
+    {
+     "text": "Aktion Online-Antrag",
+     "url": "https://www.landkreis-rosenheim.de/download/883/schuelerbefoerderung/33146/1-erfassungsbogen-antrag-auf-kostenfreiheit-des-schulwegs.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-rosenheim.de/wpfd_file/kostenfreiheit-des-schulwegs-kostenabrechnung-privates-kfz/",
+   "titel": "Kostenfreiheit des Schulwegs Kostenabrechnung – privates … - Landratsamt Rosenheim",
+   "links": [
+    {
+     "text": "Aktion Online-Antrag",
+     "url": "https://www.landkreis-rosenheim.de/download/3294/schuelerbefoerderung-online-antraege/33329/kostenfreiheit-des-schulwegs-kostenabrechnung-privates-kfz.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-rosenheim.de/wpfd_file/3-kostenfreiheit-des-schulwegs-kostenabrechnung-privates-kfz/",
+   "titel": "3 - Kostenfreiheit des Schulwegs Kostenabrechnung – privates … - Landratsamt Rosenheim",
+   "links": [
+    {
+     "text": "Aktion Online-Antrag",
+     "url": "https://www.landkreis-rosenheim.de/download/883/schuelerbefoerderung/10543/3-kostenfreiheit-des-schulwegs-kostenabrechnung-privates-kfz.html"
+    }
+   ]
+  }
+ ]
+}

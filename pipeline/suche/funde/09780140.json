@@ -1,0 +1,31 @@
+{
+ "ags": "09780140",
+ "name": "Markt Sulzberg",
+ "einwohner": 5059,
+ "webseite": "http://www.sulzberg.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.sulzberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://sulzberg.de/fileadmin/user_upload/Bilder/1.4_Aktuelles/2023/2023_07/2023-07-20_Schulweginfo_23.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://sulzberg.de/gemeinde/aktuelles/detail/regeln-fuer-den-sicheren-schulweg-fuer-den-bus",
+   "titel": "Regeln für den sicheren Schulweg für den Bus: Markt Sulzberg",
+   "links": [
+    {
+     "text": "Download Schulwegregeln",
+     "url": "https://sulzberg.de/fileadmin/user_upload/Dateien/Schulwegregeln.pdf"
+    }
+   ]
+  }
+ ]
+}

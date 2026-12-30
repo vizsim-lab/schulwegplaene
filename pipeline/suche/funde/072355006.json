@@ -1,0 +1,21 @@
+{
+ "ags": "072355006",
+ "name": "Verbandsgemeinde Schweich an der Römischen Weinstraße",
+ "einwohner": 28525,
+ "webseite": "http://www.schweich.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.schulwege.de/",
+   "titel": "Schulwege.de - Sicher zur Schule mit dem Schulwegplaner",
+   "links": [
+    {
+     "text": "Sicher zur Schule: Worauf Eltern und Kinder beim Schulweg achten sollten",
+     "url": "https://www.schulwege.de/service/ratgeber-sicher-zur-schule/"
+    }
+   ]
+  }
+ ]
+}

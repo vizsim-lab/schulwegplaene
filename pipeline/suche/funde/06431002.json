@@ -1,0 +1,21 @@
+{
+ "ags": "06431002",
+ "name": "Bensheim",
+ "einwohner": 40848,
+ "webseite": "https://bensheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://bensheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Ratgeber „Der sichere Schulweg“ zum Download",
+     "url": "https://bensheim.de/wp-content/uploads/2024/07/Ratgeber_Der_sichere_Schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

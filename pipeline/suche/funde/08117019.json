@@ -1,0 +1,33 @@
+{
+ "ags": "08117019",
+ "name": "Eislingen/Fils",
+ "einwohner": 22168,
+ "webseite": "https://www.eislingen.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eislingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulzentrum Ösch (Erich Kästner Gymnasium und Friedrich Schiller Gemeinschaftsschule) (PDF) Radschulwegplan Schulzentrum Ösch",
+     "url": "https://www.eislingen.de/ceasy/resource/?id=23927&download=1"
+    },
+    {
+     "text": "Dr.-Engel-Realschule (PDF) Radschulwegplan Dr.-Engel-Realschule",
+     "url": "https://www.eislingen.de/ceasy/resource/?id=23926&download=1"
+    },
+    {
+     "text": "Silcherschule (PDF) Radschulwegplan Silcherschule",
+     "url": "https://www.eislingen.de/ceasy/resource/?id=23929&download=1"
+    },
+    {
+     "text": "Pestalozzischule (PDF) Radschulwegplan Pestalozzischule",
+     "url": "https://www.eislingen.de/ceasy/resource/?id=23928&download=1"
+    }
+   ]
+  }
+ ]
+}

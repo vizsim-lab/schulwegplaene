@@ -1,0 +1,21 @@
+{
+ "ags": "08327005",
+ "name": "Balgheim",
+ "einwohner": 1331,
+ "webseite": "http://www.balgheim.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.balgheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Balgheim (PDF) Schulwegeplan Balgheim",
+     "url": "https://www.balgheim.de/ceasy/resource/?id=1110&download=1"
+    }
+   ]
+  }
+ ]
+}

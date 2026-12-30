@@ -1,0 +1,25 @@
+{
+ "ags": "08118016",
+ "name": "Freudental",
+ "einwohner": 2554,
+ "webseite": "https://www.freudental.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://grundschule-freudental.de/gut-zu-wissen/",
+   "titel": "Gut zu wissen - Grundschule Freudental",
+   "links": [
+    {
+     "text": "Tipps für den sicheren Schulweg",
+     "url": "https://grundschule-freudental.de/wp-content/uploads/2022/05/Tipps-fuer-den-sicheren-Schulweg.pdf"
+    },
+    {
+     "text": "Schulwegeplan",
+     "url": "https://grundschule-freudental.de/wp-content/uploads/2024/07/Schulwegeplan_2024.pdf"
+    }
+   ]
+  }
+ ]
+}

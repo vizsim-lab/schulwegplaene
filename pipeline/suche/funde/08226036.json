@@ -1,0 +1,21 @@
+{
+ "ags": "08226036",
+ "name": "Ilvesheim",
+ "einwohner": 9231,
+ "webseite": "http://www.ilvesheim.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.ilvesheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "(PDF-Dokument, 754,00 KB, 01.10.2014) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.ilvesheim.de/fileadmin/Dateien/Dateien/Grundschule/2013_Schulwegplan.pdf"
+    }
+   ]
+  }
+ ]
+}

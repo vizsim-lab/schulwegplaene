@@ -1,0 +1,71 @@
+{
+ "ags": "08119091",
+ "name": "Weinstadt",
+ "einwohner": 26926,
+ "webseite": "https://www.weinstadt.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.weinstadt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Beutelsbach (PDF) Schulwegempfehlung Beutelsbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6727&download=1"
+    },
+    {
+     "text": "Endersbach (PDF) Schulwegempfehlung Endersbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=7658&download=1"
+    },
+    {
+     "text": "Großheppach (PDF) Schulwegempfehlung Großheppach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6724&download=1"
+    },
+    {
+     "text": "Strümpfelbach (PDF) Schulwegempfehlung Strümpfelbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6725&download=1"
+    },
+    {
+     "text": "Beutelsbach-Endersbach-Großheppach (PDF) Schulwegempfehlung Bildungszentrum von Beutelsbach/ Endersbach und Großheppach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6730&download=1"
+    },
+    {
+     "text": "Schnait-Strümpfelbach (PDF) Schulwegempfehlung Bildungszentrum von Schnait/ Strümpfelbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6729&download=1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.weinstadt.de/de/Leben-Lernen/Schulen/Schulwegempfehlung",
+   "titel": "Schulwegeempfehlung | Stadt Weinstadt  - Kultur trifft Natur",
+   "links": [
+    {
+     "text": "Beutelsbach (PDF) Schulwegempfehlung Beutelsbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6727&download=1"
+    },
+    {
+     "text": "Endersbach (PDF) Schulwegempfehlung Endersbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=7658&download=1"
+    },
+    {
+     "text": "Großheppach (PDF) Schulwegempfehlung Großheppach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6724&download=1"
+    },
+    {
+     "text": "Strümpfelbach (PDF) Schulwegempfehlung Strümpfelbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6725&download=1"
+    },
+    {
+     "text": "Beutelsbach-Endersbach-Großheppach (PDF) Schulwegempfehlung Bildungszentrum von Beutelsbach/ Endersbach und Großheppach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6730&download=1"
+    },
+    {
+     "text": "Schnait-Strümpfelbach (PDF) Schulwegempfehlung Bildungszentrum von Schnait/ Strümpfelbach",
+     "url": "https://www.weinstadt.de/ceasy/resource/?id=6729&download=1"
+    }
+   ]
+  }
+ ]
+}

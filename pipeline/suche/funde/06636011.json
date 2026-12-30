@@ -1,0 +1,31 @@
+{
+ "ags": "06636011",
+ "name": "Sontra",
+ "einwohner": 7462,
+ "webseite": "https://www.sontra.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.sontra.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Ratgeber \"Der sichere Schulweg\" Ratgeber \"Der sichere Schulweg\"",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/32b80ed7d61c116badff6716e02df44c_der_sichere_schulweg.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.sontra.de/verzeichnis/visitenkarte/169705/ratgeber-der-sichere-schulweg",
+   "titel": "Ratgeber: Der sichere Schulweg - Stadt Sontra",
+   "links": [
+    {
+     "text": "Ratgeber \"Der sichere Schulweg\" Ratgeber \"Der sichere Schulweg\"",
+     "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/32b80ed7d61c116badff6716e02df44c_der_sichere_schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

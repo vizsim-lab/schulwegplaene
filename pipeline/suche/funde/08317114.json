@@ -1,0 +1,31 @@
+{
+ "ags": "08317114",
+ "name": "Rust",
+ "einwohner": 4874,
+ "webseite": "https://www.rust.de/",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.rust.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.rust.de/site/Rust/get/documents_E1338342762/rust/Dateien/Dokumente/Leben/Bildung%20und%20Teilhabe/Schulwegeplan%20Flyer%20GMS%20Rust%202026-2027.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rust.de/leben-in-rust/schule+und+bildung/bildung+und+teilhabe?QUERYSTRING=Schulwegplan",
+   "titel": "Bildung & Teilhabe | Rust",
+   "links": [
+    {
+     "text": "Schulwegeplan Flyer GMS Rust 2026-2027 (PDF, 855 KB)",
+     "url": "https://www.rust.de/site/Rust/get/documents_E1338342762/rust/Dateien/Dokumente/Leben/Bildung%20und%20Teilhabe/Schulwegeplan%20Flyer%20GMS%20Rust%202026-2027.pdf"
+    }
+   ]
+  }
+ ]
+}

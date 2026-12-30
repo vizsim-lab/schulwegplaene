@@ -1,0 +1,25 @@
+{
+ "ags": "08136038",
+ "name": "Lauchheim",
+ "einwohner": 4975,
+ "webseite": "https://www.lauchheim.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.lauchheim.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan_Radverkehr (PDF-Datei)",
+     "url": "https://www.lauchheim.de/fileadmin/Dateien/Cross7/Startseite/Stadt_%26_Daten/Klimaschutz/Radinfrastruktur/13_Anlage_12_Schulwegeplan_Radverkehr-1698221945.pdf"
+    },
+    {
+     "text": "Schulwegeplan_Fußverkehr (PDF-Datei)",
+     "url": "https://www.lauchheim.de/fileadmin/Dateien/Cross7/Startseite/Stadt_%26_Daten/Klimaschutz/Radinfrastruktur/09_Anlage_08_Schulwegeplan_Fussverkehr-1698221944.pdf"
+    }
+   ]
+  }
+ ]
+}

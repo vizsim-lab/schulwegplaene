@@ -1,0 +1,25 @@
+{
+ "ags": "08226056",
+ "name": "Neckargemünd",
+ "einwohner": 13323,
+ "webseite": "http://www.neckargemuend.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.neckargemuend.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "hier Schulwegeplan Schulzentrum Neckargemünd",
+     "url": "https://www.neckargemuend.de/site/Neckargemuend_2019/get/params_E1084413032/2601887/Schulwegeplan%20Schulzentrum.pdf"
+    },
+    {
+     "text": "hier Schulwegeplan Grundschule Neckargemünd",
+     "url": "https://www.neckargemuend.de/site/Neckargemuend_2019/get/params_E-1133344921/2601886/Schulwegeplan%20GS%20Neckargem%C3%BCnd.pdf"
+    }
+   ]
+  }
+ ]
+}

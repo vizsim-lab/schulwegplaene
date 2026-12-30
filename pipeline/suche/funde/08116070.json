@@ -1,0 +1,39 @@
+{
+ "ags": "08116070",
+ "name": "Weilheim an der Teck",
+ "einwohner": 10007,
+ "webseite": "http://www.weilheim-teck.de",
+ "ergebnis": "treffer",
+ "weg": "suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.weilheim-teck.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.weilheim-teck.de/fileadmin/Dateien/Dateien/Schulen/Schulwege/Schulwegplan.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.weilheim-teck.de/familien-senioren/schulen-kinderbetreuung/schulwege",
+   "titel": "Schulwege: Stadt Weilheim",
+   "links": [
+    {
+     "text": "Schulradwegplan Weilheim an der Teck",
+     "url": "https://www.weilheim-teck.de/fileadmin/Dateien/Dateien/Schulen/Schulwege/Schulradwegplan_Weilheim_2021-10.pdf"
+    },
+    {
+     "text": "Schulweg und Schulradwegplan Hepsisau",
+     "url": "https://www.weilheim-teck.de/fileadmin/Dateien/Dateien/Schulen/Schulwege/Schulweg-und-Schulradwegplan_Hepsisau_2021.pdf"
+    },
+    {
+     "text": "Schulwegplan",
+     "url": "https://www.weilheim-teck.de/fileadmin/Dateien/Dateien/Schulen/Schulwege/Schulwegplan.pdf"
+    }
+   ]
+  }
+ ]
+}

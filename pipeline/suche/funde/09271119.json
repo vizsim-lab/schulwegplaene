@@ -1,0 +1,25 @@
+{
+ "ags": "09271119",
+ "name": "Deggendorf",
+ "einwohner": 35166,
+ "webseite": "https://www.deggendorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.deggendorf.de/leben/bildung/sicherer-schulweg",
+   "titel": "Sicherer Schulweg in Deggendorf - Stadt Deggendorf",
+   "links": [
+    {
+     "text": "http://apprix.fi/Schulweg/",
+     "url": "http://apprix.fi/Schulweg/"
+    },
+    {
+     "text": "#Schulweg Mehr zum Thema Schulweg",
+     "url": "https://www.deggendorf.de/search/Schulweg"
+    }
+   ]
+  }
+ ]
+}

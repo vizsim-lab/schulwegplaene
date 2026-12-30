@@ -1,0 +1,21 @@
+{
+ "ags": "07143",
+ "name": "Westerwaldkreis",
+ "einwohner": 207683,
+ "webseite": "http://www.westerwald-kreis.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "http://www.westerwald-kreis.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "2021 - Fortschreibung des Nahverkehrsplans",
+     "url": "https://www.westerwaldkreis.de/buergerservice-und-themen/sicherheit-ordnung-und-verkehr/verkehr/oeffentlicher-personennahverkehr-oepnv/fortschreibung-des-nahverkehrsplans-2021.pdf?cid=301"
+    }
+   ]
+  }
+ ]
+}

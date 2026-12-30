@@ -1,0 +1,53 @@
+{
+ "ags": "09780139",
+ "name": "Sonthofen",
+ "einwohner": 21641,
+ "webseite": "https://www.stadt-sonthofen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.stadt-sonthofen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "SchulweginfoPDF-Dokument959,52 KB09.12.2026 Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-sonthofen.de/fileadmin/01_Sonthofen/Dateien/3_mobilitaet_verkehr_wirtschaft/schulweg/schulweginfo_suedliches_oberallgaeu_2021_22.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.stadt-sonthofen.de/mobilitaet-verkehr-wirtschaft/schulwege",
+   "titel": "Schulwege: Stadt Sonthofen",
+   "links": [
+    {
+     "text": "www.mona-allgaeu.de www.mona.allgaeu.de - Öffnet in neuem Fenster",
+     "url": "https://www.mona-allgaeu.de/schulweginfo/Schulweginformation/suedliches-oberallgaeu/"
+    },
+    {
+     "text": "SchulweginfoPDF-Dokument959,52 KB09.12.2026 Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.stadt-sonthofen.de/fileadmin/01_Sonthofen/Dateien/3_mobilitaet_verkehr_wirtschaft/schulweg/schulweginfo_suedliches_oberallgaeu_2021_22.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mona-allgaeu.de/schulweginfo/",
+   "titel": "Rund um den Schulweg",
+   "links": [
+    {
+     "text": "Schulweginfo 2026/27 herunterladen",
+     "url": "https://www.mona-allgaeu.de/fileadmin/user_upload/Redesign-Website-2024/fahrplaene/schuelerinfo/MON_Schulweginfo_2026_27.pdf"
+    },
+    {
+     "text": "Schulweginfo 2026/27 (PDF)",
+     "url": "https://www.mona-allgaeu.de/fileadmin/user_upload/Redesign-Website-2024/fahrplaene/schuelerinfo/MON_Schulweginfo_2026_27.pdf"
+    },
+    {
+     "text": "Schulwegregeln Schulwegregeln",
+     "url": "https://www.mona-allgaeu.de/schulweginfo/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "ags": "06436002",
+ "name": "Eppstein",
+ "einwohner": 13058,
+ "webseite": "https://www.eppstein.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.eppstein.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Ehlhalten Springe zu PDF-Datei „Ehlhalten.pdf“",
+     "url": "https://www.eppstein.de/dokumente/schulen/ehlhalten.pdf?cid=2ng"
+    },
+    {
+     "text": "Schulwegplan Bremthal Springe zu PDF-Datei „bremthal-23-4.pdf“",
+     "url": "https://www.eppstein.de/dokumente/schulen/bremthal-23-4.pdf?cid=9c6"
+    },
+    {
+     "text": "Schulwegplan Eppstein Springe zu PDF-Datei „eppstein-23-2.pdf“",
+     "url": "https://www.eppstein.de/dokumente/schulen/eppstein-23-2.pdf?cid=9c8"
+    },
+    {
+     "text": "Schulwegplan Vockenhausen Springe zu PDF-Datei „vockenhausen-23-3.pdf“",
+     "url": "https://www.eppstein.de/dokumente/schulen/vockenhausen-23-3.pdf?cid=9cb"
+    },
+    {
+     "text": "Schulwegplan Niederjosbach Springe zu PDF-Datei „niederjosbach-23-1.pdf“",
+     "url": "https://www.eppstein.de/dokumente/schulen/niederjosbach-23-1.pdf?cid=9c9"
+    }
+   ]
+  },
+  {
+   "url": "https://www.eppstein.de/de/rathaus-politik/aktuelles/aktuelles-und-pressemitteilungen/kinderfiguren-machen-schulwege-sicherer/",
+   "titel": "Kinderfiguren machen Schulwege sicherer | Burgstadt Eppstein",
+   "links": []
+  },
+  {
+   "url": "https://www.eppstein.de/de/rathaus-politik/aktuelles/aktuelles-und-pressemitteilungen/buergerstiftung-macht-schulwege-sicherer/",
+   "titel": "Bürgerstiftung macht Schulwege sicherer | Burgstadt Eppstein",
+   "links": []
+  },
+  {
+   "url": "https://www.eppstein.de/de/rathaus-politik/aktuelles/aktuelles-und-pressemitteilungen/weitere-kinderfiguren-fuer-einen-sicheren-schulweg/",
+   "titel": "Weitere Kinderfiguren für einen sicheren Schulweg | Burgstadt Eppstein",
+   "links": []
+  },
+  {
+   "url": "https://www.eppstein.de/de/rathaus-politik/aktuelles/aktuelles-und-pressemitteilungen/strassensanierungen-und-steigerung-der-sicherheit-auf-den-schulwegen/",
+   "titel": "Straßensanierungen und Steigerung der Sicherheit auf den Schulwegen | Burgstadt Eppstein",
+   "links": []
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ags": "071325009",
+ "name": "Verbandsgemeinde Betzdorf-Gebhardshain",
+ "einwohner": 0,
+ "webseite": "http://www.vg-bg.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-nauroth/",
+   "titel": "Parkplatz Schulweg Nauroth | Startseite",
+   "links": []
+  },
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-elkenroth/",
+   "titel": "Parkplatz Schulweg Elkenroth | Startseite",
+   "links": []
+  },
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-nauroth-1/",
+   "titel": "Parkplatz Schulweg Nauroth-1 | Startseite",
+   "links": []
+  }
+ ]
+}

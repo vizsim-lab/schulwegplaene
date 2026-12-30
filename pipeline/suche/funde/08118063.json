@@ -1,0 +1,21 @@
+{
+ "ags": "08118063",
+ "name": "Pleidelsheim",
+ "einwohner": 6096,
+ "webseite": "http://www.pleidelsheim.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.pleidelsheim.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "zum Download hier klicken",
+     "url": "https://www.pleidelsheim.de/fileadmin/Dateien/Website/Dateien/Familie_Bildung_Buergerbeteiligung/Schule/Schulwegplan_G.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "ags": "05566",
+ "name": "Kreis Steinfurt",
+ "einwohner": 451004,
+ "webseite": "https://www.kreis-steinfurt.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.kreis-steinfurt.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.kreis-steinfurt.de/kv_steinfurt/Ressourcen/Umwelt-%20und%20Planungsamt%20ALT/67_5%20sonstige%20PDFs/NVP_ST_ENDBERICHT.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.kreis-steinfurt.de/kv_steinfurt/Kreisverwaltung/%C3%84mter/Amt%20f%C3%BCr%20Planung,%20Naturschutz%20und%20Mobilit%C3%A4t/Mobilit%C3%A4t/%C3%96PNV/NVP_ST_ENDBERICHT.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.kreis-steinfurt.de/kv_steinfurt/Kreisverwaltung/%C3%84mter/Schulaufsicht%20-%20Schulamt%20f%C3%BCr%20den%20Kreis%20Steinfurt/Verkehrserziehung%20und%20Mobilit%C3%A4tsbildung/2%20RdErl%20v%2014.12.2009.pdf"
+    }
+   ]
+  }
+ ]
+}

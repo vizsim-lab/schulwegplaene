@@ -1,0 +1,33 @@
+{
+ "ags": "07318000",
+ "name": "Speyer",
+ "einwohner": 49035,
+ "webseite": "https://www.speyer.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.speyer.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulweg zur Salierschule Springe zu PDF-Datei „Schulweg_Salierschule.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.speyer.de/de/bildung/schulen/grundschulen/schulweg-salierschule.pdf?cid=o6p"
+    },
+    {
+     "text": "Schulweg zur Zeppelinschule Springe zu PDF-Datei „Schulweg_Zeppelinschule.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.speyer.de/de/bildung/schulen/grundschulen/schulweg-zeppelinschule.pdf?cid=o6y"
+    },
+    {
+     "text": "Schulweg zur Siedlungsschule Springe zu PDF-Datei „Schulweg_Siedlungsschule.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.speyer.de/de/bildung/schulen/grundschulen/schulweg-siedlungsschule.pdf?cid=o6s"
+    },
+    {
+     "text": "Schulweg zur Woogbachschule Springe zu PDF-Datei „Schulweg_Woogbach- und Burgfeldschule.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.speyer.de/de/bildung/schulen/grundschulen/schulweg-woogbach-und-burgfeldschule.pdf?cid=o6v"
+    }
+   ]
+  }
+ ]
+}

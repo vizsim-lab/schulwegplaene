@@ -1,0 +1,33 @@
+{
+ "ags": "08119061",
+ "name": "Rudersberg",
+ "einwohner": 11543,
+ "webseite": "http://www.rudersberg.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.rudersberg.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan Oberndorf zum Schulzentrum Rudersberg Leitet Herunterladen der Datei ein",
+     "url": "https://www.rudersberg.de/fileadmin/Dateien/Dateien/Leben/Bildung/2024-05-14_Oberndorf.pdf"
+    },
+    {
+     "text": "Schulwegplan aus Rudersberg West zum Schulzentrum Leitet Herunterladen der Datei ein",
+     "url": "https://www.rudersberg.de/fileadmin/Dateien/Dateien/Leben/Bildung/2024-03-25_Rudi_west.pdf"
+    },
+    {
+     "text": "Schulwegplan Schlechtbach zum Schulzentrum Rudersberg Leitet Herunterladen der Datei ein",
+     "url": "https://www.rudersberg.de/fileadmin/Dateien/Dateien/Leben/Bildung/2024-05-14_Schlechtbach.pdf"
+    },
+    {
+     "text": "Schulwegplan im Kernort Leitet Herunterladen der Datei ein",
+     "url": "https://www.rudersberg.de/fileadmin/Dateien/Dateien/Leben/Bildung/2024-09-04_Fuer_die_Homepage_schulweg.pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ags": "08436013",
+ "name": "Berg",
+ "einwohner": 4353,
+ "webseite": "http://www.berg-schussental.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.berg-schussental.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan als pdf Leitet Herunterladen der Datei ein",
+     "url": "https://www.berg-schussental.de/fileadmin/Dateien/Dateien/1_Unserer_Gemeinde/Bildung_Betreuung/Schulwegeplan_Gemeinde_Berg_online.pdf"
+    }
+   ]
+  }
+ ]
+}

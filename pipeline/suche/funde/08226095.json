@@ -1,0 +1,33 @@
+{
+ "ags": "08226095",
+ "name": "Walldorf",
+ "einwohner": 16219,
+ "webseite": "https://www.walldorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.walldorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan",
+     "url": "https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/WaldschulePlan.pdf"
+    },
+    {
+     "text": "Schulwegplan",
+     "url": "https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/SchillerschulePlan_13.11.25.pdf"
+    },
+    {
+     "text": "Schulweginfo",
+     "url": "https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/WaldschuleInfo.pdf"
+    },
+    {
+     "text": "Schulweginfo",
+     "url": "https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/SchillerschuleInfo.pdf"
+    }
+   ]
+  }
+ ]
+}

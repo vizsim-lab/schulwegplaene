@@ -1,0 +1,53 @@
+{
+ "ags": "09261000",
+ "name": "Landshut",
+ "einwohner": 71922,
+ "webseite": "https://landshut.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://landshut.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Ost.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Berg.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Konradin.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_StNikola.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Carl-Orff.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Karl-Heiß.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_Nord-West.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_StWolfgang.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://landshut.de/sites/default/files/filemanager/Benutzerdaten/La28/Schulwegpläne/_LA_e_Schulwegpläne 2026_PeterundPaul.pdf"
+    }
+   ]
+  }
+ ]
+}

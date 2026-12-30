@@ -1,0 +1,21 @@
+{
+ "ags": "09263000",
+ "name": "Straubing",
+ "einwohner": 49061,
+ "webseite": "http://www.straubing.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.km.bayern.de/lernen/inhalte/verkehrserziehung",
+   "titel": "Verkehrserziehung | Inhalte | Bayerisches Staatsministerium für Unterricht und Kultus",
+   "links": [
+    {
+     "text": "Schulweg",
+     "url": "https://www.km.bayern.de/lernen/schularten/grundschule/einschulung-und-schulwegsicherheit"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "ags": "07132039",
+ "name": "Gebhardshain",
+ "einwohner": 1840,
+ "webseite": "http://www.vggebhardshain.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-nauroth/",
+   "titel": "Parkplatz Schulweg Nauroth | Startseite",
+   "links": []
+  },
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-elkenroth/",
+   "titel": "Parkplatz Schulweg Elkenroth | Startseite",
+   "links": []
+  },
+  {
+   "url": "https://www.vg-bg.de/strukturierte-daten/import-osm/parkplatz-schulweg-nauroth-1/",
+   "titel": "Parkplatz Schulweg Nauroth-1 | Startseite",
+   "links": []
+  }
+ ]
+}

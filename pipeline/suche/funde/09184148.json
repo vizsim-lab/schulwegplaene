@@ -1,0 +1,34 @@
+{
+ "ags": "09184148",
+ "name": "Unterhaching",
+ "einwohner": 26611,
+ "webseite": "https://www.unterhaching.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.unterhaching.de/mobilitaet/schulwegsicherheit",
+   "titel": "Schulwegsicherheit | Gemeinde Unterhaching",
+   "links": [
+    {
+     "text": "Mehr erfahren",
+     "url": "https://www.unterhaching.de/mobilitaet/schulwegsicherheit/bus-mit-fuessen"
+    },
+    {
+     "text": "Mehr erfahren",
+     "url": "https://www.schulwege.de/unterhaching/"
+    },
+    {
+     "text": "Mehr erfahren",
+     "url": "http://schulweghelfer-unterhaching.de"
+    }
+   ]
+  },
+  {
+   "url": "https://www.unterhaching.de/mobilitaet/schulwegsicherheit/bus-mit-fuessen",
+   "titel": "Bus mit Füßen  | Gemeinde Unterhaching",
+   "links": []
+  }
+ ]
+}

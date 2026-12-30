@@ -1,0 +1,21 @@
+{
+ "ags": "08118080",
+ "name": "Korntal-Münchingen",
+ "einwohner": 19666,
+ "webseite": "https://www.korntal-muenchingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.korntal-muenchingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Rad- und Schulwegplan Schulwegplan",
+     "url": "https://www.korntal-muenchingen.de/ceasy/resource/?id=1611&download=1"
+    }
+   ]
+  }
+ ]
+}

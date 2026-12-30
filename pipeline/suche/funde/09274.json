@@ -1,0 +1,26 @@
+{
+ "ags": "09274",
+ "name": "Landkreis Landshut",
+ "einwohner": 157239,
+ "webseite": "https://www.landkreis-landshut.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.landkreis-landshut.de/schulweg/",
+   "titel": "Schulweg | Landkreis Landshut",
+   "links": [
+    {
+     "text": "Antragsportal - Onlineservice myVIA",
+     "url": "https://schulweg.landkreis-landshut.de/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.landkreis-landshut.de/aktuelles/aktuelle-meldungen/kostenerstattung-fuer-schulwegfahrten/",
+   "titel": "Kostenerstattung für Schulwegfahrten | Landkreis Landshut",
+   "links": []
+  }
+ ]
+}

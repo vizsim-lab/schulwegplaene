@@ -1,0 +1,25 @@
+{
+ "ags": "12065356",
+ "name": "Zehdenick",
+ "einwohner": 12875,
+ "webseite": "https://www.zehdenick.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.zehdenick.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegplan für die Linden-Grundschule",
+     "url": "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/Nachrichten/Schulwegplan_Linden-Grundschule_web.pdf"
+    },
+    {
+     "text": "Schulwegplan für die Havelland-Grundschule",
+     "url": "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/Nachrichten/Schulwegplan_Havelland-Grundschule_web.pdf"
+    }
+   ]
+  }
+ ]
+}

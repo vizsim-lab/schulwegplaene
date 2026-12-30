@@ -1,0 +1,479 @@
+{
+ "ags": "06534014",
+ "name": "Marburg",
+ "einwohner": 73571,
+ "webseite": "https://www.marburg.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.marburg.de/portal/seiten/schulwegplaene-900004115-23001.html?rubrik=900000048",
+   "titel": "Schulwegpläne | Universitätsstadt Marburg",
+   "links": [
+    {
+     "text": "Kommunale Wärmeplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/kommunale-waermeplanung/"
+    },
+    {
+     "text": "Schul- und Kulturverwaltung",
+     "url": "https://www.marburg.de/politik-und-verwaltung/stadtpolitik/marburger-ortsrecht/schul-und-kulturverwaltung/"
+    },
+    {
+     "text": "Sportentwicklungsplan",
+     "url": "https://www.marburg.de/leben-in-marburg/sport-und-gesundheit/bewegung-fuer-alle-kombine-/sportentwicklungsplan/"
+    },
+    {
+     "text": "Stadtplanung und Denkmalschutz",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/"
+    },
+    {
+     "text": "Bauleitplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/bauleitplanung/"
+    },
+    {
+     "text": "Bebauungspläne",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/bebauungsplaene/"
+    },
+    {
+     "text": "Flächennutzungsplan",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/flaechennutzungsplan/"
+    },
+    {
+     "text": "Denkmalbeirat",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/denkmalbeirat/"
+    },
+    {
+     "text": "Sitzungen des Gestaltungsbeirats",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/stadtplanung-und-denkmalschutz/sitzungen-des-gestaltungsbeirats/"
+    },
+    {
+     "text": "Schuldnerberatung",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/soziale-hilfen-und-beratung/schuldnerberatung/"
+    },
+    {
+     "text": "Klima-Aktionsplan 2030",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/"
+    },
+    {
+     "text": "Bisherige Konzepte",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/bisherige-konzepte/"
+    },
+    {
+     "text": "Klimaschutzkonzept",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/klimaschutzkonzept/"
+    },
+    {
+     "text": "Teilkonzept Erneuerbare Energien",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/teilkonzept-erneuerbare-energien/"
+    },
+    {
+     "text": "Teilkonzept Mobilität",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/teilkonzept-mobilitaet/"
+    },
+    {
+     "text": "Teilkonzept Eigene Liegenschaften",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/teilkonzept-eigene-liegenschaften/"
+    },
+    {
+     "text": "Innovatives Klimaschutz-Teilkonzept",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/innovatives-klimaschutz-teilkonzept/"
+    },
+    {
+     "text": "Energiekonzept Richtsberg und Nordstadt",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/klimaschutz-und-klimaanpassung/klima-aktionsplan-2030/energiekonzept-richtsberg-und-nordstadt/"
+    },
+    {
+     "text": "Datenschutz Ganztag und Schulbetreuung",
+     "url": "https://www.marburg.de/footer/datenschutz/datenschutz-ganztag-und-schulbetreuung/"
+    },
+    {
+     "text": "Datenschutz Schulverwaltung und Medienzentrum",
+     "url": "https://www.marburg.de/footer/datenschutz/datenschutz-schulverwaltung-und-medienzentrum/"
+    },
+    {
+     "text": "Marburg in Karten: Geoportal",
+     "url": "https://www.marburg.de/services/marburg-in-karten-geoportal/"
+    },
+    {
+     "text": "Digitale Stadtbücherei",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/digitale-stadtbuecherei/"
+    },
+    {
+     "text": "Datenschutzerklärung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/digitale-stadtbuecherei/datenschutzerklaerung/"
+    },
+    {
+     "text": "Sportverein und Schule",
+     "url": "https://www.marburg.de/leben-in-marburg/sport-und-gesundheit/sportfoerderung/sportverein-und-schule/"
+    },
+    {
+     "text": "Rund um die Stadtbücherei",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/"
+    },
+    {
+     "text": "Erreichbarkeit der Stadtbücherei",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/erreichbarkeit-der-stadtbuecherei/"
+    },
+    {
+     "text": "Geschichte der Stadtbücherei",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/geschichte-der-stadtbuecherei/"
+    },
+    {
+     "text": "Veranstaltungen und Kulturelles",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/veranstaltungen-und-kulturelles/"
+    },
+    {
+     "text": "Führungen für Erwachsene",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/fuehrungen-fuer-erwachsene/"
+    },
+    {
+     "text": "Stadtbücherei als Kooperationspartnerin",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/stadtbuecherei-als-kooperationspartnerin/"
+    },
+    {
+     "text": "Medienwünsche",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/medienwuensche/"
+    },
+    {
+     "text": "Mediengeschenke",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/mediengeschenke/"
+    },
+    {
+     "text": "Ausbildung und Praktikum",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/rund-um-die-stadtbuecherei/ausbildung-und-praktikum/"
+    },
+    {
+     "text": "Schulen und Hochbauten",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/"
+    },
+    {
+     "text": "Erweiterte Grundschule Marbach",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/erweiterte-grundschule-marbach/"
+    },
+    {
+     "text": "Modulbauten für Marburgs Schulen",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/modulbauten-fuer-marburgs-schulen/"
+    },
+    {
+     "text": "Nachbarschaftszentrum Waldtal",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/nachbarschaftszentrum-waldtal/"
+    },
+    {
+     "text": "Kita Reinhardswaldstraße",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/kita-reinhardswaldstrasse/"
+    },
+    {
+     "text": "Neubau für die Erich Kästner-Schule",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/neubau-fuer-die-erich-kaestner-schule/"
+    },
+    {
+     "text": "Familienzentrum Stadtwald",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/familienzentrum-stadtwald/"
+    },
+    {
+     "text": "Sanierung der Remisen",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/sanierung-der-remisen/"
+    },
+    {
+     "text": "Neubau der Mosaikschule",
+     "url": "https://www.marburg.de/leben-in-marburg/bauen-und-wohnen/schulen-und-hochbauten/neubau-der-mosaikschule/"
+    },
+    {
+     "text": "Stadtarchiv",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/"
+    },
+    {
+     "text": "Geschichte des Stadtarchivs",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/geschichte-des-stadtarchivs/"
+    },
+    {
+     "text": "Bestände",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/bestaende/"
+    },
+    {
+     "text": "Benutzung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/benutzung/"
+    },
+    {
+     "text": "Personenstandsregister",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/personenstandsregister/"
+    },
+    {
+     "text": "So finden Sie uns",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtarchiv/so-finden-sie-uns/"
+    },
+    {
+     "text": "EU-Charta und Aktionsplan",
+     "url": "https://www.marburg.de/leben-in-marburg/gleichberechtigung-und-vielfalt/gleichberechtigung/eu-charta-und-aktionsplan/"
+    },
+    {
+     "text": "Interaktiver Haushaltsplan",
+     "url": "https://www.marburg.de/politik-und-verwaltung/haushalt-und-finanzen/haushalt/interaktiver-haushaltsplan/"
+    },
+    {
+     "text": "Medienvielfalt vor Ort",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/medienvielfalt-vor-ort/"
+    },
+    {
+     "text": "Interkulturelle Angebote",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/medienvielfalt-vor-ort/interkulturelle-angebote/"
+    },
+    {
+     "text": "Angebote für die Altenhilfe",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/medienvielfalt-vor-ort/angebote-fuer-die-altenhilfe/"
+    },
+    {
+     "text": "Schuleintritt bis 12 Jahre",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/familien/betreuungsangebote/schuleintritt-bis-12-jahre/"
+    },
+    {
+     "text": "Leseförderung für Kitas, Schulen, Familien",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/"
+    },
+    {
+     "text": "Kindertagesstätten",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/kindertagesstaetten/"
+    },
+    {
+     "text": "Grundschulen",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/grundschulen/"
+    },
+    {
+     "text": "Sekundarstufe 1 und 2",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/sekundarstufe-1-und-2/"
+    },
+    {
+     "text": "Medienkisten",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/medienkisten/"
+    },
+    {
+     "text": "Animierte Geschichten",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/lesefoerderung-fuer-kitas-schulen-familien/animierte-geschichten/"
+    },
+    {
+     "text": "Lärmaktionsplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/umwelt-und-klima/umwelt-und-nachhaltigkeit/laermaktionsplanung/"
+    },
+    {
+     "text": "Stadtbücherei",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/"
+    },
+    {
+     "text": "Nahverkehrsplan",
+     "url": "https://www.marburg.de/leben-in-marburg/mobilitaet-und-verkehr/oepnv-oeffentlicher-personennahverkehr/nahverkehrsplan/"
+    },
+    {
+     "text": "Bücherei-Nutzung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/buecherei-nutzung/"
+    },
+    {
+     "text": "Neuanmeldung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/buecherei-nutzung/neuanmeldung/"
+    },
+    {
+     "text": "Bibliotheksausweis und -passwort",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/buecherei-nutzung/bibliotheksausweis-und-passwort/"
+    },
+    {
+     "text": "Gebühren",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/stadtbuecherei/buecherei-nutzung/gebuehren/"
+    },
+    {
+     "text": "Sozialplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/"
+    },
+    {
+     "text": "Ombudsstelle \"Fair Wohnen\"",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/ombudsstelle-fair-wohnen-/"
+    },
+    {
+     "text": "Wohnen",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/wohnen/"
+    },
+    {
+     "text": "Sozialberichterstattung",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/sozialberichterstattung/"
+    },
+    {
+     "text": "Teilhabe",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/teilhabe/"
+    },
+    {
+     "text": "Zuschüsse Soziales und Wohnen",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/zuschuesse-soziales-und-wohnen/"
+    },
+    {
+     "text": "Kooperative Sozialplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/familie-und-soziales/sozialplanung/kooperative-sozialplanung/"
+    },
+    {
+     "text": "Verkehrsplanung",
+     "url": "https://www.marburg.de/leben-in-marburg/mobilitaet-und-verkehr/verkehrsplanung/"
+    },
+    {
+     "text": "Schule und Bildung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/"
+    },
+    {
+     "text": "Volkshochschule",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/volkshochschule/"
+    },
+    {
+     "text": "Rund um Schule",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/"
+    },
+    {
+     "text": "Schulen in Marburg",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/schulen-in-marburg/"
+    },
+    {
+     "text": "Betreuungsangebote an Grund- und Förderschulen",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/betreuungsangebote-an-grund-und-foerderschulen/"
+    },
+    {
+     "text": "Einschulung",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/einschulung/"
+    },
+    {
+     "text": "Schulbezirke und Gestattungen",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/schulbezirke-und-gestattungen/"
+    },
+    {
+     "text": "Sozialpädagogisches Handeln an Schulen",
+     "url": "https://www.marburg.de/leben-in-marburg/schule-und-bildung/rund-um-schule/sozialpaedagogisches-handeln-an-schulen/"
+    },
+    {
+     "text": "Starker Rücken für alle – Rückenschule",
+     "url": "https://www.marburg.de/leben-in-marburg/sport-und-gesundheit/bewegung-fuer-alle-kombine-/angebote-und-projekte/offene-bewegungsangebote/starker-ruecken-fuer-alle-rueckenschule/"
+    },
+    {
+     "text": "Brüder-Grimm-Schule © Universitätsstadt Marburg. \"Schulwegplan_Brüder-Grimm-Schule (BGS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/ODI2MjgzZTQ0M2E5YzczMUIxdlRwam8wNFhLczVmUHFjWjRoOXBTcGoxUUpmaTcvQ2ZZaU1YQlBuK29rTDhWQUxhNisyc0RkcjhvQlBqQ2k0V2lMT0YyOCt5MHFuWlJ3OG92MWNQckdrZHIzUExuTUlwODExTml4NkF4NGY3ZzZKZjhESGxFVnVKMElhMmxhempWSFgrL0xiOEpCTGpLT2ZvdnFYZz09"
+    },
+    {
+     "text": "Elisabethschule © Universitätsstadt Marburg. \"Schulwegplan_Elisabethschule (ES)\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/NWJmNGU0MTZmYzAyY2MwZHU0U251d3ZkTjYvNHNhWVlkdk9IZ1MzQlRQRVRVV3hsUUp6QjBkeTQ3WDdkekFSQVMxWE02MTREOHI5cG1SUHVMelFyaGdLYUZQOWNTQmhTSHh5b3Y0K0ZWQ05ydDI2MnBHNWlYZG9NbFFCTElNNVBKeFBMNFU0aGhCYy9LVGtF"
+    },
+    {
+     "text": "Erich Kästner-Schule © Universitätsstadt Marburg. \"Schulwegplan_Erich Kästner-Schule (EKS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/NTk5M2YyM2Y0N2I0MjY5MjNOWFBHb1QrYkRZTXp2SmNUYlZwWnkxVmtUc2FwS05PZHdNMmk1NU9PZ1JtdEdHZ0pPVWlyUWFQcFJwU0s1NU9JUG5Gb0NBRGlKWkhiSDR1OXllNm10M0FYN20rbXoxQW9tZlJ1c1piOURDUGhvYUlzNnZYZHF0clpoTkgzZ0gzVWp0QmVlc0djR1ZRYlJ6VXNoUzBSZz09"
+    },
+    {
+     "text": "Gerhart-Hauptmann-Schule © Universitätsstadt Marburg. \"Schulwegplan_Gerhart-Hauptmann-Schule (GHS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/YmRlYTY3OTc2MmIzNzMyNVhUYUNkSk1TUDhVdGZXYnFMbEk5N3VqS04yUmdhUVZpR0xnRjYrMklrNFJiSXBRRUpKZ1hsdGt3djJ2d1o3dTJZM1JuWWlndGZNMXU1aWp4ZW52N011QlhSMDVPOXFnaStUZS80ODQ3U043c1pBOHlFeGs1R0NUOWJ3NStYYUdLcEtFOTZER0ppNVFpUmJ2YkxNcGxrdz09"
+    },
+    {
+     "text": "Geschwister-Scholl-Schule © Universitätsstadt Marburg. \"Schulwegplan_Geschwister-Scholl-Schule (GSS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/MDhhYTcxMDEzNzAzNzRlMEdZbWMvNzFwa2V6TFcxdTBjeVZzZk03YXVVR3I0c3RkV1ZVSWsxSnBwK0FvejhuaENIMXZhM3NNMVVGMG1LUTZnOERSYm43OUZmdGJBb3NodHBqbGtxVVc4M2ZVaEgxZWY5dUZTWUt1SlZWUGdQOExiUXBNQ1VwNXdoM2hzWWlXUVU1NmhyQk5RKzJaSUJrc0krOXVJdz09"
+    },
+    {
+     "text": "Grundschule Marbach © Universitätsstadt Marburg. \"Schulwegplan_Grundschule Marbach.pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/YjQ2OTk5NGIzOTE5MDdmYmx5MVFRRmVSTnFDQlNnSnNRdGFwYkx1UXgva2xJZUozQjNoeXIrQ0loQ29Bek5vRTRPdXQyMTFhTytwenRGRFlRMk10T2x0TFRFZ0lRL1ZUYkhkSGFQMWlOb2FhQjNuOHVpWG91aXF0V0xBZ1c0RDE4L3IrY2orZWxOTnFMMkF1"
+    },
+    {
+     "text": "Grundschule Michelbach Schulwegplan_Grundschule Michelbach (https://www.grundschule-marburg-michelbach.de/schule/schulweg)",
+     "url": "https://www.grundschule-marburg-michelbach.de/schule/schulweg"
+    },
+    {
+     "text": "Gymnasium Philippinum © Universitätsstadt Marburg. \"Schulwegplan_Gymnasium Philippinum (GP).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/NTJiNTY3NWE3MDYwMDU4NXFtMXFkMzc1WERodVppR1VFeVNyTVRKUkM3V0wrZUZob21pRTBJZWErUlRzRW5KY2NOTDdQWVdoTis1VnZGMEpQNUVvTHpwU1FKRFBmTEhmRXJ2enVQVUxFZFlqYmxMcllIU2FmWG5lWVovbW1RRFVxZmxkQ2srQWNoUUVpazd5b2l4ZkloK3VYaUZYcEtuT0JZYWlCZz09"
+    },
+    {
+     "text": "Martin-Luther-Schule © Universitätsstadt Marburg. \"Schulwegplan_Martin-Luther-Schule (MLS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/YWZmMTFkODlhODgwZDVjMzFUTVhmVTZzdWhYckZpZ1JxdnZxY1loQS9YS2dmdy9JKytwUi85Q3NmRDRWeXFnMXpZNVVQWW1OUTB0c1MyQXVSb1NSQlpjcDlodCtwWHh5RVEreWNLdzhZNGtsUUpIVHJtS0J4ZHoyOGY1Rmg2WU5WTGJ3WnJ2bkk1cEo5eWZ6elN1UlpFUSt1L2NsV0k3NHRQS3ZKdz09"
+    },
+    {
+     "text": "Otto-Ubbelohde-Schule © Universitätsstadt Marburg. \"Schulwegplan_Otto-Ubbelohde-Schule (OUS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/MTY4NzU5NzE2NDI3ZDAyZWd2Qlh2Ky9lcW51ci9WK1A1OWJ2MTZtdzRwWFcxbVI3NFRFQTl6ZDFCR2FMN3drSzEyWDUyTWtFNGNYTzBqdVJHa29ObzFNRnlUS01OYUlXelR5Tm04WHpHNWhkSS9MK1ZFNUlJZytDV1JBRWlsODR6N2d0UzFoaTE0QW9Ob3QxNmoxaEo2WkZzMXNIV3pjc2hQd1A4Zz09"
+    },
+    {
+     "text": "Sophie-von-Brabant-Schule © Universitätsstadt Marburg. \"Schulwegplan_Sophie-von-Brabant-Schule (SvB).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/OTQwNjljNjViOTE4M2E2Zk1oUkViL3k3SzZNd2d4ajJ0MGVjMDlQK1RiTzJXZVdmTVV5Sy9VOFlTVFB1MnkvRDk4RGxxL2xieWxFUTFVbUVPL1VQR3Uyb3ptY0llMEhFd1cva1dhN21qUEtxSkNxMnRPYVRhWUZDNFJ3SWZFTjNKWFhUSmhxZ056UnlMSE5BNDZvK0hWNjJTWG9xb3ZBRTNzcUx1UT09"
+    },
+    {
+     "text": "Taußendfüßler-Schule © Universitätsstadt Marburg. \"Schulwegplan_Tausendfüßler-Schule (TFS).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/NzQ4NmY2ZDk5N2VkYmJhMG5jRHVOeUxWdUNXQndlOEdxUzU0eGkrSk1nZ2ZuakhMaml2ZWQyMkZoQWJEU01uRllROUd2ZmVnUktVc3JkaTdrZmkvajc5emhzd3hYczFVMVZEZXFOeVNLSUlkTEcxWVBibU9XWFpMZGN2UzBqb2c3endtL1duK3JUVEw1THJaR3pkc3dsenUzeFIvMnRsQ2ZNZ3dQZz09"
+    },
+    {
+     "text": "Verbund Grundschulen-West © Universitätsstadt Marburg. \"Schulwegplan_Verbund Grundschulen-West (VGW).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/MDJmZDhmZTAzNWMyOWZiZTBRT3Q4YnBXeVNGUFUxQ2N4TGdueitJY3RMN2FWYWNXVC9UcWc5VHJrUFRYY1pabTNOUjc2MVhrOEY3c3pIMnpMVDhsaUcrekl1V29CZ20xM0NFUWh0Y21WZ3Qzenh3cTNzM0RHbDdXVkJSRDIrTzBaeUdzayttOTdmd1lzR3lGQmVSc3RhZ2xPREpYdS9YOERWUzJNUT09"
+    },
+    {
+     "text": "Waldschule Wehrda © Universitätsstadt Marburg. \"Schulwegplan_Waldschule Wehrda (WW).pdf\" Link in einem neuen Fenster öffnen.",
+     "url": "https://www.marburg.de/downloads/datei/MTAwZjY3MDNjNTcxMjA3ZndrV0taQ1ZZVGdUUFVUNUJVNGdSNm1zbGxSUllMbEZSQUQvRHAwQlVySzZHbjBROFpjV3BiYzJDcUpSaWtxWHpGRjhERHhWT1VvNUxSOGx4UmFNME95SFk4VWZQTThjUmNtcitXUEhDUTd0TGhUK2lBdnZCUncwd0cvSlBOV2sxWVkwbE9xaFJTd0ZKUmpDUCtCcW5MUT09"
+    },
+    {
+     "text": "Fachdienst 40 - Schulverwaltung & Medienzentrum",
+     "url": "https://www.marburg.de/buergerservice/verwaltung/fachdienst-40-schulverwaltung-medienzentrum-900000027-23001.html"
+    },
+    {
+     "text": "Schulwegplan_Brüder-Grimm-Schule (BGS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/ODI2MjgzZTQ0M2E5YzczMUIxdlRwam8wNFhLczVmUHFjWjRoOXBTcGoxUUpmaTcvQ2ZZaU1YQlBuK29rTDhWQUxhNisyc0RkcjhvQlBqQ2k0V2lMT0YyOCt5MHFuWlJ3OG92MWNQckdrZHIzUExuTUlwODExTml4NkF4NGY3ZzZKZjhESGxFVnVKMElhMmxhempWSFgrL0xiOEpCTGpLT2ZvdnFYZz09"
+    },
+    {
+     "text": "Schulwegplan_Elisabethschule (ES) Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/NWJmNGU0MTZmYzAyY2MwZHU0U251d3ZkTjYvNHNhWVlkdk9IZ1MzQlRQRVRVV3hsUUp6QjBkeTQ3WDdkekFSQVMxWE02MTREOHI5cG1SUHVMelFyaGdLYUZQOWNTQmhTSHh5b3Y0K0ZWQ05ydDI2MnBHNWlYZG9NbFFCTElNNVBKeFBMNFU0aGhCYy9LVGtF"
+    },
+    {
+     "text": "Schulwegplan_Erich Kästner-Schule (EKS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/NTk5M2YyM2Y0N2I0MjY5MjNOWFBHb1QrYkRZTXp2SmNUYlZwWnkxVmtUc2FwS05PZHdNMmk1NU9PZ1JtdEdHZ0pPVWlyUWFQcFJwU0s1NU9JUG5Gb0NBRGlKWkhiSDR1OXllNm10M0FYN20rbXoxQW9tZlJ1c1piOURDUGhvYUlzNnZYZHF0clpoTkgzZ0gzVWp0QmVlc0djR1ZRYlJ6VXNoUzBSZz09"
+    },
+    {
+     "text": "Schulwegplan_Gerhart-Hauptmann-Schule (GHS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/YmRlYTY3OTc2MmIzNzMyNVhUYUNkSk1TUDhVdGZXYnFMbEk5N3VqS04yUmdhUVZpR0xnRjYrMklrNFJiSXBRRUpKZ1hsdGt3djJ2d1o3dTJZM1JuWWlndGZNMXU1aWp4ZW52N011QlhSMDVPOXFnaStUZS80ODQ3U043c1pBOHlFeGs1R0NUOWJ3NStYYUdLcEtFOTZER0ppNVFpUmJ2YkxNcGxrdz09"
+    },
+    {
+     "text": "Schulwegplan_Geschwister-Scholl-Schule (GSS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/MDhhYTcxMDEzNzAzNzRlMEdZbWMvNzFwa2V6TFcxdTBjeVZzZk03YXVVR3I0c3RkV1ZVSWsxSnBwK0FvejhuaENIMXZhM3NNMVVGMG1LUTZnOERSYm43OUZmdGJBb3NodHBqbGtxVVc4M2ZVaEgxZWY5dUZTWUt1SlZWUGdQOExiUXBNQ1VwNXdoM2hzWWlXUVU1NmhyQk5RKzJaSUJrc0krOXVJdz09"
+    },
+    {
+     "text": "Schulwegplan_Grundschule Marbach.pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/YjQ2OTk5NGIzOTE5MDdmYmx5MVFRRmVSTnFDQlNnSnNRdGFwYkx1UXgva2xJZUozQjNoeXIrQ0loQ29Bek5vRTRPdXQyMTFhTytwenRGRFlRMk10T2x0TFRFZ0lRL1ZUYkhkSGFQMWlOb2FhQjNuOHVpWG91aXF0V0xBZ1c0RDE4L3IrY2orZWxOTnFMMkF1"
+    },
+    {
+     "text": "Schulwegplan_Grundschule Michelbach.pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/ZTI1NTUwMDRjOWE1NjQ2YzhIeE1aN0NGSktpZU1mT0FRbVZqZ29HK0k1YWpvU2xXZGw5T1ViellXTXBlTjBOM0hNdDRLZ2lXU2M4V1BBazc2MC92WnJBVko0bkhjNVNYRlRIeWJiMXQ1WTllZUdPRFl1VTJ0Wm9nSy9VT09ZRnpFTVNqZml6dzUwbzJsZnl3WkV6NU5jaEVMWG5SOGhFR1hGS1o3UT09"
+    },
+    {
+     "text": "Schulwegplan_Gymnasium Philippinum (GP).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/NTJiNTY3NWE3MDYwMDU4NXFtMXFkMzc1WERodVppR1VFeVNyTVRKUkM3V0wrZUZob21pRTBJZWErUlRzRW5KY2NOTDdQWVdoTis1VnZGMEpQNUVvTHpwU1FKRFBmTEhmRXJ2enVQVUxFZFlqYmxMcllIU2FmWG5lWVovbW1RRFVxZmxkQ2srQWNoUUVpazd5b2l4ZkloK3VYaUZYcEtuT0JZYWlCZz09"
+    },
+    {
+     "text": "Schulwegplan_Martin-Luther-Schule (MLS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/YWZmMTFkODlhODgwZDVjMzFUTVhmVTZzdWhYckZpZ1JxdnZxY1loQS9YS2dmdy9JKytwUi85Q3NmRDRWeXFnMXpZNVVQWW1OUTB0c1MyQXVSb1NSQlpjcDlodCtwWHh5RVEreWNLdzhZNGtsUUpIVHJtS0J4ZHoyOGY1Rmg2WU5WTGJ3WnJ2bkk1cEo5eWZ6elN1UlpFUSt1L2NsV0k3NHRQS3ZKdz09"
+    },
+    {
+     "text": "Schulwegplan_Otto-Ubbelohde-Schule (OUS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/MTY4NzU5NzE2NDI3ZDAyZWd2Qlh2Ky9lcW51ci9WK1A1OWJ2MTZtdzRwWFcxbVI3NFRFQTl6ZDFCR2FMN3drSzEyWDUyTWtFNGNYTzBqdVJHa29ObzFNRnlUS01OYUlXelR5Tm04WHpHNWhkSS9MK1ZFNUlJZytDV1JBRWlsODR6N2d0UzFoaTE0QW9Ob3QxNmoxaEo2WkZzMXNIV3pjc2hQd1A4Zz09"
+    },
+    {
+     "text": "Schulwegplan_Sophie-von-Brabant-Schule (SvB).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/OTQwNjljNjViOTE4M2E2Zk1oUkViL3k3SzZNd2d4ajJ0MGVjMDlQK1RiTzJXZVdmTVV5Sy9VOFlTVFB1MnkvRDk4RGxxL2xieWxFUTFVbUVPL1VQR3Uyb3ptY0llMEhFd1cva1dhN21qUEtxSkNxMnRPYVRhWUZDNFJ3SWZFTjNKWFhUSmhxZ056UnlMSE5BNDZvK0hWNjJTWG9xb3ZBRTNzcUx1UT09"
+    },
+    {
+     "text": "Schulwegplan_Tausendfüßler-Schule (TFS).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/NzQ4NmY2ZDk5N2VkYmJhMG5jRHVOeUxWdUNXQndlOEdxUzU0eGkrSk1nZ2ZuakhMaml2ZWQyMkZoQWJEU01uRllROUd2ZmVnUktVc3JkaTdrZmkvajc5emhzd3hYczFVMVZEZXFOeVNLSUlkTEcxWVBibU9XWFpMZGN2UzBqb2c3endtL1duK3JUVEw1THJaR3pkc3dsenUzeFIvMnRsQ2ZNZ3dQZz09"
+    },
+    {
+     "text": "Schulwegplan_Verbund Grundschulen-West (VGW).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/MDJmZDhmZTAzNWMyOWZiZTBRT3Q4YnBXeVNGUFUxQ2N4TGdueitJY3RMN2FWYWNXVC9UcWc5VHJrUFRYY1pabTNOUjc2MVhrOEY3c3pIMnpMVDhsaUcrekl1V29CZ20xM0NFUWh0Y21WZ3Qzenh3cTNzM0RHbDdXVkJSRDIrTzBaeUdzayttOTdmd1lzR3lGQmVSc3RhZ2xPREpYdS9YOERWUzJNUT09"
+    },
+    {
+     "text": "Schulwegplan_Waldschule Wehrda (WW).pdf Ansicht im neuen Fenster",
+     "url": "https://www.marburg.de/downloads/datei/MTAwZjY3MDNjNTcxMjA3ZndrV0taQ1ZZVGdUUFVUNUJVNGdSNm1zbGxSUllMbEZSQUQvRHAwQlVySzZHbjBROFpjV3BiYzJDcUpSaWtxWHpGRjhERHhWT1VvNUxSOGx4UmFNME95SFk4VWZQTThjUmNtcitXUEhDUTd0TGhUK2lBdnZCUncwd0cvSlBOV2sxWVkwbE9xaFJTd0ZKUmpDUCtCcW5MUT09"
+    }
+   ]
+  },
+  {
+   "url": "https://www.marburg.de/portal/meldungen/stadt-verteilt-warnwesten-an-erstklaessler-innen-900013604-23001.html?rubrik=900000004",
+   "titel": "Stadt verteilt Warnwesten an Erstklässler*innen | Universitätsstadt Marburg",
+   "links": [
+    {
+     "text": "…, i. A. d. Stadt Marburg 15.09.2026#fairimverkehr: Sicher unterwegsStadt verteilt Warnwesten an Erstklässler*innenMit vielen kleinen und großen Maßnahmen macht die Stadt Marburg den Schulweg für Kinder und Jugendliche sicherer. Damit",
+     "url": "https://www.marburg.de/portal/meldungen/stadt-verteilt-warnwesten-an-erstklaessler-innen-900013604-23001.html?rubrik=900000004"
+    }
+   ]
+  }
+ ]
+}

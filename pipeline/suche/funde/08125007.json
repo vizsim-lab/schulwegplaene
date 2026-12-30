@@ -1,0 +1,25 @@
+{
+ "ags": "08125007",
+ "name": "Bad Wimpfen",
+ "einwohner": 7725,
+ "webseite": "https://www.badwimpfen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.badwimpfen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Karte Schulwegeplan (PDF-Dokument, 8,79 MB, 14.01.2025) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.badwimpfen.de/fileadmin/Website_2020/Dateien_Buerger/Schulen/Stadtplan_Schulweg.pdf"
+    },
+    {
+     "text": "Schulwegeplan (PDF-Dokument, 54,33 KB, 14.01.2025) Leitet das Herunterladen des PDF-Dokuments ein",
+     "url": "https://www.badwimpfen.de/fileadmin/Website_2020/Dateien_Buerger/Schulen/Schulweg_A4_Umschlag_neu4.pdf"
+    }
+   ]
+  }
+ ]
+}

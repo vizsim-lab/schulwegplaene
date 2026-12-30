@@ -1,0 +1,33 @@
+{
+ "ags": "06434011",
+ "name": "Usingen",
+ "einwohner": 15589,
+ "webseite": "https://www.usingen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.usingen.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-usingen.pdf?cid=2g3"
+    },
+    {
+     "text": "",
+     "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-eschbach-wernborn.pdf?cid=d5"
+    },
+    {
+     "text": "",
+     "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-kransberg-michelbach.pdf?cid=d6"
+    },
+    {
+     "text": "",
+     "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-wilhelmsdorf-merzhausen.pdf?cid=dc"
+    }
+   ]
+  }
+ ]
+}

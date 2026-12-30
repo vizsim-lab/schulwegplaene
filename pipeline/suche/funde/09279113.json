@@ -1,0 +1,29 @@
+{
+ "ags": "09279113",
+ "name": "Eichendorf",
+ "einwohner": 6671,
+ "webseite": "https://markt-eichendorf.de",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bayernportal.de/dokumente/leistung/92330237667?plz=94428&behoerde=42553041542&gemeinde=076634630691",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges - BayernPortal",
+   "links": [
+    {
+     "text": "Schülerbeförderung - Antrag für einen Schülerfahrausweis",
+     "url": "https://schulweg.landkreis-dingolfing-landau.de/"
+    },
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

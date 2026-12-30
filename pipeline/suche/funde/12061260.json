@@ -1,0 +1,54 @@
+{
+ "ags": "12061260",
+ "name": "Königs Wusterhausen",
+ "einwohner": 39590,
+ "webseite": "https://www.koenigs-wusterhausen.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.koenigs-wusterhausen.de/digitaler-schulweg-planer-9b44e0efa0b35bdf",
+   "titel": "Digitaler Schulweg-Planer",
+   "links": [
+    {
+     "text": "so das Deutsche Kinderhilfswerk",
+     "url": "https://www.spiegel.de/panorama/bildung/studie-zur-mobilitaet-von-schuelern-schulwege-muessen-sicherer-werden-a-46642d9f-cf21-44e8-92dd-2ae04141c349"
+    },
+    {
+     "text": "Link",
+     "url": "https://www.gefahrenstellen.de/?start=schulwege"
+    },
+    {
+     "text": "das finden Sie hier.",
+     "url": "https://cdn0.scrvt.com/d19207df10fc2c2113c58b2103007ce0/5f50a373c0cc6579/16d148af3f2e/Anleitung-Schulwegeplaner.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.koenigs-wusterhausen.de/schulwegsicherheit-8b50ce3d2931e977",
+   "titel": "Schulwegsicherheit",
+   "links": []
+  },
+  {
+   "url": "https://www.koenigs-wusterhausen.de/bp-02-00-funkerberg-2-schulweg-308d058b78a9c392",
+   "titel": "BP 02/00 \"Funkerberg 2 / Schulweg\"",
+   "links": [
+    {
+     "text": "Begründung",
+     "url": "https://cdn0.scrvt.com/d19207df10fc2c2113c58b2103007ce0/d310bca61c6f9512/6a9424260d15/BG-KW-Funkerberg2-Schulweg-1-.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.koenigs-wusterhausen.de/bp-02-00-funkerberg-2-schulweg-1-aenderung-9e0d633cbd98524c",
+   "titel": "BP 02/00 \"Funkerberg 2 / Schulweg\", 1. Änderung",
+   "links": [
+    {
+     "text": "Begründung",
+     "url": "https://cdn0.scrvt.com/d19207df10fc2c2113c58b2103007ce0/867dc0395373690a/4ec160591942/BG-KW-Funkerberg2-Schulweg_1_Aend.pdf"
+    }
+   ]
+  }
+ ]
+}

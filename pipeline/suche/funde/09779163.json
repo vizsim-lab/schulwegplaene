@@ -1,0 +1,25 @@
+{
+ "ags": "09779163",
+ "name": "Holzheim",
+ "einwohner": 1131,
+ "webseite": "http://www.gemeinde-holzheim.de",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.bayernportal.de/dokumente/leistung/92330237667?plz=86684&behoerde=77886127595&gemeinde=731635295676",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges - BayernPortal",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    },
+    {
+     "text": "Schule in Bayern - Kostenfreiheit des Schulwegs",
+     "url": "https://www.km.bayern.de/recht/rechtliche-fragen-und-antworten"
+    }
+   ]
+  }
+ ]
+}

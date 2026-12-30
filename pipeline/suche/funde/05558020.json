@@ -1,0 +1,21 @@
+{
+ "ags": "05558020",
+ "name": "Havixbeck",
+ "einwohner": 12280,
+ "webseite": "https://www.havixbeck.de/",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.havixbeck.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Flyer Mein sicherer Schulweg",
+     "url": "https://www.havixbeck.de/de-wAssets/docs/Schulen/Mein_sicherer_Schulweg_digital-2025.pdf"
+    }
+   ]
+  }
+ ]
+}

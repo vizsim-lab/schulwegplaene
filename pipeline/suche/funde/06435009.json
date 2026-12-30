@@ -1,0 +1,21 @@
+{
+ "ags": "06435009",
+ "name": "Freigericht",
+ "einwohner": 13985,
+ "webseite": "https://www.freigericht.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://smex-ctp.trendmicro.com:443/wis/clicktime/v1/query?url=https%3A%2F%2Ffreigericht.gisgoweb.de%2F%3Flayers%3Ddop%2Cschulweg%2Cschule&umid=5b6ed104-4676-4211-ae72-15798c50f4b4&auth=69a8267f94455cbd13e3a32f5a3ea5b45a31c618-75fc30932f1327d734ec9924d6df65c0f75365f9",
+   "titel": "Website Blocked by Trend Micro",
+   "links": [
+    {
+     "text": "Continue to this website",
+     "url": "https://ctp.trendmicro.com/wis/clicktime/v2/clickthrough?url=https%3A%2F%2Ffreigericht.gisgoweb.de%2F%3Flayers%3Ddop%2Cschulweg%2Cschule&uuid=5787b19a-18f6-4d39-bc63-ab57846fac7c&auth=69a8267f94455cbd13e3a32f5a3ea5b45a31c618-98e343236d8ffa43b7a0ca1aef7e1f936d09c7bc"
+    }
+   ]
+  }
+ ]
+}

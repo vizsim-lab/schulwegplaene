@@ -1,0 +1,21 @@
+{
+ "ags": "15084550",
+ "name": "Weißenfels",
+ "einwohner": 37308,
+ "webseite": "https://www.weissenfels.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://serviceportal-uv.dguv.de/mapping/leistung?leistung=OZG-105",
+   "titel": "Serviceportal der gesetzlichen Unfallversicherung",
+   "links": [
+    {
+     "text": "Schul- oder Schulwegunfall online melden Externer Link: Schul- oder Schulwegunfall online melden",
+     "url": "https://serviceportal-uv.dguv.de/mapping/leistung?leistung=OZG-105"
+    }
+   ]
+  }
+ ]
+}

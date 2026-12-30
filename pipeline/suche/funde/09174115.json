@@ -1,0 +1,36 @@
+{
+ "ags": "09174115",
+ "name": "Dachau",
+ "einwohner": 47461,
+ "webseite": "https://www.dachau.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://dachau.form.cloud/formcycle/form/provide/127/",
+   "titel": "Einsatznachweis für Schulweghelfer",
+   "links": []
+  },
+  {
+   "url": "https://www.dachau.de/dokumente/einsatznachweis-fuer-schulweghelfer/",
+   "titel": "Einsatznachweis für Schulweghelfer - Große Kreisstadt Dachau",
+   "links": [
+    {
+     "text": "Datei Download",
+     "url": "https://www.dachau.de/wp-content/uploads/2025/11/Einsatznachweis_fuer_Schulweghelfer__24.05.2024.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.dachau.de/dokumente/einsatznachweis-fuer-schulweghelfer-online-formular/",
+   "titel": "Einsatznachweis für Schulweghelfer (Online Formular) - Große Kreisstadt Dachau",
+   "links": []
+  },
+  {
+   "url": "https://www.dachau.de/dokumente/sicherer-schulweg-lueckenschluss-radwegenetz-verbesserung-ammer-amper-radweg-antrag-buendnis-90-die-gruenen-vom-12-03-2026/",
+   "titel": "Sicherer Schulweg, Lückenschluss Radwegenetz, Verbesserung Ammer-Amper-Radweg - Antrag Bündnis 90/Die Grünen vom 12.03.2026 - Große Kreisstadt Dachau",
+   "links": []
+  }
+ ]
+}

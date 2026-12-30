@@ -1,0 +1,29 @@
+{
+ "ags": "08117015",
+ "name": "Donzdorf",
+ "einwohner": 10550,
+ "webseite": "http://www.donzdorf.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.donzdorf.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan Donzdorf Öffnet eine PDF Datei",
+     "url": "https://www.donzdorf.de/fileadmin/Medienpool/Leben_Wohnen/Jugend___Familie/Schulen/Radwegeplan/Schulwegeplan_Donzdorf_26-27.pdf"
+    },
+    {
+     "text": "Schulwegeplan Winzingen Öffnet eine PDF Datei",
+     "url": "https://www.donzdorf.de/fileadmin/Medienpool/Leben_Wohnen/Jugend___Familie/Schulen/Radwegeplan/Schulwegeplan_Winzingen_26-27.pdf"
+    },
+    {
+     "text": "Schulwegeplan Reichenbach Öffnet eine PDF Datei",
+     "url": "https://www.donzdorf.de/fileadmin/Medienpool/Leben_Wohnen/Jugend___Familie/Schulen/Radwegeplan/Schulwegeplan_Reichenbach_26-27.pdf"
+    }
+   ]
+  }
+ ]
+}

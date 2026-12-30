@@ -1,0 +1,53 @@
+{
+ "ags": "01002000",
+ "name": "Kiel",
+ "einwohner": 251842,
+ "webseite": "https://www.kiel.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/index.php",
+   "titel": "Kiel: Schule & Mobilität",
+   "links": [
+    {
+     "text": "DER SCHULWEGPLAN Mehr Informationen",
+     "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schul_und_kinderwege.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schulradeln.php",
+   "titel": "Kiel: Mit Schulradeln für die Schule gewinnen",
+   "links": [
+    {
+     "text": "DER SCHULWEGPLAN Mehr Informationen",
+     "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schul_und_kinderwege.php"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schul_und_kinderwege.php",
+   "titel": "Schul- und Kinderwege | Landeshauptstadt Kiel",
+   "links": [
+    {
+     "text": "Schulwegpläne",
+     "url": "https://www.kiel.de/de/umwelt_verkehr/schule_und_mobilitaet/schul_und_kinderwege.php"
+    },
+    {
+     "text": "Stadtplan Zum Stadtplan wechseln",
+     "url": "https://www.kiel.de/stadtplan"
+    },
+    {
+     "text": "Mobilitäts- und Verkehrserziehung / Schulwegsicherung Link zum Erlass",
+     "url": "http://www.schulrecht-sh.de/texte/s/schulwegsicherung.htm"
+    },
+    {
+     "text": "direkt mit der Schule",
+     "url": "https://www.kiel.de/de/bildung_wissenschaft/schulen/index.php"
+    }
+   ]
+  }
+ ]
+}

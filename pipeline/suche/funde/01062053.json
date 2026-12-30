@@ -1,0 +1,40 @@
+{
+ "ags": "01062053",
+ "name": "Oststeinbek",
+ "einwohner": 9052,
+ "webseite": "https://www.oststeinbek.de/",
+ "ergebnis": "treffer",
+ "weg": "suche+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.oststeinbek.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Datei in neuem Fenster",
+     "url": "https://www.oststeinbek.de/fileadmin/Gemeinde/Dateien/Grundschule/Schulwegsicherungsplan.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.oststeinbek.de/fileadmin/_processed_/a/9/csm_Schulwegsicherungsplan_4f566be178.webp",
+   "titel": "",
+   "links": []
+  },
+  {
+   "url": "https://www.oststeinbek.de/leben-erleben/kinderbetreuung-bildung/grundschule/der-schulweg",
+   "titel": "Oststeinbek: Der Schulweg",
+   "links": [
+    {
+     "text": "Datei in neuem Fenster",
+     "url": "https://www.oststeinbek.de/fileadmin/Gemeinde/Dateien/Grundschule/Schulwegsicherungsplan.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.oststeinbek.de/fileadmin/_processed_/a/9/csm_Schulwegsicherungsplan_4f566be178.webp"
+    }
+   ]
+  }
+ ]
+}

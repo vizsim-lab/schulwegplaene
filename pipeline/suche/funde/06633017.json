@@ -1,0 +1,31 @@
+{
+ "ags": "06633017",
+ "name": "Lohfelden",
+ "einwohner": 13887,
+ "webseite": "https://www.lohfelden.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.lohfelden.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Sicher auf dem Weg zur Schule Springe zu PDF-Datei „Schulweg-Ratgeber Daparto.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.lohfelden.de/de/pdfs/leben-und-wohnen/kinder-jugend/schulweg-ratgeber-daparto.pdf?cid=9yk"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lohfelden.de/de/leben-und-wohnen/bildung/sicherer-schulweg/",
+   "titel": "Sicherer Schulweg | Gemeinde Lohfelden",
+   "links": [
+    {
+     "text": "Sicher auf dem Weg zur Schule Springe zu PDF-Datei „Schulweg-Ratgeber Daparto.pdf“ (öffnet sich in einem neuen Browserfenster)",
+     "url": "https://www.lohfelden.de/de/pdfs/leben-und-wohnen/kinder-jugend/schulweg-ratgeber-daparto.pdf?cid=9yk"
+    }
+   ]
+  }
+ ]
+}

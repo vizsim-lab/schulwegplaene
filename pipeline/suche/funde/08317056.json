@@ -1,0 +1,21 @@
+{
+ "ags": "08317056",
+ "name": "Kappelrodeck",
+ "einwohner": 6221,
+ "webseite": "http://www.kappelrodeck.de",
+ "ergebnis": "treffer",
+ "weg": "startseite+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "http://www.kappelrodeck.de",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Hier",
+     "url": "https://www.kappelrodeck.de/fileadmin/Dateien/Bilder/Leben_und_Wohnen/Schulwegplan_WU.pdf"
+    }
+   ]
+  }
+ ]
+}

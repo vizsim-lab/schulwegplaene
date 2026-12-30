@@ -1,0 +1,304 @@
+{
+ "ags": "08222000",
+ "name": "Mannheim",
+ "einwohner": 319536,
+ "webseite": "https://www.mannheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.mannheim.de/de/service-bieten/verkehr/schulwegplaene",
+   "titel": "Schulwegpläne der Mannheimer Grundschulen | Mannheim.de",
+   "links": [
+    {
+     "text": "deutsch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_deutsch.pdf"
+    },
+    {
+     "text": "italienisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_italienisch.pdf"
+    },
+    {
+     "text": "spanisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_spanisch.pdf"
+    },
+    {
+     "text": "türkisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_tuerkisch.pdf"
+    },
+    {
+     "text": "englisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_deutsch_en.pdf"
+    },
+    {
+     "text": "bulgarisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_deutsch_bg.pdf"
+    },
+    {
+     "text": "rumänisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_deutsch_ro.pdf"
+    },
+    {
+     "text": "polnisch",
+     "url": "https://www.mannheim.de/sites/default/files/page/227/schulweg_deutsch_pl.pdf"
+    },
+    {
+     "text": "Albrecht-Dürer-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Albrecht-D%C3%BCrer-Schule_1.pdf"
+    },
+    {
+     "text": "Alfred-Delp-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-12/Schulwegplan-%20Alfred-Delp-Schule.pdf"
+    },
+    {
+     "text": "Almenhofschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Almenhofschule_0.pdf"
+    },
+    {
+     "text": "Astrid-Lindgren-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Astrid-Lindgren-Schule_0.pdf"
+    },
+    {
+     "text": "Bertha-Hirsch-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Bertha-Hirsch-Schule_0.pdf"
+    },
+    {
+     "text": "Brüder-Grimm-Schul",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Br%C3%BCder-Grimm-Schule.pdf"
+    },
+    {
+     "text": "e",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Br%C3%BCder-Grimm-Schule_0.pdf"
+    },
+    {
+     "text": "Diesterwegschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-10/Schulwegplan-%20Diesterwegschule.pdf"
+    },
+    {
+     "text": "Erich-Kästner-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2025-01/Schulwegplan_Erich-K%C3%A4stner-Schule.pdf"
+    },
+    {
+     "text": "Franklinschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Franklin%20Schule.pdf"
+    },
+    {
+     "text": "Laufbus Franklinschule Laufbus Franklinschule",
+     "url": "https://www.mannheim.de/sites/default/files/2023-03/220913_Laufbus%20Franklinschule%20Plan.pdf"
+    },
+    {
+     "text": "Friedrich-Ebert-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Friedrich-Ebert-Schule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2024-06/Schulwegplan_Friedrich-Ebert-Schule.pdf"
+    },
+    {
+     "text": "Friedrichsfeldschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Friedrichsfeldschule_0.pdf"
+    },
+    {
+     "text": "Gerhart-Hauptmann-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Gerhart-Hauptmann-Schule_0.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2024-06/Schulwegplan_Gerhart-Hauptmann-Schule.pdf"
+    },
+    {
+     "text": "Gretje-Ahlrichs-Schule, SBBZ m. F. L.",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Gretje-Ahlrichs-Schule_SBBZ_0.pdf"
+    },
+    {
+     "text": "*",
+     "url": "https://www.mannheim.de/sites/default/files/2024-06/Schulwegplan_Gretje-Ahlrichs-Schule_SBBZ.pdf"
+    },
+    {
+     "text": "Gustav-Wiederkehr-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-12/Schulwegplan-%20Gustav-Wiederkehr-Schule.pdf"
+    },
+    {
+     "text": "Hans-Christian-Andersen-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-06/Schulwegplan_Hans-Christian-Andersen-Schule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2024-01/Schulwegplan%20der%20Hans-Christian-Andersen-Schule%20.pdf"
+    },
+    {
+     "text": "Humboldtschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Humboldtschule.pdf"
+    },
+    {
+     "text": "Interkulturelle Waldorfschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Interkulturellen%20Waldorfschule.pdf"
+    },
+    {
+     "text": "Johann-Peter-Hebel-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Johan%20Peter%20Hebel%20Schule.pdf"
+    },
+    {
+     "text": "Johannes-Kepler-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Johannes-Kepler-Schule.pdf"
+    },
+    {
+     "text": "Jungbuschschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Jungbuschschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Jungbuschschule_0.pdf"
+    },
+    {
+     "text": "Käfertalschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_K%C3%A4fertalschule.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2024-01/Schulwegplan%20der%20K%C3%A4fertalschule%20.pdf"
+    },
+    {
+     "text": "Käthe-Kollwitz-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_K%C3%A4the-Kollwitz-Schule_0.pdf"
+    },
+    {
+     "text": "Maria-Montessori-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Maria-Montessori-Schule_SBBZ.pdf"
+    },
+    {
+     "text": "Mozartschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Mozartschule_0.pdf"
+    },
+    {
+     "text": "Neckarschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Neckarschule.pdf"
+    },
+    {
+     "text": "Oststadtschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Oststadtschule_0.pdf"
+    },
+    {
+     "text": "Pestalozzischule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Pestolozzischule_0.pdf"
+    },
+    {
+     "text": "Pfingstbergschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Pfingstbergschule.pdf"
+    },
+    {
+     "text": "Rheinauschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Rheinauschule_0.pdf"
+    },
+    {
+     "text": "Rheinauschule, SBBZ m. F. L.",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Rheinauschule%20SBBZ.pdf"
+    },
+    {
+     "text": "Schillerschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Schillerschule_0.pdf"
+    },
+    {
+     "text": "Schönauschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Sch%C3%B6nauschule_0.pdf"
+    },
+    {
+     "text": "Seckenheimschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Seckenheimschule_0.pdf"
+    },
+    {
+     "text": "Spinellischule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Spinellischule.pdf"
+    },
+    {
+     "text": "Uhlandschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Uhlandschule_0.pdf"
+    },
+    {
+     "text": "Vogelstangschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-08/Schulwegplan-%20Vogelstangschule.pdf"
+    },
+    {
+     "text": "Waldhofschule",
+     "url": "https://www.mannheim.de/sites/default/files/2026-12/Schulwegplan-%20Waldhofschule%20und%20Au%C3%9Fenstelle%20Luzenberg.pdf"
+    },
+    {
+     "text": "Wallstadtschule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Wallstadtschule_0.pdf"
+    },
+    {
+     "text": "Wilhelm-Busch-Schule, SBBZ m. F. L.*",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Wilhelm-Busch-Schule%20SBBZ_0.pdf"
+    },
+    {
+     "text": "Wilhelm-Wundt-Schule",
+     "url": "https://www.mannheim.de/sites/default/files/2024-07/Schulwegplan_Wilhelm-Wundt-Schule.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mannheim.de/de/service-bieten/verkehr/radfahren-in-mannheim/radschulwegplaene",
+   "titel": "Radschulwegpläne | Mannheim.de",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_%C3%9Cbersicht.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan_1.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%202.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%203.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%204.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%205.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%206.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/sites/default/files/2022-01/RV_Schulwegplan_Plan%207.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mannheim.de/de/mediathek/beitrag/schulwegkontrolle",
+   "titel": "Schulwegkontrolle | Mannheim.de",
+   "links": []
+  },
+  {
+   "url": "https://www.mannheim.de/de/mediathek/beitrag/schulweg-aktiv-2025",
+   "titel": "Schulweg aktiv 2025 | Mannheim.de",
+   "links": [
+    {
+     "text": "",
+     "url": "https://www.mannheim.de/de/file/544264/download?token=zggM1ehY"
+    }
+   ]
+  },
+  {
+   "url": "https://www.mannheim.de/de/mediathek/beitrag/schulwegkontrolle-0",
+   "titel": "Schulwegkontrolle | Mannheim.de",
+   "links": []
+  },
+  {
+   "url": "https://www.mannheim.de/de/mediathek/beitrag/schulwegkontrolle-1",
+   "titel": "Schulwegkontrolle | Mannheim.de",
+   "links": []
+  }
+ ]
+}

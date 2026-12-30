@@ -1,0 +1,40 @@
+{
+ "ags": "096745612",
+ "name": "Verwaltungsgemeinschaft Hofheim in Unterfranken",
+ "einwohner": 11208,
+ "webseite": "http://www.vghofheim.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+suche+stöbern",
+ "gesucht": "2026-12-30",
+ "seiten": [
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG",
+   "titel": "SchKfrG: Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz – SchKfrG) in der Fassung der Bekanntmachung vom 31. Mai 2000 (GVBl. S. 452) BayRS 2230-5-1-K (Art. 1–7) - Bürgerse",
+   "links": []
+  },
+  {
+   "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266-13",
+   "titel": "4. Einrichtung von Schulwegdiensten - Bürgerservice",
+   "links": [
+    {
+     "text": "Sicherheit auf dem Schulweg – Verkehrssicherheitsarbeit und Schulwegdienste",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266"
+    },
+    {
+     "text": "3. Durchführung von Elternversammlungen über Schulwegsicherheit und richtige Verkehrserziehung in den Klassen der Grund- und Hauptschulen, Förderzentren, Realschulen und Gymnasien",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BayVV_2230_5_UK_266-7"
+    }
+   ]
+  },
+  {
+   "url": "https://vghofheim.de/leistungen/schuelerbefoerderung-beantragung-der-kostenfreiheit-des-schulweges_597_3880.html",
+   "titel": "Schülerbeförderung; Beantragung der Kostenfreiheit des Schulweges",
+   "links": [
+    {
+     "text": "Gesetz über die Kostenfreiheit des Schulwegs (Schulwegkostenfreiheitsgesetz - SchKfrG)",
+     "url": "https://www.gesetze-bayern.de/Content/Document/BaySchulKostG"
+    }
+   ]
+  }
+ ]
+}

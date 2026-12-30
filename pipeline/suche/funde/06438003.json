@@ -1,0 +1,31 @@
+{
+ "ags": "06438003",
+ "name": "Egelsbach",
+ "einwohner": 11002,
+ "webseite": "https://www.egelsbach.de/",
+ "ergebnis": "treffer",
+ "weg": "sitemap+stöbern",
+ "gesucht": "2026-12-29",
+ "seiten": [
+  {
+   "url": "https://www.egelsbach.de/",
+   "titel": "(Dateien aus Sitemap oder Suche)",
+   "links": [
+    {
+     "text": "Schulwegeplan als pdf zum Ausdrucken Springe zu www.egelsbach.de (Sie verlassen hiermit das Webangebot \"Gemeinde Egelsbach\". Für die folgende Seite ist der Betreiber von \"Gemeinde Egelsbach\" nicht verantwortlich.)",
+     "url": "https://www.egelsbach.de/gv_egelsbach/Leben/Bildung-Schule-B%C3%BCcherei-Vereine/Grundschule/Schulwegplan_A4.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://gemegelsbach.maps.arcgis.com/apps/webappviewer/index.html?id=af6105c8abb74f95b7b7f541b3f95c4b",
+   "titel": "ArcGIS Web Application",
+   "links": [
+    {
+     "text": "Schulwegplan Schulwegplan",
+     "url": "https://gemegelsbach.maps.arcgis.com/apps/webappviewer/index.html?id=af6105c8abb74f95b7b7f541b3f95c4b"
+    }
+   ]
+  }
+ ]
+}
