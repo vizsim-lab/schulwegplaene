@@ -26,10 +26,17 @@ from datetime import date
 
 from schulwegplaene import personen
 from schulwegplaene.config import LAENDER, TRENNER, Kommune, Pfade, kommunen, plaene, slug
+from schulwegplaene.dokument import _pfad
 from schulwegplaene.planliste import lies_link, schreibe, stand_aus_namen
 from schulwegplaene.schulseiten import ENDUNG, lies_funde, lies_gemeinden
-from schulwegplaene.suche import DATEI, PLAN, _pfad, lies_liste
-from schulwegplaene.verorten import _flach, aehnlichkeit, woerter
+from schulwegplaene.suche import DATEI, PLAN, lies_liste
+from schulwegplaene.verorten import (
+    _flach,
+    aehnlichkeit,
+    alle_schulen,
+    gemeindeschluessel,
+    woerter,
+)
 
 KEIN_PLAN = re.compile(
     r"elternbrief|infobrief|(?<!mit.)anschreiben|(?<!an)schreiben|\bbrief|hinweis|begleittext|"
@@ -323,6 +330,23 @@ def _schreibe_eintraege(pfade: Pfade, texte: dict[str, str]) -> None:
         pfad.write_text(kopf + text, "utf-8")
 
 
+def lies_verworfen(pfade: Pfade) -> set[str]:
+    """Links, die beim Durchsehen herausgefallen sind (config/verworfen.csv): kein Plan, tot,
+    doppelt. Sonst kämen sie beim nächsten Übernehmen wieder."""
+    pfad = pfade.config / "verworfen.csv"
+    if not pfad.is_file():
+        return set()
+    with pfad.open(encoding="utf-8", newline="") as f:
+        return {gleich(z["link"]) for z in csv.DictReader(f, delimiter=";")}
+
+
+def _mitte(pfade: Pfade, ags: str, funde: list[dict]) -> tuple[float, float]:
+    """Die Mitte der Schulen mit Fund; kennt OpenStreetMap davon keine, die aller Schulen dort."""
+    punkte = [(f["lon"], f["lat"]) for f in funde if f["lon"]] or [
+        (s.lon, s.lat) for s in alle_schulen(pfade) if gemeindeschluessel(s.ars) == ags]
+    return tuple(sum(p[i] for p in punkte) / len(punkte) for i in (0, 1))
+
+
 def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
     heute = heute or date.today()
     b = Bericht()
@@ -332,7 +356,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
     alle = kommunen(pfade)
     je_ags = {k.ags: k for k in alle.values()}
     codes, namen = set(alle), {k.name for k in alle.values()}
-    links = {gleich(p.link) for p in plaene(pfade)}
+    links = {gleich(p.link) for p in plaene(pfade)} | lies_verworfen(pfade)
     hat_plan: set[str] = set()
     for ordner in (pfade.lagen, pfade.config / "plaene"):
         for pfad in ordner.glob("*.csv"):
@@ -353,7 +377,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
         else:
             for p in gefunden:
                 if gleich(p.url) in links:
-                    b.ausgelassen["Plan steht schon da"].append(f["name"])
+                    b.ausgelassen["Plan steht schon da oder ist verworfen"].append(f["name"])
                 else:
                     je[gemeinde[f["osm"]][0]][gleich(p.url)].append((f, p))
 
@@ -395,7 +419,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
             tag, aus = stand(p, heute)
             zeilen.append({"schule": schule, "zusatz": zusatz, "adresse": "", "stand": tag,
                            "stand_aus": aus, "datei": _link(p.url),
-                           "osm": TRENNER.join(schulen)})
+                           "osm": TRENNER.join(x for x in schulen if not x.startswith("web/"))})
         if not zeilen:
             continue
         da = {slug(f"{z['schule'].split('|')[0]} {z['zusatz']}") for z in bisher}
@@ -413,8 +437,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
             b.ergaenzt.append(f"{ort}: {kurz}")
             continue
         punkte = [f for t in je_url.values() for f, _ in t]
-        lage = (liste[ags].lage if ags in liste else None) or tuple(
-            sum(f[x] for f in punkte) / len(punkte) for x in ("lon", "lat"))
+        lage = (liste[ags].lage if ags in liste else None) or _mitte(pfade, ags, punkte)
         von_der_stadt = all(_pfad(z["datei"])[0] in kommunal for z in zeilen)
         mehrere = len({f["osm"] for f in punkte}) > 1
         hinweis = (("Die Schulen verlinken" if mehrere else "Die Schule verlinkt")
@@ -496,7 +519,7 @@ def uebernimm_kommunen(pfade: Pfade, heute: date | None = None) -> Bericht:
     alle = kommunen(pfade)
     je_ags = {k.ags: k for k in alle.values()}
     codes, namen = set(alle), {k.name for k in alle.values()}
-    links = {gleich(p.link) for p in plaene(pfade)}
+    links = {gleich(p.link) for p in plaene(pfade)} | lies_verworfen(pfade)
     land_zu = {nr: land for land, nr in LAENDER.items()}
     texte: dict[str, str] = {}
     for pfad in sorted((pfade.suche / "funde").glob("*.json")):

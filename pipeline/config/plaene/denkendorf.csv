@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;;;2020-07-01;upload;Schulwegplan.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;;;2020-07-01;upload;Schulwegplan.pdf;
+Albert-Schweitzer-Schule;;;2013;dateiname;https://www.ass-denkendorf.de/wp-content/uploads/2025/03/Schulwegplan-mit-Bus-ab-2013-als-PDF.pdf;relation/3476858

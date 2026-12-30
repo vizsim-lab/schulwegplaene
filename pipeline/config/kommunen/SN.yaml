@@ -5,7 +5,7 @@
   name: Leipzig
   lage: [12.3747, 51.3406]
   zugang: plaene_online
-  umfang: 37
+  umfang: 38
   stand: "2025-06"
   stand_aus: seite
   recherche: 2026-12-29
@@ -165,3 +165,13 @@
   hinweis: >-
     Der Plan steht auf der Webseite der Schule. Die Stadt verlinkt unter „Schulwegeplan“ ihr
     Geodatenportal; was es davon zeigt, ist noch offen.
+
+- code: aue_bad_schlema
+  ags: "14521035"
+  name: Aue-Bad Schlema
+  lage: [12.6850, 50.5965]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

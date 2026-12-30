@@ -8,7 +8,8 @@ Zeile.
 |---|---|
 | `kommunen/<LAND>.yaml` | je Kommune, Kreis oder Gemeindeverband ein Eintrag |
 | `plaene/<code>.csv` | die Pläne einer Kommune, eine Zeile je Plan |
-| `robots.yaml` | Ausnahmen von robots.txt (bisher keine) |
+| `verworfen.csv` | Links, die beim Durchsehen herausgefallen sind, mit Grund; `uebernehmen` lässt sie aus |
+| `robots.yaml` | Ausnahmen von robots.txt |
 
 ## Kommunen
 

@@ -7,25 +7,25 @@ So bleibt sichtbar, wo schon gesucht wurde:
    von `stammdaten`
 2. `durchsuche`, je Kommune höchstens `HOECHSTENS` Abrufe mit einer Sekunde Abstand:
    a) die Sitemap der Webseite: Adressen mit „schulweg“
-   b) ohne Treffer die Startseite und die Suche der Webseite, wenn sie ein einfaches Formular hat
-   c) immer noch nichts: von der Startseite aus die Seiten über Schule und Verkehr, zwei Ebenen tief
+   b) ohne Treffer die Startseite und die Suche der Webseite (`suchfeld`)
+   c) immer noch nichts: die Seiten über Schule und Verkehr, aus der Sitemap und von der Startseite
+      aus zwei Ebenen tief
    d) die gefundenen Seiten: Titel, Textstellen und Links, die nach einem Plan aussehen
    -> suche/protokoll.csv (eine Zeile je Kommune), suche/funde/<ags>.json (nur mit Treffer)
+   -> suche/schulwebseiten.csv: eigene Webseiten der Schulen, auf die diese Seiten verlinken
 
 Was gefunden wird, ist ein Hinweis, noch kein Eintrag: Die Funde sieht jemand durch und trägt sie in
 config/ ein. Namen von Ansprechpersonen bleiben draußen (`personen`).
 
 Geholt wird nur, was robots.txt erlaubt, auch den Kennungen von Claude (`abruf.auch_fuer`). Kein
-Treffer heißt nicht, dass es keine Pläne gibt: Viele Webseiten haben keine Sitemap oder eine Suche,
-die nur mit JavaScript läuft (Spalte `weg`), manche weisen den Lauf ab (Spalte `notiz`).
+Treffer heißt nicht, dass es keine Pläne gibt: Viele Webseiten haben keine Sitemap oder sperren ihre
+Suche (Spalte `weg`), manche weisen den Lauf ab (Spalte `notiz`).
 """
 
 from __future__ import annotations
 
-import base64
 import csv
 import gzip
-import html
 import json
 import re
 import time
@@ -37,10 +37,11 @@ from datetime import date
 from pathlib import Path
 from typing import NamedTuple
 
-import lxml.html
+import lxml.etree
 
-from schulwegplaene import abruf, personen
+from schulwegplaene import abruf, personen, suchfeld
 from schulwegplaene.config import Pfade
+from schulwegplaene.dokument import TEILEN, _dokument, _links, _pfad, _text
 
 SPARQL = ("https://query-next.wikidata.org/sparql", "https://qlever.dev/api/wikidata")
 SPALTEN_LISTE = ("ags", "name", "einwohner", "lon", "lat", "webseite")
@@ -49,13 +50,15 @@ SPALTEN_PROTOKOLL = ("ags", "name", "einwohner", "ergebnis", "weg", "seiten", "l
 HOECHSTENS = 30  # Abrufe je Kommune
 SITEMAPS = 14  # Teil-Sitemaps je Webseite
 SEITEN = 6  # gefundene Seiten je Kommune
-STOEBERN = 12  # Seiten beim Stöbern ab der Startseite
+STOEBERN = 12  # Seiten beim Stöbern
+JE_THEMA = 8  # Seiten aus der Sitemap je Eintrag in `THEMEN`
 FOLGEN = 90  # weitere Seiten je Webseite bei `lies_seiten`
 UMFELD = 90  # so viele Zeichen vor und hinter „Schulwegplan“ kommen höchstens mit
 RAND = 60  # so viele mehr sieht der Namensfilter, sonst stehen am Rand Nachnamen ohne Vornamen
 # Hier endet ein Satz oder ein Block, auch wo die Seite Wörter aneinanderklebt („DownloadsPlan“)
 KANTE = re.compile(r"(?<=[.!?|•·»])\s+(?=[A-ZÄÖÜ„])|(?<=[a-zäöüß)])(?=[A-ZÄÖÜ])")
 ABSTAND = 1.0  # Sekunden zwischen zwei Abrufen derselben Webseite
+HOECHSTDAUER = 240.0  # Sekunden je Kommune, sonst halten langsame Webseiten den Lauf auf
 BILD = re.compile(r"\.(?:jpe?g|png|gif|webp|svg)(?:$|[?#&])", re.I)
 MAX_BYTES = 25_000_000
 
@@ -83,7 +86,19 @@ ANDERES = re.compile(r"musikschul|volkshochschul|vhs|fahrschul|hochschul|schuldn
                      r"stellen|karriere|kalender|veranstalt|news|presse|bauleit|\.pdf", re.I)
 STAND = re.compile(r"(?:Stand|aktualisiert|Letzte Änderung)\D{0,25}"
                    r"\d{1,2}\.\s?\d{1,2}\.\s?20\d\d")
+# Hosts, die nach einer Schule heißen, zu der Kinder laufen: grundschule-…, …-schule.de, gs-…
+SCHULHOST = re.compile(
+    r"(?:grund|gemeinschafts|mittel|real|gesamt|ober|haupt|verbands|regel|stadtteil|foerder|"
+    r"sekundar|volks|werkreal)schule|schulzentrum|schulverbund|schulcampus|gymnasium|"
+    r"(?:^|[.-])schulen?[.-]|schule[.-]|(?:^|\.)(?:gs|ggs|kgs|egs|ghs|gms|igs|gym)-", re.I)
+KEINE_SCHULE = re.compile(
+    r"musik|volkshoch|vhs|beruf|fahrschul|hochschul|akademie|tanz|sprachschul|fachschul|hunde|"
+    r"reitschul|skischul|surf|segel|flugschul|tauch|schwimm|yoga|kunstschul|malschul|pflege|"
+    r"abend|kampf|ballett|koch|baum|mode|heilprak", re.I)
 SUCHWORT = "Schulwegplan"  # damit geht die Suche in das Suchfeld einer Webseite
+# So wiederholt eine Ergebnisseite, wonach gesucht wurde
+ECHO = re.compile(rf"(?:\b(?:für|nach|search|for|eingabe)|such\w*|begriff|wort)\W{{0,12}}"
+                  rf"{SUCHWORT}\b", re.I)
 SUCHSEITE = re.compile(r"\bsuch(?:e|en|ergebnis\w*|treffer)\b|volltextsuche|gesucht|\bsearch|"
                        r"recherche|vyhled", re.I)
 # Behördenwegweiser der Länder: derselbe Text bei jeder Kommune, ob sie einen Plan hat oder nicht.
@@ -94,10 +109,9 @@ MUSTERTEXT = re.compile(
     r"sicherheit(?:;|:| -)? beratung)|"
     r"Schulwegplänen?(?: sind|, in denen) Gefahren reduzierte Wege|"
     r"In den Schulen werden Schulwegpläne erarbeitet", re.I)
-SUCHFELD = re.compile(r"^(?:q|qs|s|k|query|suche?|such(?:begriff|wort|text|wörter|en)|sword|text|"
-                      r"search\w*|keys?|keywords?|term|stichwort|volltext|fulltext|"
-                      r"tx_\w+\[(?:q|sword|query|searchterm)\])$", re.I)
-
+# Allgemeines zur Verkehrserziehung und Behördenwegweiser, auf die Kommunen verlinken
+ALLGEMEIN = re.compile(
+    r"//(?:www\.)?(?:gib-acht-im-verkehr|hessenfinder|verwaltungsportal\.hessen)\.de/")
 
 @dataclass(frozen=True)
 class Ziel:
@@ -132,6 +146,7 @@ class Fund:
     adressen: list[str] = field(default_factory=list)
     seiten: list[Seite] = field(default_factory=list)
     notiz: str = ""
+    schulen: list[str] = field(default_factory=list)  # Webseiten, auf die ihre Seiten verlinken
 
 
 # ---- Liste der Kommunen ----
@@ -215,21 +230,24 @@ class Besuch:
     """Zählt und bremst die Abrufe einer Kommune."""
 
     def __init__(self, pause: float = ABSTAND, hoechstens: int = HOECHSTENS,
-                 geduldig: bool = False):
+                 geduldig: bool = False, dauer: float | None = None):
         self.n = 0
         self.pause = pause
         self.hoechstens = hoechstens
         self.geduldig = geduldig  # auch bei großen Abständen alles holen
+        self.schluss = time.monotonic() + dauer if dauer else None
         self.sitzung = abruf.sitzung()
+        self.schulen: dict[str, str] = {}  # Host -> Webseite einer Schule, auf die etwas verlinkt
 
-    def hole(self, url: str, timeout: float = 25) -> abruf.Antwort:
-        if self.n >= self.hoechstens:
+    def hole(self, url: str, timeout: float = 25, **wie) -> abruf.Antwort:
+        """`wie`: `daten` und `kopf` für `abruf.hole`"""
+        if self.n >= self.hoechstens or (self.schluss and time.monotonic() > self.schluss):
             raise Ende
         if not self.geduldig and (abruf.regeln(url).abstand or 0) > 20 and self.n >= 4:
             raise Ende  # große Abstände: nur das Nötigste
         self.n += 1
         time.sleep(self.pause)
-        with abruf.hole(url, sitzung=self.sitzung, stream=True, timeout=timeout) as r:
+        with abruf.hole(url, sitzung=self.sitzung, stream=True, timeout=timeout, **wie) as r:
             inhalt = b""
             for block in r.iter_content(1 << 16):
                 inhalt += block
@@ -246,13 +264,13 @@ def _entpackt(r: abruf.Antwort) -> str:
     return roh.decode("utf-8", "replace")
 
 
-def sitemap_adressen(b: Besuch, webseite: str) -> tuple[list[str], int]:
-    """(Adressen mit „schulweg“, Zahl aller Adressen) aus den Sitemaps einer Webseite."""
+def sitemap_adressen(b: Besuch, webseite: str) -> tuple[list[str], list[str]]:
+    """(Adressen mit „schulweg“, alle Adressen) aus den Sitemaps einer Webseite."""
     _, robots = abruf.robots_txt(webseite)
     offen = re.findall(r"^\s*sitemap:\s*(\S+)", robots, re.I | re.M)
     offen = [urllib.parse.urljoin(webseite, u) for u in offen]
     offen = offen or [urllib.parse.urljoin(webseite, "/sitemap.xml")]
-    gesehen, treffer, alle = set(), [], 0
+    gesehen, alle = set(), []
     while offen and len(gesehen) < SITEMAPS:
         url = offen.pop(0)
         if url in gesehen:
@@ -269,52 +287,28 @@ def sitemap_adressen(b: Besuch, webseite: str) -> tuple[list[str], int]:
             offen += sorted(orte, key=lambda u: bool(re.search(
                 r"image|bild|news|termin|event|video|veranstalt|product", u, re.I)))
         else:
-            alle += len(orte)
-            treffer += [o for o in orte if SCHULWEG.search(urllib.parse.unquote(o))]
-    return list(dict.fromkeys(treffer)), alle
+            alle += orte
+    alle = list(dict.fromkeys(alle))
+    return [o for o in alle if SCHULWEG.search(urllib.parse.unquote(o))], alle
 
 
-def _dokument(r: abruf.Antwort):
-    art = r.headers.get("Content-Type", "html").lower()
-    if "html" not in art or not r.content.strip():
+def _thema(url: str, text: str, start: str) -> int | None:
+    """Wie aussichtsreich ist die Seite beim Stöbern? 0 am meisten, None gar nicht."""
+    beides = f"{urllib.parse.unquote(url.split('//', 1)[-1])} {text}"
+    if _pfad(url)[0] != _pfad(start)[0] or ANDERES.search(beides):
         return None
-    m = re.search(r"charset=[\"']?([\w-]+)", art + r.content[:3000].decode("latin-1").lower())
-    try:
-        parser = lxml.html.HTMLParser(encoding=m[1] if m else "utf-8")
-    except LookupError:  # erfundene Kodierung
-        parser = lxml.html.HTMLParser(encoding="utf-8")
-    doc = lxml.html.fromstring(r.content, parser=parser)
-    doc.make_links_absolute(r.url, resolve_base_href=True, handle_failures="ignore")
-    return doc
+    return next((i for i, m in enumerate(THEMEN) if m.search(beides)), None)
 
 
-def _text(el) -> str:
-    return " ".join(el.text_content().split())
-
-
-def _links(doc) -> list[tuple[str, str]]:
-    raus = []
-    for a in doc.iter("a", "area"):  # area: Flächen in einer Karte zum Anklicken
-        url = (a.get("href") or "").split("#")[0]
-        text = " ".join(f"{_text(a)} {a.get('title') or a.get('alt') or ''}".split())[:250]
-        url = _ohne_zaehler(url)
-        # ohne Register A bis Z, Teilen-Knöpfe und Vorlesedienste
-        if url.startswith("http") and not re.fullmatch(r"[A-Z]", text) and not TEILEN.search(url):
-            raus.append((text, url))
-    return raus
-
-
-def _ohne_zaehler(url: str) -> str:
-    """Manche Webseiten zählen Klicks auf ihre Suchergebnisse über eine Zwischenadresse, die für
-    Robots gesperrt ist. Das Ziel steht darin, dafür gelten die Regeln der Zielseite."""
-    if m := re.search(r"/output/vt_stats\.php\?query=([^&]+)", url):
-        roh = urllib.parse.unquote(m[1])
-        try:
-            ziel = json.loads(base64.b64decode(roh + "=" * (-len(roh) % 4)))["target"]
-        except (ValueError, KeyError, TypeError):
-            return url
-        return urllib.parse.urljoin(url, html.unescape(ziel))
-    return url
+def themenseiten(adressen: Iterable[str], start: str) -> list[tuple[int, int, str]]:
+    """Seiten über Schule und Verkehr aus einer Sitemap, die oberen Ebenen zuerst, für
+    `stoebere`."""
+    je: dict[int, list[str]] = {}
+    for url in adressen:
+        if not DATEI.search(url) and (i := _thema(url, "", start)) is not None:
+            je.setdefault(i, []).append(url)
+    return [(i, 2, u) for i, urls in je.items()
+            for u in sorted(urls, key=lambda u: (u.rstrip("/").count("/"), len(u)))[:JE_THEMA]]
 
 
 def _zeile(doc) -> dict[str, str]:
@@ -331,38 +325,6 @@ def _zeile(doc) -> dict[str, str]:
     return raus
 
 
-TEILEN = re.compile(r"//(?:www\.)?(?:facebook|twitter|x|linkedin|xing|pinterest|t|telegram|reddit|"
-                    r"addtoany)\.\w+/|//(?:api|wa|web)\.?(?:whatsapp)?\.\w+/|readspeaker|translate|"
-                    r"plus\.google|google\.\w+/bookmarks|/share/|[?&]referrer=", re.I)
-
-
-def _pfad(url: str) -> tuple[str, str]:
-    t = urllib.parse.urlsplit(url)
-    return t.netloc.lower().removeprefix("www."), t.path.rstrip("/")
-
-
-def suchadresse(doc, seite: str, begriff: str) -> str | None:
-    """Adresse der Suche einer Webseite, wenn sie ein GET-Formular mit einem Textfeld hat."""
-    for form in doc.iter("form"):
-        if (form.get("method") or "get").lower() != "get":
-            continue
-        felder = [i for i in form.iter("input") if i.get("name")]
-        texte = [i for i in felder if (i.get("type") or "text").lower() in ("text", "search")]
-        merkmal = " ".join(form.get(x) or "" for x in ("action", "id", "class", "role", "name"))
-        feld = next((i for i in texte if SUCHFELD.match(i.get("name"))), None)
-        if feld is None and len(texte) == 1 and re.search(r"such|search", merkmal, re.I):
-            feld = texte[0]
-        if feld is None:
-            continue
-        werte = {i.get("name"): i.get("value") or "" for i in felder
-                 if (i.get("type") or "").lower() == "hidden"}
-        werte[feld.get("name")] = begriff
-        ziel = urllib.parse.urljoin(seite, form.get("action") or "").split("#")[0]
-        trenner = "&" if "?" in ziel else "?"
-        return ziel + trenner + urllib.parse.urlencode(werte)
-    return None
-
-
 def _mit_schulweg(doc, seite: str) -> dict[str, str]:
     """Links einer Seite, die „Schulweg“ nennen – ohne die auf sie selbst (Schriftgröße, Kontrast,
     Blättern)."""
@@ -370,20 +332,41 @@ def _mit_schulweg(doc, seite: str) -> dict[str, str]:
             and SCHULWEG.search(f"{urllib.parse.unquote(u)} {t}")}
 
 
-def stoebere(b: Besuch, doc, start: str, seiten: int, merke) -> None:
-    """Ab der Startseite zwei Ebenen tief durch die Seiten über Schule und Verkehr, bis ein Link
-    einen Schulwegplan nennt. Was dabei auftaucht, geht an `merke(links, seite)`."""
-    def rang(text: str, url: str) -> int | None:
-        beides = f"{urllib.parse.unquote(url.split('//', 1)[-1])} {text}"
-        if _pfad(url)[0] != _pfad(start)[0] or ANDERES.search(beides):
-            return None
-        return next((i for i, m in enumerate(THEMEN) if m.search(beides)), None)
+def merke_schulen(b: Besuch, doc) -> None:
+    """Eigene Webseiten der Schulen, auf die eine Seite verlinkt."""
+    for _, url in _links(doc):
+        host = _pfad(url)[0]
+        if SCHULHOST.search(host) and not KEINE_SCHULE.search(host):
+            b.schulen.setdefault(host, url)
 
+
+def aus_der_suche(treffer: list[suchfeld.Treffer], start: str,
+                  ) -> tuple[dict[str, str], dict[str, str], list[str]]:
+    """Adresse -> Linktext der Treffer, die selbst einen Schulweg nennen, dasselbe für die, bei
+    denen nur der Auszug vom Plan spricht, und bis zu drei andere zum Nachsehen."""
+    nennt, vage, andere = {}, {}, []
+    for t in treffer:
+        if re.search(r"such|search", t.url.split("?")[0], re.I) or _pfad(t.url) == _pfad(start):
+            continue
+        if SCHULWEG.search(f"{urllib.parse.unquote(t.url)} {t.titel}"):
+            nennt[t.url] = t.titel
+        elif m := PLAN.search(text := ECHO.sub(" ", t.text)):
+            vage[t.url] = f"{t.titel} | {auszug(text, m)}"
+        elif not DATEI.search(t.url):
+            andere.append(t.url)
+    return nennt, vage, andere[:3]
+
+
+def stoebere(b: Besuch, doc, start: str, seiten: int, merke,
+             zuerst: Iterable[tuple[int, int, str]] = ()) -> None:
+    """Durch die Seiten über Schule und Verkehr, bis ein Link einen Schulwegplan nennt: die in
+    `zuerst` (Rang, Ebene, Adresse) und ab der Startseite zwei Ebenen tief. Was dabei auftaucht,
+    geht an `merke(links, seite)`."""
     def neue(doc, ebene: int) -> list[tuple[int, int, str]]:
-        return [(r, ebene, u) for t, u in _links(doc) if (r := rang(t, u)) is not None]
+        return [(r, ebene, u) for t, u in _links(doc) if (r := _thema(u, t, start)) is not None]
 
     gesehen, treffer = {_pfad(start)}, {}
-    offen = neue(doc, 1)
+    offen = [*zuerst, *neue(doc, 1)]
     while offen and len(gesehen) <= seiten and not any(_rang(u, t) == 0
                                                        for u, t in treffer.items()):
         offen.sort()
@@ -398,6 +381,7 @@ def stoebere(b: Besuch, doc, start: str, seiten: int, merke) -> None:
             continue
         if unten is None:
             continue
+        merke_schulen(b, unten)
         treffer |= (links := _mit_schulweg(unten, r.url))
         merke(links, r.url)
         if ebene < 2:
@@ -432,7 +416,7 @@ def brauchbar(s: Seite) -> bool:
     s.links = [x for x in s.links if not TEILEN.search(x["url"])
                and not _mustertext(x["url"], x["text"])]
     vom_schulweg = [x for x in s.links if _nennt_schulweg(x["url"], x["text"])]
-    if TEILEN.search(s.url):
+    if TEILEN.search(s.url) or ALLGEMEIN.search(s.url):
         return False
     if _nennt_schulweg(s.url) and not _mustertext(s.url, f"{s.titel} {' '.join(s.text)}"):
         return True
@@ -549,9 +533,10 @@ def durchsuche(z: Ziel, pause: float = ABSTAND, gruendlich: bool = False) -> Fun
     if not z.webseite:
         f.ergebnis = "ohne_webseite"
         return f
-    b = Besuch(pause, HOECHSTENS * (2 if gruendlich else 1), gruendlich)
+    b = Besuch(pause, HOECHSTENS * (2 if gruendlich else 1), gruendlich, HOECHSTDAUER)
     kandidaten: dict[str, str] = {}  # Adresse -> Linktext
     wo: dict[str, str] = {}  # Adresse -> Seite, auf der sie steht
+    vage: dict[str, str] = {}  # wie kandidaten, aber nur der Auszug in der Suche nennt den Plan
 
     def merke(links: dict[str, str], seite: str) -> None:
         kandidaten.update(links)
@@ -573,19 +558,19 @@ def durchsuche(z: Ziel, pause: float = ABSTAND, gruendlich: bool = False) -> Fun
             doc = _dokument(r)
             f.weg = f.weg or "startseite"
             if doc is not None:
+                merke_schulen(b, doc)
                 merke(_mit_schulweg(doc, r.url), r.url)
-                if suche := suchadresse(doc, r.url, SUCHWORT):
-                    try:
-                        treffer = _dokument(b.hole(suche))
-                    except (abruf.Gesperrt, abruf.Netzfehler):
-                        treffer = None
-                    if treffer is not None:
-                        f.weg = "suche" if f.weg == "startseite" else f"{f.weg}+suche"
-                        kandidaten |= {u: t for u, t in _mit_schulweg(treffer, suche).items()
-                                       if not re.search(r"such|search", u.split("?")[0], re.I)}
+                zuerst = themenseiten(alle, r.url)
+                antwort = suchfeld.frage(b.hole, doc, r.content.decode("utf-8", "replace"), r.url,
+                                         SUCHWORT)
+                if antwort is not None:
+                    f.weg = "suche" if f.weg == "startseite" else f"{f.weg}+suche"
+                    gefunden, vage, andere = aus_der_suche(antwort, r.url)
+                    kandidaten |= gefunden
+                    zuerst += [(-1, 2, u) for u in andere]
                 if not any(_rang(u, t) == 0 for u, t in kandidaten.items()):
                     f.weg += "+stöbern"
-                    stoebere(b, doc, r.url, STOEBERN * (3 if gruendlich else 1), merke)
+                    stoebere(b, doc, r.url, STOEBERN * (3 if gruendlich else 1), merke, zuerst)
     except Ende:
         f.notiz = "abgebrochen: zu viele Abrufe"
     except abruf.Gesperrt as e:
@@ -595,6 +580,8 @@ def durchsuche(z: Ziel, pause: float = ABSTAND, gruendlich: bool = False) -> Fun
         if not f.weg:
             f.ergebnis = "nicht_erreichbar"
             return f
+    vage = {u: t for u, t in vage.items() if u not in kandidaten}
+    kandidaten |= vage
     f.adressen = sorted(kandidaten, key=lambda u: (_rang(u, kandidaten[u]), len(u)))[:60]
     dateien = [u for u in f.adressen if DATEI.search(u)]
     if dateien:  # PDFs nennt die Sitemap oder die Suche direkt
@@ -609,10 +596,11 @@ def durchsuche(z: Ziel, pause: float = ABSTAND, gruendlich: bool = False) -> Fun
         except (abruf.Gesperrt, abruf.Netzfehler, OSError, ValueError,
                 lxml.etree.LxmlError) as e:
             f.seiten.append(Seite(url, fehler=f"{type(e).__name__}: {e}"[:200]))
-        if SCHULWEG.search(kandidaten[url]) and not _nennt_schulweg(f.seiten[-1].url,
-                                                                    f.seiten[-1].titel):
+        if (url not in vage and SCHULWEG.search(kandidaten[url])
+                and not _nennt_schulweg(f.seiten[-1].url, f.seiten[-1].titel)):
             # Ein Geoportal etwa sagt nicht selbst, dass es um Schulwege geht, nur der Link dorthin
             f.seiten[-1].links.insert(0, {"text": kandidaten[url], "url": url})
+    f.schulen = sorted(b.schulen.values())
     f.seiten = [s for s in f.seiten if brauchbar(s)]
     if f.seiten:
         f.ergebnis = "treffer"
@@ -694,7 +682,14 @@ def je_webseite(ziele: Iterable[Ziel], schon: Iterable[Ziel]) -> tuple[list[Ziel
     return dran, mit
 
 
-def durchsuche_alle(ziele: list[Ziel], gleichzeitig: int = 40, melde=print,
+def im_kreis(protokoll: dict[str, dict]) -> set[str]:
+    """Kommunen, die laut Protokoll bei einer anderen mitgesucht sind, die selbst auf eine andere
+    verweist: Diese Webseite hat in Wahrheit niemand durchsucht."""
+    return {ags for ags, z in protokoll.items() if z["ergebnis"] == "mitgesucht"
+            and protokoll.get(z["notiz"].rpartition(" ")[2], z)["ergebnis"] == "mitgesucht"}
+
+
+def durchsuche_alle(ziele: list[Ziel], gleichzeitig: int = 80, melde=print,
                     wie=durchsuche) -> list[Fund]:
     """Viele Webseiten zugleich, jede für sich langsam."""
     abruf.auch_fuer(abruf.KENNUNGEN_CLAUDE)
@@ -798,18 +793,31 @@ def _oeffentlich(fund: dict) -> dict:
     seiten = [{"url": s["url"], "titel": s["titel"],
                "links": [{"text": x["text"], "url": x["url"]} for x in s["links"]]}
               for s in ohne_namen(fund["seiten"])]
-    return {k: v for k, v in fund.items() if k not in ("adressen", "notiz")} | {"seiten": seiten}
+    return {k: v for k, v in fund.items() if k not in ("adressen", "notiz", "ort")
+            } | {"seiten": seiten}
 
 
 def funde_oeffentlich(quelle: Path, ziel: Path) -> int:
     """Funde und Protokolle unter `quelle` (suche/) so nach `ziel` schreiben, wie sie veröffentlicht
-    werden. Liefert die Zahl der Dateien."""
-    dateien = [d for d in sorted(quelle.rglob("*")) if d.is_file()]
+    werden. Liefert die Zahl der Dateien.
+
+    Was in `schulen/` kein Land hat, ist noch keiner Schule zugeordnet. Darunter sind auch Parteien
+    und Zeitungen, das bleibt intern."""
+    ohne_land = quelle / "schulen" / ".json"
+    dateien = [d for d in sorted(quelle.rglob("*")) if d.is_file() and d != ohne_land]
     for datei in dateien:
         neu = ziel / datei.relative_to(quelle)
         neu.parent.mkdir(parents=True, exist_ok=True)
         if datei == quelle / "protokoll.csv":
             _schreibe_protokoll(neu, lies_protokoll(Pfade(pipeline=quelle.parent)))
+            continue
+        if datei == quelle / "schulen" / "protokoll.csv":
+            with datei.open(encoding="utf-8", newline="") as ein, \
+                    neu.open("w", encoding="utf-8", newline="") as aus:
+                zeilen = csv.DictReader(ein, delimiter=";")
+                w = csv.DictWriter(aus, zeilen.fieldnames, delimiter=";", lineterminator="\n")
+                w.writeheader()
+                w.writerows(z for z in zeilen if z["land"])
             continue
         if datei.suffix != ".json":
             neu.write_bytes(datei.read_bytes())
@@ -860,7 +868,8 @@ def schreibe_funde(pfade: Pfade, funde: list[Fund]) -> None:
             "notiz": _kurz(f.notiz)}
         datei = ordner / f"{f.ags}.json"
         if f.ergebnis == "treffer":
-            datei.write_text(_json(asdict(f)), "utf-8")
+            datei.write_text(_json({k: v for k, v in asdict(f).items() if k != "schulen"}),
+                             "utf-8")
         else:
             datei.unlink(missing_ok=True)
     amtlich = {z.ags for z in lies_liste(pfade)}
@@ -884,6 +893,28 @@ def schreibe_funde(pfade: Pfade, funde: list[Fund]) -> None:
             datei.unlink()
     _schreibe_protokoll(pfade.suche / "protokoll.csv",
                         {ags: z for ags, z in protokoll.items() if ags in amtlich})
+    _schreibe_schulwebseiten(pfade, funde)
+
+
+def lies_schulwebseiten(pfade: Pfade) -> dict[str, tuple[str, str]]:
+    """Host -> (Webseite einer Schule, Schlüssel der Kommune, die auf sie verlinkt)."""
+    pfad = pfade.suche / "schulwebseiten.csv"
+    if not pfad.is_file():
+        return {}
+    with pfad.open(encoding="utf-8", newline="") as f:
+        return {_pfad(z["webseite"])[0]: (z["webseite"], z["ags"])
+                for z in csv.DictReader(f, delimiter=";")}
+
+
+def _schreibe_schulwebseiten(pfade: Pfade, funde: list[Fund]) -> None:
+    alle = lies_schulwebseiten(pfade)
+    for f in funde:
+        for url in _ohne_personen(f.schulen):
+            alle.setdefault(_pfad(url)[0], (url, f.ags))
+    with (pfade.suche / "schulwebseiten.csv").open("w", encoding="utf-8", newline="") as aus:
+        w = csv.writer(aus, delimiter=";", lineterminator="\n")
+        w.writerow(("ags", "webseite"))
+        w.writerows(sorted((ags, url) for url, ags in alle.values()))
 
 
 def _schreibe_protokoll(pfad: Path, protokoll: dict[str, dict]) -> None:

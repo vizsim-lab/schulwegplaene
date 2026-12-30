@@ -1,4 +1,11 @@
-# Ausnahmen von robots.txt für die Abrufe der Pipeline (schulwegplaene.abruf) – bisher keine.
+# Ausnahmen von robots.txt für die Abrufe der Pipeline (schulwegplaene.abruf).
 # Eine neue Ausnahme beschließt die Projektleitung. Format wie in vizsim-lab/zaehlkarte: urls,
 # quellen, grund, seit, anfrage.
-[]
+- urls: ["https://data.commoncrawl.org/"]
+  quellen: [spuren]
+  grund: >
+    Die Sperre gilt laut Kommentar in der robots.txt nur Suchrobotern, die Daten über HTTPS
+    herunterzuladen ist ausdrücklich erwünscht. Gelesen wird nur der Teil mit deutschen Adressen.
+  seit: 2026-12-30
+  anfrage:
+    verzicht: steht schon in der robots.txt

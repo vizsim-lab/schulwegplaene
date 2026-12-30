@@ -1,17 +1,5 @@
 # Schulwegpläne in Rheinland-Pfalz – je Kommune oder Kreis ein Eintrag (Felder: ../README.md).
 
-- code: mainz
-  ags: "07315000"
-  name: Mainz
-  lage: [8.2736, 49.9994]
-  zugang: karte
-  recherche: 2026-12-29
-  robots: erlaubt
-  liste: https://www.mainz.de/angebote-entdecken/mobilitaet-und-verkehr/schulwegesischerheit
-  hinweis: >-
-    Im Geoinformationssystem der Stadt, dort je Grundschule auch ein PDF. Die Stadt überarbeitet
-    gerade alle Pläne mit Schulen, Eltern und Polizei.
-
 - code: koblenz
   ags: "07111000"
   name: Koblenz
@@ -136,3 +124,33 @@
   liste: https://www.speyer.de/de/bildung/schulen/grundschulen/
   hinweis: >-
     Ein Plan je Schule, Woogbach- und Burgfeldschule haben einen gemeinsamen.
+
+- code: zell
+  ags: "07135092"
+  name: Zell
+  lage: [7.1836, 50.0264]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: unkel
+  ags: "07138073"
+  name: Unkel
+  lage: [7.2150, 50.6008]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lahr
+  ags: "07140502"
+  name: Lahr
+  lage: [7.3664, 50.1261]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

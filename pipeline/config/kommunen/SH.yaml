@@ -82,7 +82,7 @@
   name: Büdelsdorf
   lage: [9.6833, 54.3167]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.buedelsdorf.de/Bildung-Familie-Soziales/Schulen/Schulwegeplan-Astrid-Lindgren-Schule/
@@ -119,7 +119,7 @@
   name: Oststeinbek
   lage: [10.1664, 53.5442]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.oststeinbek.de/leben-erleben/kinderbetreuung-bildung/grundschule/der-schulweg
@@ -394,3 +394,93 @@
   liste: https://www.bordesholm.de/leben-erleben/schule-und-schulverband/schuelerbefoerderung-1
   hinweis: >-
     Ein Plan für alle Schulen, laut Webseite von 2013.
+
+- code: timmaspe
+  ags: "01058163"
+  name: Timmaspe
+  lage: [9.8911, 54.1407]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heist
+  ags: "01056024"
+  name: Heist
+  lage: [9.6500, 53.6500]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schwentinental
+  ags: "01057091"
+  name: Schwentinental
+  lage: [10.2258, 54.2870]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: gross_wittensee
+  ags: "01058066"
+  name: Groß Wittensee
+  lage: [9.7717, 54.4064]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: glueckstadt
+  ags: "01061029"
+  name: Glückstadt
+  lage: [9.4219, 53.7917]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ahrensburg
+  ags: "01062001"
+  name: Ahrensburg
+  lage: [10.2411, 53.6747]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: tangstedt
+  ags: "01062076"
+  name: Tangstedt
+  lage: [10.0867, 53.7353]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_schwartau
+  ags: "01055004"
+  name: Bad Schwartau
+  lage: [10.6975, 53.9194]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: barmstedt
+  ags: "01056002"
+  name: Barmstedt
+  lage: [9.7667, 53.7833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

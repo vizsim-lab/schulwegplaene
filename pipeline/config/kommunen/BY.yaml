@@ -157,7 +157,7 @@
   name: Regensburg
   lage: [12.0833, 49.0167]
   zugang: plaene_online
-  umfang: 10
+  umfang: 11
   mindestens: true
   recherche: 2026-12-29
   robots: erlaubt
@@ -399,7 +399,7 @@
   name: Ismaning
   lage: [11.6725, 48.2264]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   pflege: einmal jährlich
   recherche: 2026-12-29
   robots: erlaubt
@@ -413,7 +413,7 @@
   name: Unterföhring
   lage: [11.6528, 48.1917]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.unterfoehring.de/aktuelles/schulwegplan-2026-2027.html
@@ -660,3 +660,175 @@
   robots: erlaubt
   hinweis: >-
     Ein Plan für die ganze Stadt, als Word-Datei.
+
+- code: neufahrn_bei_freising
+  ags: "09178145"
+  name: Neufahrn bei Freising
+  lage: [11.6632, 48.3159]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: obing
+  ags: "09189133"
+  name: Obing
+  lage: [12.4167, 48.0000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: augsburg
+  ags: "09761000"
+  name: Augsburg
+  lage: [10.8978, 48.3689]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dillingen_an_der_donau
+  ags: "09773125"
+  name: Dillingen an der Donau
+  lage: [10.4939, 48.5769]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eichenau
+  ags: "09179118"
+  name: Eichenau
+  lage: [11.3167, 48.1667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: woerthsee
+  ags: "09188145"
+  name: Wörthsee
+  lage: [11.2000, 48.0833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: baiersdorf
+  ags: "09572115"
+  name: Baiersdorf
+  lage: [11.0328, 49.6564]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ochsenfurt
+  ags: "09679170"
+  name: Ochsenfurt
+  lage: [10.0498, 49.6711]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: rimpar
+  ags: "09679180"
+  name: Rimpar
+  lage: [9.9500, 49.8500]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: memmingen
+  ags: "09764000"
+  name: Memmingen
+  lage: [10.1811, 47.9878]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: neuried_muenchen
+  ags: "09184132"
+  name: Neuried (Landkreis München)
+  lage: [11.4658, 48.0933]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://www.neuried.de/schulwegplan/
+  hinweis: >-
+    Einzelne Datei auf der Webseite der Gemeinde.
+
+- code: sauerlach
+  ags: "09184141"
+  name: Sauerlach
+  lage: [11.6500, 47.9667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://www.sauerlach.de/leben-in-sauerlach/kinderbetreuung-und-bildung/schulwegplan
+  hinweis: >-
+    Einzelne Datei auf der Webseite der Gemeinde.
+
+- code: pullach
+  ags: "09184139"
+  name: Pullach im Isartal
+  lage: [11.5167, 48.0500]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Datei auf der Webseite der Gemeinde.
+
+- code: rueckersdorf
+  ags: "09574154"
+  name: Rückersdorf
+  lage: [11.2500, 49.5000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Datei auf der Webseite der Gemeinde.
+
+- code: bellenberg
+  ags: "09775115"
+  name: Bellenberg
+  lage: [10.0936, 48.2550]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ottobrunn
+  ags: "09184136"
+  name: Ottobrunn
+  lage: [11.6667, 48.0667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kempten
+  ags: "09763000"
+  name: Kempten (Allgäu)
+  lage: [10.3167, 47.7333]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

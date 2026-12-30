@@ -1,41 +1,40 @@
 # Quellen
 
-Stand 29.12.2026. Die maßgebliche Liste ist [`pipeline/config/`](../pipeline/config), hier steht das
+Stand 30.12.2026. Die maßgebliche Liste ist [`pipeline/config/`](../pipeline/config), hier steht das
 Warum. Was gerade fehlt, sagt `uv run schulwegplaene offen`.
 
 ## Wie weit die Sammlung ist
 
-2.977 Pläne aus 838 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
+3.644 Pläne aus 1.053 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
 
 - **Kommunen:** alle 10.747 Gemeinden, 294 Landkreise und die 843 Gemeindeverbände mit eigener Webseite.
-  2.778 Gemeinden haben keine eigene, sondern stehen bei ihrem Verband, bei 28 ist keine bekannt. 647
-  Webseiten ließen sich nicht lesen: 405 antworteten nicht, 149 sperren Claude, 93 sperren alle Robots.
-- **Schulen:** 20.935 eigene Webseiten, die Adressen nennt der
-  [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). 2.769 antworteten nicht, 404 sperren
-  Robots.
+  2.800 Gemeinden haben keine eigene, sondern stehen bei ihrem Verband, bei 25 ist keine bekannt. 674
+  Webseiten ließen sich nicht lesen: 417 antworteten nicht, 155 sperren Claude, 102 sperren alle Robots.
+- **Schulen:** 27.607 eigene Webseiten, die Adressen nennen der Schulabgleich, JedeSchule und die Kommunen.
+  4.478 antworteten nicht, 461 sperren Robots.
 
 | Land | in der Karte | Pläne | Kommunen durchsucht | nicht lesbar | Schulen durchsucht | nicht lesbar |
 |---|---|---|---|---|---|---|
-| Baden-Württemberg | 446 | 1.433 | 1.150 | 25 | 2.707 | 342 |
-| Nordrhein-Westfalen | 101 | 390 | 427 | 87 | 4.938 | 640 |
-| Hessen | 116 | 327 | 442 | 31 | 1.737 | 573 |
-| Bayern | 53 | 228 | 2.398 | 197 | 2.083 | 312 |
-| Niedersachsen | 36 | 220 | 1.088 | 42 | 2.584 | 281 |
-| Sachsen | 14 | 129 | 479 | 42 | 1.298 | 125 |
-| Schleswig-Holstein | 36 | 83 | 1.198 | 24 | 712 | 72 |
-| Berlin | 1 | 81 | 1 | 0 | 919 | 121 |
-| Rheinland-Pfalz | 11 | 37 | 2.453 | 110 | 1.039 | 141 |
-| Brandenburg | 12 | 28 | 477 | 12 | 686 | 83 |
-| Mecklenburg-Vorpommern | 4 | 11 | 806 | 13 | 496 | 54 |
-| Saarland | 1 | 4 | 58 | 7 | 260 | 26 |
-| Hamburg | 1 | 2 | 1 | 1 | 449 | 27 |
-| Thüringen | 3 | 2 | 657 | 25 | 594 | 233 |
-| Bremen | 1 | 1 | 2 | 1 | 195 | 107 |
-| Sachsen-Anhalt | 2 | 1 | 247 | 30 | 238 | 36 |
+| Baden-Württemberg | 559 | 1.820 | 1.150 | 28 | 3.644 | 501 |
+| Hessen | 167 | 476 | 442 | 31 | 2.181 | 1.018 |
+| Nordrhein-Westfalen | 114 | 431 | 427 | 87 | 5.559 | 757 |
+| Bayern | 70 | 270 | 2.398 | 208 | 4.337 | 988 |
+| Niedersachsen | 42 | 230 | 1.088 | 43 | 3.132 | 403 |
+| Sachsen | 15 | 132 | 479 | 42 | 1.552 | 133 |
+| Schleswig-Holstein | 45 | 96 | 1.198 | 28 | 905 | 134 |
+| Berlin | 1 | 86 | 1 | 0 | 941 | 96 |
+| Rheinland-Pfalz | 13 | 44 | 2.453 | 106 | 1.368 | 200 |
+| Brandenburg | 12 | 29 | 477 | 11 | 737 | 117 |
+| Mecklenburg-Vorpommern | 4 | 13 | 806 | 20 | 571 | 45 |
+| Hamburg | 1 | 4 | 1 | 1 | 476 | 28 |
+| Saarland | 1 | 4 | 58 | 7 | 331 | 57 |
+| Sachsen-Anhalt | 4 | 4 | 247 | 35 | 940 | 80 |
+| Thüringen | 4 | 3 | 657 | 26 | 731 | 285 |
+| Bremen | 1 | 2 | 2 | 1 | 202 | 97 |
 
 Dass Baden-Württemberg vorn liegt, passt zur Rechtslage: Dort sind Schulwegpläne Pflicht. Am deutlichsten
-ist das bei Gemeinden unter 5.000 Einwohnern: In Baden-Württemberg haben wir bei 130 von 565 einen Plan
-gefunden, im übrigen Deutschland bei 29 von 7.247.
+ist das bei Gemeinden unter 5.000 Einwohnern: In Baden-Württemberg haben wir bei 187 von 565 einen Plan
+gefunden, im übrigen Deutschland bei 46 von 7.247.
 
 ## Warum es keine fertige Liste gibt
 
@@ -75,9 +74,9 @@ Schulwegempfehlung (Waldshut-Tiengen), „Schulwegsicherung“ (Kaarst), Schulwe
   steht dort „© Mai 2026“, die Seite sagt nichts. „Datum nachsehen“ öffnet deshalb jeden Plan ohne Datum
   einmal. Findet sich auch dort nichts, gilt das Datum der Datei.
 - **Tote Links:** Schulen verlinken Pläne, die es nicht mehr gibt. In Kiel liefert die Stadt für die alten
-  Adressen nur noch ihre Startseite aus. „Links prüfen“ öffnet jeden Link der Karte einmal. Ende 2026 waren
-  von 3.051 sieben tot und einer umgeleitet, sie sind ersetzt oder herausgenommen; 446 ließen sich nicht
-  prüfen, meist wegen robots.txt.
+  Adressen nur noch ihre Startseite aus. „Links prüfen“ öffnet jeden Link der Karte einmal. Am 30. Dezember
+  2026 waren von 3.929 vierzehn tot, sie sind ersetzt oder herausgenommen; 619 ließen sich nicht prüfen,
+  meist wegen robots.txt.
 - **Neu hochgeladen heißt nicht neu:** Die Dateien des Kreises Lippe sind 2024 hochgeladen, erzeugt wurden
   sie 2010. In Baden-Baden liegen zwischen beidem elf bis zwölf Jahre.
 - **Pläne hängen an einzelnen Büros:** In Berlin machte die CÖGA mbH seit 1998 Pläne für mehrere Bezirke, 2022
@@ -101,32 +100,50 @@ Schulwegempfehlung (Waldshut-Tiengen), „Schulwegsicherung“ (Kaarst), Schulwe
 
 ## Suche
 
-Zwei Workflows gehen Webseiten durch, nur was robots.txt erlaubt und mit Pausen: „Kommunen durchsuchen“
-(robots.txt, Sitemap, sonst Startseite und Suchformular, höchstens 30 Abrufe je Kommune) und
-„Schulseiten durchsuchen“ (Startseite, Suche der Webseite, Sitemap, höchstens neun Abrufe je Schule).
+Drei Wege führen zu den Plänen, immer nur zu dem, was robots.txt erlaubt, und mit Pausen:
+
+- **„Kommunen durchsuchen“** öffnet die Webseite jeder Kommune: robots.txt, Sitemap, Startseite, dann die
+  Suche der Webseite selbst, höchstens 30 Abrufe.
+- **„Schulseiten durchsuchen“** tut dasselbe bei den Schulen, höchstens neun Abrufe je Schule. Die Adressen
+  stammen aus dem [Schulabgleich](https://schulabgleich.osm-verkehrswende.org), von
+  [JedeSchule](https://jedeschule.codefor.de) und aus Links der Kommunen. Übernommen werden davon nur die
+  Pläne, die wir auf den Webseiten selbst gesehen haben.
+- **„Spuren suchen“** fragt nicht die Webseiten, sondern das Verzeichnis von
+  [Common Crawl](https://commoncrawl.org), einem gemeinnützigen Archiv des Webs: In welchen deutschen Adressen
+  kommt „Schulweg“ vor? Die Webseiten von Schulen, die so auffallen, liest „Schulseiten durchsuchen“ danach
+  gezielt. Common Crawl sperrt sein Datenverzeichnis für Suchmaschinen, lädt zum Herunterladen aber
+  ausdrücklich ein. Die Ausnahme steht in [`robots.yaml`](../pipeline/config/robots.yaml).
+
 Gesucht wird „Schulweg“ in Adressen, Links und Titeln. Für die Kommunen hält
 [`protokoll.csv`](../pipeline/suche/protokoll.csv) fest, was dabei herauskam, auch wo nichts gefunden wurde.
 Die Funde selbst liegen auf den Branches `daten/suche` und `daten/schulen`.
 
+Was der dritte Weg über die beiden anderen sagt: Bei den Kommunen kannten wir rund neun von zehn Webseiten mit
+Plan schon. Bei den Schulen fehlte viel, denn viele nennen ihren Plan nur auf einer Unterseite, zu der weder
+Startseite noch Suche führen.
+
 Was beim ersten Mal nicht antwortete, bekam einen zweiten Versuch. Kommunen ab 5.000 Einwohnern ohne Treffer
-liefen ein zweites Mal mit doppelt so vielen Abrufen. Bei denen ab 10.000 lohnte sich das: Oberhausen, Marburg
-und Rudersberg kamen erst dabei heraus. Bei den kleineren brachte es nur noch Iffezheim.
+liefen ein zweites Mal mit doppelt so vielen Abrufen, Ende Dezember 2026 noch einmal mit der verbesserten Suche
+die in Baden-Württemberg, Bayern und Hessen (ab 1.000 Einwohnern) und in Nordrhein-Westfalen, Niedersachsen,
+Schleswig-Holstein, Rheinland-Pfalz und Sachsen (ab 2.000). Das brachte nur noch wenige neue, bei den
+Webseiten der Gemeindeverbände gar keine.
 
 Viele kleine Gemeinden haben keine eigene Webseite, sondern eine Unterseite bei ihrem Verband. Jede Webseite
 kommt nur einmal dran, im Protokoll steht bei den anderen `mitgesucht`. Nicht als Treffer zählen die
 Behördenwegweiser der Länder, die überall denselben Text über Schulwegpläne zeigen, und Ergebnisseiten, die
 nur das Suchwort wiederholen.
 
-Was die Läufe nicht sehen: Seiten, die ihren Inhalt erst mit JavaScript laden, Suchen, die nur per POST
-gehen, Pläne, die nur als Bild in einer Seite stehen, und solche, die anders heißen. Königsbrunn nennt seinen
-„Schulweg sicher“.
+Was die Läufe nicht sehen: Seiten, die ihren Inhalt erst mit JavaScript laden, Pläne, die nur als Bild in
+einer Seite stehen, und solche, die anders heißen. Königsbrunn nennt seinen „Schulweg sicher“.
 
 Als Nächstes lohnen sich:
 
 - die Kommunen, die sich nicht lesen ließen (`ergebnis` im Protokoll), von Hand, zuerst die großen: Hagen,
-  Bremerhaven, Recklinghausen, Delmenhorst, Gladbeck, Bocholt, Schwäbisch Gmünd
+  Bremerhaven, Recklinghausen, Delmenhorst, Gladbeck, Bocholt. Bei Schwäbisch Gmünd, Brühl (Rheinland),
+  Königswinter, Rödermark und Neunkirchen (Saar) zeigt Common Crawl Adressen mit Plänen.
+- Schulen, deren Webseite nicht antwortete
 - der Ordner des Hochtaunuskreises mit den Plänen seiner Schulen, den Robots nicht öffnen dürfen
-- die Großstädte ohne Fund: Köln, Duisburg, Münster und Augsburg hat auch eine Websuche nicht ergeben
+- die Großstädte ohne Fund bei der Stadt: Köln, Duisburg, Münster und Augsburg
 - Kommunen, deren Liste gefunden, aber noch nicht einzeln erfasst ist (`uv run schulwegplaene offen`)
 
 ## Lage

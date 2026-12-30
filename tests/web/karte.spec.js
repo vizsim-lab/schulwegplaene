@@ -19,7 +19,7 @@ test("Start mit den echten Kartendaten: ohne Fehler, Deutschland im freien Teil 
   });
   expect(stand.kommunen).toBeGreaterThan(50);
   expect(stand.frei).toBe(true);
-  await expect(page.locator("#fc-kommunen")).toHaveText(String(stand.kommunen));
+  await expect(page.locator("#fc-kommunen")).toHaveText(stand.kommunen.toLocaleString("de-DE"));
   expect(Number((await page.locator("#fc-plaene").textContent()).replace(".", ""))).toBe(stand.plaene);
   expect(fehler).toEqual([]);
 });

@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;;;2025;schuljahr;Schulwegplan_2025_2026_Hochformat2.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;;;2025;schuljahr;Schulwegplan_2025_2026_Hochformat2.pdf;
+Schönbuch-Gymnasium;;;2023;schuljahr;https://www.schoenbuch-gymnasium.de/sgh-wAssets/docs/Anmeldung-Formulare/Schulwegplan-23-24.pdf;way/11263584

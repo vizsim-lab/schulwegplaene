@@ -1,27 +1,28 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-August-Ganther-Schule;Rad;;;;SWP_Oberkirch_AGS_Rad.pdf
-Hans-Furler-Gymnasium;Rad;;;;SWP_Oberkirch_HFG_Rad.pdf
-Johann-Wölfflin-Schule;Rad;;;;SWP_Oberkirch_JWS_Rad.pdf
-August-Ganther-Schule;zu Fuß;;;;SWP_Oberkirch_AGS_Fuss.pdf
-Hans-Furler-Gymnasium;zu Fuß;;;;SWP_Oberkirch_HFG_Fuss.pdf
-Johann-Wölfflin-Schule;zu Fuß;;;;SWP_Oberkirch_JWS_Fuss.pdf
-Johann-Wölfflin-Schule;Haslach, Rad;;2025-04-03;datei;SWP_Oberkirch_Haslach_Rad.pdf
-Johann-Wölfflin-Schule;Ödsbach, Rad;;;;SWP_Oberkirch_Odsbach_Rad.pdf
-Johann-Wölfflin-Schule;Haslach, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Haslach_Fuss.pdf
-Johann-Wölfflin-Schule;Ödsbach, zu Fuß;;;;SWP_Oberkirch_Odsbach_Fuss.pdf
-Krongutschule;Bottenau, Rad;;;;SWP_Oberkirch_Bottenau_Rad.pdf
-Krongutschule;Bottenau, zu Fuß;;;;SWP_Oberkirch_Bottenau_Fuss.pdf
-Grundschule Zusenhofen;Rad;;;;SWP_Oberkirch_Zusenhofen_Rad.pdf
-Johann-Wölfflin-Schule;Tiergarten, Rad;;;;SWP_Oberkirch_Tiergarten_Rad.pdf
-Realschule Oberkirch;Rad;;;;SWP_Oberkirch_Realschule_Rad.pdf
-Grundschule Zusenhofen;zu Fuß;;;;SWP_Oberkirch_Zusenhofen_Fuss.pdf
-Grundschule Stadelhofen;Rad;;;;SWP_Oberkirch_Stadelhofen_Rad.pdf
-Johann-Wölfflin-Schule;Tiergarten, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Tiergarten_Fuss.pdf
-Realschule Oberkirch;zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Realschule_Fuss.pdf
-Grundschule Stadelhofen;zu Fuß;;;;SWP_Oberkirch_Stadelhofen_Fuss.pdf
-Altstadtschule;Rad;;;;SWP_Oberkirch_Altstadtschule_Rad.pdf
-Altstadtschule;zu Fuß;;;;SWP_Oberkirch_Altstadtschule_Fuss.pdf
-Johann-Wölfflin-Schule;Nußbach, Rad;;;;SWP_Oberkirch_JWS_Nussbach_Oberkirch_Rad.pdf
-Krongutschule;Nußbach, Rad;;2025-04-03;datei;SWP_Oberkirch_Krongutschule_Nussbach_Rad.pdf
-Johann-Wölfflin-Schule;Nußbach, zu Fuß;;;;SWP_Oberkirch_JWS_Nussbach_Oberkirch_Fuss.pdf
-Krongutschule;Nußbach, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Krongutschule_Nussbach_Fuss.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+August-Ganther-Schule;Rad;;;;SWP_Oberkirch_AGS_Rad.pdf;
+Hans-Furler-Gymnasium;Rad;;;;SWP_Oberkirch_HFG_Rad.pdf;
+Johann-Wölfflin-Schule;Rad;;;;SWP_Oberkirch_JWS_Rad.pdf;
+August-Ganther-Schule;zu Fuß;;;;SWP_Oberkirch_AGS_Fuss.pdf;
+Hans-Furler-Gymnasium;zu Fuß;;;;SWP_Oberkirch_HFG_Fuss.pdf;
+Johann-Wölfflin-Schule;zu Fuß;;;;SWP_Oberkirch_JWS_Fuss.pdf;
+Johann-Wölfflin-Schule;Haslach, Rad;;2025-04-03;datei;SWP_Oberkirch_Haslach_Rad.pdf;
+Johann-Wölfflin-Schule;Ödsbach, Rad;;;;SWP_Oberkirch_Odsbach_Rad.pdf;
+Johann-Wölfflin-Schule;Haslach, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Haslach_Fuss.pdf;
+Johann-Wölfflin-Schule;Ödsbach, zu Fuß;;;;SWP_Oberkirch_Odsbach_Fuss.pdf;
+Krongutschule;Bottenau, Rad;;;;SWP_Oberkirch_Bottenau_Rad.pdf;
+Krongutschule;Bottenau, zu Fuß;;;;SWP_Oberkirch_Bottenau_Fuss.pdf;
+Grundschule Zusenhofen;Rad;;;;SWP_Oberkirch_Zusenhofen_Rad.pdf;
+Johann-Wölfflin-Schule;Tiergarten, Rad;;;;SWP_Oberkirch_Tiergarten_Rad.pdf;
+Realschule Oberkirch;Rad;;;;SWP_Oberkirch_Realschule_Rad.pdf;
+Grundschule Zusenhofen;zu Fuß;;;;SWP_Oberkirch_Zusenhofen_Fuss.pdf;
+Grundschule Stadelhofen;Rad;;;;SWP_Oberkirch_Stadelhofen_Rad.pdf;
+Johann-Wölfflin-Schule;Tiergarten, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Tiergarten_Fuss.pdf;
+Realschule Oberkirch;zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Realschule_Fuss.pdf;
+Grundschule Stadelhofen;zu Fuß;;;;SWP_Oberkirch_Stadelhofen_Fuss.pdf;
+Altstadtschule;Rad;;;;SWP_Oberkirch_Altstadtschule_Rad.pdf;
+Altstadtschule;zu Fuß;;;;SWP_Oberkirch_Altstadtschule_Fuss.pdf;
+Johann-Wölfflin-Schule;Nußbach, Rad;;;;SWP_Oberkirch_JWS_Nussbach_Oberkirch_Rad.pdf;
+Krongutschule;Nußbach, Rad;;2025-04-03;datei;SWP_Oberkirch_Krongutschule_Nussbach_Rad.pdf;
+Johann-Wölfflin-Schule;Nußbach, zu Fuß;;;;SWP_Oberkirch_JWS_Nussbach_Oberkirch_Fuss.pdf;
+Krongutschule;Nußbach, zu Fuß;;2025-04-03;datei;SWP_Oberkirch_Krongutschule_Nussbach_Fuss.pdf;
+Grundschule Ödsbach | Grundschule Oberkirch;;;;;https://www.grundschule-oberkirch.de/schulleben/aktuelles/schulwegeplaene.html;way/239633969 | way/301498237

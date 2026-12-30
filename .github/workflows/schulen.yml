@@ -25,6 +25,15 @@ on:
         description: "nur Schulen, die noch nicht dran waren"
         type: boolean
         default: false
+      weitere:
+        description: "nur Webseiten, die im Schulabgleich fehlen (Daten der Länder, Links der Kommunen)"
+        type: boolean
+        default: false
+
+      spuren:
+        description: "nur Webseiten mit Spuren aus „Spuren suchen“, alle Länder"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -52,6 +61,11 @@ jobs:
         run: |
           git fetch -q origin daten/schulen \
             && git archive FETCH_HEAD pipeline/suche/schulen | tar x || echo "Noch keine."
+          # Webseiten der Schulen, auf die Kommunen verlinken, aus „Kommunen durchsuchen“
+          git fetch -q origin daten/suche \
+            && git archive FETCH_HEAD pipeline/suche/schulwebseiten.csv | tar x || echo "Keine Links."
+          git fetch -q origin daten/spuren \
+            && git archive FETCH_HEAD pipeline/suche/spuren | tar x || echo "Keine Spuren."
       - name: Durchsuchen
         working-directory: pipeline
         env:
@@ -59,6 +73,8 @@ jobs:
           HOECHSTENS: ${{ inputs.hoechstens }}
           NOCHMAL: ${{ inputs.nochmal }}
           NEU: ${{ inputs.neu }}
+          WEITERE: ${{ inputs.weitere }}
+          SPUREN: ${{ inputs.spuren }}
         run: |
           uv sync --locked
           if [ -z "$LAENDER" ]; then exit 0; fi
@@ -66,6 +82,8 @@ jobs:
           for l in $LAENDER; do nur+=(--land "$l"); done
           if [ "$NOCHMAL" = "true" ]; then nur+=(--nochmal); fi
           if [ "$NEU" = "true" ]; then nur+=(--neu); fi
+          if [ "$WEITERE" = "true" ]; then nur+=(--weitere); fi
+          if [ "$SPUREN" = "true" ]; then nur+=(--spuren); fi
           uv run schulwegplaene schulen "${nur[@]}" --hoechstens "$HOECHSTENS" | tee "$RUNNER_TEMP/bericht.txt"
           { echo '```'; tail -n 30 "$RUNNER_TEMP/bericht.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       # In welcher Gemeinde liegt die Schule? Steht in pipeline/osm/

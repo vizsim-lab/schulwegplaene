@@ -209,7 +209,7 @@
   name: Hennef (Sieg)
   lage: [7.2833, 50.7833]
   zugang: plaene_online
-  umfang: 10
+  umfang: 13
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.hennef.de/kinder-und-familie/schulen/schulweg/
@@ -222,7 +222,7 @@
   name: Siegburg
   lage: [7.2044, 50.8014]
   zugang: plaene_online
-  umfang: 10
+  umfang: 11
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://siegburg.de/medien/dokumente/
@@ -421,7 +421,7 @@
   name: Monschau
   lage: [6.25, 50.55]
   zugang: plaene_online
-  umfang: 7
+  umfang: 8
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.monschau.de/pdf/schulwegplaene/
@@ -519,7 +519,7 @@
   name: Wettringen
   lage: [7.3167, 52.2083]
   zugang: plaene_online
-  umfang: 1
+  umfang: 5
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.wettringen.de/wohnen-leben/schulen/
@@ -572,17 +572,6 @@
   hinweis: >-
     Die Stadt verlinkt in ihrer Schulliste einen Plan je Grundschule. Die Dateien sind alle von Juli
     2009.
-
-- code: solingen
-  ags: "05122000"
-  name: Solingen
-  lage: [7.0847, 51.1719]
-  zugang: pruefen
-  recherche: 2026-12-29
-  robots: erlaubt
-  hinweis: >-
-    Das Gymnasium Schwertstraße hatte 2019 eine „ökologische Schulwegkarte“ im Netz, die Datei ist
-    nicht mehr da.
 
 - code: emmerich_am_rhein
   ags: "05154008"
@@ -1152,3 +1141,145 @@
   hinweis: >-
     Ein Plan der Baumberge-Schule als Faltblatt, dazu laut Faltblatt ein digitaler Plan auf der
     Webseite der Gemeinde.
+
+- code: bedburg
+  ags: "05362004"
+  name: Bedburg
+  lage: [6.5625, 51.0000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bruehl
+  ags: "05362012"
+  name: Brühl
+  lage: [6.9000, 50.8333]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_honnef
+  ags: "05382008"
+  name: Bad Honnef
+  lage: [7.2269, 50.6450]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rheine
+  ags: "05566076"
+  name: Rheine
+  lage: [7.4333, 52.2833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: geseke
+  ags: "05974020"
+  name: Geseke
+  lage: [8.5086, 51.6397]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lippetal
+  ags: "05974024"
+  name: Lippetal
+  lage: [8.0831, 51.6497]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neuss
+  ags: "05162024"
+  name: Neuss
+  lage: [6.6939, 51.2003]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: koeln
+  ags: "05315000"
+  name: Köln
+  lage: [6.9578, 50.9422]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: engelskirchen
+  ags: "05374008"
+  name: Engelskirchen
+  lage: [7.4167, 50.9833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: roesrath
+  ags: "05378028"
+  name: Rösrath
+  lage: [7.1833, 50.9000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lotte
+  ags: "05566048"
+  name: Lotte
+  lage: [7.9167, 52.2764]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schmallenberg
+  ags: "05958040"
+  name: Schmallenberg
+  lage: [8.2853, 51.1536]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: laer
+  ags: "05566036"
+  name: Laer
+  lage: [7.3602, 52.0540]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://www.laer.de/de/wirtschaft-und-soziales/soziales/schulwegeplan.php
+  hinweis: >-
+    Laut Gemeinde wird der Plan derzeit überarbeitet.
+
+- code: werther_westfalen
+  ags: "05754052"
+  name: Werther (Westfalen)
+  lage: [8.4125, 52.0750]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://www.stadt-werther.de/leben/klimaschutz-energie/werther-laeuft
+  hinweis: >-
+    Auf der Seite der Stadt zur Aktion „Werther läuft“.

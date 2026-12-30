@@ -6,7 +6,7 @@ import json
 import pytest
 from conftest import Antwort
 
-from schulwegplaene import suche
+from schulwegplaene import dokument, suche
 from schulwegplaene.config import Pfade
 
 STADT = "https://www.stadt.example"
@@ -249,6 +249,15 @@ def test_jede_webseite_nur_einmal():
         ("07131003", "mitgesucht", "Webseite wie 07131002")]
 
 
+def test_im_kreis():
+    """Verband -> Gemeinde -> Verband: keiner von beiden ist durchsucht."""
+    def z(ergebnis, wie=""):
+        return {"ergebnis": ergebnis, "notiz": wie and f"Webseite wie {wie}"}
+    protokoll = {"1": z("mitgesucht", "2"), "2": z("mitgesucht", "1"), "3": z("mitgesucht", "4"),
+                 "4": z("nichts"), "5": z("treffer")}
+    assert suche.im_kreis(protokoll) == {"1", "2"}
+
+
 def seite(url, titel="", *links, text=()):
     return suche.Seite(url, titel, [{"text": t, "url": u} for t, u in links], list(text))
 
@@ -292,9 +301,9 @@ def test_brauchbar(s, gut, links):
 def test_klickzaehler_verraet_sein_ziel():
     ziel = json.dumps({"search": "U2NodWx3ZWc=", "target": "/index.php?ModID=6&amp;FID=1.2.1"})
     zaehler = f"{STADT}/output/vt_stats.php?query={base64.b64encode(ziel.encode()).decode()}"
-    assert suche._ohne_zaehler(zaehler) == STADT + "/index.php?ModID=6&FID=1.2.1"
+    assert dokument._ohne_zaehler(zaehler) == STADT + "/index.php?ModID=6&FID=1.2.1"
     for anders in (STADT + "/output/vt_stats.php?query=kaputt", STADT + "/a?query=eyJ9"):
-        assert suche._ohne_zaehler(anders) == anders
+        assert dokument._ohne_zaehler(anders) == anders
 
 
 @pytest.fixture
@@ -368,12 +377,29 @@ def test_veroeffentlicht_werden_seiten_und_links_aber_keine_auszuege(zwei_staedt
         "03101000", "A", 30000, STADT, "treffer", "sitemap", "2026-12-29", [STADT + "/x"], [s])])
     protokoll = intern / "protokoll.csv"  # aus der Zeit vor einem strengeren Filter
     protokoll.write_text(protokoll.read_text("utf-8").replace("/x", "/foto_schulweg.jpg"), "utf-8")
-    assert suche.funde_oeffentlich(intern, oeffentlich) == 3  # Fund, Protokoll, Liste
+    # Fund, Protokoll, Liste der Kommunen, Webseiten der Schulen
+    assert suche.funde_oeffentlich(intern, oeffentlich) == 4
     fund = json.loads((oeffentlich / "funde" / "03101000.json").read_text("utf-8"))
     assert fund["seiten"] == [{"url": STADT + "/x", "titel": "Schulwegplan", "links": [
         {"text": "Schulwegplan", "url": STADT + "/plan.pdf"}]}]
     assert "Name" not in str(fund) and "adressen" not in fund
     assert suche.nennt_personen(oeffentlich) == []
+
+
+def test_ohne_schule_bleibt_intern(tmp_path):
+    """Webseiten ohne Land sind keiner Schule zugeordnet, der Ort aus dem Impressum ist Notiz."""
+    ordner = tmp_path / "suche" / "schulen"
+    ordner.mkdir(parents=True)
+    fund = {"osm": "web/a.de", "name": "A", "ort": "72135 Musterstadt", "seiten": []}
+    for name in (".json", "BW.json"):
+        (ordner / name).write_text(json.dumps([fund]), "utf-8")
+    (ordner / "protokoll.csv").write_text(
+        "osm;land;ergebnis\nweb/a.de;BW;treffer\nweb/partei.de;;treffer\n", "utf-8")
+    ziel = tmp_path / "ziel"
+    assert suche.funde_oeffentlich(tmp_path / "suche", ziel) == 2
+    assert not (ziel / "schulen" / ".json").exists()
+    assert "partei" not in (ziel / "schulen" / "protokoll.csv").read_text("utf-8")
+    assert "ort" not in json.loads((ziel / "schulen" / "BW.json").read_text("utf-8"))[0]
 
 
 def test_protokoll_im_repo_nennt_keine_personen(tmp_path):

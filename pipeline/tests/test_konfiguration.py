@@ -38,7 +38,7 @@ def test_hochladedatum_heisst_so():
     """Ein Pfad mit Monat (/2024-07/) ist ein Hochladedatum, kein Erstellungsdatum. Aus dem
     Dateinamen kommt ein Datum nur, wenn es wirklich dort steht."""
     for p in PLAENE:
-        if m := re.search(r"/(\d{4}-\d{2})/([^/]+)$", p.link):
+        if m := re.search(r"/(\d{4}-(?:0\d|1[0-2]))/([^/]+)$", p.link):
             assert p.stand_aus in ("plan", "dateiname", "datei", "upload"), p.id
             assert p.stand_aus != "upload" or p.stand == m[1], p.id
             assert p.stand_aus != "dateiname" or p.stand[:4] in m[2], p.id

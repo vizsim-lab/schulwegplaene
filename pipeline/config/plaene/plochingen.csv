@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;;;2022;dateiname;Schulwegeplan%202022.PNG
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;;;2022;dateiname;Schulwegeplan%202022.PNG;
+Burgschule Plochingen (Grundschule) | Grund- und Hauptschule Burgschule;;;;;https://www.burgschule-plochingen.de/eltern/schulwegeplan/;relation/3410525 | way/640753337

@@ -1,2 +1,4 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;Radschulwegplan;;2015;dateiname;Fahrradschulweg_2015.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;Radschulwegplan;;2015;dateiname;Fahrradschulweg_2015.pdf;
+Mörike Gemeinschaftsschule;;;;;https://www.moerikeschule-backnang.de/downloads/schulwegeplan-moerikeschule/;node/9947320655
+Mörike Gemeinschaftsschule;Plan 2;;2024;dateiname;https://www.schickhardt-rs-backnang.de/wp-content/uploads/2025/03/SchulwegplanRueckseite_Fuss-Rad_MSC-Backnang_August-2024.pdf;node/9947320655

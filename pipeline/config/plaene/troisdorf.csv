@@ -1,2 +1,4 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Evangelische Grundschule Troisdorf;;;2008-08-01;datei;https://www.troisdorf.de/de/bildung-wirtschaft/schulen/grundschulen/egs-troisdorf.pdf?cid=1ijx
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Evangelische Grundschule Troisdorf;;;2008-08-01;datei;https://www.troisdorf.de/de/bildung-wirtschaft/schulen/grundschulen/egs-troisdorf.pdf?cid=1ijx;
+Gemeinschaftsgrundschule Sieglar;;;2026-08;plan;https://ggs-sieglar.de/wp/wp-content/uploads/2026/08/260820_Schulwegeplan-GGS-Sieglar-2.pdf;node/276371082
+Gemeinschaftsgrundschule Sieglar;Plan 2;;2026-08;plan;https://ggs-sieglar.de/wp/wp-content/uploads/2026/08/260820_Schulwegeplan-GGS-Sieglar-1.pdf;node/276371082

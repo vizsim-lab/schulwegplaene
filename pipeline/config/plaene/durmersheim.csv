@@ -1,2 +1,4 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Friedrichschule;;;2014-02-24;datei;Schulwegeplan_Friedrichschule.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Friedrichschule;;;2014-02-24;datei;Schulwegeplan_Friedrichschule.pdf;
+Grundschule Würmersheim;;;2020-07;plan;https://www.grundschule-wuermersheim.de/downloads/schulwegplan-gs-wuermersheim.pdf;way/51366695
+Hardtschule;;;2014-02-26;datei;https://www.hardtschule-durmersheim.de/sites/default/files/downloads-2020-04/downloads_36_1746730901.pdf;

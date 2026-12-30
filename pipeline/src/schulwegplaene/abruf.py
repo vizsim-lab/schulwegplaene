@@ -282,7 +282,7 @@ def _warte(url: str) -> None:
     _ZULETZT[basis] = time.monotonic()
 
 
-def hole(url: str, *, params: dict | None = None, daten: dict | None = None,
+def hole(url: str, *, params: dict | None = None, daten: dict | str | None = None,
          sitzung: requests.Session | None = None, stream: bool = False, timeout: float = 120,
          kopf: dict | None = None, status_pruefen: bool = True) -> requests.Response:
     """GET (mit `daten`: POST) – nur wenn robots.txt es erlaubt (auch jedes Weiterleitungsziel),

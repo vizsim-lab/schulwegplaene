@@ -1,2 +1,4 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Albert-Schweitzer-Schule;;;2016;schuljahr;Schulwegeplan_Albert-Schweitzer-Schule.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Albert-Schweitzer-Schule;;;2016;schuljahr;Schulwegeplan_Albert-Schweitzer-Schule.pdf;
+Friedrich-Fröbel-Schule;;;2024-03-13;datei;https://froebelschule-viernheim.de/wp-content/uploads/2024/03/Schulwegeplan.pdf;way/155822495
+Nibelungenschule;;;2025;dateiname;https://www.nibelungenschuleviernheim.de/fileadmin/content-nibelungenschule/00_Home_News_Download_Dateien/Schulwegeplan_Nibelungenschule_2025_aktualisiert__1_.pdf;way/177635727

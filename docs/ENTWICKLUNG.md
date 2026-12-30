@@ -11,7 +11,8 @@ pipeline/                    uv-Paket `schulwegplaene`: Sammlung -> Kartendaten
   osm/                         alle Schulen in OpenStreetMap, je Land, mit ihrer Gemeinde (erzeugt)
   lagen/                       Lage der Schulen mit Plan (erzeugt)
   src/schulwegplaene/          config (lesen und prüfen), stammdaten (Gemeinden, Kreise, Schulen),
-                               suche (Kommunen), schulseiten (Schulen), uebernahme (Funde -> config),
+                               suche (Kommunen), schulseiten (Schulen), suchfeld (Suche einer Webseite),
+                               spuren (Common Crawl), dokument (HTML), uebernahme (Funde -> config),
                                planliste, daten (Datum im PDF), verorten, schulabgleich (Vorschläge
                                für offene Schulen), personen (keine Namen), site (Bau),
                                links (gehen sie noch?), abruf (robots.txt), cli
@@ -56,7 +57,8 @@ uv run pytest && uv run ruff check
 | CI | Pipeline und Karte prüfen, auf `main` ausliefern | GitHub Pages, nur im öffentlichen Repo |
 | Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten und Lage aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` |
 | Kommunen durchsuchen | die Webseiten auf dieser Liste der Größe nach auf Schulwegpläne absuchen | Branch `daten/suche` |
-| Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich | Branch `daten/schulen` |
+| Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich, mit `weitere` auch aus JedeSchule und von den Kommunen, mit `spuren` nur die aus „Spuren suchen“ | Branch `daten/schulen` |
+| Spuren suchen | im Verzeichnis von Common Crawl deutsche Adressen mit „Schulweg“ finden | Branch `daten/spuren`, bleibt intern |
 | Seiten lesen | bekannte Seiten mit Planlisten (auch in Rahmen) oder Sitemaps öffnen und ihre Links festhalten | Branch `daten/seiten` |
 | Datum nachsehen | Pläne ohne sicheres Datum öffnen: Textstellen und Datum der PDF-Datei | Branch `daten/datum` |
 | Links prüfen | jeden Link der Karte einmal öffnen: tot, Webseite statt Datei, keine Antwort | Zusammenfassung des Laufs |
@@ -107,7 +109,8 @@ intern: Dort stehen am ehesten noch Namen, die der Filter nicht kennt.
    ```
 
    Der Bericht nennt jede Zeile. **Durchsehen gehört dazu:** Namen aus Dateinamen glätten, Verwechslungen
-   herausnehmen ([config/README.md](../pipeline/config/README.md)).
+   herausnehmen ([config/README.md](../pipeline/config/README.md)). Was herausfällt, kommt mit Grund nach
+   `config/verworfen.csv`, sonst bringt es das nächste Übernehmen wieder.
 3. **Verorten:** `uv run schulwegplaene verorten`, Zeilen mit `guete` unter 1 ansehen. Für offene Schulen
    nennt „Stammdaten holen“ im Bericht Vorschläge aus dem Schulabgleich, oder man sucht sie in
    `osm/<LAND>.csv`; was passt, kommt in die Spalte `osm`.

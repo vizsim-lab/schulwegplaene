@@ -1,6 +1,12 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;Radschulwegplan, Blatt 1;;2023-06-21;dateiname;?id=13294&download=1
-Gymnasium Spaichingen;Vorderseite;;2023-09;plan;?id=13293&download=1
-Alle Schulen;Radschulwegplan, Blatt 2;;2023-06-21;dateiname;?id=13295&download=1
-Alle Schulen;Gehschulwegplan;;2023-06-21;dateiname;?id=13296&download=1
-Gymnasium Spaichingen;Rückseite;;2023-09;plan;?id=13292&download=1
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;Radschulwegplan, Blatt 1;;2023-06-21;dateiname;?id=13294&download=1;
+Gymnasium Spaichingen;Vorderseite;;2023-09;plan;?id=13293&download=1;
+Alle Schulen;Radschulwegplan, Blatt 2;;2023-06-21;dateiname;?id=13295&download=1;
+Alle Schulen;Gehschulwegplan;;2023-06-21;dateiname;?id=13296&download=1;
+Gymnasium Spaichingen;Rückseite;;2023-09;plan;?id=13292&download=1;
+Erwin-Teufel Kreisberufsschule;;;2022-06-29;datei;https://www.ets-spaichingen.de/PDF/Schulwegeplan.PDF?ObjSvrID=3746&ObjID=109&ObjLa=1&Ext=PDF&WTR=1&_ts=1656510484;way/304097464
+Schillerschule;zu Fuß;;2023-06-21;dateiname;https://schillerschule-spaichingen.de/wp-content/uploads/2024/07/Plan_6_Gehschulwegplan_A0_2023-06-21.pdf;node/414054776
+Schillerschule;Radschulwegplan;;2023-06-21;dateiname;https://schillerschule-spaichingen.de/wp-content/uploads/2024/07/Plan_5-2_Radschulwegplan_A0_2023-06-21.pdf;node/414054776
+Schillerschule;Radschulwegplan Blatt 1;;2023-06-21;dateiname;https://schillerschule-spaichingen.de/wp-content/uploads/2024/07/Plan_5-1_Radschulwegplan_A0_2023-06-21.pdf;node/414054776
+Realschule Spaichingen;zu Fuß;;2023-06-21;dateiname;https://www.realschule-spaichingen.de/app/download/10504688985/Plan_6_Gehschulwegplan_A0_2023-06-21.pdf?t=1718717447;way/303504487
+Realschule Spaichingen;Radschulwegplan;;2023-06-21;dateiname;https://www.realschule-spaichingen.de/app/download/10504688885/Plan_5-1_Radschulwegplan_A0_2023-06-21.pdf?t=1718717447;way/303504487

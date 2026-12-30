@@ -7,6 +7,7 @@ requires-python = ">=3.11"
 dependencies = [
     "lxml>=5",
     "osmium>=4.4.0",
+    "pyarrow>=27.0.0",
     "pypdfium2>=4.30",
     "pyproj>=3.7.2",
     "pyyaml>=6.0",

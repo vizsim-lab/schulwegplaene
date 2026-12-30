@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Grundschulen;;;2026;schuljahr;Schulwegplan_2026_2027.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Grundschulen;;;2026;schuljahr;Schulwegplan_2026_2027.pdf;
+Grundschule Unterföhring;;;2025;dateiname;https://daten2.verwaltungsportal.de/dateien/seitengenerator/eb1706451f54cd9ef71a1b7eb7e592b1205771/Schulwegplan_2025.pdf;way/37450507

@@ -31,3 +31,13 @@
   robots: nicht_erreichbar
   hinweis: >-
     Bisher nur der Plan einer Schule gefunden.
+
+- code: heilbad_heiligenstadt
+  ags: "16061045"
+  name: Heilbad Heiligenstadt
+  lage: [10.1344, 51.3775]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

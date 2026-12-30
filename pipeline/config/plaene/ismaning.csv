@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Grundschulen;;;2026;seite;
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Grundschulen;;;2026;seite;;
+Grundschule an der Camerloherstraße;;;;;https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/35-infos-a-bis-z/s/674-schulweg-plan;way/23248705

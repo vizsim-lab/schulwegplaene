@@ -17,8 +17,8 @@ Original, das Datum und woher es stammt.
 - **Zeitraum:** wie viele Pläne aus welchem Jahr stammen, mit Filter.
 - **Suche** nach Schule, Ort oder Adresse, **CSV** der gezeigten Pläne, Oberfläche auf Deutsch und Englisch.
 
-Ende 2026 sind es 2.977 Pläne aus 838 Kommunen und Kreisen. Durchsucht sind die Webseiten fast aller
-Gemeinden und Kreise in Deutschland und von rund 21.000 Schulen. Vollständig ist die Sammlung trotzdem
+Ende 2026 sind es 3.644 Pläne aus 1.053 Kommunen und Kreisen. Durchsucht sind die Webseiten fast aller
+Gemeinden und Kreise in Deutschland und von rund 28.000 Schulen. Vollständig ist die Sammlung trotzdem
 nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt.
 
 ## Mehr dazu

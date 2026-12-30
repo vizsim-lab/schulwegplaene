@@ -1,3 +1,5 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;Radschulwegplan;;2019;dateiname;Gesamt-Radschulwegeplaene_2019.pdf
-Georg-Büchner-Gymnasium;;;2021;dateiname;https://www.rheinfelden.de/resources/02%20Datenobjekte/PDF/Adressen/Schulen/Schulwegpl%C3%A4ne/Schulwegplan-Georg-B%C3%BCchner-Gymnasium_2021.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;Radschulwegplan;;2019;dateiname;Gesamt-Radschulwegeplaene_2019.pdf;
+Georg-Büchner-Gymnasium;;;2021;dateiname;https://www.rheinfelden.de/resources/02%20Datenobjekte/PDF/Adressen/Schulen/Schulwegpl%C3%A4ne/Schulwegplan-Georg-B%C3%BCchner-Gymnasium_2021.pdf;
+Hebelschule Nollingen Altbau;;;2025;schuljahr;https://www.hebelschulenollingen.de/wp-content/uploads/2025/09/2025_26-Schulwegeplan.pdf;way/374413141
+Hebelschule Nollingen Altbau;Plan 2;;2025-12;dateiname;https://www.hebelschulenollingen.de/wp-content/uploads/2026/09/Schulwegplan_Hebelschule_Nollingen_12.2025.pdf;way/374413141

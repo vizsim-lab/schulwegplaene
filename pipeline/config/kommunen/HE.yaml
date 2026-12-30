@@ -17,7 +17,7 @@
   name: Darmstadt
   lage: [8.6500, 49.8667]
   zugang: plaene_online
-  umfang: 21
+  umfang: 22
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://netzwerk-move.de/schulwegplaene/
@@ -232,7 +232,7 @@
   name: Limburg an der Lahn
   lage: [8.0667, 50.3833]
   zugang: plaene_online
-  umfang: 12
+  umfang: 13
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.limburg.de/Mobilit%C3%A4t-Verkehr/Schulwegsicherung/
@@ -344,7 +344,7 @@
   name: Gernsheim
   lage: [8.485, 49.7517]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.gernsheim.de/bildung-soziales/schulen-bildungseinrichtungen/schulen/schulwegeleitplan/
@@ -439,7 +439,7 @@
   name: Grävenwiesbach
   lage: [8.457, 50.3857]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.graevenwiesbach.de/fileadmin/Dateien/Cross7/Startseite/Leben_%26_Freizeit/Familie_%26_Senioren/Kinder_%26_Jugend/Schulwegsicherungsplan/
@@ -1106,16 +1106,6 @@
   hinweis: >-
     Gefunden auf der Webseite der Schule.
 
-- code: bad_emstal
-  ags: "06633006"
-  name: Bad Emstal
-  lage: [9.2500, 51.2333]
-  zugang: pruefen
-  recherche: 2026-12-29
-  robots: erlaubt
-  hinweis: >-
-    Die Grundschule Balhorn führt einen „Schulwegeplan mit Überwegen“, die Datei ist nicht mehr da.
-
 - code: fuldatal
   ags: "06633009"
   name: Fuldatal
@@ -1244,13 +1234,13 @@
   ags: "06534009"
   name: Fronhausen
   lage: [8.6947, 50.7039]
-  zugang: pruefen
-  recherche: 2026-12-29
+  zugang: einzeln
+  recherche: 2026-12-30
   robots: erlaubt
   liste: https://barrierefrei.fronhausen.de/2026/08/umsetzung-des-schulwegeplans/
   hinweis: >-
-    Die Gemeinde setzt ihren Schulwegeplan seit August 2026 um, etwa mit gelben Füßen auf dem
-    Gehweg. Der Plan selbst ist noch nicht gefunden.
+    Auf der Webseite der Schule. Die Gemeinde setzt den Plan seit August 2026 um, etwa mit gelben
+    Füßen auf dem Gehweg.
 
 - code: hochtaunuskreis
   ags: "06434"
@@ -1263,3 +1253,527 @@
   hinweis: >-
     Der Kreis sammelt die Pläne in einem Ordner in seiner Cloud. Für welche Schulen es dort welche
     gibt, ist noch offen: Robots dürfen den Ordner nicht öffnen.
+
+- code: reinheim
+  ags: "06432019"
+  name: Reinheim
+  lage: [8.8348, 49.8261]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: seeheim_jugenheim
+  ags: "06432022"
+  name: Seeheim-Jugenheim
+  lage: [8.6500, 49.7667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: sulzbach_taunus
+  ags: "06436012"
+  name: Sulzbach (Taunus)
+  lage: [8.5289, 50.1331]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: taunusstein
+  ags: "06439015"
+  name: Taunusstein
+  lage: [8.1606, 50.1435]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: niddatal
+  ags: "06440017"
+  name: Niddatal
+  lage: [8.8145, 50.2993]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ortenberg
+  ags: "06440019"
+  name: Ortenberg
+  lage: [9.0553, 50.3558]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: mittenaar
+  ags: "06532017"
+  name: Mittenaar
+  lage: [8.3833, 50.7000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dipperz
+  ags: "06631003"
+  name: Dipperz
+  lage: [9.7959, 50.5433]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rossdorf
+  ags: "06432020"
+  name: Roßdorf
+  lage: [8.7556, 49.8583]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: schaafheim
+  ags: "06432021"
+  name: Schaafheim
+  lage: [9.0094, 49.9242]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: weiterstadt
+  ags: "06432023"
+  name: Weiterstadt
+  lage: [8.6000, 49.9000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: buettelborn
+  ags: "06433003"
+  name: Büttelborn
+  lage: [8.5137, 49.9022]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: erlensee
+  ags: "06435007"
+  name: Erlensee
+  lage: [8.9808, 50.1635]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hattersheim_am_main
+  ags: "06436005"
+  name: Hattersheim am Main
+  lage: [8.4864, 50.0722]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: bad_koenig
+  ags: "06437001"
+  name: Bad König
+  lage: [9.0071, 49.7413]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: hoechst_im_odenwald
+  ags: "06437009"
+  name: Höchst im Odenwald
+  lage: [8.9942, 49.7992]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dietzenbach
+  ags: "06438001"
+  name: Dietzenbach
+  lage: [8.7756, 50.0086]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: heusenstamm
+  ags: "06438005"
+  name: Heusenstamm
+  lage: [8.8068, 50.0596]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://www.heusenstamm.de/de_kinder/themen-angebote/wissenswertes/schulen
+  umfang: 4
+  hinweis: >-
+    Pläne der vier Grundschulen auf der Schulseite der Stadt, einer dazu auf der Webseite der
+    Schule.
+
+- code: mainhausen
+  ags: "06438007"
+  name: Mainhausen
+  lage: [8.9915, 50.0172]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: muehlheim_am_main
+  ags: "06438008"
+  name: Mühlheim am Main
+  lage: [8.8300, 50.1257]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: roedermark
+  ags: "06438012"
+  name: Rödermark
+  lage: [8.8281, 49.9775]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_schwalbach
+  ags: "06439002"
+  name: Bad Schwalbach
+  lage: [8.0694, 50.1401]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: niedernhausen
+  ags: "06439011"
+  name: Niedernhausen
+  lage: [8.3176, 50.1617]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: friedberg
+  ags: "06440008"
+  name: Friedberg
+  lage: [8.7550, 50.3353]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: glauburg
+  ags: "06440010"
+  name: Glauburg
+  lage: [9.0000, 50.3167]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: karben
+  ags: "06440012"
+  name: Karben
+  lage: [8.7681, 50.2322]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: nidda
+  ags: "06440016"
+  name: Nidda
+  lage: [9.0092, 50.4128]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: wettenberg
+  ags: "06531018"
+  name: Wettenberg
+  lage: [8.6500, 50.6167]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: lahnau
+  ags: "06532015"
+  name: Lahnau
+  lage: [8.5667, 50.5667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: elz
+  ags: "06533006"
+  name: Elz
+  lage: [8.0333, 50.4167]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: huenfelden
+  ags: "06533008"
+  name: Hünfelden
+  lage: [8.1500, 50.3333]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: muenchhausen
+  ags: "06534015"
+  name: Münchhausen
+  lage: [8.7167, 50.9500]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eiterfeld
+  ags: "06631007"
+  name: Eiterfeld
+  lage: [9.8000, 50.7667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: petersberg
+  ags: "06631020"
+  name: Petersberg
+  lage: [9.7167, 50.5667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: alheim
+  ags: "06632001"
+  name: Alheim
+  lage: [9.6669, 51.0483]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: rotenburg_an_der_fulda
+  ags: "06632018"
+  name: Rotenburg an der Fulda
+  lage: [9.7272, 50.9950]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: calden
+  ags: "06633005"
+  name: Calden
+  lage: [9.4019, 51.4094]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kaufungen
+  ags: "06633015"
+  name: Kaufungen
+  lage: [9.6186, 51.2811]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: niestetal
+  ags: "06633020"
+  name: Niestetal
+  lage: [9.5667, 51.3167]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: trendelburg
+  ags: "06633025"
+  name: Trendelburg
+  lage: [9.4206, 51.5734]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: vellmar
+  ags: "06633026"
+  name: Vellmar
+  lage: [9.4677, 51.3588]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: niedenstein
+  ags: "06634018"
+  name: Niedenstein
+  lage: [9.3167, 51.2333]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: herleshausen
+  ags: "06636005"
+  name: Herleshausen
+  lage: [10.1763, 51.0050]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eppertshausen
+  ags: "06432005"
+  name: Eppertshausen
+  lage: [8.8495, 49.9479]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  liste: https://eppertshausen.de/thema/schulen/
+  hinweis: >-
+    Einzelne Datei auf der Webseite der Gemeinde.
+
+- code: erzhausen
+  ags: "06432006"
+  name: Erzhausen
+  lage: [8.6296, 49.9533]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neuberg
+  ags: "06435020"
+  name: Neuberg
+  lage: [8.9833, 50.2000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: oestrich_winkel
+  ags: "06439012"
+  name: Oestrich-Winkel
+  lage: [8.0199, 50.0085]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ranstadt
+  ags: "06440020"
+  name: Ranstadt
+  lage: [8.9842, 50.3575]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: runkel
+  ags: "06533013"
+  name: Runkel
+  lage: [8.1550, 50.4053]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: burghaun
+  ags: "06631002"
+  name: Burghaun
+  lage: [9.7167, 50.7000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_hersfeld
+  ags: "06632002"
+  name: Bad Hersfeld
+  lage: [9.7067, 50.8683]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ludwigsau
+  ags: "06632012"
+  name: Ludwigsau
+  lage: [9.7450, 50.9018]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

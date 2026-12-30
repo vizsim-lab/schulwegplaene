@@ -9,6 +9,8 @@ pipeline/data/
 # Funde zum Durchsehen: liegen auf den Branches daten/…, nicht auf main
 pipeline/suche/funde/
 pipeline/suche/schulen/
+pipeline/suche/spuren/
+pipeline/suche/schulwebseiten.csv
 pipeline/suche/seiten.json
 pipeline/suche/daten.json
 pipeline/.venv/

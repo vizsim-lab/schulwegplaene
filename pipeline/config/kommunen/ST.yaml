@@ -21,3 +21,23 @@
   robots: erlaubt
   hinweis: >-
     Gefunden auf der Webseite der Schule.
+
+- code: magdeburg
+  ags: "15003000"
+  name: Magdeburg
+  lage: [11.6400, 52.1316]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: weissenfels
+  ags: "15084550"
+  name: Weißenfels
+  lage: [11.9667, 51.2000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

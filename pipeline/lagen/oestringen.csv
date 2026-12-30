@@ -5,3 +5,7 @@ Schulwege in Tiefenbach;;8.795481;49.177690;name;0.82;way/26822634;Grundschule T
 Schulwege in Eichelberg;;;;;0.00;;
 Schulen in Östringen;Radschulwegplan;;;;0.00;;
 Schulen in Odenheim;Radschulwegplan;8.745378;49.176863;name;0.80;node/279591811;GWRS Odenheim
+Thomas Morus Realschule;;8.707973;49.215126;fest;1.00;node/13253683701;Thomas Morus Realschule
+Thomas Morus Realschule;Radschulwegplan;8.707973;49.215126;fest;1.00;node/13253683701;Thomas Morus Realschule
+Leibniz Gymnasium Östringen (LGÖ);Radschulwegplan;8.708831;49.215825;fest;1.00;relation/2690837;Leibniz Gymnasium Östringen (LGÖ)
+Leibniz-Gymnasium / Thomas-Morus-Realschule;Radschulwegplan;8.708638;49.215174;fest;1.00;way/255409199;Leibniz-Gymnasium / Thomas-Morus-Realschule

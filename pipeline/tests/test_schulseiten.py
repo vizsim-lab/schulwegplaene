@@ -29,6 +29,51 @@ def test_schulen_mit_webseite_aber_nicht_bei_der_stadt():
         ("way/1", "https://www.nordschule.example"), ("node/4", "https://west.example")]
 
 
+def test_weitere_webseiten():
+    """Aus den Daten der Länder und den Links der Kommunen, ohne die bekannten."""
+    amtlich = ("name,id,school_type,website,latitude,longitude\n"
+               "Grundschule Nord,BW-1,,www.nordschule.example/start,48.1,9.1\n"
+               "Bergschule,BW-2,,http://berg.example,48.3001,9.3\n"
+               "Ohne Ort,BY-3,,https://ohne-ort.example/,,\n"
+               "Musikschule,BY-4,,https://musik.example/,,\n"
+               "Bei der Stadt,BY-5,,https://www.stadt.example/gs,,\n")
+    osm = [s.Kandidat("node/7", ("Turnhalle Mitte",), 9.3, 48.3),
+           s.Kandidat("way/8", ("Bergschule",), 9.301, 48.3, ars="084150001001"),
+           s.Kandidat("way/9", ("Talschule",), 9.4, 48.3)]
+    liste = s.weitere(amtlich, {"tal.example": ("https://tal.example/", "08415002")},
+                      [schule()], osm, {"stadt.example"})
+    assert [(x.osm, x.name, x.land, x.webseite, x.ags) for x in liste] == [
+        ("way/8", "Bergschule", "BW", "http://berg.example", ""),
+        ("web/ohne-ort.example", "", "BY", "https://ohne-ort.example/", ""),
+        ("web/tal.example", "", "BW", "https://tal.example/", "08415002")]
+    # hat die nächste Schule schon einen Fund, gehört die Webseite zu einer anderen
+    assert s.weitere(amtlich, {}, [schule()], osm[1:2], {}, ["way/8"])[0].osm == "web/berg.example"
+
+
+def test_spuren_fuehren_zum_plan(netz):
+    """Eine Schule, die auf keiner Liste steht: Die Seite mit dem Plan kennt nur das Verzeichnis."""
+    neu = "https://talschule.example"
+    adressen = [{"wem": "", "host": "talschule.example", "url": neu + "/schulwegplan", "lauf": "2"},
+                {"wem": "", "host": "talschule.example", "url": neu + "/mensa", "lauf": "2"},
+                {"wem": "way/1", "host": "x", "url": SCHULE + "/schulwegeplan.pdf", "lauf": "1"},
+                {"wem": "08415001", "host": "y", "url": "https://y.example/schulwegplan",
+                 "lauf": "1"},
+                {"wem": "", "host": "spd-x.example", "url": "https://spd-x.example/schulwegplan",
+                 "lauf": "1"}]
+    liste = s.aus_spuren(adressen, [schule()])
+    assert [(x.osm, x.spuren) for x in liste] == [
+        ("web/talschule.example", (neu + "/schulwegplan",)),
+        ("way/1", (SCHULE + "/schulwegeplan.pdf",))]
+    netz("", {
+        neu + "/": '<html><head><title>Talschule</title></head><body><a href="/impressum">'
+                   'Impressum</a></body></html>',
+        neu + "/impressum": "<body>Talschule, Am Bach 1, 72135 Bad Tal am See</body>",
+        neu + "/schulwegplan": '<body><a href="/dok/7.pdf">Plan der Schule</a></body>'})
+    f = s.durchsuche(liste[0], pause=0)
+    assert (f.ergebnis, f.name, f.ort) == ("treffer", "Talschule", "72135 Bad Tal am See")
+    assert f.seiten[0].links[0]["url"] == neu + "/dok/7.pdf"
+
+
 @pytest.mark.parametrize(("url", "text", "rang"), [
     ("/downloads/schulwegplan.pdf", "", 0), ("/dok/12", "Unser Schulwegplan", 0),
     ("/sicherer-schulweg", "", 1), ("https://karte.example/?q=Schulweg+3,+Nordstadt", "", None),

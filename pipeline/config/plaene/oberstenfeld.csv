@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Alle Schulen;;;2024-08-12;dateiname;240812%20Schulwegeplan.jpg
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Alle Schulen;;;2024-08-12;dateiname;240812%20Schulwegeplan.jpg;
+Lichtenbergschule;;;2025-01-17;datei;https://lichtenbergschule-oberstenfeld.de/wp-content/uploads/2025/01/Schulwegeplan-OBF-neu.pdf;way/372588179

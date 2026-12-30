@@ -21,7 +21,7 @@
   name: Braunschweig
   lage: [10.5211, 52.2692]
   zugang: plaene_online
-  umfang: 51
+  umfang: 52
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.braunschweig.de/leben/schule_bildung/schulweg/zu-fuss-zur-schule.php
@@ -397,3 +397,63 @@
   hinweis: >-
     Die Stadt hat ein Faltblatt zur Radschulwegplanung im Netz. Ob ein Plan darin ist, muss noch
     jemand nachsehen.
+
+- code: bad_salzdetfurth
+  ags: "03254005"
+  name: Bad Salzdetfurth
+  lage: [10.0058, 52.0578]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: gronau_leine
+  ags: "03254043"
+  name: Gronau (Leine)
+  lage: [9.7833, 52.0833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: munster
+  ags: "03358016"
+  name: Munster
+  lage: [10.0911, 52.9886]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf den Webseiten der Schulen.
+
+- code: oldendorf
+  ags: "03359036"
+  name: Oldendorf
+  lage: [9.2497, 53.5919]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: uslar
+  ags: "03155012"
+  name: Uslar
+  lage: [9.6358, 51.6597]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_sachsa
+  ags: "03159004"
+  name: Bad Sachsa
+  lage: [10.5522, 51.5969]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.

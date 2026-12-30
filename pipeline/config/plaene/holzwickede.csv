@@ -1,3 +1,7 @@
 schule;zusatz;adresse;stand;stand_aus;datei;osm
 Dudenrothschule;Anfahrt;;;;https://daten2.verwaltungsportal.de/dateien/seitengenerator/vorderseite_schulwegplan_dudenrothaktuell.pdf;way/145814136
 Dudenrothschule;;;2018;dateiname;https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_dudenrothschule_2018_gesamt.pdf;way/145814136
+Aloysiusschule;Sammelmappe1;;2016-07-15;datei;https://aloysiusschule.de/Schulwegplan%20Aloys/Sammelmappe1.pdf;way/1146015149
+Aloysiusschule;Aloys;;2017-03-02;datei;https://aloysiusschule.de/Schulwegplan%20Aloys/Aloys%20Schulwegplan%2017.pdf;way/1146015149
+Nordschule;;;;;https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_nordschule_aktuell_seite_1.pdf;
+Nordschule;Rückseite;;;;https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_nordschule_aktuell_seite_2.pdf;

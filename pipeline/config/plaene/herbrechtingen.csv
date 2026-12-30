@@ -1,4 +1,8 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Schulen in Herbrechtingen;;;2017-08-10;datei;documents_E-2076664182/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Schulwegplan_Herbrechtingen.pdf
-Alle Schulen;Radschulwegplan;;2018-01;dateiname;documents_E1353309667/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Rad-Schulwegeplan%20Herbrechtingen%20Jan2018.pdf
-Schulen in Bolheim;;Bolheim;2017-01-12;datei;documents_E709790563/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Schulweg%20Bolheim.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Schulen in Herbrechtingen;;;2017-08-10;datei;documents_E-2076664182/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Schulwegplan_Herbrechtingen.pdf;
+Alle Schulen;Radschulwegplan;;2018-01;dateiname;documents_E1353309667/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Rad-Schulwegeplan%20Herbrechtingen%20Jan2018.pdf;
+Schulen in Bolheim;;Bolheim;2017-01-12;datei;documents_E709790563/herbrechtingen/Mediathek_Herbrechtingen/Bildung%20%26%20Soziales/Schulen/Schulweg%20Bolheim.pdf;
+Bibris Schulzentrum;Radschulwegplan;;2020-03-11;datei;https://bibrisschule-herbrechtingen.de/wp-content/uploads/2020/03/Radschulwegeplan.pdf;way/181128747
+Buchfeldschule;;;2024-02-05;plan;https://buchfeldschule-bolheim.de/site/assets/files/1950/schulwegplan_24.pdf;way/38103926
+Buigen-Gymnasium;zu Fuß;;2017-08-10;datei;https://buigengymnasium.de/site/assets/files/1561/gehschulwegeplan.pdf;
+Buigen-Gymnasium;Radschulwegplan;;2012-07-09;datei;https://buigengymnasium.de/site/assets/files/1561/radschulwegeplan.pdf;

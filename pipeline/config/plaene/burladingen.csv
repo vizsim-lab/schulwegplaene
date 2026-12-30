@@ -1,2 +1,5 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Grundschule Hausen;;Hausen;2026-05-20;upload;Schulwegplan_Hausen.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Grundschule Hausen;;Hausen;2026-05-20;upload;Schulwegplan_Hausen.pdf;
+Hans-Küng-Progymnasium;;;;;https://www.pg-burladingen.de/schulwegeplan.html;way/558523646
+Hans-Küng-Progymnasium;Plan 2;;;;https://www.pgburladingen.de/schulwegeplan.html;
+Erich Kästner-Schule SBBZ in Burladingen;;;2022-07-01;datei;https://www.sbbz-erich-kaestner-schule.de/app/download/10837766/Schulwegplan.pdf;

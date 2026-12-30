@@ -1,10 +1,12 @@
 """Webseiten der Schulen nach Schulwegplänen durchsuchen -> pipeline/suche/schulen/.
 
 Viele Pläne stehen nur bei der Schule. Welche Schulen es gibt und wo ihre Webseite liegt, sagt der
-Schulabgleich (`schulabgleich`). Je Schule höchstens `HOECHSTENS` Abrufe mit einer Sekunde Abstand:
+Schulabgleich (`schulabgleich`). `weitere` ergänzt Webseiten, die dort fehlen: aus den Schuldaten
+der Länder (https://jedeschule.codefor.de) und aus den Links der Kommunen. Je Schule höchstens
+`HOECHSTENS` Abrufe mit einer Sekunde Abstand:
 
 1. die Startseite: Links, die einen Schulwegplan nennen
-2. die Suche der Webseite, wenn sie eine einfache hat, sonst ihre Sitemap
+2. die Suche der Webseite (`suchfeld`), außer bei WordPress auch ihre Sitemap
 3. nichts gefunden: bis zu `STOEBERN` Seiten für Eltern, Downloads oder Einschulung
 4. bis zu `SEITEN` gefundene Seiten lesen
 
@@ -20,6 +22,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import math
 import re
 import urllib.parse
 from collections import Counter, defaultdict
@@ -30,8 +33,9 @@ from datetime import date
 
 import lxml.etree
 
-from schulwegplaene import abruf, personen
-from schulwegplaene.config import Pfade
+from schulwegplaene import abruf, personen, suchfeld
+from schulwegplaene.config import LAENDER, Pfade
+from schulwegplaene.dokument import _dokument, _links, _pfad, _text
 from schulwegplaene.suche import (
     DATEI,
     PLAN,
@@ -40,20 +44,17 @@ from schulwegplaene.suche import (
     Besuch,
     Ende,
     Seite,
-    _dokument,
     _entpackt,
     _json,
-    _links,
-    _pfad,
+    aus_der_suche,
     brauchbar,
     lies_liste,
     lies_seite,
     ohne_namen,
     ohne_suchwort,
-    suchadresse,
     varianten,
 )
-from schulwegplaene.verorten import alle_schulen, gemeindeschluessel
+from schulwegplaene.verorten import Kandidat, aehnlichkeit, alle_schulen, gemeindeschluessel
 
 HOECHSTENS = 9
 SITEMAPS = 3
@@ -69,6 +70,8 @@ ENDUNG = re.compile(r"\.(?:pdf|jpe?g|png|docx?|zip)(?:$|[?#])", re.I)
 ELTERN = [re.compile(m, re.I) for m in (
     r"schulweg|sicher zur schule|verkehr", r"download|formular|dokument",
     r"schulanf|einschul|erste klasse|abc-sch", r"eltern|service|infos?\b|organisation")]
+# Hier wohnen viele Schulen unter einem Host, jede in ihrem Ordner
+PORTAL = re.compile(r"nibis\.de$|sachsen\.schule$|bildung-(?:lsa|rp)\.de$|^schulen[.-]", re.I)
 PROTOKOLL = ("osm", "land", "ergebnis", "gesucht", "grund")
 
 
@@ -80,6 +83,8 @@ class Schule:
     lat: float
     land: str
     webseite: str
+    ags: str = ""  # Gemeinde, falls bekannt
+    spuren: tuple[str, ...] = ()  # Seiten und Dateien, die laut `spuren` nach einem Plan heißen
 
 
 @dataclass
@@ -93,6 +98,8 @@ class Fund:
     gesucht: str = ""
     seiten: list[Seite] = field(default_factory=list)
     grund: str = ""  # warum die Webseite nicht zu lesen war
+    ags: str = ""
+    ort: str = ""  # „72135 Musterstadt“ aus dem Impressum, wenn die Schule nicht bekannt ist
 
 
 def schulen(text: str, ohne: Iterable[str] = ()) -> list[Schule]:
@@ -111,6 +118,129 @@ def schulen(text: str, ohne: Iterable[str] = ()) -> list[Schule]:
             f"{z['osm_type']}/{z['osm_id']}", z["osm_name"], float(z["osm_centroid_lon"]),
             float(z["osm_centroid_lat"]), z["bundesland"], adresse))
     return list(raus.values())
+
+
+KEINE_SCHULSEITE = re.compile(
+    r"gruene|\b(?:cdu|spd|fdp|afd|csu|fwg?|linke)\b|adfc|vcd|verkehrswacht|zeitung|news|presse|"
+    r"blatt|radio|polizei|landtag|ministerium|baden-wuerttemberg|shop|verlag|architekt|planer\w*\.|"
+    r"schulwegplaene\.de|schulwegcheck|schulwegplaner|uni-|buergerverein|stadtteil", re.I)
+ORT = re.compile(r"\b(\d{5})\s+([A-ZÄÖÜ][a-zäöüß]+(?:[- ](?:[A-ZÄÖÜ][a-zäöüß]+|am|an|der|im|bei|in|"
+                 r"ob|unter|auf|a\.|d\.)){0,4})")
+AMTLICH = "https://jedeschule.codefor.de/csv-data/"
+NAH = 300.0  # Meter: So nah muss eine Schule in OpenStreetMap am amtlichen Standort liegen
+
+
+def hole_amtlich() -> str:
+    """Die jüngste Datei mit den Schuldaten der Länder."""
+    dateien = re.findall(r'href="(jedeschule-data-[\d-]+\.csv)"', abruf.hole(AMTLICH).text)
+    r = abruf.hole(AMTLICH + max(dateien), timeout=600)
+    r.encoding = "utf-8"
+    return r.text
+
+
+def _platz(url: str) -> str:
+    """Wo eine Schule im Netz wohnt: der Host, bei Portalen mit vielen Schulen auch der Ordner."""
+    host, pfad = _pfad(url)
+    ordner = pfad.strip("/").split("/")[0]
+    return f"{host}/{ordner}" if PORTAL.search(host) and ordner else host
+
+
+def weitere(amtlich: str, verlinkt: dict[str, tuple[str, str]], schon: Iterable[Schule],
+            osm: Iterable[Kandidat], ohne: Iterable[str], treffer: Iterable[str] = (),
+            ) -> list[Schule]:
+    """Webseiten von Schulen, die in `schon` fehlen: aus den Daten der Länder und aus den Links der
+    Kommunen (`suche.lies_schulwebseiten`). Liegt am amtlichen Standort eine Schule aus
+    OpenStreetMap ohne Fund, gilt ihre Kennung, sonst ist sie `web/<Host>`. Name und Adresse aus
+    den Daten der Länder kommen nicht mit."""
+    raster: dict[tuple[int, int], list[Kandidat]] = defaultdict(list)
+    treffer, kandidaten = set(treffer), list(osm)
+    for k in kandidaten:
+        if k.osm not in treffer and not any(ANDERE.search(n) for n in k.namen):
+            raster[(round(k.lon * 100), round(k.lat * 100))].append(k)
+    ohne, raus, vergeben = set(ohne), {}, set()
+    gesehen = {_platz(s.webseite) for s in schon}
+
+    def nimm(url: str, land: str, ags: str = "", k: Kandidat | None = None) -> None:
+        url = url if re.match(r"https?://", url, re.I) else "https://" + url.lstrip("/")
+        platz = _platz(url)
+        if "." not in platz or platz in gesehen or _pfad(url)[0] in ohne or re.search(
+                r"facebook|instagram|google", platz):
+            return
+        gesehen.add(platz)
+        if k and k.osm not in vergeben:
+            vergeben.add(k.osm)
+            raus[platz] = Schule(k.osm, k.namen[0], k.lon, k.lat, land, url)
+        else:
+            raus[platz] = Schule(f"web/{platz}", "", 0.0, 0.0, land, url,
+                                 gemeindeschluessel(k.ars) if k else ags)
+
+    csv.field_size_limit(10_000_000)
+    for z in csv.DictReader(io.StringIO(amtlich)):
+        url, land = (z.get("website") or "").split(";")[0].strip(), z["id"][:2]
+        if not url or " " in url or land not in LAENDER or ANDERE.search(
+                f"{z['name']} {z.get('school_type') or ''}"):
+            continue
+        nimm(url, land, k=_naechste(raster, z, z["name"]))
+    laender = {v: k for k, v in LAENDER.items()}
+    for url, ags in verlinkt.values():
+        nimm(url, laender.get(ags[:2], ""), ags if len(ags) == 8 else "")
+    return list(raus.values())
+
+
+def aus_spuren(adressen: Iterable[dict], bekannt: Iterable[Schule]) -> list[Schule]:
+    """Webseiten, von denen `spuren` Adressen kennt, die nach einem Schulwegplan heißen. Kommunen
+    bleiben aus, ebenso Parteien, Zeitungen und Vereine."""
+    je: dict[str, list[dict]] = defaultdict(list)
+    for z in adressen:
+        if PLAN.search(urllib.parse.unquote(z["url"])) and not z["wem"].isdigit():
+            je[z["host"]].append(z)
+    wer = {s.osm: s for s in bekannt}
+    raus = []
+    for host, zeilen in sorted(je.items()):
+        if not (s := wer.get(zeilen[0]["wem"])):
+            if ANDERE.search(host) or KEINE_SCHULSEITE.search(host):
+                continue
+            start = urllib.parse.urljoin(zeilen[0]["url"], "/")
+            s = Schule(f"web/{host}", "", 0.0, 0.0, "", start)
+        # zuletzt gesehene zuerst: Ältere Adressen gibt es oft nicht mehr
+        raus.append(replace(s, spuren=tuple(z["url"] for z in sorted(
+            zeilen, key=lambda z: z["lauf"], reverse=True))[:6]))
+    return raus
+
+
+def _ort(b: Besuch, doc) -> str:
+    """Postleitzahl und Ort der Schule, von der Startseite oder aus dem Impressum."""
+    def suche(doc) -> str:
+        m = Counter(" ".join(m) for m in ORT.findall(_text(doc))).most_common(1)
+        return m[0][0] if m else ""
+
+    if ort := suche(doc):
+        return ort
+    for muster in ("impressum", "kontakt|anfahrt"):
+        for text, url in _links(doc):
+            if re.search(muster, f"{text} {url}", re.I):
+                try:
+                    unten = _dokument(b.hole(url))
+                except FEHLER:
+                    break
+                if unten is not None and (ort := suche(unten)):
+                    return ort
+                break
+    return ""
+
+
+def _naechste(raster: dict, z: dict, name: str) -> Kandidat | None:
+    """Die Schule aus OpenStreetMap am amtlichen Standort; bei mehreren die mit dem ähnlichsten
+    Namen."""
+    try:
+        lon, lat = float(z["longitude"]), float(z["latitude"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    x, y = round(lon * 100), round(lat * 100)
+    nah = [k for i in (-1, 0, 1) for j in (-1, 0, 1) for k in raster.get((x + i, y + j), [])
+           if math.hypot((k.lon - lon) * 111_000 * math.cos(math.radians(lat)),
+                         (k.lat - lat) * 111_000) <= NAH]
+    return max(nah, key=lambda k: max(aehnlichkeit(name, n) for n in k.namen), default=None)
 
 
 def rang(url: str, text: str = "") -> int | None:
@@ -224,28 +354,29 @@ def durchsuche_geduldig(s: Schule, pause: float = 1.0) -> Fund:
 
 
 def durchsuche(s: Schule, pause: float = 1.0) -> Fund:
-    f = Fund(s.osm, s.name, s.lon, s.lat, s.land, gesucht=date.today().isoformat())
-    b = Besuch(pause, HOECHSTENS)
+    f = Fund(s.osm, s.name, s.lon, s.lat, s.land, gesucht=date.today().isoformat(), ags=s.ags)
+    b = Besuch(pause, HOECHSTENS + (len(s.spuren) + 3 if s.spuren else 0))
     gefunden: dict[str, str] = {}
+    vage: dict[str, str] = {}  # Seiten, bei denen nur der Auszug in der Suche den Plan nennt
 
     def genug() -> bool:
         return any(rang(u, t) == 0 for u, t in gefunden.items())
 
+    gefunden |= dict.fromkeys(s.spuren, "")
     try:
         r = b.hole(s.webseite, timeout=20)
         if (doc := _dokument(r)) is None:
             return f
+        f.name = f.name or personen.ohne((doc.findtext(".//title") or "").strip())[:120]
         gefunden |= _neue(doc, r.url)
+        if s.osm.startswith("web/") and not s.ags:
+            f.ort = _ort(b, doc)
         wordpress = b"wp-content" in r.content
         if not genug():
-            suche = (urllib.parse.urljoin(r.url, f"/?s={SUCHWORT}") if wordpress
-                     else suchadresse(doc, r.url, SUCHWORT))
-            if suche:
-                try:
-                    if (treffer := _dokument(b.hole(suche))) is not None:
-                        gefunden |= _neue(treffer, suche)
-                except FEHLER:
-                    pass
+            antwort = suchfeld.frage(b.hole, doc, r.content.decode("utf-8", "replace"), r.url,
+                                     SUCHWORT)
+            nennt, vage, _ = aus_der_suche(antwort or [], r.url)
+            gefunden |= {u: t for u, t in nennt.items() if rang(u, t) is not None}
         if not genug() and not wordpress:
             gefunden |= _sitemap(b, r.url)
         if not genug():
@@ -260,13 +391,15 @@ def durchsuche(s: Schule, pause: float = 1.0) -> Fund:
         f.ergebnis, f.grund = "nicht_erreichbar", _grund(e)
         return f
 
+    if not genug():
+        gefunden = vage | gefunden
     der_reihe_nach = sorted(gefunden, key=lambda u: (rang(u, gefunden[u]), len(u)))
     dateien = [u for u in der_reihe_nach if DATEI.search(u) and rang(u, gefunden[u]) == 0]
     if dateien:
         f.seiten.append(Seite("", "(Dateien)", [
             {"text": personen.ohne(gefunden[u]), "url": u} for u in dateien[:20]
             if not personen.nennt(f"{urllib.parse.unquote_plus(u)} {gefunden[u]}")]))
-    for url in [u for u in der_reihe_nach if not DATEI.search(u)][:SEITEN]:
+    for url in [u for u in der_reihe_nach if not DATEI.search(u)][:max(SEITEN, len(s.spuren))]:
         try:
             r = b.hole(url)
             seite = lies_seite(url, r)
@@ -368,7 +501,8 @@ def gemeinden(pfade: Pfade) -> tuple[int, int]:
     da, funde = lies_gemeinden(pfade), lies_funde(pfade)
     namen = {z.ags: z.name for z in lies_liste(pfade)}
     ags = {s.osm: gemeindeschluessel(s.ars) for s in alle_schulen(pfade)}
-    da |= {f["osm"]: (a, namen.get(a, "")) for f in funde if (a := ags.get(f["osm"]))}
+    da |= {f["osm"]: (a, namen.get(a, "")) for f in funde
+           if (a := ags.get(f["osm"]) or f.get("ags"))}
     pfad = pfade.suche / "schulen" / "gemeinden.csv"
     with pfad.open("w", encoding="utf-8", newline="") as aus:
         w = csv.writer(aus, delimiter=";", lineterminator="\n")

@@ -1,7 +1,10 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Schulen in Östringen;;;2023-06-27;dateiname;Schulwegeplan_%C3%96stringen_27.06.2023.pdf
-Schulen in Odenheim;;Odenheim;2023-06-27;dateiname;Schulwegeplan_Odenheim_27.06.2023.pdf
-Schulwege in Tiefenbach;;Tiefenbach;2023-06-27;dateiname;Schulwegeplan_Tiefenbach_27.06.2023.pdf
-Schulwege in Eichelberg;;Eichelberg;2021-08-11;upload;Schulwegeplan_Eichelberg.pdf
-Schulen in Östringen;Radschulwegplan;;2021-08-11;upload;Rad-Schulwegplan_Oestringen.pdf
-Schulen in Odenheim;Radschulwegplan;Odenheim;2021-08-11;upload;Rad-Schulwegplan_Odenheim.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Schulen in Östringen;;;2023-06-27;dateiname;Schulwegeplan_%C3%96stringen_27.06.2023.pdf;
+Schulen in Odenheim;;Odenheim;2023-06-27;dateiname;Schulwegeplan_Odenheim_27.06.2023.pdf;
+Schulwege in Tiefenbach;;Tiefenbach;2023-06-27;dateiname;Schulwegeplan_Tiefenbach_27.06.2023.pdf;
+Schulwege in Eichelberg;;Eichelberg;2021-08-11;upload;Schulwegeplan_Eichelberg.pdf;
+Schulen in Östringen;Radschulwegplan;;2021-08-11;upload;Rad-Schulwegplan_Oestringen.pdf;
+Schulen in Odenheim;Radschulwegplan;Odenheim;2021-08-11;upload;Rad-Schulwegplan_Odenheim.pdf;
+Thomas Morus Realschule;;;2019-01-17;upload;https://realschule.oestringen.de/fileadmin/Dateien/Thomas-Morus-Realschule/FAHRPL%C3%84NE/Schulwegplan.pdf;node/13253683701
+Thomas Morus Realschule;Radschulwegplan;;2019-01-17;upload;https://realschule.oestringen.de/fileadmin/Dateien/Thomas-Morus-Realschule/FAHRPL%C3%84NE/Rad-Schulwegplan.pdf;node/13253683701
+Leibniz Gymnasium Östringen (LGÖ) | Leibniz-Gymnasium / Thomas-Morus-Realschule;Radschulwegplan;;;;https://www.lgoe.de/download/rad-schulwegplan/;relation/2690837 | way/255409199

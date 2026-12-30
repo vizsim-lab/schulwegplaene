@@ -3,6 +3,7 @@ pipeline/)."""
 
 from __future__ import annotations
 
+import csv
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -10,6 +11,7 @@ from typing import Annotated
 
 import typer
 
+from schulwegplaene import abruf
 from schulwegplaene import site as site_
 from schulwegplaene import verorten as verorten_
 from schulwegplaene.config import LAENDER, Kommune, Pfade, kommunen, plaene
@@ -115,6 +117,10 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
                 help="nur Schulen, deren Webseite beim letzten Mal nicht antwortete")] = False,
             neu: Annotated[bool, typer.Option(
                 help="nur Schulen, die noch nicht dran waren")] = False,
+            weitere: Annotated[bool, typer.Option(
+                help="nur Webseiten, die im Schulabgleich fehlen")] = False,
+            spuren: Annotated[bool, typer.Option(
+                help="nur Webseiten mit Spuren aus suche/spuren/, alle Länder")] = False,
             ) -> None:
     """Webseiten der Schulen dieser Länder durchsuchen -> pipeline/suche/schulen/."""
     from schulwegplaene import schulabgleich as abgleich
@@ -122,7 +128,19 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
 
     pfade = Pfade()
     kommunal = {suche._pfad(z.webseite)[0] for z in suche.lies_liste(pfade) if z.webseite}
-    liste = [s for s in schulseiten.schulen(abgleich.hole(), kommunal) if s.land in land]
+    liste = schulseiten.schulen(abgleich.hole(), kommunal)
+    if weitere:
+        protokoll = schulseiten.lies_protokoll(pfade)
+        liste = [s for s in schulseiten.weitere(
+            schulseiten.hole_amtlich(), suche.lies_schulwebseiten(pfade), liste,
+            verorten_.alle_schulen(pfade), kommunal,
+            (osm for osm, z in protokoll.items() if z["ergebnis"] == "treffer"))
+            if s.osm not in protokoll or not s.osm.startswith("web/")]
+    if spuren:
+        with (pfade.suche / "spuren" / "adressen.csv").open(encoding="utf-8", newline="") as f:
+            liste = schulseiten.aus_spuren(csv.DictReader(f, delimiter=";"), liste)
+    else:
+        liste = [s for s in liste if s.land in land]
     if nochmal or neu:
         protokoll = schulseiten.lies_protokoll(pfade)
         dran = {"nicht_erreichbar"} if nochmal else {None}
@@ -132,7 +150,7 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
     funde = schulseiten.durchsuche_alle(
         liste, 60 if nochmal else 80, lambda t: print(t, flush=True),
         schulseiten.durchsuche_geduldig if nochmal else schulseiten.durchsuche)
-    schulseiten.schreibe(pfade, funde, ergaenze=nochmal or neu)
+    schulseiten.schreibe(pfade, funde, ergaenze=nochmal or neu or weitere or spuren)
     for grund, n in Counter(f.grund for f in funde if f.grund).most_common(25):
         typer.echo(f"  {n} {grund}")
     n = Counter(f.ergebnis for f in funde)
@@ -171,7 +189,8 @@ def suchen(ab: Annotated[int, typer.Option(help="ab so vielen Einwohnern")] = 20
            land: Annotated[list[str] | None, typer.Option(help="nur diese Länder (Kürzel)")] = None,
            neu: Annotated[bool, typer.Option(help="auch schon durchsuchte Kommunen")] = False,
            nochmal: Annotated[bool, typer.Option(
-               help="auch die bisher ohne Treffer, dann gründlicher")] = False,
+               help="auch die bisher ohne Treffer, wenn es dort Schulen gibt, dann gründlicher")
+           ] = False,
            unfertig: Annotated[bool, typer.Option(
                help="nur die, deren Webseite nicht antwortete oder zu langsam war")] = False,
            ) -> None:
@@ -181,16 +200,24 @@ def suchen(ab: Annotated[int, typer.Option(help="ab so vielen Einwohnern")] = 20
     pfade = Pfade()
     liste, protokoll = suche.lies_liste(pfade), suche.lies_protokoll(pfade)
     offen = {"ohne_webseite"} | ({"nichts", "nicht_erreichbar"} if nochmal else set())
-    schon = set() if neu else {ags for ags, z in protokoll.items() if z["ergebnis"] not in offen}
+    kreis = suche.im_kreis(protokoll)
+    schon = set() if neu else {ags for ags, z in protokoll.items()
+                               if z["ergebnis"] not in offen and ags not in kreis}
     laender = {LAENDER[x] for x in land or []}
     ziele = [z for z in liste if ab <= z.einwohner < bis and z.ags not in schon
              and (not laender or z.ags[:2] in laender)]
+    if nochmal:  # Kreis, Verband und Gemeinde jeder Schule, die OpenStreetMap kennt
+        mit_schule = {x for s in verorten_.alle_schulen(pfade) for x in (
+            s.ars[:5], s.ars[:9], verorten_.gemeindeschluessel(s.ars))}
+        ziele = [z for z in ziele if z.ags in mit_schule]
     if unfertig:
         ziele = [z for z in liste if (p := protokoll.get(z.ags))
-                 and (p["ergebnis"] == "nicht_erreichbar" or "abgebrochen" in p["notiz"])]
+                 and (p["ergebnis"] == "nicht_erreichbar" or "abgebrochen" in p["notiz"]
+                      or z.ags in kreis)]
     meine = {z.ags for z in ziele}
     ziele, mitgesucht = suche.je_webseite(
-        ziele, (z for z in liste if z.ags in protokoll and z.ags not in meine))
+        ziele, (z for z in liste if z.ags not in meine
+                and protokoll.get(z.ags, {}).get("ergebnis") not in (None, "mitgesucht")))
     typer.echo(f"{len(ziele)} Webseiten, {len(mitgesucht)} Kommunen auf der Webseite einer anderen")
     funde = mitgesucht + suche.durchsuche_alle(
         ziele, melde=typer.echo,
@@ -238,6 +265,28 @@ def lesen(seiten: Annotated[list[str], typer.Argument(help="Adressen; offen: all
         seiten = [k.liste for c, k in kommunen(pfade).items() if k.liste and (
             not je[c] or k.mindestens or (k.umfang or je[c]) > je[c])]
     suche.schreibe_seiten(pfade, suche.lies_seiten(seiten, folgen, typer.echo, umfeld))
+
+
+@app.command()
+def spuren(letzte: Annotated[int, typer.Option(help="so viele Läufe von Common Crawl")] = 3,
+           lauf: Annotated[list[str] | None, typer.Option(
+               help="nur diese Läufe, etwa CC-MAIN-2026-47")] = None) -> None:
+    """Webadressen mit „Schulweg“ aus dem Verzeichnis von Common Crawl -> pipeline/suche/spuren/."""
+    from schulwegplaene import schulabgleich as abgleich
+    from schulwegplaene import schulseiten, suche
+    from schulwegplaene import spuren as spuren_
+
+    pfade = Pfade()
+    # Teilen sich mehrere eine Webseite, steht sie für die größte Kommune
+    kommunal = {suche._pfad(z.webseite)[0]: z.ags for z in reversed(suche.lies_liste(pfade))
+                if z.webseite}
+    schulisch = {suche._pfad(s.webseite)[0]: s.osm for s in schulseiten.schulen(
+        abgleich.hole(), kommunal)}
+    abruf.ausnahmen_setzen(["spuren"], pfade=pfade)
+    je_lauf = {x: spuren_.lies(x, lambda t: print(t, flush=True))
+               for x in lauf or spuren_.laeufe(letzte)}
+    n, neue = spuren_.schreibe(pfade, je_lauf, kommunal, schulisch)
+    typer.echo(f"{n} Adressen mit „Schulweg“, {neue} Schulseiten, die auf keiner Liste stehen")
 
 
 @app.command()
