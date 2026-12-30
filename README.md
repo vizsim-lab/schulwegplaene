@@ -14,6 +14,8 @@ Original, das Datum und woher es stammt.
   Klick zeigt alle Pläne mit Stand.
 - **Schulen** (nah dran): je Schule der Plan, sein Datum und dessen Herkunft. Steht nur ein Hochladedatum
   fest, sagt die Karte das dazu.
+- **Abdeckung:** für wie viele Grundschulen eines Kreises wir einen Plan gefunden haben, und in welchen
+  Gemeinden die Suche leer ausging.
 - **Zeitraum:** wie viele Pläne aus welchem Jahr stammen, mit Filter.
 - **Suche** nach Schule, Ort oder Adresse, **CSV** der gezeigten Pläne, Oberfläche auf Deutsch und Englisch.
 
@@ -50,8 +52,12 @@ genügen.
   nutzen und ändern, mit der Nennung „Schulwegpläne, vizsim-lab“ und einem Link hierher. Wer eine geänderte
   Fassung veröffentlicht, stellt sie wieder unter die ODbL. Nicht dazu gehören die Rohfunde auf den Branches
   `daten/…`: Titel und Linktexte darin stammen von den Webseiten der Kommunen und Schulen.
-- **Kartendaten** (`public/data/index.json`, CSV aus der Karte): Sammlung und Lage der Schulen zusammen,
-  ebenfalls ODbL. Zu nennen sind beide Quellen, für die Einwohnerzahlen auch das BKG.
+- **Kartendaten** (`index.json` und `abdeckung.json` in `public/data/`, CSV aus der Karte): Sammlung und
+  Lage der Schulen zusammen, ebenfalls ODbL. Zu nennen sind beide Quellen, für Schlüssel und Einwohnerzahlen
+  auch das BKG.
+- **Flächen** (`public/data/flaechen.json`): Grenzen der Gemeinden und Kreise © BKG (2026)
+  [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), Daten vereinfacht. Sie sind eine eigene Datei und
+  nicht Teil der Sammlung.
 - **Lage der Schulen** (`pipeline/osm/`, `pipeline/lagen/`): © OpenStreetMap-Mitwirkende,
   [ODbL](https://opendatacommons.org/licenses/odbl/1-0/), zum Teil gefunden mit dem
   [Schulabgleich](https://schulabgleich.osm-verkehrswende.org). Zu welcher Gemeinde eine Schule gehört, sagen

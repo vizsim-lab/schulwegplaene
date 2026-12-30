@@ -33,3 +33,31 @@ export const INDEX = {
     ],
   },
 };
+
+// Abdeckung dazu: Nordstadt ist Kreis und Gemeinde zugleich, der Südkreis hat drei Gemeinden. Der Plan
+// für Aying steht beim Landkreis.
+export const ABDECKUNG = {
+  version: 1,
+  stufen: ["plan", "nichts", "unklar", "ohne_schule"],
+  gemeinden: {
+    felder: ["ags", "name", "stufe", "gesucht", "schulen", "grundschulen", "mit_plan", "webseite", "kommune"],
+    werte: [
+      ["03101000", "Nordstadt", 0, "2026-12-29", 8, 4, 3, null, "nordstadt"],
+      ["09184001", "Aying", 0, "2026-12-28", 1, 1, 1, null, "suedkreis"],
+      ["09184002", "Leerdorf", 1, "2026-12-28", 3, 2, 0, "https://leerdorf.example/", null],
+      ["09184003", "Zudorf", 2, "2026-12-28", 1, 1, 0, "https://zudorf.example/", null],
+    ],
+  },
+  kreise: {
+    felder: ["ags", "name", "land", "mit_schule", "mit_plaenen", "grundschulen", "mit_plan", "kommune"],
+    werte: [
+      ["03101", "Nordstadt", "NI", 1, 1, 4, 3, null],
+      ["09184", "Südkreis", "BY", 3, 1, 4, 1, "suedkreis"],
+    ],
+  },
+};
+// Flächen als TopoJSON, Schritte von einem Zehntelgrad: ein Quadrat und drei Rechtecke nebeneinander
+export const FLAECHEN = {type: "Topology", transform: {scale: [0.1, 0.1], translate: [0, 0]},
+  objects: {gemeinden: {type: "GeometryCollection", geometries: [{type: "MultiPolygon", id: "03101000", arcs: [[[0]]]}, {type: "MultiPolygon", id: "09184001", arcs: [[[1, 2]]]}, {type: "MultiPolygon", id: "09184002", arcs: [[[3, 4, 5, -3]]]}, {type: "MultiPolygon", id: "09184003", arcs: [[[6, -5]]]}]},
+    kreise: {type: "GeometryCollection", geometries: [{type: "MultiPolygon", id: "03101", arcs: [[[0]]]}, {type: "MultiPolygon", id: "09184", arcs: [[[1, 3, 6, 5]]]}]}},
+  arcs: [[[98, 518], [4, 0], [0, 4], [-4, 0], [0, -4]], [[110, 482], [-2, 0], [0, -4], [2, 0]], [[110, 478], [0, 4]], [[110, 478], [2, 0]], [[112, 478], [0, 4]], [[112, 482], [-2, 0]], [[112, 478], [2, 0], [0, 4], [-2, 0]]]};

@@ -106,8 +106,9 @@ export function fuegeEbenenHinzu(map) {
   });
 }
 
+/** `kommunen` = null: keine, etwa wenn Flächen an ihrer Stelle stehen. */
 export function setzePunkte(map, kommunen, orte) {
-  map.getSource("kommunen")?.setData(kommunen);
+  map.getSource("kommunen")?.setData(kommunen ?? LEER);
   map.getSource("orte")?.setData(orte);
 }
 
@@ -149,19 +150,21 @@ function kaertchen({ ort, kommune }, gibEintrag, jetzt) {
 /**
  * EIN Kärtchen unter der Maus – nur mit Maus: Auf Touch-Geräten (hover: none) käme es beim Antippen
  * und bliebe neben dem Sheet stehen, das dasselbe zeigt. `gibRand(punkt)`: verdeckte Ränder
- * (js/ui/platz.js), damit es sich zur freien Seite öffnet.
+ * (js/ui/platz.js), damit es sich zur freien Seite öffnet. `gibFlaeche(punkt)`: HTML für die Fläche
+ * unter der Maus, wenn dort kein Punkt liegt; dann folgt das Kärtchen der Maus.
  */
-export function bindeHover(map, { daten, jetzt, gibEintrag, gibRand }) {
+export function bindeHover(map, { daten, jetzt, gibEintrag, gibRand, gibFlaeche }) {
   const popup = new Popup({ closeButton: false, closeOnClick: false, maxWidth: "290px", offset: 12 });
   const ohneHover = window.matchMedia("(hover: none)");
   map.on("mousemove", (e) => {
     if (ohneHover.matches) return;
     const ziel = treffer(map, e.point, daten);
-    map.getCanvas().style.cursor = ziel ? "pointer" : "";
-    if (!ziel) { popup.remove(); return; }
-    const { lon, lat } = ziel.ort ?? ziel.kommune;
+    const html = ziel ? kaertchen(ziel, gibEintrag, jetzt) : gibFlaeche(e.point);
+    map.getCanvas().style.cursor = html ? "pointer" : "";
+    if (!html) { popup.remove(); return; }
+    const ort = ziel?.ort ?? ziel?.kommune ?? { lon: e.lngLat.lng, lat: e.lngLat.lat };
     popup.setPadding(gibRand(e.point));
-    popup.setLngLat([lon, lat]).setHTML(kaertchen(ziel, gibEintrag, jetzt)).addTo(map);
+    popup.setLngLat([ort.lon, ort.lat]).setHTML(html).addTo(map);
   });
   map.getCanvas().addEventListener("mouseleave", () => popup.remove());
   return popup;

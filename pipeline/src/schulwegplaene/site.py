@@ -1,4 +1,5 @@
-"""Kartendaten bauen: Konfiguration und Lagen -> public/data/index.json.
+"""Kartendaten bauen: Konfiguration und Lagen -> public/data/index.json. Daneben liegt
+abdeckung.json (abdeckung.py), das die Karte erst lädt, wenn jemand die Abdeckung sehen will.
 
 Aufbau (Vertrag mit js/data/modell.js, geprüft in tests/unit/vertrag.test.js; `VERSION` in beiden
 erhöhen, wenn sich Felder ändern): `version`, `stand` (jüngste Recherche) und drei Tabellen
@@ -22,6 +23,7 @@ import csv
 import json
 from pathlib import Path
 
+from schulwegplaene import abdeckung
 from schulwegplaene.config import Pfade, kommunen, plaene
 from schulwegplaene.verorten import lagen
 
@@ -89,14 +91,20 @@ def text(index: dict) -> str:
     return "{\n" + ",\n".join(teile) + "\n}\n"
 
 
-def schreibe(index: dict, ziel: Path) -> Path:
-    ziel.mkdir(parents=True, exist_ok=True)
-    pfad = ziel / "index.json"
-    pfad.write_text(text(index), encoding="utf-8")
-    return pfad
+def _dateien(pfade: Pfade) -> dict[str, str]:
+    return {"index.json": text(baue(pfade)), "abdeckung.json": text(abdeckung.baue(pfade))}
 
 
-def aktuell(index: dict, ziel: Path) -> bool:
-    """Steht genau dieser Bau schon in public/data/?"""
-    pfad = ziel / "index.json"
-    return pfad.is_file() and pfad.read_text("utf-8") == text(index)
+def schreibe(pfade: Pfade) -> list[Path]:
+    pfade.karte.mkdir(parents=True, exist_ok=True)
+    raus = []
+    for name, inhalt in _dateien(pfade).items():
+        raus.append(pfade.karte / name)
+        raus[-1].write_text(inhalt, encoding="utf-8")
+    return raus
+
+
+def veraltet(pfade: Pfade) -> list[str]:
+    """Dateien in public/data/, die nicht zu diesem Stand passen."""
+    return [name for name, inhalt in _dateien(pfade).items()
+            if not (pfad := pfade.karte / name).is_file() or pfad.read_text("utf-8") != inhalt]

@@ -2,12 +2,15 @@
 // gesperrt – die Karte muss auch ohne Hintergrundkarte und Adresssuche laufen. Die Kartendaten sind
 // die kleinen aus tests/unit/daten.js, damit neue Kommunen keinen Test brechen; die echten prüft
 // tests/unit/vertrag.test.js. Die Uhr steht auf dem 29.12.2026: Altersklassen hängen am Jahr.
-import { INDEX } from "../unit/daten.js";
+import { ABDECKUNG, FLAECHEN, INDEX } from "../unit/daten.js";
 
 export async function sperreNetz(page, { daten = INDEX } = {}) {
   await page.clock.setFixedTime(new Date("2026-12-29T12:00:00"));
   await page.route(/^https?:\/\/(?!127\.0\.0\.1[:/])/, (route) => route.abort());
-  if (daten) await page.route(/\/data\/index\.json$/, (route) => route.fulfill({ json: daten }));
+  if (!daten) return;
+  for (const [datei, json] of Object.entries({ index: daten, abdeckung: ABDECKUNG, flaechen: FLAECHEN })) {
+    await page.route(new RegExp(`/data/${datei}\\.json$`), (route) => route.fulfill({ json }));
+  }
 }
 
 /** Seite öffnen und warten, bis die Karte bereit ist. `hash`: #-Teil, auch mit ?lang= davor;

@@ -2,17 +2,21 @@
 //
 // Ablauf: data/index.json laden (parallel zur Karte), Zustand aus dem Permalink (#…) lesen, Ebenen
 // anlegen, bei jeder Änderung `zeichne()`. Links steht immer höchstens eine Seitenleiste: der
-// Steckbrief einer Kommune oder eine Schule mit ihrem Plan. Test-Hook: window.__app (tests/web/).
+// Steckbrief einer Kommune, eine Schule mit ihrem Plan oder ein Gebiet der Abdeckung. Test-Hook: window.__app (tests/web/).
 import { Map as Karte } from "./js/lib/maplibre.js";
-import { ladeIndex } from "./js/data/laden.js";
+import { anteil, ebeneFuer, entpackeAbdeckung, flaechen, summe, umriss, zaehleGebiete, ZOOM_GEMEINDEN } from "./js/data/abdeckung.js";
+import { ladeAbdeckung, ladeIndex } from "./js/data/laden.js";
 import {
   ansicht, csv, entpacke, halbmesser, kommuneZeile, kommunenPunkte, nurDatei, ortePunkte, standText, standardZustand,
   suche, zaehle, zugangKlasse,
 } from "./js/data/modell.js";
 import { addBasemapTerrain } from "./js/map/basemapTerrain.js";
 import { bindeHover, fuegeEbenenHinzu, setzeAuswahl, setzePunkte, treffer } from "./js/map/ebenen.js";
-import { t } from "./js/sprache/texte.js";
+import { flaecheBei, fuegeFlaechenHinzu, waehleFlaeche, zeigeFlaechen } from "./js/map/flaechen.js";
+import { prozent, t } from "./js/sprache/texte.js";
 import { bindeUmschalter, ersteSprache, wendeAn } from "./js/sprache/umschalter.js";
+import { erstelleGebiet } from "./js/ui/gebiet.js";
+import { esc } from "./js/ui/html.js";
 import { erstelleKommune } from "./js/ui/kommune.js";
 import { erstelleLegende } from "./js/ui/legende.js";
 import { setupMobileLayout } from "./js/ui/mobileLayout.js";
@@ -69,7 +73,23 @@ async function start() {
     beiKommune: (k) => oeffneKommune(k),
     beiSchliessen: () => { setzeAuswahl(karte, null); merkeLink(); },
   });
-  const legende = erstelleLegende({ daten, zustand, jetzt: JETZT, geaendert: () => zeichne() });
+  const gebiet = erstelleGebiet({
+    beiKommune: (k) => oeffneKommune(k),
+    beiGemeinden: (g) => {
+      if (platz.mobil()) gebiet.schliesse();
+      // mindestens so nah, dass die Gemeinden erscheinen
+      const k = karte.cameraForBounds(umriss(gebietsFlaeche(g.ags).geometry), { padding: platz.rand() });
+      karte.flyTo({ ...k, zoom: Math.max(k.zoom, ZOOM_GEMEINDEN + 0.1), duration: 900 });
+    },
+    beiSchliessen: () => { waehleFlaeche(karte, null); merkeLink(); },
+  });
+  const legende = erstelleLegende({
+    daten, zustand, jetzt: JETZT,
+    geaendert: () => {
+      if (zustand.farbe !== "abdeckung") gebiet.schliesse();
+      zeichne();
+    },
+  });
   // Panels nehmen Rücksicht: Legende klappt bei Platzmangel zu, Auswahl bleibt sichtbar (js/ui/platz.js)
   const platz = erstellePlatz(karte);
 
@@ -77,7 +97,10 @@ async function start() {
   function zeichne() {
     a = ansicht(daten, zustand, JETZT);
     sichtbar = new Set(a.plaene);
-    setzePunkte(karte, kommunenPunkte(a), ortePunkte(a));
+    const flaechig = zustand.farbe === "abdeckung";
+    if (flaechig) holeAbdeckung();
+    zeigeFlaechen(karte, flaechig);
+    setzePunkte(karte, flaechig ? null : kommunenPunkte(a), ortePunkte(a));
     legende.zeichneZahlen({
       klassen: zaehle(a, zustand, JETZT),
       kommunen: a.kommunen.length,
@@ -89,12 +112,71 @@ async function start() {
     document.documentElement.dataset.gezeichnet = String(++nr);
   }
 
+  // ---- Abdeckung: Zahlen und Flächen kommen erst, wenn sie jemand sehen will ----
+  let abdeckung = null; // { kreise, gemeinden, gebiete, formen, zahlen, summe }
+  let anfrage = null;
+  let ebene = ebeneFuer(karte.getZoom());
+
+  function holeAbdeckung() {
+    anfrage ??= ladeAbdeckung().then(([zahlen, topo]) => {
+      const x = entpackeAbdeckung(zahlen, daten);
+      const formen = { kreise: flaechen(topo, "kreise", x.gebiete), gemeinden: flaechen(topo, "gemeinden", x.gebiete) };
+      fuegeFlaechenHinzu(karte, formen);
+      zeigeFlaechen(karte, zustand.farbe === "abdeckung"); // inzwischen kann jemand gewechselt haben
+      abdeckung = { ...x, formen, zahlen: zaehleGebiete(x), summe: summe(x) };
+      zeigeEbene();
+      return true;
+    }).catch((err) => {
+      console.error(err);
+      anfrage = null; // beim nächsten Mal noch einmal versuchen
+      legende.setzeAbdeckung({ fehler: true });
+      return false;
+    });
+    return anfrage;
+  }
+
+  function zeigeEbene() {
+    if (abdeckung) legende.setzeAbdeckung({ ebene, zahlen: abdeckung.zahlen, summe: abdeckung.summe });
+  }
+  karte.on("zoom", () => {
+    const neu = ebeneFuer(karte.getZoom());
+    if (neu === ebene) return;
+    ebene = neu;
+    zeigeEbene();
+  });
+
+  const gebietsFlaeche = (ags) => abdeckung.formen[ags.length === 5 ? "kreise" : "gemeinden"].features.find((f) => f.properties.ags === ags);
+
+  /** Gebiet öffnen. `punkt` [lon, lat]: der Klick, sonst die Mitte der Fläche; `hin`: dorthin bewegen. */
+  function oeffneGebiet(ags, { punkt = null, hin = false } = {}) {
+    const g = abdeckung?.gebiete.get(ags);
+    if (!g) return;
+    kommune.schliesse();
+    schule.schliesse();
+    gebiet.zeige(g);
+    const form = gebietsFlaeche(ags);
+    waehleFlaeche(karte, form);
+    if (hin) karte.fitBounds(umriss(form.geometry), { padding: platz.rand(), maxZoom: 11, animate: false });
+    else if (punkt) platz.waehle(punkt);
+    merkeLink();
+  }
+
+  /** Kärtchen für die Fläche unter der Maus. */
+  function flaechenText(punkt) {
+    const g = zustand.farbe === "abdeckung" && abdeckung?.gebiete.get(flaecheBei(karte, punkt));
+    if (!g) return "";
+    const text = g.art === "gemeinde" ? t(`stufe.${g.klasse}`)
+      : g.mit_plan ? t("gebiet.anteil", { prozent: prozent(anteil(g)) }) : t("gebiet.anteil_0");
+    return `<div class="pop-eyebrow">${esc(t(`gebiet.${g.art}`, { land: t(`land.${g.land}`) }))}</div><div class="pop-title" lang="de">${esc(g.name)}</div>
+      <div>${esc(text)}</div><div class="pop-pinhint">${esc(t("hover.gebiet"))}</div>`;
+  }
+
   let linkTimer = null;
   function merkeLink() {
     clearTimeout(linkTimer);
     linkTimer = setTimeout(() => {
       const c = karte.getCenter();
-      const offen = { kommune: kommune.kommune?.code ?? null, plan: schule.plan?.id ?? null };
+      const offen = { kommune: kommune.kommune?.code ?? null, plan: schule.plan?.id ?? null, gebiet: gebiet.gebiet?.ags ?? null };
       history.replaceState(null, "", `#${kodiere(zustand, standard, { zoom: karte.getZoom(), lat: c.lat, lon: c.lng }, offen)}`);
     }, 250);
   }
@@ -102,6 +184,7 @@ async function start() {
 
   function oeffneKommune(k, { sofort = false } = {}) {
     schule.schliesse();
+    gebiet.schliesse();
     kommune.zeige(k);
     setzeAuswahl(karte, k, halbmesser(a.kommunen.find((e) => e.kommune === k)?.plaene.length ?? 0));
     platz.waehle([k.lon, k.lat], { sofort });
@@ -112,6 +195,7 @@ async function start() {
    *  Karte dorthin bewegen (aus Liste und Suche). Ohne Lage bleibt die Karte, wo sie ist. */
   function oeffnePlan(p, { ort = p.orte[0] ?? null, hin = false, sofort = false } = {}) {
     kommune.schliesse();
+    gebiet.schliesse();
     schule.zeige(p, ort);
     setzeAuswahl(karte, ort);
     if (ort && hin) {
@@ -135,6 +219,7 @@ async function start() {
       return e && { zeile: kommuneZeile(e), zugang: t(`zugang.${zugangKlasse(k.zugang)}`) };
     },
     gibRand: (punkt) => platz.popupRand(punkt),
+    gibFlaeche: flaechenText,
   });
   karte.on("click", (e) => {
     popup.remove(); // was das Kärtchen zeigte, steht gleich in der Seitenleiste
@@ -142,7 +227,11 @@ async function start() {
     const ziel = treffer(karte, e.point, daten, finger ? 10 : 2);
     if (ziel?.ort) oeffnePlan(ziel.ort.plaene.find((p) => sichtbar.has(p)) ?? ziel.ort.plaene[0], { ort: ziel.ort });
     else if (ziel) oeffneKommune(ziel.kommune);
-    else { kommune.schliesse(); schule.schliesse(); }
+    else {
+      const ags = zustand.farbe === "abdeckung" ? flaecheBei(karte, e.point) : null;
+      if (ags && abdeckung?.gebiete.has(ags)) oeffneGebiet(ags, { punkt: [e.lngLat.lng, e.lngLat.lat] });
+      else { kommune.schliesse(); schule.schliesse(); gebiet.schliesse(); }
+    }
   });
 
   document.getElementById("export-csv").addEventListener("click", () => {
@@ -185,6 +274,7 @@ async function start() {
     legende.uebersetze();
     zeichne();
     schule.aktualisiere();
+    gebiet.aktualisiere();
   });
 
   const plan = aufruf.plan && daten.plaene.find((p) => p.id === aufruf.plan);
@@ -193,8 +283,10 @@ async function start() {
   else if (k) {
     if (!aufruf.karte) karte.jumpTo({ center: [k.lon, k.lat], zoom: 8.5 });
     oeffneKommune(k, { sofort: true });
+  } else if (aufruf.gebiet && await holeAbdeckung()) {
+    oeffneGebiet(aufruf.gebiet, { hin: !aufruf.karte });
   }
-  window.__app = { karte, daten, zustand, kommune, schule, platz, oeffneKommune, oeffnePlan, zeichne, ansicht: () => a };
+  window.__app = { karte, daten, zustand, kommune, schule, gebiet, platz, oeffneKommune, oeffnePlan, zeichne, ansicht: () => a, abdeckung: () => abdeckung };
   document.documentElement.dataset.bereit = "1";
 }
 

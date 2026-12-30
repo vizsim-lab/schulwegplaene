@@ -46,13 +46,14 @@
         <div class="legend-chips" id="farbe-chips" role="radiogroup" aria-label="Farbe nach" data-i18n-attr="aria-label:farbe.gruppe">
           <button type="button" class="legend-chip is-active" data-farbe="alter" role="radio" aria-checked="true" data-i18n="farbe.alter">Alter der Pläne</button>
           <button type="button" class="legend-chip" data-farbe="zugang" role="radio" aria-checked="false" data-i18n="farbe.zugang">Zugang</button>
+          <button type="button" class="legend-chip" data-farbe="abdeckung" role="radio" aria-checked="false" data-i18n="farbe.abdeckung">Abdeckung</button>
         </div>
         <div class="legend-hint" id="farbe-hinweis"></div>
         <div class="legend-items" id="klassen-legende"></div>
       </div>
 
-      <div class="legend-section-divider"></div>
       <div class="legend-section" data-section="filter">
+        <div class="legend-section-divider"></div>
         <div class="filter-jahre">
           <div class="row row--between"><span class="legend-section-title" data-i18n="filter.zeitraum">Erstellt</span><strong id="jahre-wert"></strong></div>
           <div class="saeulen" id="jahres-saeulen"></div>
@@ -101,6 +102,7 @@
 
   <aside id="kommune-detail" class="detail-panel" hidden aria-label="Schulwegpläne einer Kommune" data-i18n-attr="aria-label:panel.kommune"></aside>
   <aside id="schule-detail" class="detail-panel" hidden aria-label="Schulwegplan einer Schule" data-i18n-attr="aria-label:panel.schule"></aside>
+  <aside id="gebiet-detail" class="detail-panel" hidden aria-label="Abdeckung eines Kreises oder einer Gemeinde" data-i18n-attr="aria-label:panel.gebiet"></aside>
 
   <button id="map-settings-toggle" class="map-settings-toggle" type="button" aria-expanded="false" aria-controls="map-settings-panel" aria-label="Karteneinstellungen" data-i18n-attr="aria-label:einstellungen">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>

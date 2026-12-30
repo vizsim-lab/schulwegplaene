@@ -54,7 +54,8 @@ def pfade(tmp_path):
     config._kommunen.cache_clear()
     config._plaene.cache_clear()
     for name, inhalt in (("config/kommunen/NI.yaml", YAML), ("config/plaene/musterstadt.csv", CSV),
-                         ("lagen/musterstadt.csv", LAGEN), ("suche/kommunen.csv", LEUTE)):
+                         ("lagen/musterstadt.csv", LAGEN), ("suche/kommunen.csv", LEUTE),
+                         ("suche/protokoll.csv", "ags;ergebnis;gesucht\n")):
         (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / name).write_text(inhalt, encoding="utf-8")
     return Pfade(pipeline=tmp_path, repo=tmp_path)
@@ -85,15 +86,17 @@ def test_orte(pfade):
 
 
 def test_schreiben_und_pruefen(pfade):
-    index = site.baue(pfade)
-    assert not site.aktuell(index, pfade.karte)
-    pfad = site.schreibe(index, pfade.karte)
-    assert json.loads(pfad.read_text(encoding="utf-8")) == index
-    assert site.aktuell(index, pfade.karte)
-    assert len(pfad.read_text(encoding="utf-8").splitlines()) == 2 + 2 + 3 * 2 + 2 + 4 + 3
+    assert site.veraltet(pfade) == ["index.json", "abdeckung.json"]
+    index, abdeckung = site.schreibe(pfade)
+    assert json.loads(index.read_text("utf-8")) == site.baue(pfade)
+    assert [z[1] for z in json.loads(abdeckung.read_text("utf-8"))["gemeinden"]["werte"]] == [
+        "Musterstadt"]
+    assert site.veraltet(pfade) == []
+    index.write_text(index.read_text("utf-8").replace("2026-12-30", "2026-12-31"), "utf-8")
+    assert site.veraltet(pfade) == ["index.json"]
 
 
 def test_kartendaten_im_repo_sind_aktuell():
     config._kommunen.cache_clear()
     config._plaene.cache_clear()
-    assert site.aktuell(site.baue(), Pfade().karte), "uv run schulwegplaene site"
+    assert site.veraltet(Pfade()) == [], "uv run schulwegplaene site"

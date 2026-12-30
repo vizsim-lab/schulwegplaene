@@ -15,16 +15,19 @@ pipeline/                    uv-Paket `schulwegplaene`: Sammlung -> Kartendaten
                                spuren (Common Crawl), dokument (HTML), zuordnung (Webseite ->
                                Gemeinde und Schule), vorpruefung (Dateien öffnen und vergleichen),
                                uebernahme und einordnen (Funde und Dateien -> config), durchsicht
-                               (was ist neu, Zahlen der Doku), planliste, daten (Datum im PDF),
+                               (was ist neu, Zahlen der Doku), abdeckung und flaechen (Ansicht
+                               „Abdeckung“), planliste, daten (Datum im PDF),
                                verorten, schulabgleich (Vorschläge für offene Schulen), personen
                                (keine Namen), site (Bau), links (gehen sie noch?),
                                abruf (robots.txt), cli
   tests/                       ohne Netz
-public/data/index.json       die Kartendaten (erzeugt, im Git)
+public/data/                 die Kartendaten (erzeugt, im Git): index.json, abdeckung.json,
+                             flaechen.json (Grenzen vom BKG). Die letzten beiden lädt die Karte
+                             erst, wenn jemand die Abdeckung wählt
 index.html, main.js          die Karte (Vite, MapLibre, Positron von OpenFreeMap)
   js/data/                     Modell, Laden
   js/map/                      Ebenen, Hintergrundkarten
-  js/ui/                       Legende, Kommune, Schule, Säulen, Platz der Panels
+  js/ui/                       Legende, Kommune, Schule, Gebiet, Säulen, Platz der Panels
   js/sprache/                  Texte Deutsch/Englisch
 tests/                       unit/ (node --test), web/ (Playwright gegen den Build)
 werkzeuge/                   veroeffentlichen.sh (intern -> öffentlich)
@@ -49,7 +52,7 @@ cd pipeline
 uv sync
 uv run schulwegplaene offen        # was noch fehlt: Pläne, Daten, Lagen
 uv run schulwegplaene verorten     # Schulen zuordnen, ohne Netz mit den Listen aus osm/
-uv run schulwegplaene site         # Kartendaten nach public/data/
+uv run schulwegplaene site         # Kartendaten nach public/data/, außer den Flächen
 uv run schulwegplaene durchsehen   # was in config/ neu ist, gleiche Namen, falscher umfang
 uv run schulwegplaene zahlen       # Zahlen in README und QUELLEN nachziehen
 uv run pytest && uv run ruff check
@@ -61,6 +64,7 @@ uv run pytest && uv run ruff check
 |---|---|---|---|
 | CI | Pipeline und Karte prüfen, auf `main` ausliefern | GitHub Pages, nur im öffentlichen Repo | bei jedem Push |
 | Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten und Lage aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` | – |
+| Flächen holen | Grenzen der Gemeinden und Kreise vom BKG, vereinfacht für die Karte | Branch `daten/flaechen` | – |
 | Kommunen durchsuchen | die Webseiten auf dieser Liste der Größe nach auf Schulwegpläne absuchen | Branch `daten/suche` | – |
 | Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich, mit `weitere` die übrigen aus JedeSchule und von den Kommunen, mit `alle` beide, mit `spuren` nur die aus „Spuren suchen“ | Branch `daten/schulen` | am 28. September |
 | Spuren suchen | im Verzeichnis von Common Crawl deutsche Adressen mit „Schulweg“ und Ähnlichem finden | Branch `daten/spuren`, bleibt intern | am 2. jedes Monats |
@@ -108,6 +112,7 @@ nach `main` gehört:
 git fetch
 git checkout origin/daten/stamm -- pipeline/osm pipeline/lagen pipeline/suche/kommunen.csv
 git checkout origin/daten/suche -- pipeline/suche/protokoll.csv
+git checkout origin/daten/flaechen -- public/data/flaechen.json      # einmal im Jahr, nach „Stammdaten holen“
 git show origin/daten/datum:pipeline/suche/daten.json > pipeline/suche/daten.json   # .gitignore hält sie draußen
 ```
 

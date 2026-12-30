@@ -25,9 +25,10 @@ Diese Datei = die Regeln, die in jeder Session gelten.
 - **Codes, Schulnamen und Zusätze sind Kennungen** in geteilten Links: `code` nie umbenennen, `schule` und
   `zusatz` nur, wenn sie falsch sind. Permalink-Kürzel (`js/utils/permalinkFormat.js`) nie umdeuten, nur
   ergänzen.
-- **Erzeugte Dateien nicht von Hand ändern:** `public/data/` (`uv run schulwegplaene site`), `pipeline/osm/`
-  und `pipeline/suche/kommunen.csv` (`stammdaten`), `pipeline/lagen/` (`verorten`), der Rest von
-  `pipeline/suche/` (`suchen`, `schulen`). Liegt eine Schule falsch, hilft die Spalte `osm` in der Planliste.
+- **Erzeugte Dateien nicht von Hand ändern:** `public/data/` (`uv run schulwegplaene site`, die Flächen:
+  Workflow „Flächen holen“), `pipeline/osm/` und `pipeline/suche/kommunen.csv` (`stammdaten`), `pipeline/lagen/`
+  (`verorten`), der Rest von `pipeline/suche/` (`suchen`, `schulen`). Liegt eine Schule falsch, hilft die Spalte
+  `osm` in der Planliste.
 - **Unsichere Lagen bleiben leer.** Lieber keine Lage als eine geratene.
 - **Funde werden veröffentlicht, darum ohne Namen:** Was die Läufe auf die Branches `daten/…` legen, geht vorher
   durch `suche.ohne_namen` (Regeln in `personen.py`): keine Beschäftigten, keine Kontaktangaben, keine Fotos, nur
@@ -38,9 +39,9 @@ Diese Datei = die Regeln, die in jeder Session gelten.
 - **Abrufe nur über `schulwegplaene.abruf`** (robots.txt nach RFC 9309, Crawl-delay). Recherche (`suchen`,
   `schulen`, `lesen`) achtet zusätzlich auf Sperren für Claude (`abruf.auch_fuer`). Bot-Prüfungen nie umgehen. Eine
   Ausnahme in `config/robots.yaml` beschließt die Projektleitung.
-- **Vertrag Pipeline–Karte:** Aufbau von `index.json` im Kopf von `pipeline/src/schulwegplaene/site.py`. Ändert
-  er sich: `VERSION` dort und in `js/data/modell.js` erhöhen, `tests/unit/daten.js` und
-  `tests/unit/vertrag.test.js` mitziehen.
+- **Vertrag Pipeline–Karte:** Aufbau von `index.json` im Kopf von `pipeline/src/schulwegplaene/site.py`, der von
+  `abdeckung.json` in `abdeckung.py`. Ändert er sich: `VERSION` dort und in `js/data/modell.js` oder
+  `js/data/abdeckung.js` erhöhen, `tests/unit/daten.js` und `tests/unit/vertrag.test.js` mitziehen.
 - **Keine Namen einzelner Beschäftigter** in Daten, Doku oder Issues.
 - **OpenStreetMap nur als Auszug** vom Spiegel der GWDG, gefiltert mit osmium. Overpass nicht belasten.
 - **Ohne API-Schlüssel:** Hintergrund OpenFreeMap (lokale `public/style.json`), Relief Mapterhorn, Suche Photon,
@@ -50,8 +51,10 @@ Diese Datei = die Regeln, die in jeder Session gelten.
 - **`data-tip` nur an ⓘ,** nie an Knöpfen oder Links: Der Tooltip fängt Klicks ab. Bedienelemente bekommen
   `title` und `aria-label`.
 - **Fremde Texte** (Namen, Hinweise, Links) nur über `esc()` ins HTML, mit `lang="de"`.
-- **Ohne DOM halten:** `js/data/modell.js`, `js/ui/diagramme.js`, `js/utils/permalinkFormat.js`,
-  `js/utils/platzRechnung.js`, `js/sprache/texte.js`.
+- **Abdeckung heißt „gefunden“,** nie „vorhanden“. Flächen vom BKG bleiben eine eigene Datei außerhalb der
+  Sammlung (dl-de/by-2-0).
+- **Ohne DOM halten:** `js/data/modell.js`, `js/data/abdeckung.js`, `js/ui/diagramme.js`,
+  `js/utils/permalinkFormat.js`, `js/utils/platzRechnung.js`, `js/sprache/texte.js`.
 
 ## Konventionen
 

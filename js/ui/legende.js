@@ -1,4 +1,4 @@
-// legende.js — die Legende rechts: Farbe nach Alter oder Zugang, Klassen mit Zählern, Zeitraum mit
+// legende.js — die Legende rechts: Farbe nach Alter, Zugang oder Abdeckung, Klassen mit Zählern, Zeitraum mit
 // Säulen je Jahr, Quellen. Setzt nur ZUSTAND und ruft `geaendert()`; was die Karte daraus macht,
 // entscheidet main.js.
 //
@@ -6,9 +6,10 @@
 // ab (Touch, js/ui/tooltip.js). Knöpfe tragen `title`. Texte über t(); nach einem Sprachwechsel baut
 // `uebersetze()` alles Erzeugte neu.
 import { ALTER, ZEICHEN, ZUGANG, jeJahr, klassenJahre, standardZustand } from "../data/modell.js";
-import { datum, t, zahl } from "../sprache/texte.js";
+import { ANTEILE, STUFEN } from "../data/abdeckung.js";
+import { datum, prozent, t, zahl } from "../sprache/texte.js";
 import { jahresSaeulen } from "./diagramme.js";
-import { BKG, ENTFERNEN, esc, ODBL, punktHtml } from "./html.js";
+import { BKG, ENTFERNEN, esc, flaecheHtml, ODBL, punktHtml } from "./html.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -27,6 +28,7 @@ export function erstelleLegende({ daten, zustand, jetzt, geaendert }) {
   const legende = $("legend");
   const saeulen = jeJahr(daten);
   let stand = null; // zuletzt gezeichnete Zahlen: { klassen, kommunen, plaene, nurDatei }
+  let abdeckung = { laedt: true }; // oder { fehler } oder { ebene, zahlen, summe } (js/data/abdeckung.js)
 
   // Ein-/Ausklappen: Wurzel und Abschnitte (Zustand als Klasse, CSS entscheidet)
   legende.addEventListener("click", (e) => {
@@ -82,15 +84,39 @@ export function erstelleLegende({ daten, zustand, jetzt, geaendert }) {
       b.classList.toggle("is-active", an);
       b.setAttribute("aria-checked", String(an));
     });
-    const alter = zustand.farbe === "alter";
-    $("farbe-hinweis").innerHTML = esc(t(alter ? "farbe.alter_hinweis" : "farbe.zugang_hinweis"))
-      + (alter ? ` <span class="info-icon" data-tip="${esc(t("farbe.alter_tip"))}">i</span>` : "");
+    const tip = { alter: "farbe.alter_tip", abdeckung: "farbe.abdeckung_tip" }[zustand.farbe];
+    $("farbe-hinweis").innerHTML = esc(t(`farbe.${zustand.farbe}_hinweis`))
+      + (tip ? ` <span class="info-icon" data-tip="${esc(t(tip))}">i</span>` : "");
+    // Die Abdeckung zählt jeden Plan, gleich wie alt
+    legende.querySelector('[data-section="filter"]').hidden = zustand.farbe === "abdeckung";
     [von.value, bis.value] = zustand.jahre;
     const [a, b] = zustand.jahre;
     $("jahre-wert").textContent = a === b ? a : `${a}–${b}`;
     $("jahres-saeulen").innerHTML = jahresSaeulen(saeulen, zustand.jahre, jetzt);
     $("ohne-datum").checked = zustand.ohneDatum;
     $("filter-zurueck").hidden = zustand.jahre.join() === daten.jahre.join() && zustand.ohneDatum;
+    if (stand) zeichneZahlen(stand);
+  }
+
+  /** Stufen der Ebene, die die Karte gerade zeigt: Kreise oder Gemeinden. */
+  function abdeckungHtml() {
+    const { laedt, fehler, ebene, zahlen, summe } = abdeckung;
+    if (laedt || fehler) return `<div class="legend-hint">${esc(t(fehler ? "farbe.abdeckung_fehler" : "farbe.abdeckung_laden"))}</div>`;
+    const kreise = ebene === "kreise";
+    const zeile = (k) => {
+      const n = zahlen[ebene][k.id] ?? 0;
+      return `<div class="legend-item${n ? "" : " is-leer"}"><span class="label-wrapper">${flaecheHtml(k)}${esc(t(kreise ? `anteil.${k.id}` : `stufe.${k.id}`))}</span>`
+        + `<span class="count-badge" title="${esc(t(`klasse.anzahl.${ebene}`))}">${zahl(n)}</span></div>`;
+    };
+    return `<div class="legend-gruppe">${esc(t(kreise ? "anteil.titel" : "stufe.titel"))}</div>${(kreise ? ANTEILE : STUFEN).map(zeile).join("")}`
+      + (kreise
+        ? `<div class="legend-hint">${esc(t("anteil.summe", { prozent: prozent((summe.mit_plan / summe.grundschulen) * 100), n: zahl(summe.mit_plan), alle: zahl(summe.grundschulen) }))}</div>`
+        : `<div class="legend-item"><span class="label-wrapper">${punktHtml(ZEICHEN.mit_plan)}${esc(t("klasse.schule_mit_plan"))}</span></div>`);
+  }
+
+  /** Was die Abdeckung zeigt, sobald sie geladen ist, und nach jedem Wechsel zwischen den Ebenen. */
+  function setzeAbdeckung(neu) {
+    abdeckung = neu;
     if (stand) zeichneZahlen(stand);
   }
 
@@ -102,7 +128,7 @@ export function erstelleLegende({ daten, zustand, jetzt, geaendert }) {
       return `<div class="legend-item${n ? "" : " is-leer"}"><span class="label-wrapper">${punktHtml(ZEICHEN[klasse])}${esc(name)}</span>`
         + `<span class="count-badge" title="${esc(t(`klasse.anzahl.${was}`))}">${zahl(n)}</span></div>`;
     };
-    $("klassen-legende").innerHTML = zustand.farbe === "zugang"
+    $("klassen-legende").innerHTML = zustand.farbe === "abdeckung" ? abdeckungHtml() : zustand.farbe === "zugang"
       ? ZUGANG.map((k) => zeile(k.id, t(`zugang.${k.id}`), "kommunen")).join("")
       : ALTER.map((k) => zeile(k.id, klassenJahre(k.id, jetzt), "plaene")).join("")
         + zeile("ohne", t("klasse.ohne"), "plaene")
@@ -127,5 +153,5 @@ export function erstelleLegende({ daten, zustand, jetzt, geaendert }) {
   }
 
   uebersetze();
-  return { zeichne, zeichneZahlen, uebersetze };
+  return { zeichne, zeichneZahlen, setzeAbdeckung, uebersetze };
 }

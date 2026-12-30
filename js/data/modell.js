@@ -40,6 +40,7 @@ export const ZEICHEN = {
   ohne: { fuellung: "#ffffff", rand: "#6b7280", breite: 1.6 },
   digital: { fuellung: "#ffffff", rand: "#17549e", breite: 3.5 },
   offen: { fuellung: "#c3c8d0", rand: "#6b7280", breite: 1 },
+  mit_plan: { fuellung: "#0f3b73", rand: "#ffffff", breite: 1.5 }, // über den Flächen der Abdeckung
 };
 
 export const zugangKlasse = (zugang) => (zugang === "geodaten" ? "karte" : zugang);
@@ -66,7 +67,7 @@ export function entpacke(index) {
   return { stand: index.stand, kommunen, plaene, orte, jahre: [Math.min(...jahre), Math.max(...jahre)] };
 }
 
-/** `farbe`: alter | zugang; `jahre`: Zeitraum; `ohneDatum`: auch zeigen, was kein Datum hat. */
+/** `farbe`: alter | zugang | abdeckung (js/data/abdeckung.js); `jahre`: Zeitraum; `ohneDatum`: auch zeigen, was kein Datum hat. */
 export const standardZustand = (daten) => ({ farbe: "alter", jahre: [...daten.jahre], ohneDatum: true });
 
 export const imFilter = (plan, { jahre, ohneDatum }) =>
@@ -96,9 +97,15 @@ function kommuneAlter(k, plaene, jetzt) {
 /**
  * Was die Karte zeigt: { plaene, kommunen: [{ kommune, plaene, von, bis, klasse }],
  * orte: [{ ort, plaene, jahr, klasse }] }. Kommunen ohne einzeln erfasste Pläne haben kein Datum und
- * folgen darum dem Häkchen „ohne Datum“.
+ * folgen darum dem Häkchen „ohne Datum“. Bei der Abdeckung zählt jeder Plan, gleich wie alt: Dort
+ * gibt es den Filter nicht.
  */
 export function ansicht(daten, zustand, jetzt) {
+  if (zustand.farbe === "abdeckung") {
+    const a = ansicht(daten, standardZustand(daten), jetzt);
+    for (const e of [...a.kommunen, ...a.orte]) e.klasse = "mit_plan";
+    return a;
+  }
   const nachZugang = zustand.farbe === "zugang";
   const plaene = daten.plaene.filter((p) => imFilter(p, zustand));
   const sichtbar = new Set(plaene);

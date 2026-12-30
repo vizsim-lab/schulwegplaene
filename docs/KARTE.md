@@ -39,6 +39,35 @@ Bedeutung: [pipeline/config/README.md](../pipeline/config/README.md).
 Die zweite Ansicht färbt Kommunen und Schulen danach, wie man an die Pläne kommt: im Netz je Schule, nur
 für einzelne Schulen, als digitale Karte oder Geodienst, auf Anfrage, oder noch zu prüfen.
 
+## Abdeckung
+
+Die dritte Ansicht zeigt Flächen statt Punkte und trennt, was sonst gleich aussieht: gesucht und nichts
+gefunden, oder nicht nachgesehen. Gezählt wird immer, was **gefunden** wurde, nicht, was es gibt.
+
+![Abdeckung: Kreise in Deutschland, viel Blau in Baden-Württemberg und Hessen, viel Sand in Bayern und im Osten](bilder/abdeckung.webp)
+
+**Kreise** (bis Zoomstufe 7) haben die Farbe ihres Anteils an Grundschulen, für die ein Plan bekannt ist:
+Sand für keine, dann Blau, je dunkler, desto mehr. Die Grenzen liegen bei 10, 25 und 50 Prozent, denn in
+fast der Hälfte der Kreise ist es keine und nur in jedem zehnten mehr als die Hälfte.
+
+**Gemeinden** (ab Zoomstufe 7) haben eine von vier Stufen:
+
+| Fläche | heißt |
+|---|---|
+| blau | mindestens ein Plan, auch vom Landkreis oder Gemeindeverband |
+| Sand | Webseite durchsucht, nichts gefunden |
+| grau schraffiert | Webseite nicht lesbar (keine Antwort, für Robots oder Claude gesperrt), keine bekannt, oder ein Hinweis ist noch zu prüfen |
+| sehr hell | keine Schule in der Gemeinde, das sind gut vier von zehn |
+
+- **Grundschulen** sind die Schulen, die in OpenStreetMap so heißen oder als solche markiert sind. Das sind
+  weniger als die amtliche Statistik zählt, der Anteil bleibt vergleichbar.
+- **Ein Plan für „Alle Schulen“ oder eine digitale Karte** gilt für alle Grundschulen der Gemeinde, bei einem
+  Kreis für alle darin. Pläne für einzelne Ortsteile zählen nur, wenn eine Schule daran hängt.
+- **Der Tag der Suche** ist der, an dem die Webseite der Gemeinde zuletzt durchsucht wurde. Die Webseiten der
+  Schulen kommen dazu, stehen hier aber nicht einzeln.
+- **Der Zeitraum** aus den anderen Ansichten gilt nicht: Jeder Plan zählt, gleich wie alt.
+- **Die Grenzen** sind stark vereinfacht, für die Lage einzelner Häuser taugen sie nicht.
+
 ## Lage der Schulen
 
 Aus OpenStreetMap, zugeordnet über Namen und Adresse. Was nicht eindeutig passt, bleibt ohne Lage und
@@ -48,7 +77,7 @@ Ist für zwei Namen kein Platz, steht der der größeren Stadt da.
 
 ## Was sich daraus nicht ablesen lässt
 
-- **Kein Punkt heißt nicht „kein Plan“.** Wo schon gesucht wurde, steht in
-  [`pipeline/suche/protokoll.csv`](../pipeline/suche/protokoll.csv). Viele Pläne werden nur auf Papier
+- **Kein Punkt heißt nicht „kein Plan“.** Wo schon gesucht wurde, zeigt die Abdeckung, im Einzelnen steht
+  es in [`pipeline/suche/protokoll.csv`](../pipeline/suche/protokoll.csv). Viele Pläne werden nur auf Papier
   verteilt, und manche Webseiten ließen sich nicht lesen.
 - **Neu heißt nicht gut.** Die Karte sagt nichts über Inhalt und Qualität eines Plans.

@@ -28,12 +28,13 @@ def site(nur_pruefen: NurPruefen = False) -> None:
     n = {k: len(index[k]["werte"]) for k in ("kommunen", "plaene", "orte")}
     typer.echo(f"{n['kommunen']} Kommunen, {n['plaene']} Pläne, {n['orte']} Orte in der Karte")
     if nur_pruefen:
-        if not site_.aktuell(index, pfade.karte):
-            typer.echo("public/data/ passt nicht zur Konfiguration: `uv run schulwegplaene site`")
+        if alt := site_.veraltet(pfade):
+            typer.echo(f"{', '.join(alt)} passt nicht zur Konfiguration: "
+                       "`uv run schulwegplaene site`")
             raise typer.Exit(1)
         return
-    pfad = site_.schreibe(index, pfade.karte)
-    typer.echo(f"{pfad.relative_to(pfade.repo)}: {pfad.stat().st_size / 1000:.0f} kB")
+    for pfad in site_.schreibe(pfade):
+        typer.echo(f"{pfad.relative_to(pfade.repo)}: {pfad.stat().st_size / 1000:.0f} kB")
 
 
 @app.command()

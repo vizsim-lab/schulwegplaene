@@ -11,6 +11,10 @@ const ZEICHEN = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&
 /** Fremder Text (Namen, Hinweise, Links aus den Daten) nur so ins HTML. */
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ZEICHEN[c]);
 
+/** Kästchen wie eine Fläche der Karte (STUFEN, ANTEILE in js/data/abdeckung.js). */
+export const flaecheHtml = ({ farbe, schraffur }) => `<span class="flaeche" style="background:${schraffur
+  ? `repeating-linear-gradient(135deg, ${schraffur} 0 2px, ${farbe} 2px 5px)` : farbe}" aria-hidden="true"></span>`;
+
 /** Punkt wie in der Karte (ZEICHEN in js/data/modell.js). */
 export const punktHtml = ({ fuellung, rand, breite }, klasse = "") =>
   `<span class="punkt${klasse}" style="background:${fuellung};border:${breite}px solid ${rand}" aria-hidden="true"></span>`;

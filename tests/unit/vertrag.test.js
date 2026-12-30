@@ -3,9 +3,11 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { ZUGANG, ansicht, entpacke, standText, standardZustand, zugangKlasse } from "../../js/data/modell.js";
+import { ANTEILE, STUFEN, entpackeAbdeckung, flaechen } from "../../js/data/abdeckung.js";
 import { TEXTE } from "../../js/sprache/texte.js";
 
-const daten = entpacke(JSON.parse(readFileSync(new URL("../../public/data/index.json", import.meta.url), "utf8")));
+const lies = (datei) => JSON.parse(readFileSync(new URL(`../../public/data/${datei}`, import.meta.url), "utf8"));
+const daten = entpacke(lies("index.json"));
 const AUS = ["plan", "seite", "dateiname", "schuljahr", "meldung", "datei", "upload"];
 
 test("Kommunen: eindeutig, in Deutschland, jeder Zugang hat Farbe und Namen", () => {
@@ -41,4 +43,18 @@ test("Orte: liegen in der Nähe ihrer Kommune und haben Pläne", () => {
 test("Standardansicht zeigt alles", () => {
   const a = ansicht(daten, standardZustand(daten), new Date().getFullYear());
   assert.deepEqual([a.kommunen.length, a.plaene.length, a.orte.length], [daten.kommunen.length, daten.plaene.length, daten.orte.length]);
+});
+
+test("Abdeckung: jedes Gebiet hat eine Fläche, eine Klasse und Texte", () => {
+  const topo = lies("flaechen.json");
+  const { gemeinden, kreise, gebiete } = entpackeAbdeckung(lies("abdeckung.json"), daten);
+  assert.ok(gemeinden.length > 10_000 && kreise.length === 400 + 1, `${gemeinden.length} Gemeinden, ${kreise.length} Kreise`);
+  for (const [ebene, liste] of Object.entries({ gemeinden, kreise })) {
+    const da = new Set(flaechen(topo, ebene, gebiete).features.map((f) => f.properties.ags));
+    assert.deepEqual(liste.filter((g) => !da.has(g.ags)).map((g) => g.name), [], ebene);
+  }
+  for (const k of [...STUFEN.map((s) => `stufe.${s.id}`), ...ANTEILE.map((x) => `anteil.${x.id}`)]) assert.ok(k in TEXTE.de, k);
+  for (const g of gebiete.values()) assert.ok(g.mit_plan <= g.grundschulen && `land.${g.land}` in TEXTE.de, g.name);
+  // Wer Pläne in der Karte hat, ist auch in der Abdeckung blau
+  for (const k of daten.kommunen) if (k.ags.length === 8 && k.plaene.length) assert.equal(gebiete.get(k.ags).klasse, "plan", k.name);
 });
