@@ -138,6 +138,10 @@ def gleich(url: str) -> str:
     return urllib.parse.unquote(re.sub(r"^https?://(?:www\.)?", "", url))
 
 
+# Die Suche einer Webseite nennt das Suchwort auch dann, wenn sie nichts findet
+SUCHE = re.compile(r"\s*\|.*(?:suchergebnis|search result).*", re.I | re.S)
+
+
 def plaene_der_schule(fund: dict, hoechstens: int = 40) -> list[Fundplan]:
     """Die Links mit dem stärksten Hinweis."""
     raus: dict[str, Fundplan] = {}
@@ -156,7 +160,7 @@ def plaene_der_schule(fund: dict, hoechstens: int = 40) -> list[Fundplan]:
     for s in fund["seiten"]:
         planseite = _planseite(s)
         for x in s["links"]:
-            url, text, zeile = x["url"], x["text"], x.get("zeile", "")
+            url, text, zeile = x["url"], SUCHE.sub("", x["text"]), x.get("zeile", "")
             name = _dateiname(url)
             if (not url.startswith("http") or ALLGEMEIN.search(_pfad(url)[0])
                     or KEIN_PLAN.search(name)):

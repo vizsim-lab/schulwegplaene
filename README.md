@@ -19,7 +19,7 @@ Original, das Datum und woher es stammt.
 - **Zeitraum:** wie viele Pläne aus welchem Jahr stammen, mit Filter.
 - **Suche** nach Schule, Ort oder Adresse, **CSV** der gezeigten Pläne, Oberfläche auf Deutsch und Englisch.
 
-Derzeit sind es 3.892 Pläne aus 1.080 Kommunen und Kreisen. Durchsucht sind die Webseiten fast aller
+Derzeit sind es 3.903 Pläne aus 1.080 Kommunen und Kreisen. Durchsucht sind die Webseiten fast aller
 Gemeinden und Kreise in Deutschland und von rund 28.000 Schulen. Vollständig ist die Sammlung trotzdem
 nicht: Kein Punkt heißt nicht, dass es keinen Plan gibt.
 

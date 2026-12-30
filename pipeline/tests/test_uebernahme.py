@@ -50,6 +50,13 @@ def test_die_downloadseite_ist_keine_datei():
     assert urls(fund("way/1", "Nordschule", s)) == ["schulwegplan"]
 
 
+def test_das_suchwort_der_ergebnisseite_ist_kein_hinweis():
+    s = seite("", "(Dateien)", (
+        "Urkunde | 0 Suchergebnisse zu „Schulwegplan“", NORD + "/dok/urkunde.pdf"), (
+        " | Search Results for: Schulwegplan", NORD + "/dok/flyer.pdf"))
+    assert urls(fund("way/1", "Nordschule", s)) == []
+
+
 def test_pdf_schlaegt_vorschaubild():
     s = seite(NORD, "Start", ("Schulwegplan", NORD + "/schulwegplan-300x200.jpg"),
               ("Schulwegplan", NORD + "/schulwegplan.pdf"))
