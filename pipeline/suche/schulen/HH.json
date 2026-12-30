@@ -1,0 +1,167 @@
+[
+ {
+  "osm": "relation/11127898",
+  "name": "Luisen-Gymnasium",
+  "lon": 10.228209,
+  "lat": 53.492151,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://halloluise.de/2023/08/24/sichere-schulwege-zum-lui/",
+    "titel": "Sichere Schulwege zum Lui - Luisen-Gymnasium",
+    "links": [
+     {
+      "text": "Hier der Link zum Schulwegplan.",
+      "url": "https://halloluise.de/wp-content/uploads/2023/08/Schulwege_Luisengymnasium.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/29596387",
+  "name": "Grundschule Neurahlstedt",
+  "lon": 10.1669,
+  "lat": 53.6041,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-neurahlstedt.hamburg.de/schulweg/",
+    "titel": "Schulweg - Grundschule Neurahlstedt",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/32531839",
+  "name": "Grundschule Marienthal",
+  "lon": 10.1026,
+  "lat": 53.571,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-marienthal.hamburg.de/wie-sie-uns-finden/",
+    "titel": "Wie Sie uns finden – WIR STIFTEN BEGEISTERUNG!",
+    "links": [
+     {
+      "text": "Zum Schulwegplaner",
+      "url": "https://www.hamburg.de/schulweg/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/7991443",
+  "name": "Schule An den Teichwiesen",
+  "lon": 10.1487,
+  "lat": 53.6497,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://teichwiesen.hamburg.de/wp-content/uploads/sites/790/2022/09/2.8.-Unsere-Schule_Weg-zur-Schule_kindgerechter-Schulwegplan-scaled.jpeg"
+     }
+    ]
+   },
+   {
+    "url": "https://teichwiesenschule.hamburg.de/schulweg/",
+    "titel": "Der Weg zur Schule - Schule an den Teichwiesen",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://teichwiesen.hamburg.de/wp-content/uploads/sites/790/2022/09/2.8.-Unsere-Schule_Weg-zur-Schule_kindgerechter-Schulwegplan-scaled.jpeg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/934234475",
+  "name": "Schule Am Sooren",
+  "lon": 10.18,
+  "lat": 53.5921,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schule-am-sooren.hamburg.de/ueber-uns/lageplan-und-anfahrt/",
+    "titel": "Schulwegplaner und Anfahrt",
+    "links": [
+     {
+      "text": "Zum Schulwegplaner",
+      "url": "https://geoportal-hamburg.de/schulinfosystem/?isinitopen=SchoolRoutePlanning"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://schule-am-sooren.hamburg.de/wp-content/uploads/sites/128/2021/02/Schulwegeplan_ausschnitt-1024x631.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschule-neurahlstedt.de",
+  "name": "- Grundschule Neurahlstedt",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-neurahlstedt.hamburg.de/schulweg/",
+    "titel": "Schulweg - Grundschule Neurahlstedt",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/halloluise.de",
+  "name": "Luisen-Gymnasium Hamburg-Bergedorf - Luisen-Gymnasium",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://halloluise.de/2023/08/24/sichere-schulwege-zum-lui/",
+    "titel": "Sichere Schulwege zum Lui - Luisen-Gymnasium",
+    "links": [
+     {
+      "text": "Hier der Link zum Schulwegplan.",
+      "url": "https://halloluise.de/wp-content/uploads/2023/08/Schulwege_Luisengymnasium.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

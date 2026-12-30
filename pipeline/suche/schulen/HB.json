@@ -1,0 +1,58 @@
+[
+ {
+  "osm": "way/207671678",
+  "name": "St.-Antonius-Schule",
+  "lon": 8.945199,
+  "lat": 53.060498,
+  "land": "HB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://antonius.kshb.de/wp-content/uploads/sites/10/2016/12/Schulwegeplan1.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://antonius.kshb.de/aktionen/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg – Kath. St.-Antonius-Schule Bremen",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://antonius.kshb.de/wp-content/uploads/sites/10/2016/12/Schulwegeplan1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/208960813",
+  "name": "Schule Alt-Aumund",
+  "lon": 8.6266,
+  "lat": 53.1752,
+  "land": "HB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Vegesack PDF",
+      "url": "https://www.schule-alt-aumund.de/uploadfiles/seiten/schulexpress/Schulwegeplan_Vegesack.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

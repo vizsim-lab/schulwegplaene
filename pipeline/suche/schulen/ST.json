@@ -1,0 +1,87 @@
+[
+ {
+  "osm": "node/12922096175",
+  "name": "Grundschule \"Albrecht Dürer\" Merseburg",
+  "lon": 11.9823,
+  "lat": 51.3555,
+  "land": "ST",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.gs-duerer-merseburg.bildung-lsa.de/dat/cms1001087/images/Formulare/schulwegflyer.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschule-kannenstieg.de",
+  "name": "Grundschule \"Am Kannenstieg\" | Grundschule Magdeburg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "ST",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-kannenstieg.de/schulwegplan/",
+    "titel": "Schulwegplan | Grundschule \"Am Kannenstieg\"",
+    "links": [
+     {
+      "text": "Schulwegplan als PDF-Datei herunterladen",
+      "url": "https://www.grundschule-kannenstieg.de/wp-content/uploads/2014/04/Schulwegplan-Grundschule-Kannenstieg-Magdeburg.pdf"
+     },
+     {
+      "text": "Schulwegplan als JPG-Datei herunterladen",
+      "url": "https://www.grundschule-kannenstieg.de/wp-content/uploads/2014/04/Schulwegplan-Grundschule-Kannenstieg-Magdeburg-Gross.jpg"
+     },
+     {
+      "text": "Schulwegplan als JPG-Datei herunterladen",
+      "url": "https://www.grundschule-kannenstieg.de/wp-content/uploads/2014/04/Schulwegplan-Grundschule-Kannenstieg-Magdeburg-Verkleinert.jpg"
+     },
+     {
+      "text": "Schulwegplan Grundschule \"Am Kannenstieg\" in Magdeburg Schulwegplan Grundschule \"Am Kannenstieg\" in Magdeburg",
+      "url": "https://www.grundschule-kannenstieg.de/wp-content/uploads/2014/04/Schulwegplan-Grundschule-Kannenstieg-Magdeburg-Klein.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/gs-hegelstrasse.bildung-lsa.de",
+  "name": "Homepage der Grundschule \"Hegelstraße\"",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "ST",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gs-hegelstrasse.bildung-lsa.de/unsere-schule/schulwegplan/",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "Datenschutzerklärung",
+      "url": "https://www.bildung-lsa.de/datenschutzerklaerung-shb.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gs-hegelstrasse.bildung-lsa.de/dat/cms1001265/images/schulwegplan_gs_hegelstr.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

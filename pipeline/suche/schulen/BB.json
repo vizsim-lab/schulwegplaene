@@ -1,0 +1,249 @@
+[
+ {
+  "osm": "way/28189362",
+  "name": "Grundschule Bestensee",
+  "lon": 13.6397,
+  "lat": 52.241,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-bestensee.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Grundschule Bestensee",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/353892913",
+  "name": "Fontane-Grundschule",
+  "lon": 13.1981,
+  "lat": 52.636,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gs-theodor-fontane-hennigsdorf.de/seite/647791/schulwegplan.html",
+    "titel": "Schulwegplan - Grundschule",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6861b034253a287385aed681e860a9e05604/2026-07-06_Schulwegplan_GS_TF_Stand_06.07.2026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/375971941",
+  "name": "Gottfried-Arnold-Gymnasium",
+  "lon": 11.865,
+  "lat": 53.0765,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier herunterladen",
+      "url": "https://gymnasiumperleberg.de/wp-content/plugins/vertretungsplan/pdfs/vertretungsplan_1797928261.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/399102693",
+  "name": "Diesterweg-Grundschule",
+  "lon": 13.8631,
+  "lat": 53.3093,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Schulwegeplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_diesterweggs.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.diesterweg-grundschule-prenzlau.de/seite/137122/sicherer-schulweg.html",
+    "titel": "Sicherer Schulweg - Diesterweg Grundschule Prenzlau",
+    "links": [
+     {
+      "text": "Schulwegeplan Schulwegeplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_diesterweggs.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/475364877",
+  "name": "Grundschule Nord",
+  "lon": 13.1985,
+  "lat": 52.6506,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan_GS NORD",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/b327b74d07637481354d6172239e694263381/Schulwegplan_GS_NORD.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-nord-hennigsdorf.de/seite/781190/schulwegplan.html",
+    "titel": "Schulwegplan Grundschule NORD, Hennigsdorf - Grundschule Nord, Hennigsdorf",
+    "links": [
+     {
+      "text": ">>> Schulwegplan <<< Schulwegplan_GS_NORD",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/b327b74d07637481354d6172239e694263381/Schulwegplan_GS_NORD_2.pdf"
+     },
+     {
+      "text": ">>> Elterninformation <<<",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/b327b74d07637481354d6172239e694263381/Schulwegplan_GS_Nord_Teil2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/502369465",
+  "name": "Biber Schule",
+  "lon": 13.1954,
+  "lat": 52.6114,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan_Biber GS",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/40ef27369cf11f8341c146c1fe95b022114321/Schulwegplan_Biber_GS.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.biber-grundschule.de/seite/255947/schulweg.html",
+    "titel": "Biber Grundschule Hennigsdorf - Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan_Biber GS",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/40ef27369cf11f8341c146c1fe95b022114321/Schulwegplan_Biber_GS.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/541696620",
+  "name": "Comenius-Grundschule",
+  "lon": 13.2399,
+  "lat": 52.7353,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://web.comenius-gs.de/events/schulweg/",
+    "titel": "Schulweg – comenius-gs.de",
+    "links": []
+   }
+  ]
+ },
+ {
+  "osm": "way/977363256",
+  "name": "Docemus Campus Blumberg",
+  "lon": 13.6217,
+  "lat": 52.6029,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.docemus.de/aktuelles/aktuelles-detailseite/gemeinsam-fuer-sichere-schulwege-in-gruenheide",
+    "titel": "Docemus Privatschulen - Gemeinsam für sichere Schulwege in Grünheide",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/hosena.de",
+  "name": "Herzlich willkommen im Ortsteil Hosena",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.senftenberg.de/schulwegplan/?&La=1",
+    "titel": "schulwegplan",
+    "links": [
+     {
+      "text": "Seite als PDF Seite als PDF generieren",
+      "url": "https://www.senftenberg.de/output/pdfexport.php?cssfile=/layout/senftenberg/pdf-gen4&pdfvers=21"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/sonnengrundschule.de",
+  "name": "Startseite - Sonnengrundschule an den Havelauen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "BB",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan - hier klicken",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/289017b993d1a4f6e7870224a3e1382d183413/Schulwegplan_Sonnen_GS.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

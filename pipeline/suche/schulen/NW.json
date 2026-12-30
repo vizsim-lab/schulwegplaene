@@ -1,0 +1,6394 @@
+[
+ {
+  "osm": "node/1325373800",
+  "name": "GGS Lohmar Waldschule",
+  "lon": 7.216499,
+  "lat": 50.836083,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.waldschule-lohmar.de/unsere-schule/allgemeines/organisation/schulwegplan",
+    "titel": "Waldschule Lohmar :: Schulwegplan",
+    "links": [
+     {
+      "text": "\"Schulwegplan\" mit empfohlenen Wegen und Gefahrenstellen im Ortsteil Lohmar als PDF-Datei",
+      "url": "https://www.waldschule-lohmar.de/fileadmin/redaktion/downloads/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1325373827",
+  "name": "Gesamtschule Lohmar",
+  "lon": 7.218259,
+  "lat": 50.836554,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.waldschule-lohmar.de/unsere-schule/allgemeines/organisation/schulwegplan",
+    "titel": "Waldschule Lohmar :: Schulwegplan",
+    "links": [
+     {
+      "text": "\"Schulwegplan\" mit empfohlenen Wegen und Gefahrenstellen im Ortsteil Lohmar als PDF-Datei",
+      "url": "https://www.waldschule-lohmar.de/fileadmin/redaktion/downloads/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/13944912133",
+  "name": "Grundschule Nord",
+  "lon": 8.690818,
+  "lat": 52.017531,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://lippe.polizei.nrw/artikel/schulwegplaene",
+    "titel": "Schulwegpläne | Polizei Lippe",
+    "links": [
+     {
+      "text": "Bad Salzuflen Schötmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_schoetmar_05_web.pdf"
+     },
+     {
+      "text": "Augustdorf Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/augustdorf_grundschule.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Ahornstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_ahorn_07_web_0.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Elkenbrede Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_elkenbrederweg.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Holzhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_holzhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Kirchplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_kirchplatz.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Knetterheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_knetterheide.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Lockhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_lockhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wasserfuhr Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_wasserfuhr.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wüsten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_wuesten_14_web.pdf"
+     },
+     {
+      "text": "Barntrup-Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_nord.pdf"
+     },
+     {
+      "text": "Barntrup-Von Haxthausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_von_haxthausen.pdf"
+     },
+     {
+      "text": "Blomberg-Grossenmarpe Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_grossenmarpe.pdf"
+     },
+     {
+      "text": "Blomberg-Paradies-und-Weingarten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_paradiesundweingarten.pdf"
+     },
+     {
+      "text": "Blomberg-Reelkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_reelkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Bachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_bachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Diestelbruch Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_diestelbruch.pdf"
+     },
+     {
+      "text": "Detmold-Freiligrathschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_freiligrathschule.pdf"
+     },
+     {
+      "text": "Detmold-Hakedahl Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hakedahl.pdf"
+     },
+     {
+      "text": "Detmold-Hasselbachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hasselbachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Heidenoldendorf Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heidenoldendorf.pdf"
+     },
+     {
+      "text": "Detmold-Heiligenkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heiligenkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Hiddesen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hiddesen_0.pdf"
+     },
+     {
+      "text": "Detmold-Jerxen Orbke Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_jerxenorbke.pdf"
+     },
+     {
+      "text": "Detmold-Klüt Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kluet.pdf"
+     },
+     {
+      "text": "Detmold-Kusselbergschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kusselbergschule.pdf"
+     },
+     {
+      "text": "Detmold-Remmighausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_remmighausen_0.pdf"
+     },
+     {
+      "text": "Detmold-Weerthschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_weerthschule.pdf"
+     },
+     {
+      "text": "Dörentrup Ost Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_ost.pdf"
+     },
+     {
+      "text": "Dörentrup West Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_west.pdf"
+     },
+     {
+      "text": "Extertal-Bösingfeld Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_boesingfeld.pdf"
+     },
+     {
+      "text": "Extertal-Silixen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_silixen.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Bad Meinberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/horn_bad_meinberg_badmeinberg.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Belle Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Belle.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Horn Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Horn.pdf"
+     },
+     {
+      "text": "Kalletal-Bavenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_bavenhausen_0.pdf"
+     },
+     {
+      "text": "Kalletal-Hohenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_hohenhausen.pdf"
+     },
+     {
+      "text": "Lage-Ehrentrup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_ehrentrup.pdf"
+     },
+     {
+      "text": "Lage-Hardissen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hardissen.pdf"
+     },
+     {
+      "text": "Lage-Heiden Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_heiden.pdf"
+     },
+     {
+      "text": "Lage-Hörste Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hoerste_0_0.pdf"
+     },
+     {
+      "text": "Lage-Kachtenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_kachtenhausen.pdf"
+     },
+     {
+      "text": "Lage-Müssen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_muessen.pdf"
+     },
+     {
+      "text": "Lage-Sedanplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_sedanplatz.pdf"
+     },
+     {
+      "text": "Lage-Waddenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_waddenhausen.pdf"
+     },
+     {
+      "text": "Lemgo-Brake Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_brake_0.pdf"
+     },
+     {
+      "text": "Lemgo-Hörstmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_hoerstmar_0.pdf"
+     },
+     {
+      "text": "Lemgo Kampstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kampstrasse_0.pdf"
+     },
+     {
+      "text": "Lemgo-Kirchheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kirchheide_0.pdf"
+     },
+     {
+      "text": "Lemgo-Lieme Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_lieme.pdf"
+     },
+     {
+      "text": "Lemgo Ostschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_ostschule.pdf"
+     },
+     {
+      "text": "Lemgo Südschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_suedschule_0.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Nord.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Süd Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Sued.pdf"
+     },
+     {
+      "text": "Lügde-Elbrinxen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_elbrinxen.pdf"
+     },
+     {
+      "text": "Lügde-Rischenau Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_rischenau.pdf"
+     },
+     {
+      "text": "Lügde Waldstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schulwegplan_luegde_waldstrasse.pdf"
+     },
+     {
+      "text": "Oerlinghausen Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_grundschule.pdf"
+     },
+     {
+      "text": "Oerlinghausen-Helpup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_helpup.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schieder Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schieder.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schwalenberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schwalenberg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1461518019",
+  "name": "Johannesschule",
+  "lon": 7.5502,
+  "lat": 52.1677,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "2025-11-14_Schulwegeplan_Johannesschule_Gesamt.pdf Schulwegeplan",
+      "url": "https://www.johannesschule-emsdetten.de/images/2026/2025-11-14_Schulwegeplan_Johannesschule_Gesamt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1615009794",
+  "name": "Astrid-Lindgren-Schule",
+  "lon": 6.8762,
+  "lat": 51.4714,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.als-ob.de/schulwegplan",
+    "titel": "Schulwegplan | AstridLindgrenSchule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1845681850",
+  "name": "Bunte Schule Grundschulverbund Hörste Müssen/Teilstandort Hörste",
+  "lon": 8.756,
+  "lat": 51.9452,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://bunte-schule-lage.de/0-67-Schulwegbegehung-09-2023",
+    "titel": "Bunte Schule Lage | Detailanzeige | Grundschulverbund Hörste - Müssen",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1878272040",
+  "name": "Ratsgymnasium zu Bielefeld",
+  "lon": 8.5275,
+  "lat": 52.0186,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ratsgymnasium-bielefeld.de/index.php/aktuelles/nachrichten/832-safety-first-unfallpraeventionsprojekt-2019",
+    "titel": "Safety first! – Unfallpräventionsprojekt 2019 – Ratsgymnasium Bielefeld",
+    "links": []
+   },
+   {
+    "url": "https://www.ratsgymnasium-bielefeld.de/index.php/schulleben/stars/590-unfallpraeventionstage-im-ratsgymnasium-am-24-und-25-03-2016",
+    "titel": "Unfallpräventionstage im Ratsgymnasium am 24. und 25.03.2015 – Ratsgymnasium Bielefeld",
+    "links": []
+   },
+   {
+    "url": "https://www.ratsgymnasium-bielefeld.de/index.php/aktuelles/nachrichten/544-unfallpraeventionstage-im-ratsgymnasium-am-24-und-25-03-2015",
+    "titel": "Unfallpräventionstage im Ratsgymnasium am 24. und 25.03.2015 – Ratsgymnasium Bielefeld",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/259130048",
+  "name": "Grundschule Giesenkirchen",
+  "lon": 6.4862,
+  "lat": 51.1572,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-giesenkirchen.de/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule Giesenkirchen",
+    "links": [
+     {
+      "text": "KGS Giesenkirchen_01_digital",
+      "url": "https://grundschule-giesenkirchen.de/wp-content/uploads/2021/08/KGS-Giesenkirchen_01_digital.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/270898340",
+  "name": "Rudolph-Brandes-Gymnasium",
+  "lon": 8.7637,
+  "lat": 52.0772,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.rudolph-brandes-gymnasium.de/schulwegplan-ab-sj-26-27/",
+    "titel": "Schulwegplan ab SJ 26/27 – Rudolph-Brandes-Gymnasium",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.rudolph-brandes-gymnasium.de/wp-content/uploads/2026/09/Schulwegeplan_Schulzentrum_Lohfeld_2026.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.rudolph-brandes-gymnasium.de/wp-content/uploads/2026/09/schulwegeplan.png"
+     }
+    ]
+   },
+   {
+    "url": "https://www.rudolph-brandes-gymnasium.de/neuer-schulwegeplan-erstellt/",
+    "titel": "Neuer Schulwegeplan erstellt – Rudolph-Brandes-Gymnasium",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://www.rudolph-brandes-gymnasium.de/schulwegplan-ab-sj-26-27/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/270898342",
+  "name": "Eduard-Hoffmann-Realschule",
+  "lon": 8.765,
+  "lat": 52.0778,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.eduard-hoffmann-realschule.de/aktuelles/sicher-zur-schule-der-schulwegplan-der-stadt-bad-salzuflen/",
+    "titel": "Sicher zur Schule - der Schulwegplan der Stadt Bad Salzuflen - Eduard-Hoffmann Realschule, Bad Salzuflen",
+    "links": [
+     {
+      "text": "Flyer_Schulwegplan",
+      "url": "https://www.eduard-hoffmann-realschule.de/wp-content/uploads/Flyer_Schulwegplan.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.eduard-hoffmann-realschule.de/wp-content/uploads/Flyer_Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/283253819",
+  "name": "Gymnasium Schwertstraße",
+  "lon": 7.0902,
+  "lat": 51.1689,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Ökologische Schulwegkarte",
+      "url": "https://www.gymnasium-schwertstrasse.de/03_schulleben/aktuelles_2019/1912_schulwegkarte/schulwegkarte.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/2835444722",
+  "name": "Grundschule Horn",
+  "lon": 8.9442,
+  "lat": 51.8691,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.gshorn.de/app/download/12900750/2022-23+Schulwegplan+Horn.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://lippe.polizei.nrw/artikel/schulwegplaene",
+    "titel": "Schulwegpläne | Polizei Lippe",
+    "links": [
+     {
+      "text": "Bad Salzuflen Schötmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_schoetmar_05_web.pdf"
+     },
+     {
+      "text": "Augustdorf Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/augustdorf_grundschule.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Ahornstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_ahorn_07_web_0.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Elkenbrede Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_elkenbrederweg.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Holzhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_holzhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Kirchplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_kirchplatz.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Knetterheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_knetterheide.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Lockhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_lockhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wasserfuhr Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_wasserfuhr.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wüsten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_wuesten_14_web.pdf"
+     },
+     {
+      "text": "Barntrup-Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_nord.pdf"
+     },
+     {
+      "text": "Barntrup-Von Haxthausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_von_haxthausen.pdf"
+     },
+     {
+      "text": "Blomberg-Grossenmarpe Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_grossenmarpe.pdf"
+     },
+     {
+      "text": "Blomberg-Paradies-und-Weingarten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_paradiesundweingarten.pdf"
+     },
+     {
+      "text": "Blomberg-Reelkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_reelkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Bachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_bachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Diestelbruch Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_diestelbruch.pdf"
+     },
+     {
+      "text": "Detmold-Freiligrathschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_freiligrathschule.pdf"
+     },
+     {
+      "text": "Detmold-Hakedahl Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hakedahl.pdf"
+     },
+     {
+      "text": "Detmold-Hasselbachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hasselbachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Heidenoldendorf Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heidenoldendorf.pdf"
+     },
+     {
+      "text": "Detmold-Heiligenkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heiligenkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Hiddesen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hiddesen_0.pdf"
+     },
+     {
+      "text": "Detmold-Jerxen Orbke Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_jerxenorbke.pdf"
+     },
+     {
+      "text": "Detmold-Klüt Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kluet.pdf"
+     },
+     {
+      "text": "Detmold-Kusselbergschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kusselbergschule.pdf"
+     },
+     {
+      "text": "Detmold-Remmighausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_remmighausen_0.pdf"
+     },
+     {
+      "text": "Detmold-Weerthschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_weerthschule.pdf"
+     },
+     {
+      "text": "Dörentrup Ost Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_ost.pdf"
+     },
+     {
+      "text": "Dörentrup West Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_west.pdf"
+     },
+     {
+      "text": "Extertal-Bösingfeld Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_boesingfeld.pdf"
+     },
+     {
+      "text": "Extertal-Silixen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_silixen.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Bad Meinberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/horn_bad_meinberg_badmeinberg.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Belle Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Belle.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Horn Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Horn.pdf"
+     },
+     {
+      "text": "Kalletal-Bavenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_bavenhausen_0.pdf"
+     },
+     {
+      "text": "Kalletal-Hohenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_hohenhausen.pdf"
+     },
+     {
+      "text": "Lage-Ehrentrup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_ehrentrup.pdf"
+     },
+     {
+      "text": "Lage-Hardissen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hardissen.pdf"
+     },
+     {
+      "text": "Lage-Heiden Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_heiden.pdf"
+     },
+     {
+      "text": "Lage-Hörste Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hoerste_0_0.pdf"
+     },
+     {
+      "text": "Lage-Kachtenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_kachtenhausen.pdf"
+     },
+     {
+      "text": "Lage-Müssen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_muessen.pdf"
+     },
+     {
+      "text": "Lage-Sedanplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_sedanplatz.pdf"
+     },
+     {
+      "text": "Lage-Waddenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_waddenhausen.pdf"
+     },
+     {
+      "text": "Lemgo-Brake Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_brake_0.pdf"
+     },
+     {
+      "text": "Lemgo-Hörstmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_hoerstmar_0.pdf"
+     },
+     {
+      "text": "Lemgo Kampstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kampstrasse_0.pdf"
+     },
+     {
+      "text": "Lemgo-Kirchheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kirchheide_0.pdf"
+     },
+     {
+      "text": "Lemgo-Lieme Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_lieme.pdf"
+     },
+     {
+      "text": "Lemgo Ostschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_ostschule.pdf"
+     },
+     {
+      "text": "Lemgo Südschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_suedschule_0.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Nord.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Süd Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Sued.pdf"
+     },
+     {
+      "text": "Lügde-Elbrinxen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_elbrinxen.pdf"
+     },
+     {
+      "text": "Lügde-Rischenau Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_rischenau.pdf"
+     },
+     {
+      "text": "Lügde Waldstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schulwegplan_luegde_waldstrasse.pdf"
+     },
+     {
+      "text": "Oerlinghausen Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_grundschule.pdf"
+     },
+     {
+      "text": "Oerlinghausen-Helpup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_helpup.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schieder Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schieder.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schwalenberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schwalenberg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/311151135",
+  "name": "Urbanusschule Voßwinkel",
+  "lon": 7.9056,
+  "lat": 51.4639,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://urbanusschule.de/unsere-schule/schulwegeplan/",
+    "titel": "Schulwegeplan - Urbanusschule Voßwinkel",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/388088897",
+  "name": "Grundschule Auf der Emst",
+  "lon": 7.666,
+  "lat": 51.3719,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-emst.de/unsere-schule/infos-fuer-neue-eltern/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule Auf der Emst – Iserlohn",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/3897297700",
+  "name": "Katholische Grundschule St. Cäcilia",
+  "lon": 6.8691,
+  "lat": 51.1669,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/schulwegplan/",
+    "titel": "Schulwegplan - St. Cäcilia Schule",
+    "links": []
+   },
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/",
+    "titel": "Schulweg - St. Cäcilia Schule",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/schulwegplan/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/sicherer-schulweg/",
+    "titel": "Schulweg - St. Cäcilia Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/442856324",
+  "name": "Schulzentrum Wettringen",
+  "lon": 7.325636,
+  "lat": 52.208316,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ludgerusschule-wettringen.de/app/download/5827155258/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/469987397",
+  "name": "Gemeinschaftsgrundschule Dernekamp",
+  "lon": 7.3052,
+  "lat": 51.817,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.gsd.duelmen.org/schulleben/schulanfaenger/schulweg/",
+    "titel": "Schulweg / Grundschule Dernekamp",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://www.gsd.duelmen.org/media/lage_der_schule.jpg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "node/471389311",
+  "name": "Geschwister-Scholl-Grundschule",
+  "lon": 6.736363,
+  "lat": 51.160957,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.gss-neuss.de/informationen/schulweg-sicherungsplan/",
+    "titel": "Schulweg Sicherungsplan - Geschwister-Scholl-Grundschule Neuss",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/471457171",
+  "name": "Geschwister-Scholl-Hauptschule",
+  "lon": 6.735883,
+  "lat": 51.161687,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gss-neuss.de/informationen/schulweg-sicherungsplan/",
+    "titel": "Schulweg Sicherungsplan - Geschwister-Scholl-Grundschule Neuss",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/482838817",
+  "name": "GGS Michael-Ende-Schule",
+  "lon": 6.1834,
+  "lat": 51.0684,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "http://www.mes-ratheim.de/.cm4all/uproc.php/0/Downlaodbereich/MES_Schulwegpl%C3%A4ne.pdf?cdp=a&_=179f0a448e8"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/489736723",
+  "name": "Astrid-Lindgren-Schule",
+  "lon": 6.8178,
+  "lat": 51.2909,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://als-ratingen.de/schulwegplan/",
+    "titel": "Schulwegplan | ALS-Ratingen",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/5192977257",
+  "name": "Gemeinschaftsgrundschule Börgersbruch",
+  "lon": 7.2497,
+  "lat": 51.3627,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.sprockhoevel.de/kultur-bildung-und-freizeit/schulen-in-sprockhoevel/mein-schulwegplan-ggs-boergersbruch.pdf?cid=71j"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/927153560",
+  "name": "GGS Flurstraße",
+  "lon": 6.817,
+  "lat": 51.2281,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.ggs-flurstrasse.de/schulwegplan-der-stadt-duesseldorf/",
+    "titel": "Schulwegplan der Stadt Düsseldorf – GGS Flurstrasse",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "relation/21162185",
+  "name": "Gemeinschaftsgrundschule Oedekoven",
+  "lon": 7.0236,
+  "lat": 50.7185,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ggs-oedekoven.de/schulwegeplan/",
+    "titel": "Schulwegplan - GGS Oedekoven",
+    "links": [
+     {
+      "text": "Schulwegplan (als PDF)",
+      "url": "https://ggs-oedekoven.de/wp-content/uploads/2025/07/Einschulungsmappe_2025_7a-b_SchulwegplanGGS_Gemeinde-Alfter-Stand-Mai-2025.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://ggs-oedekoven.de/wp-content/uploads/2025/07/Einschulungsmappe_2025_7a-b_SchulwegplanGGS_Gemeinde-Alfter-Stand-Mai-2025-0001-300x212.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://ggs-oedekoven.de/wp-content/uploads/2025/07/Einschulungsmappe_2025_7a-b_SchulwegplanGGS_Gemeinde-Alfter-Stand-Mai-2025-0002-300x212.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "relation/3125137",
+  "name": "Gesamtschule Brand",
+  "lon": 6.1534,
+  "lat": 50.7504,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gesamtschule-brand.de/schulprofil/mobilitaetserziehung/",
+    "titel": "Städtische Gesamtschule Aachen-Brand –  » Mobilitätserziehung",
+    "links": [
+     {
+      "text": "Radschulwegplan Brand",
+      "url": "https://gesamtschule-brand.de/wp-content/uploads/2026/05/16-10-24-Radschulweg-Brand.pdf"
+     },
+     {
+      "text": "Radschulwegplan Eilendorf",
+      "url": "https://gesamtschule-brand.de/wp-content/uploads/2026/05/17-09-27-Radschulweg-Eilendorf.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1017894605",
+  "name": "Grundschule Am Busch",
+  "lon": 7.3222,
+  "lat": 51.5889,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Flyer herunterladen",
+      "url": "https://grundschuleambusch.de/wp-content/uploads/2026/01/castrop-rauxel_schulwegplan_grundschule_am_busch.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://grundschuleambusch.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg | Grundschule Am Busch",
+    "links": [
+     {
+      "text": "Flyer herunterladen",
+      "url": "https://grundschuleambusch.de/wp-content/uploads/2026/01/castrop-rauxel_schulwegplan_grundschule_am_busch.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1034651686",
+  "name": "Grundschule Sillerstraße",
+  "lon": 7.1002,
+  "lat": 51.2473,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-sillerstrasse.de/schulzeiten-2/",
+    "titel": "Schulwegplan – Grundschule Sillerstraße",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://gs-sillerstrasse.de/wp-content/uploads/2024/10/Schulwegplan-Layout-neu-2024.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/104717361",
+  "name": "Katholische Grundschule Am Römerhof",
+  "lon": 6.11,
+  "lat": 50.7596,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://kgs-am-roemerhof.de/wp-content/uploads/2024/06/schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/106401280",
+  "name": "Grundschule Hoberge-Uerentrup",
+  "lon": 8.4662,
+  "lat": 52.0268,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gswhu.de/gswhu-download/schulwegplan-hoberge-uerentrup/",
+    "titel": "Schulwegplan Hoberge-Uerentrup – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://gswhu.de/downloads"
+     }
+    ]
+   },
+   {
+    "url": "https://gswhu.de/schulweg-ueben-gesundheit-foerdern-energie-sparen/",
+    "titel": "\"Schulweg üben - Gesundheit fördern - Energie sparen\" – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": []
+   },
+   {
+    "url": "https://gswhu.de/unsere-standorte/teilstandort-hoberge/informationen-zum-schulweg/",
+    "titel": "Informationen zum Schulweg – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/108043309",
+  "name": "Grundschule Nordhorn",
+  "lon": 8.4118,
+  "lat": 51.9143,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.europaschule-nordhorn.de/sicherer-schulweg-zur-grundschule-nordhorn/",
+    "titel": "Sicherer Schulweg zur Grundschule Nordhorn - europaschule-nordhorn.de",
+    "links": [
+     {
+      "text": "Download: Schulwegplan",
+      "url": "https://europaschule-nordhorn.de/download/8425/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/108603780",
+  "name": "Grundschule Holzlar",
+  "lon": 7.1799,
+  "lat": 50.7417,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Stand 06/25 inkl. Abgehzeiten Schulwegeplan Stand 06/25 inkl. Abgehzeiten",
+      "url": "https://www.kgs-holzlar.de/fileadmin/redaktion/downloads/SWP_GS_Holzlar_Bonn_V04.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1088945312",
+  "name": "Offene Gemeinschaftsgrundschule Am Nützenberg",
+  "lon": 7.1149,
+  "lat": 51.2512,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.ggs-am-nuetzenberg.de/app/download/13894745223/Schulwegkarte_GGS+Am+Nu%CC%88tzenberg.pdf?t=1788774612"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1107225073",
+  "name": "Gemeinschaftsgrundschule Haßlinghausen",
+  "lon": 7.2845,
+  "lat": 51.3342,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://www.homepage-baukasten-dateien.de/ggs-hasslinghausen/Schulwegplan_GGS%20Ha%C3%9Flinghausen_4.%20Auflage%20Juni%202026.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.ggs-hasslinghausen.de/Schulweg-und-_bus.htm",
+    "titel": "ggs-hasslinghausen - Schulweg und -bus",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://www.homepage-baukasten-dateien.de/ggs-hasslinghausen/Schulwegplan_GGS%20Ha%C3%9Flinghausen_4.%20Auflage%20Juni%202026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1110745753",
+  "name": "Von-Galen-Grundschule",
+  "lon": 6.8068,
+  "lat": 51.9367,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://von-galen-schule.suedlohn.de/start/schulwegplan",
+    "titel": "Schulwegplan - von Galen Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://von-galen-schule.suedlohn.de/fileadmin/user_upload/von_galen_schule/pdf/schulwegplan/2025-08_schulwegplan_der_von-galen-schule.pdf"
+     },
+     {
+      "text": "Schulwegplan der von-Galen Schule in Oeding",
+      "url": "https://von-galen-schule.suedlohn.de/fileadmin/user_upload/von_galen_schule/pdf/schulwegplan/2025-08_schulwegplan_der_von-galen-schule.pdf"
+     },
+     {
+      "text": "…",
+      "url": "https://von-galen-schule.suedlohn.de/start/schulwegplan"
+     },
+     {
+      "text": "Schulwegplan der von-Galen Schule.",
+      "url": "https://von-galen-schule.suedlohn.de/fileadmin/_processed_/c/4/csm_2025-08_schulwegplan_der_von-galen-schule_bef4fdb66e.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/114586117",
+  "name": "Hirschkampschule",
+  "lon": 6.8254,
+  "lat": 51.5582,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.hirschkampschule.de/schulwegplan/",
+    "titel": "Schulwegplan | Hirschkampschule",
+    "links": [
+     {
+      "text": "Schulwegplan Hirschkampschule",
+      "url": "https://www.hirschkampschule.de/wp-content/uploads/2017/02/schulwegplan-Hirschkampschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1152477092",
+  "name": "Kath. Grundschule Olpener Straße",
+  "lon": 7.078331,
+  "lat": 50.944797,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.kgs-olpener-strasse-koeln.de/UnsereSchule/Schulwegplan/",
+    "titel": "KGS Olpener Straße -",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.kgs-olpener-strasse-koeln.de/files/images/Schulwegplan/Schulweghilfe%20der%20KGS%20.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/117953454",
+  "name": "Start - Aggertalschule Donrath",
+  "lon": 7.2351,
+  "lat": 50.8565,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan 2025",
+      "url": "https://aggertalschule-donrath.de/wp-content/uploads/2026/04/Schulwegplan-GGS-Donrath-09.2025.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/118165262",
+  "name": "Gemeinschaftsgrundschule St. Johannes Balve",
+  "lon": 7.8686,
+  "lat": 51.3293,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.balve.de/fileadmin/Dateien/Dateien/Leben_in_Balve/PDF-Dateien_2021/Schulwegplan_Balve_2021_Internet.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1191960531",
+  "name": "Kerschensteiner-Grundschule",
+  "lon": 7.501,
+  "lat": 51.5009,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kerschensteiner-grundschule.de/thema/schulwegplan/",
+    "titel": "Schulwegplan – Kerschensteiner Grundschule Dortmund",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.kerschensteiner-grundschule.de/wp-content/uploads/2025/05/schulwegplan-1.png"
+     },
+     {
+      "text": "",
+      "url": "https://www.kerschensteiner-grundschule.de/wp-content/uploads/2025/05/schulwegplan.png"
+     },
+     {
+      "text": "PDF",
+      "url": "https://www.kerschensteiner-grundschule.de/wp-content/uploads/2025/05/Junior-Card-2025.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.kerschensteiner-grundschule.de/wp-content/uploads/2025/05/schulwegplan.pdf"
+     },
+     {
+      "text": "#DOWNLOADS",
+      "url": "https://www.kerschensteiner-grundschule.de/kgs/downloads/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/119605707",
+  "name": "Regenbogenschule | Regenbogenschule Happerschoss",
+  "lon": 7.3084,
+  "lat": 50.802,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.hennef.de/kinder-und-familie/schulen/schulweg/",
+    "titel": "Stadt Hennef | Schulwegpläne und Schulbus-Fahrpläne",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/1-infoflyer-schulwegplaene/"
+     },
+     {
+      "text": "1. Infoflyer Schulwegpläne",
+      "url": "https://www.hennef.de/download/1-infoflyer-schulwegplaene/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/2-infos-schulwegplaene/"
+     },
+     {
+      "text": "2. Infos Schulwegpläne",
+      "url": "https://www.hennef.de/download/2-infos-schulwegplaene/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulbusverkehr-hennef/"
+     },
+     {
+      "text": "Schulbusverkehr Hennef",
+      "url": "https://www.hennef.de/download/schulbusverkehr-hennef/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-allner/"
+     },
+     {
+      "text": "Schulwegplan Allner",
+      "url": "https://www.hennef.de/download/schulwegplan-allner/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-broel/"
+     },
+     {
+      "text": "Schulwegplan Bröl",
+      "url": "https://www.hennef.de/download/schulwegplan-broel/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-foerderschule-hanftalstrasse/"
+     },
+     {
+      "text": "Schulwegplan Förderschule Hanftalstraße",
+      "url": "https://www.hennef.de/download/schulwegplan-foerderschule-hanftalstrasse/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-gartenstrasse/"
+     },
+     {
+      "text": "Schulwegplan Gartenstraße",
+      "url": "https://www.hennef.de/download/schulwegplan-gartenstrasse/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-ggs-hanftal/"
+     },
+     {
+      "text": "Schulwegplan GGS Hanftal",
+      "url": "https://www.hennef.de/download/schulwegplan-ggs-hanftal/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-happerschoss/"
+     },
+     {
+      "text": "Schulwegplan Happerschoß",
+      "url": "https://www.hennef.de/download/schulwegplan-happerschoss/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-siegtal/"
+     },
+     {
+      "text": "Schulwegplan Siegtal",
+      "url": "https://www.hennef.de/download/schulwegplan-siegtal/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-soeven/"
+     },
+     {
+      "text": "Schulwegplan Söven",
+      "url": "https://www.hennef.de/download/schulwegplan-soeven/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-uckerath/"
+     },
+     {
+      "text": "Schulwegplan Uckerath",
+      "url": "https://www.hennef.de/download/schulwegplan-uckerath/"
+     },
+     {
+      "text": "",
+      "url": "https://www.hennef.de/download/schulwegplan-wehrstrasse/"
+     },
+     {
+      "text": "Schulwegplan Wehrstraße",
+      "url": "https://www.hennef.de/download/schulwegplan-wehrstrasse/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/123934137",
+  "name": "Gemeinschaftsgrundschule Siegtal",
+  "lon": 7.3087,
+  "lat": 50.7741,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan-GGS-Siegtal",
+      "url": "https://www.ggs-siegtal.de/wp-content/uploads/2018/06/Schulwegplan-GGS-Siegtal.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/124469421",
+  "name": "Gemeinschaftsgrundschule an der Strunde",
+  "lon": 7.1343,
+  "lat": 50.9934,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan (PDF)",
+      "url": "https://www.ggs-an-der-strunde.de/dokumente/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1260501414",
+  "name": "Gemeinschaftsgrundschule Birk",
+  "lon": 7.2725,
+  "lat": 50.8324,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-birk.de/fuer-eltern/schulorganisation",
+    "titel": "Gemeinschaftsgrundschule Birk :: Schulorganisation",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/126714000",
+  "name": "Bismarckschule",
+  "lon": 6.8231,
+  "lat": 51.4618,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.bismarckschule-ob.de/seite/904031/schulwegplan",
+    "titel": "Bismarckschule - Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan Bismarckschule",
+      "url": "https://fotos.verwaltungsportal.de//mypage/4/3/0/9/3/2/5/Bildschirmfoto_2026-11-24_um_19.24.52.webp?v=1795544757"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/128933515",
+  "name": "Grundschule Ascheberg",
+  "lon": 7.6255,
+  "lat": 51.7881,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan Ascheberg",
+      "url": "https://lambertusschule.de/file/a/a7c502a3e34459522.pdf"
+     },
+     {
+      "text": "Schulwegplan Davensberg",
+      "url": "https://lambertusschule.de/file/a/c6e10338774459522.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/131475357",
+  "name": "Gemeinschaftsgrundschule Brander Feld",
+  "lon": 6.1522,
+  "lat": 50.7491,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-brander-feld.de/index.php/2021/01/21/schulwegplan-brander-feld-2021/",
+    "titel": "Schulwegplan Brander Feld 2021-2022 – Grundschule Brander Feld",
+    "links": [
+     {
+      "text": "Schulwegplan_GGS_BranderFeld_21_22",
+      "url": "http://www.grundschule-brander-feld.de/wp-content/uploads/2021/06/Schulwegplan_GGS_BranderFeld_21_22.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://www.grundschule-brander-feld.de/wp-content/uploads/2021/06/Schulwegplan_GGS_BranderFeld_21_22.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/131516207",
+  "name": "Katholische Grundschule Hanbruch",
+  "lon": 6.0687,
+  "lat": 50.7688,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.kgs-hanbruch.de/images/pdf/2026-03-24-swpl-11-hanbruch.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1321929061",
+  "name": "St. Michael Schule, katholische Grundschule Reichswalde",
+  "lon": 6.0976,
+  "lat": 51.7609,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-reichswalde.de/schulwegplan/",
+    "titel": "Schulwegplan – St. Michael Grundschule Reichswalde",
+    "links": [
+     {
+      "text": "",
+      "url": "http://grundschule-reichswalde.de/wp-content/uploads/2013/09/images_bilder_schulwegplan_schulwegplanneu.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "http://grundschule-reichswalde.de/wp-content/uploads/2013/09/images_bilder_schulwegplan_grundschulplan-1024x726.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1341012441",
+  "name": "Heideschule",
+  "lon": 7.571,
+  "lat": 51.4644,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schwerte.de/familie-bildung-soziales/bildung/schulen/schulwegeplaene",
+    "titel": "Schulwegepläne",
+    "links": [
+     {
+      "text": "Erst stehen - dann sehen - dann gehen ist das Einmaleins des Straßenquerens",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/Schulwegplan.gif"
+     },
+     {
+      "text": "Sicher zur Schule mit Paul und Pauline!",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/Schulweg_aufgepasst.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Albert-Schweitzer-Schule",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_AlbertSchweitzerSchule.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Ev. Grundschule Ergste",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_EvGrundschuleErgste.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Friedrich-Kayser-Schule",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_FriedrichKayserSchule.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Grundschule Villigst",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_GrundschuleVilligst.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Heideschule",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Heideschule.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Lenningskampschule",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Lenningskampschule.pdf"
+     },
+     {
+      "text": "Schulwegeplan - Reichshofschule",
+      "url": "https://www.schwerte.de/fileadmin/user_upload/RUBRIK/BILDUNG/2026_Schulwegeplan_Reichshofschule.pdf"
+     },
+     {
+      "text": "Grafik - aufgepasst aufgepasst - wir gehen zur Schule",
+      "url": "https://www.schwerte.de/fileadmin/_processed_/f/2/csm_Schulwegplan_f55f4b8cd4.gif"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/137037140",
+  "name": "Cottenburgschule",
+  "lon": 7.3272,
+  "lat": 51.5415,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://cottenburgschule.de/wp-content/uploads/2026/04/castrop-rauxel_schulwegplan_cottenburgschule.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://cottenburgschule.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg | Cottenburgschule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://cottenburgschule.de/wp-content/uploads/2026/04/castrop-rauxel_schulwegplan_cottenburgschule.pdf"
+     },
+     {
+      "text": "schulwegplan_cottenburgschule",
+      "url": "https://cottenburgschule.de/wp-content/uploads/2026/04/schulwegplan_cottenburgschule-141x300.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://cottenburgschule.de/category/unsere-schule/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg | Cottenburgschule",
+    "links": [
+     {
+      "text": "Sicherer Schulweg",
+      "url": "https://cottenburgschule.de/wp-content/uploads/2026/04/schulwegplan_cottenburgschule-141x300.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1371095475",
+  "name": "Conrad von Ense Schule",
+  "lon": 7.9626,
+  "lat": 51.5039,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "IServ - Eltern Schnelleinstieg",
+      "url": "https://iserv-akademie.de/hilfe/lehrkraefte/schnelleinstieg-fuer-eltern/IServ_Schulplattform-Schnelleinstieg-Eltern.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1421982782",
+  "name": "Gemeinschaftsgrundschule Hardt",
+  "lon": 6.349,
+  "lat": 51.1984,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "PDF herunterladen",
+      "url": "https://www.ggs-hardt.de/wp-content/uploads/2026/09/Schulwegplan_GGS-Hardt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/144398364",
+  "name": "Ihmerter Schule",
+  "lon": 7.7371,
+  "lat": 51.3306,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ihmerterschule.de/seite/894794/schulwegplan.html",
+    "titel": "Schulwegplan - Ihmerter Schule",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/0f532c27236fc1f103a314c0dfd4f214268738/Schulwegplan_Ihmerter_Schule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/144538001",
+  "name": "St.-Peter-Schule Städtische Katholische Grundschule",
+  "lon": 6.7799,
+  "lat": 51.2119,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.st-peter-schule-duesseldorf.de/schulwegplan/",
+    "titel": "Schulwegplan – St. Peter Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/145458873",
+  "name": "Martinschule",
+  "lon": 8.5201,
+  "lat": 52.0107,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://martinschule-buntgemischt.de/wb/pages/schulwege-und-mobilitaet/schulwegeplan.php",
+    "titel": "Schulwegeplan - Martinschule Gadderbaum",
+    "links": [
+     {
+      "text": "Downloads und Links",
+      "url": "https://martinschule-buntgemischt.de/wb/pages/martinschule/downloads-und-links.php"
+     }
+    ]
+   },
+   {
+    "url": "https://martinschule-buntgemischt.de/wb/pages/schulwege-und-mobilitaet.php",
+    "titel": "Schulwege | Mobilität - Martinschule Gadderbaum",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://martinschule-buntgemischt.de/wb/pages/schulwege-und-mobilitaet/schulwegeplan.php"
+     }
+    ]
+   },
+   {
+    "url": "https://martinschule-buntgemischt.de/wb/pages/schulwege-und-mobilitaet/fahrradbus.php",
+    "titel": "Fahrradbus - Martinschule Gadderbaum",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://martinschule-buntgemischt.de/wb/pages/schulwege-und-mobilitaet/schulwegeplan.php"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/145814136",
+  "name": "Dudenrothschule",
+  "lon": 7.6176,
+  "lat": 51.496,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Anfahrt",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/vorderseite_schulwegplan_dudenrothaktuell.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.dudenrothschule.de/seite/290172/schulwegplanung.html",
+    "titel": "Dudenrothschule (evangelische Grundschule) - Schulwegplanung",
+    "links": [
+     {
+      "text": "Anfahrt",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/vorderseite_schulwegplan_dudenrothaktuell.pdf"
+     },
+     {
+      "text": "Schulwegplan Dudenrothschule 2018 Schulwegplan Dudenrothschule 2018",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_dudenrothschule_2018_gesamt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/147190587",
+  "name": "Brückenschule - Hauptstandort Bettrath-Hoven",
+  "lon": 6.4477,
+  "lat": 51.2227,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://brueckenschule-mg.de/userdata/6687/pages/seiten/files/40_Schulwegplaene_Br%C3%BCckenschule_TS_06-24_Druck.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://brueckenschule-mg.de/userdata/6687/pages/seiten/files/40_Schulwegplaene_Br%C3%BCckenschule_HS_06-24_Druck.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/151590782",
+  "name": "Grundschule Pavenstädt",
+  "lon": 8.3486,
+  "lat": 51.9086,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gspavenstaedt.de/2025/06/04/elternbrief-schulwege-check/",
+    "titel": "Elternbrief: Schulwege-Check – Grundschule Pavenstädt",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1530874848",
+  "name": "Grundschule Großenmarpe",
+  "lon": 9.0177,
+  "lat": 51.9751,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "2024_10 Schulwegeplan",
+      "url": "https://gs-grossenmarpe.de/wp-content/uploads/2024/10/2024_10-Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": ""
+ },
+ {
+  "osm": "way/1581976337",
+  "name": "GGS Regenbogenschule",
+  "lon": 7.0176,
+  "lat": 51.0317,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download Schulwegkarte Regenbogenschule",
+      "url": "https://www.regenbogenschuleleverkusen.de/wp-content/uploads/go-x/u/2ac8cb8d-c1da-47a4-8eb2-f3a70094b626/Schulwegkarte_Regenbogenschule.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.regenbogenschuleleverkusen.de/fur-eltern/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg",
+    "links": [
+     {
+      "text": "Download Schulwegkarte Regenbogenschule",
+      "url": "https://www.regenbogenschuleleverkusen.de/wp-content/uploads/go-x/u/2ac8cb8d-c1da-47a4-8eb2-f3a70094b626/Schulwegkarte_Regenbogenschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/159749836",
+  "name": "Grundschule Kohlscheid-Mitte",
+  "lon": 6.0862,
+  "lat": 50.8327,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://cdn.website-editor.net/s/0c12907f9d2741a78cc15c994f501b3d/files/uploaded/Schulwgplan_Kohlscheid_NEU%25202023.pdf?Expires=1800533718&Signature=nQmmL7SqEQ5qCZJLcaDbZhEpNxybfnbMspisy2OwEwZv9QWsCJVvc7-33XtIRm4fnhCzGS9R~mM01jub2pxtSLcvtS5qrUcfPkeXZIF5JdVIoLcJbcx4WYPZ1iZWQiuv4k~auKyf5sAPlkSD7WdJyv10mTRtqExtDJkOkxwlIx-KeteHlAipepXdPbDzDtgK9em8Vl~e6eXo9oDsBEqP9-b3QUKTQQ78EiQodurjxfeupm9eXhM8yYdacAK2T41RkG2DcDt~m7yszuWxFzaroWHVn4hMjo1ouBY6BWG3Y30a2NFfaFraSXk1MQAOW9H7IwG7cgz1e~7R5W~E4zZzuA__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-kohlscheid-mitte.de/sicherer-schulweg",
+    "titel": "Sicherer Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://cdn.website-editor.net/s/0c12907f9d2741a78cc15c994f501b3d/files/uploaded/Schulwgplan_Kohlscheid_NEU%25202023.pdf?Expires=1800533718&Signature=nQmmL7SqEQ5qCZJLcaDbZhEpNxybfnbMspisy2OwEwZv9QWsCJVvc7-33XtIRm4fnhCzGS9R~mM01jub2pxtSLcvtS5qrUcfPkeXZIF5JdVIoLcJbcx4WYPZ1iZWQiuv4k~auKyf5sAPlkSD7WdJyv10mTRtqExtDJkOkxwlIx-KeteHlAipepXdPbDzDtgK9em8Vl~e6eXo9oDsBEqP9-b3QUKTQQ78EiQodurjxfeupm9eXhM8yYdacAK2T41RkG2DcDt~m7yszuWxFzaroWHVn4hMjo1ouBY6BWG3Y30a2NFfaFraSXk1MQAOW9H7IwG7cgz1e~7R5W~E4zZzuA__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/161000546",
+  "name": "Volkeningschule",
+  "lon": 8.5653,
+  "lat": 52.0319,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://volkeningschule.de/userfiles/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/161181293",
+  "name": "Grundschule Milse | Willkommen | Grundschule Milse",
+  "lon": 8.6139,
+  "lat": 52.0579,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-milse.de/231-Schulbuero",
+    "titel": "Grundschule Milse | Schulbüro | Grundschule Milse",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://grundschule-milse.de/248-Schulwegplan"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/162586580",
+  "name": "Plaßschule",
+  "lon": 8.5592,
+  "lat": 52.0501,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://plassschule.de/userfiles/Plassschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/163253914",
+  "name": "Alexander von Humboldt Realschule",
+  "lon": 7.216321,
+  "lat": 50.79868,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://avh-realschule.de/uber-die-realschule/",
+    "titel": "Über die Realschule – Alexander-von-Humboldt-Realschule",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://avh-realschule.de/wp-content/uploads/2026/12/261215_Schulwegplan_BCN.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/164245595",
+  "name": "Bültmannshofschule",
+  "lon": 8.5116,
+  "lat": 52.0309,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Eine Skizze",
+      "url": "https://bueltmannshofschule.de/userfiles/Corona_Unterricht/Skizze_Schulwegeplan_.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/170698851",
+  "name": "Gemeinschaftsgrundschule Vaalserquartier",
+  "lon": 6.0283,
+  "lat": 50.7685,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ggs-vaalserquartier.de/wp-content/uploads/2022/08/Schulwegplan-Vaalserquartier.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/170986348",
+  "name": "Jung-Stilling-Schule",
+  "lon": 8.0468,
+  "lat": 50.8954,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.jungstillingschule.de/schulprogramm/schulweg-und-mobilitaet.html",
+    "titel": "Schulweg und Mobilität - Jung-Stilling Schule Siegen",
+    "links": [
+     {
+      "text": "SchulwegplanWeidenau Jung-Stilling-Schule.pdf (4,6 MiB) Die Datei SchulwegplanWeidenau Jung-Stilling-Schule.pdf herunterladen",
+      "url": "https://www.jungstillingschule.de/schulprogramm/schulweg-und-mobilitaet.html?file=files/artikel/anlagen/SchulwegplanWeidenau%20Jung-Stilling-Schule.pdf&cid=3785"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/183628491",
+  "name": "Grundschule Augustdorf",
+  "lon": 8.7242,
+  "lat": 51.9068,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulweg-Plan",
+      "url": "https://grundschuleaufderinsel.de/wp-content/uploads/2024/06/Augustdorf_Grundschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/184622538",
+  "name": "Gesamtschule Hamminkeln",
+  "lon": 6.5891,
+  "lat": 51.7276,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Hamminkeln und Ringenberg 2026",
+      "url": "https://www.hamminkeln.de/system/files/2026-06/Schulwegplan%20HA%202026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/202266960",
+  "name": "Grundschule am Schloss",
+  "lon": 8.9135,
+  "lat": 52.0137,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://grundschule-am-schloss.de/wp-content/uploads/Radwegeplan-Grundschule-am-Schloss.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/204622064",
+  "name": "Burgschule Ottenstein",
+  "lon": 6.9151,
+  "lat": 52.0735,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "SCHULWEGPLAN",
+      "url": "https://www.burgschule.de/wp-content/uploads/2021/05/schulwegplan_2016_11_05-din_a4-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/223950156",
+  "name": "Grundschule Theesen",
+  "lon": 8.5225,
+  "lat": 52.0678,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-theesen.de/66-Schulweg",
+    "titel": "GS Theesen | Schulweg | Grundschule Theesen in Bielefeld",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://gs-theesen.de/image/userfiles/1b8fa1e634cccc2dd--300--300.gif"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/22543639",
+  "name": "Gemeinschaftsgrundschule Sternenschule",
+  "lon": 7.113,
+  "lat": 50.8226,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://sternenschule.de/informationen/schulweg",
+    "titel": "Mein sicherer Schulweg – Sternenschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/233417199",
+  "name": "Donatus Grundschule",
+  "lon": 6.8252,
+  "lat": 50.8065,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.donatusschule-erftstadt.de/index.php/component/content/article/schulwegsicherheit?catid=12&highlight=WyJzY2h1bHdlZ3BsYW4iXQ==&Itemid=172",
+    "titel": "Schulwegsicherheit",
+    "links": []
+   }
+  ]
+ },
+ {
+  "osm": "way/23706755",
+  "name": "Gemeinschaftsgrundschule Beckrath",
+  "lon": 6.378,
+  "lat": 51.1071,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-beckrath.de/eltern-und-schueler/hilfe-fuer-eltern/schulwegplan",
+    "titel": "Hilfe für Eltern - Schulwegplan - GGS Beckrath – www.ggs-beckrath.de",
+    "links": [
+     {
+      "text": "Hilfe für Eltern - Schulwegplan - GGS Beckrath",
+      "url": "https://www.ggs-beckrath.de/images/downloads/schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23745328",
+  "name": "Gemeinschaftsgrundschule Hockstein",
+  "lon": 6.4182,
+  "lat": 51.1524,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggshockstein.de/schulwegplan",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://cdn.website-editor.net/s/57f9a29e45ce4e6b8787d97e24b18822/files/uploaded/202609_Schulwegplan_GGS-Hockstein.pdf?Expires=1800350455&Signature=j5hsUWsv-BMj7-ZZBOZuoVFyDZTvDI924jK8cKkNQE~eH6LC5g7fY4uWqUGckkDqzG31dKIVnpKZFWIi8zPs70j2Gq3EACqh6XhAXvFkJklSdT98ltrIAKkdKwGMD7LesOS~K6P~x78HVIZVLmGN1J7KmJrJdJU8NXT1K-VKQIy91b07KiMBQ6hrj2furhi0Hyx2h~TtIbCjhK7JcgyVa5RR~Ld5r40qZ6O3Ia~BSpm8A9LPcCSoSjTaFQK23StBJ4lqd2gUPJUf4F7s6NicdvkUvDDZIJSyKlv061qlMBRb5h-Sp-sCvo9JMNf910PqVDAzDrRZqTCqA9PeTlWcEg__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Download Schulwegplan",
+      "url": "https://cdn.website-editor.net/s/57f9a29e45ce4e6b8787d97e24b18822/files/uploaded/202609_Schulwegplan_GGS-Hockstein.pdf?Expires=1800350455&Signature=j5hsUWsv-BMj7-ZZBOZuoVFyDZTvDI924jK8cKkNQE~eH6LC5g7fY4uWqUGckkDqzG31dKIVnpKZFWIi8zPs70j2Gq3EACqh6XhAXvFkJklSdT98ltrIAKkdKwGMD7LesOS~K6P~x78HVIZVLmGN1J7KmJrJdJU8NXT1K-VKQIy91b07KiMBQ6hrj2furhi0Hyx2h~TtIbCjhK7JcgyVa5RR~Ld5r40qZ6O3Ia~BSpm8A9LPcCSoSjTaFQK23StBJ4lqd2gUPJUf4F7s6NicdvkUvDDZIJSyKlv061qlMBRb5h-Sp-sCvo9JMNf910PqVDAzDrRZqTCqA9PeTlWcEg__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23809255",
+  "name": "Kath. Grundschule Windberg",
+  "lon": 6.4113,
+  "lat": 51.2045,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.annaschule-moenchengladbach.de/neuigkeiten/schulwegplan/",
+    "titel": "Sicher zur Schule - Annaschule Mönchengladbach",
+    "links": [
+     {
+      "text": "KGS Annaschule 01 Digital",
+      "url": "https://www.annaschule-moenchengladbach.de/wp-content/uploads/KGS-Annaschule_01_digital.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23810934",
+  "name": "GGS Steinsstraße",
+  "lon": 6.4399,
+  "lat": 51.1495,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ggs-steinsstrasse.de/schulwegplan/",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "Flyer zum Herunterladen",
+      "url": "http://ggs-steinsstrasse.de/wp-content/uploads/2023/02/GGS_Steinsstr_01_digital.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://ggs-steinsstrasse.de/wp-content/uploads/2023/02/GGS_Steinsstr_01_digital.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23811018",
+  "name": "GGS Vitusschule",
+  "lon": 6.4214,
+  "lat": 51.2028,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan Lochnerallee",
+      "url": "https://vitusschule.de/services/files/Schulwegplan%20Lochnerallee.pdf"
+     },
+     {
+      "text": "Schulwegplan Am Ringerberg",
+      "url": "https://vitusschule.de/services/files/Schulwegplan%20Am%20Ringerberg.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://vitusschule.de/elterninfos/schulwegplaene-2021-22.html",
+    "titel": "Vitusschule - Sicherer Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan Lochnerallee",
+      "url": "https://vitusschule.de/services/files/Schulwegplan%20Lochnerallee.pdf"
+     },
+     {
+      "text": "Schulwegplan Am Ringerberg",
+      "url": "https://vitusschule.de/services/files/Schulwegplan%20Am%20Ringerberg.pdf"
+     },
+     {
+      "text": "Terminuebersicht SJ26 27 V2",
+      "url": "https://vitusschule.de/services/files/Terminuebersicht-SJ26_27_V2.pdf"
+     },
+     {
+      "text": "Merkblatt Beurlaubungsverbot 2026",
+      "url": "https://vitusschule.de/services/files/dateiarchiv4a/Merkblatt%20Beurlaubungsverbot_2026.pdf"
+     },
+     {
+      "text": "Infektionsschutz26",
+      "url": "https://vitusschule.de/services/files/dateiarchiv4a/Infektionsschutz26.pdf"
+     },
+     {
+      "text": "Herkunftsprachlicher Unterricht (HSU) Flyer",
+      "url": "https://www.moenchengladbach.de/fileadmin/user_upload/schulaufsicht/Inklusion/Flyer_MG.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/238178331",
+  "name": "Raphael-Schule",
+  "lon": 8.1665,
+  "lat": 51.2563,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.adac.de/verkehr/verkehrssicherheit/kindersicherheit/schulweg/elterntaxi-hol-bringzonen/",
+    "titel": "Elterntaxi: Besser nicht mit dem Auto zur Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23845275",
+  "name": "GGS Neuwerk",
+  "lon": 6.4691,
+  "lat": 51.2204,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://ggsneuwerk.de/schulwegeplan/",
+    "titel": "Schulwegeplan – GGS Neuwerk",
+    "links": [
+     {
+      "text": "",
+      "url": "http://ggsneuwerk.de/wp-content/uploads/2021/09/GGS-Neuwerk_01_digital.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23897312",
+  "name": "GGS Eicken",
+  "lon": 6.4392,
+  "lat": 51.2001,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-eicken.de/sicherer-schulweg",
+    "titel": "GGS Eicken – Gemeinschaftsgrundschule Mönchengladbach",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://le-cdn.website-editor.net/s/a1b6e13f555d47008dd22d3a94aed397/dms3rep/multi/opt/40_Schulwegplaene_GGS-Eicken_25-04_ANSICHT-1920w.jpg?Expires=1800592881&Signature=DWsr93IiXh6wrXFx6VmlCrxjihlU-kBz76awUev-FwxSiieZKa7naFKUtHBqtA3eoUXBAeM83l4YgCIaQ8nHCYcox18oPR11tpFVmOIIHRU10i4kZRdethn7Ad59TAXK6hNacOJNd9v4-VN3G84n60IfEujlMXFeYhblVPjI9pgr0ty7eTHj9PJEx0MfOurpYxoCUGXQfkdDq9TAPQZvpG2ggFJVl6gJFO1y8ygK-3IkJ2uUjUo-z9tFpL8MZ3rpkwvayAd5c76CkTO~kA359OyrZyQ7YVDwIlsDadU7fUdZuyERCRyo3T-tOfqht8VgNo4n5lDEhmbGfGKV12NRxw__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23899180",
+  "name": "KGS Bell",
+  "lon": 6.4577,
+  "lat": 51.1435,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kgs-bell.de/schulwegplan",
+    "titel": "Schulweg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23905177",
+  "name": "Kath. Grundschule Meerkamp",
+  "lon": 6.4866,
+  "lat": 51.1659,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan_KGS-Meerkamp",
+      "url": "https://www.kgsmeerkamp.de/wp-content/uploads/2026/09/schulwegplan-kgs-meerkamp.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kgsmeerkamp.de/schulleben/schulweg/",
+    "titel": "Schulweg – KGS Meerkamp",
+    "links": [
+     {
+      "text": "Schulwegplan_KGS-Meerkamp",
+      "url": "https://www.kgsmeerkamp.de/wp-content/uploads/2026/09/schulwegplan-kgs-meerkamp.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kgsmeerkamp.de/schulleben/schulweg/",
+    "titel": "Schulweg – KGS Meerkamp",
+    "links": [
+     {
+      "text": "Schulwegplan_KGS-Meerkamp",
+      "url": "https://www.kgsmeerkamp.de/wp-content/uploads/2026/09/schulwegplan-kgs-meerkamp.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23910032",
+  "name": "Realschule Volksgarten",
+  "lon": 6.454034,
+  "lat": 51.18901,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-schulstrasse.com/schulwegplan",
+    "titel": "Schulwegplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/239180870",
+  "name": "Städtische Gemeinschaftsgrundschule Kuhstraße",
+  "lon": 7.1146,
+  "lat": 51.3483,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan der Grundschule Kuhstraße",
+      "url": "https://grundschule-kuhstrasse.de/wp-content/uploads/einschulung_schulwege.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/242631513",
+  "name": "Grundschule Kirchplatz",
+  "lon": 8.7567,
+  "lat": 52.0719,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-kirchplatz.com/schulwegplaene-grundschule-kirchplatz/",
+    "titel": "Schulwegpläne Grundschule Kirchplatz – Grundschule Kirchplatz",
+    "links": [
+     {
+      "text": "Schulwegeplanung-Kirchplatz",
+      "url": "https://gs-kirchplatz.com/wp-content/uploads/2024/09/Schulwegeplanung-Kirchplatz.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://gs-kirchplatz.com/wp-content/uploads/2024/09/Schulwegeplanung-Kirchplatz.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/243151619",
+  "name": "Grundschule Reelkirchen",
+  "lon": 9.0322,
+  "lat": 51.9172,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-reelkirchen.de/2018/02/01/756/",
+    "titel": "Schulwegplan – Grundschule Reelkirchen",
+    "links": [
+     {
+      "text": "Schulwegplan Blomberg-Reelkirchen",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Blomberg_Reelkirchen.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/243540010",
+  "name": "St. Georg-Schule, katholische Grundschule Hüthum",
+  "lon": 6.2021,
+  "lat": 51.8493,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan-Elten",
+      "url": "http://grundschule-huethum.de/wordpress/wp-content/uploads/2024/03/Schulwegplan-Elten-HP.pdf"
+     },
+     {
+      "text": "Schulwegplan_Huethum",
+      "url": "http://grundschule-huethum.de/wordpress/wp-content/uploads/2024/03/Schulwegplan_St.Georg-Schule-Huethum-Emmerich.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/247678254",
+  "name": "Gemeinschaftsgrundschule An der Burg",
+  "lon": 6.2255,
+  "lat": 51.051,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan Hückelhoven",
+      "url": "https://ggs-an-der-burg.de/wp-content/uploads/2026/07/Schulwegplan-Hueckelhoven.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://ggs-an-der-burg.de/sicher-zur-schule-schulwegplan",
+    "titel": "Sicher zur Schule – Schulwegplan – GGS \"An der Burg\"",
+    "links": [
+     {
+      "text": "Schulwegplan Hückelhoven",
+      "url": "https://ggs-an-der-burg.de/wp-content/uploads/2026/07/Schulwegplan-Hueckelhoven.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/248752141",
+  "name": "Grundschule Bierbaum",
+  "lon": 7.6517,
+  "lat": 51.2013,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "(hier geht´s zum Plan)",
+      "url": "https://gs-bierbaum.de/wp-content/uploads/2026/11/Schulwegplan-Bierbaum-November-2026.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://gs-bierbaum.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg - Grundschule Bierbaum",
+    "links": [
+     {
+      "text": "(hier geht´s zum Plan)",
+      "url": "https://gs-bierbaum.de/wp-content/uploads/2026/11/Schulwegplan-Bierbaum-November-2026.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/251768258",
+  "name": "Rodentelgenschule – Grundschule in Arnsberg",
+  "lon": 8.0215,
+  "lat": 51.424,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "📄SchulwegeplanDownload",
+      "url": "https://rodentelgengrundschule.de/wp-content/uploads/2026/09/ChatGPT-Image-16.-Sept.-2026-18_45_27-1.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/252551776",
+  "name": "Gesamtschule Hennef-West (Stufen 5-7)",
+  "lon": 7.268001,
+  "lat": 50.773876,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Infoflyer Schulwegpläne",
+      "url": "https://www.kgs-hennef.de/download/infoflyer-schulwegplaene/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/252551778",
+  "name": "Katholische Grundschule Wehrstraße",
+  "lon": 7.265883,
+  "lat": 50.773931,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Infoflyer Schulwegpläne",
+      "url": "https://www.kgs-hennef.de/download/infoflyer-schulwegplaene/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/257339695",
+  "name": "Marienschule, katholische Grundschule Materborn",
+  "lon": 6.108,
+  "lat": 51.7817,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://marienschule-kleve.de/wp-content/uploads/2025/03/SchulwegPlan-MarienschuleMaterborn-DIN-A3-Querformat-2018.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/258687583",
+  "name": "Marienschule",
+  "lon": 7.3982,
+  "lat": 51.763,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.marienschule-lh.de/files/schulwegplan_marienschule_luedinghausen_06-2021_web_1.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/259616935",
+  "name": "Offene Gemeinschaftsgrundschule Am Nützenberg, Gebäude Kyffhäuserstraße, ehem. kath. Grundschule",
+  "lon": 7.1133,
+  "lat": 51.252,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.ggs-am-nuetzenberg.de/app/download/13894745223/Schulwegkarte_GGS+Am+Nu%CC%88tzenberg.pdf?t=1788774612"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/25977060",
+  "name": "Brüder-Grimm-Grundschule",
+  "lon": 7.4336,
+  "lat": 51.4749,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://brueder-grimm-grundschule.de/der-schulwegplan/",
+    "titel": "der Schulwegplan – Brüder Grimm Grundschule",
+    "links": [
+     {
+      "text": "Großansicht",
+      "url": "https://brueder-grimm-grundschule.de/der-schulwegplan/"
+     }
+    ]
+   },
+   {
+    "url": "https://brueder-grimm-grundschule.de/2026/08/25/schulwegplan/",
+    "titel": "Schulwegplan – Brüder Grimm Grundschule",
+    "links": [
+     {
+      "text": "Großansicht",
+      "url": "https://brueder-grimm-grundschule.de/2026/08/25/schulwegplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/263396364",
+  "name": "Friedrich Kayser Grundschule",
+  "lon": 7.5639,
+  "lat": 51.4409,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://fks.schwerte.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Friedrich-Kayser-Schule",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://fks.schwerte.de/wp-content/uploads/2026/11/Anlage2_2026_FriedrichKayserSchule-komprimiert.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://fks.schwerte.de/wp-content/uploads/2026/11/Anlage2_2026_FriedrichKayserSchule-komprimiert.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/26389246",
+  "name": "Rosenmaarschule",
+  "lon": 7.0374,
+  "lat": 50.993,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://rosenmaarschule.de/neustart/2026/03/25/unterstuetzerbrief-an-die-verwaltung-zur-verbesserung-des-schulwegsicherheit-am-zeisbuschwegs/",
+    "titel": "Unterstützerbrief an die Stadtverwaltung – Verbesserung der Schulwegsicherheit am Zeisbuschweg – Rosenmaarschule",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://rosenmaarschule.de/neustart/wp-content/uploads/2026/03/Unterstuetzerbrief-Zeisbuschweg-Homepage.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://rosenmaarschule.de/neustart/wp-content/uploads/2026/03/Konzept-9.3.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/26533033",
+  "name": "Sebastianschule (Grundschule)",
+  "lon": 6.8329,
+  "lat": 51.7698,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "• Schulwegplan Raesfeld Süd",
+      "url": "https://www.sebastianschule.de/JML/images/Formulare/20250626_Schulwegplan_Raesfeld_Sd.pdf"
+     },
+     {
+      "text": "• Schulwegplan Raesfeld Nord",
+      "url": "https://www.sebastianschule.de/JML/images/Formulare/20250626_Schulwegplan_Raesfeld_Nord.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27045362",
+  "name": "Concordiaschule Schildgen",
+  "lon": 7.0835,
+  "lat": 51.0174,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://concordiaschule-schildgen.de/wp-content/uploads/THURM_GL-Mobik_WB-ET-V2_11.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27347731",
+  "name": "Gemeinschaftsgrundschule Katterbach",
+  "lon": 7.0832,
+  "lat": 51.0084,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulweg",
+      "url": "https://www.ggs-katterbach.de/wp-content/uploads/go-x/u/01953e42-c944-4082-a47b-0b4be0654301/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/276266602",
+  "name": "Grundschule Horn",
+  "lon": 8.9441,
+  "lat": 51.8691,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.gshorn.de/app/download/12900750/2022-23+Schulwegplan+Horn.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://lippe.polizei.nrw/artikel/schulwegplaene",
+    "titel": "Schulwegpläne | Polizei Lippe",
+    "links": [
+     {
+      "text": "Bad Salzuflen Schötmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_schoetmar_05_web.pdf"
+     },
+     {
+      "text": "Augustdorf Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/augustdorf_grundschule.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Ahornstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_ahorn_07_web_0.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Elkenbrede Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_elkenbrederweg.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Holzhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_holzhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Kirchplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_kirchplatz.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Knetterheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_knetterheide.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Lockhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_lockhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wasserfuhr Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_wasserfuhr.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wüsten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_wuesten_14_web.pdf"
+     },
+     {
+      "text": "Barntrup-Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_nord.pdf"
+     },
+     {
+      "text": "Barntrup-Von Haxthausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_von_haxthausen.pdf"
+     },
+     {
+      "text": "Blomberg-Grossenmarpe Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_grossenmarpe.pdf"
+     },
+     {
+      "text": "Blomberg-Paradies-und-Weingarten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_paradiesundweingarten.pdf"
+     },
+     {
+      "text": "Blomberg-Reelkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_reelkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Bachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_bachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Diestelbruch Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_diestelbruch.pdf"
+     },
+     {
+      "text": "Detmold-Freiligrathschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_freiligrathschule.pdf"
+     },
+     {
+      "text": "Detmold-Hakedahl Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hakedahl.pdf"
+     },
+     {
+      "text": "Detmold-Hasselbachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hasselbachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Heidenoldendorf Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heidenoldendorf.pdf"
+     },
+     {
+      "text": "Detmold-Heiligenkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heiligenkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Hiddesen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hiddesen_0.pdf"
+     },
+     {
+      "text": "Detmold-Jerxen Orbke Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_jerxenorbke.pdf"
+     },
+     {
+      "text": "Detmold-Klüt Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kluet.pdf"
+     },
+     {
+      "text": "Detmold-Kusselbergschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kusselbergschule.pdf"
+     },
+     {
+      "text": "Detmold-Remmighausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_remmighausen_0.pdf"
+     },
+     {
+      "text": "Detmold-Weerthschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_weerthschule.pdf"
+     },
+     {
+      "text": "Dörentrup Ost Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_ost.pdf"
+     },
+     {
+      "text": "Dörentrup West Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_west.pdf"
+     },
+     {
+      "text": "Extertal-Bösingfeld Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_boesingfeld.pdf"
+     },
+     {
+      "text": "Extertal-Silixen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_silixen.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Bad Meinberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/horn_bad_meinberg_badmeinberg.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Belle Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Belle.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Horn Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Horn.pdf"
+     },
+     {
+      "text": "Kalletal-Bavenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_bavenhausen_0.pdf"
+     },
+     {
+      "text": "Kalletal-Hohenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_hohenhausen.pdf"
+     },
+     {
+      "text": "Lage-Ehrentrup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_ehrentrup.pdf"
+     },
+     {
+      "text": "Lage-Hardissen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hardissen.pdf"
+     },
+     {
+      "text": "Lage-Heiden Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_heiden.pdf"
+     },
+     {
+      "text": "Lage-Hörste Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hoerste_0_0.pdf"
+     },
+     {
+      "text": "Lage-Kachtenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_kachtenhausen.pdf"
+     },
+     {
+      "text": "Lage-Müssen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_muessen.pdf"
+     },
+     {
+      "text": "Lage-Sedanplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_sedanplatz.pdf"
+     },
+     {
+      "text": "Lage-Waddenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_waddenhausen.pdf"
+     },
+     {
+      "text": "Lemgo-Brake Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_brake_0.pdf"
+     },
+     {
+      "text": "Lemgo-Hörstmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_hoerstmar_0.pdf"
+     },
+     {
+      "text": "Lemgo Kampstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kampstrasse_0.pdf"
+     },
+     {
+      "text": "Lemgo-Kirchheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kirchheide_0.pdf"
+     },
+     {
+      "text": "Lemgo-Lieme Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_lieme.pdf"
+     },
+     {
+      "text": "Lemgo Ostschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_ostschule.pdf"
+     },
+     {
+      "text": "Lemgo Südschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_suedschule_0.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Nord.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Süd Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Sued.pdf"
+     },
+     {
+      "text": "Lügde-Elbrinxen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_elbrinxen.pdf"
+     },
+     {
+      "text": "Lügde-Rischenau Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_rischenau.pdf"
+     },
+     {
+      "text": "Lügde Waldstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schulwegplan_luegde_waldstrasse.pdf"
+     },
+     {
+      "text": "Oerlinghausen Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_grundschule.pdf"
+     },
+     {
+      "text": "Oerlinghausen-Helpup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_helpup.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schieder Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schieder.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schwalenberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schwalenberg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27627912",
+  "name": "Dietrich-Bonhoeffer-Schule",
+  "lon": 7.4884,
+  "lat": 51.8613,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.bonhoefferschule-senden.de/schulwegeplan/",
+    "titel": "Schulwegplan – Dietrich-Bonhoeffer-Schule Senden",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "http://www.bonhoefferschule-senden.de/wp-content/uploads/2026/09/Stadtplan-Bonhoeffer-Schule-Senden_Korrektur.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/277294668",
+  "name": "Nordschule",
+  "lon": 6.769183,
+  "lat": 50.80721,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.thh-lechenich.de/category/verwaltung/",
+    "titel": "Verwaltung | Theodor-Heuss-Schule Lechenich",
+    "links": []
+   },
+   {
+    "url": "https://www.thh-lechenich.de/category/stadt-erftstadt/",
+    "titel": "Stadt Erftstadt | Theodor-Heuss-Schule Lechenich",
+    "links": []
+   },
+   {
+    "url": "https://www.thh-lechenich.de/informationen-der-stadt-erftstadt-zu-sicheren-schulwegen/",
+    "titel": "Informationen der Stadt Erftstadt zu sicheren Schulwegen | Theodor-Heuss-Schule Lechenich",
+    "links": [
+     {
+      "text": "Sichere Schulwege in Erftstadt – Digitaler Schulwegplaner",
+      "url": "https://www.schulwege.de/orte/erftstadt/"
+     },
+     {
+      "text": "",
+      "url": "https://www.thh-lechenich.de/wp-content/uploads/2026/08/Flyer-Digitaler-Schulwegplaner-Schulzentrum-Lechenich-Befragung-scaled.jpg"
+     },
+     {
+      "text": "",
+      "url": "https://www.thh-lechenich.de/wp-content/uploads/2026/08/Flyer-Digitaler-Schulwegplaner-allgemein-scaled.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/281327248",
+  "name": "Buschkampschule",
+  "lon": 8.5508,
+  "lat": 51.9679,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.bielefeld01.de/fachdaten/metadaten/schulwegplaene/pdf/Buschkampschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/281443288",
+  "name": "Pankratius",
+  "lon": 8.1297,
+  "lat": 51.5013,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschulverbund.moehnesee.de/schulwegplanung-waehrend-der-bauphase-ogsmensa/",
+    "titel": "Schulwegplanung während der Bauphase OGS/Mensa – Grundschulverbund Möhnesee",
+    "links": [
+     {
+      "text": "Downloads und Linkadressen",
+      "url": "https://www.grundschulverbund.moehnesee.de/downloads/"
+     },
+     {
+      "text": "…",
+      "url": "https://www.grundschulverbund.moehnesee.de/schulwegplanung-waehrend-der-bauphase-ogsmensa/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/28366081",
+  "name": "Ostenberg-Grundschule",
+  "lon": 7.4287,
+  "lat": 51.4903,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ostenberg-grundschule.de/index.php/aktuelles/774-schulstrasse?highlight=WyJzY2h1bHdlZ3BsYW4iXQ==",
+    "titel": "Unsere Straße ist nun eine Schulstraße!",
+    "links": []
+   },
+   {
+    "url": "https://ostenberg-grundschule.de/index.php/schule/ostenberg-abc/s-bis-z?highlight=WyJzY2h1bHdlZ3BsYW4iXQ==",
+    "titel": "S bis Z",
+    "links": []
+   },
+   {
+    "url": "https://ostenberg-grundschule.de/index.php?view=article&id=366:herbst&catid=10&highlight=WyJzY2h1bHdlZ3BsYW4iXQ==",
+    "titel": "Herbst",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/290515463",
+  "name": "Grundschule Große Heide",
+  "lon": 8.478706,
+  "lat": 51.935956,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Herunterladen",
+      "url": "https://gs-gh.de/wp-content/uploads/2025/09/Schulwegplan-GS-Grosse-Heide.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/29461228",
+  "name": "Grundschule Oldentrup",
+  "lon": 8.6062,
+  "lat": 52.0111,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://gs-oldentrup.de/userfiles/Schulwegplan/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/297311988",
+  "name": "Marienschule",
+  "lon": 7.3971,
+  "lat": 52.1259,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://marienschule-steinfurt.de/schulwegeplan/",
+    "titel": "Schulwegeplan | Marienschule Steinfurt",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/297992298",
+  "name": "Grundschule Gruitenerstraße",
+  "lon": 6.9806,
+  "lat": 51.2454,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-neandertal.de/schulwegplan/",
+    "titel": "Schulwegplan - ggs-neandertal.de",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ggs-neandertal.de/wp-content/uploads/2018/06/Webseite-2018-05-Schulweg-Plan-GGS.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.ggs-neandertal.de/wp-content/uploads/2018/06/Webseite-2018-05-Schulweg-Plan-GGS-1024x720.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/30406614",
+  "name": "Nikolausschule",
+  "lon": 6.9427,
+  "lat": 50.7593,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://nikolaus-grundschule.de/allgemeines-zur-schule/schulweg/",
+    "titel": "Schulweg – Nikolaus-Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/305960289",
+  "name": "Gutenbergschule",
+  "lon": 7.833374,
+  "lat": 51.70132,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://fgz-gutenbergschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Gutenbergschule",
+    "links": [
+     {
+      "text": "HIER",
+      "url": "https://fgz-gutenbergschule.de/wp-content/uploads/2024/03/Flyer-Elterntipps.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://fgz-gutenbergschule.de/wp-content/uploads/2024/03/Schulwegeplan-Screenshot-1024x985.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/305960290",
+  "name": "Erich-Kästner-Schule",
+  "lon": 7.833916,
+  "lat": 51.700543,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://fgz-gutenbergschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Gutenbergschule",
+    "links": [
+     {
+      "text": "HIER",
+      "url": "https://fgz-gutenbergschule.de/wp-content/uploads/2024/03/Flyer-Elterntipps.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://fgz-gutenbergschule.de/wp-content/uploads/2024/03/Schulwegeplan-Screenshot-1024x985.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/30690759",
+  "name": "Grundschule \"Schule am Leistruper Wald\"",
+  "lon": 8.9499,
+  "lat": 51.9299,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://lippe.polizei.nrw/artikel/schulwegplaene",
+    "titel": "Schulwegpläne | Polizei Lippe",
+    "links": [
+     {
+      "text": "Bad Salzuflen Schötmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_schoetmar_05_web.pdf"
+     },
+     {
+      "text": "Augustdorf Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/augustdorf_grundschule.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Ahornstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_ahorn_07_web_0.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Elkenbrede Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_elkenbrederweg.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Holzhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_holzhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Kirchplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_kirchplatz.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Knetterheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_knetterheide.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Lockhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_lockhausen.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wasserfuhr Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/bad_salzuflen_wasserfuhr.pdf"
+     },
+     {
+      "text": "Bad Salzuflen-Wüsten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2025-01/sbs_flyer_schulwegeplanung_wuesten_14_web.pdf"
+     },
+     {
+      "text": "Barntrup-Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_nord.pdf"
+     },
+     {
+      "text": "Barntrup-Von Haxthausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/barntrup_von_haxthausen.pdf"
+     },
+     {
+      "text": "Blomberg-Grossenmarpe Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_grossenmarpe.pdf"
+     },
+     {
+      "text": "Blomberg-Paradies-und-Weingarten Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_paradiesundweingarten.pdf"
+     },
+     {
+      "text": "Blomberg-Reelkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/blomberg_reelkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Bachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_bachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Diestelbruch Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_diestelbruch.pdf"
+     },
+     {
+      "text": "Detmold-Freiligrathschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_freiligrathschule.pdf"
+     },
+     {
+      "text": "Detmold-Hakedahl Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hakedahl.pdf"
+     },
+     {
+      "text": "Detmold-Hasselbachschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hasselbachschule_0.pdf"
+     },
+     {
+      "text": "Detmold-Heidenoldendorf Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heidenoldendorf.pdf"
+     },
+     {
+      "text": "Detmold-Heiligenkirchen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_heiligenkirchen_0.pdf"
+     },
+     {
+      "text": "Detmold-Hiddesen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_hiddesen_0.pdf"
+     },
+     {
+      "text": "Detmold-Jerxen Orbke Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_jerxenorbke.pdf"
+     },
+     {
+      "text": "Detmold-Klüt Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kluet.pdf"
+     },
+     {
+      "text": "Detmold-Kusselbergschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_kusselbergschule.pdf"
+     },
+     {
+      "text": "Detmold-Remmighausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_remmighausen_0.pdf"
+     },
+     {
+      "text": "Detmold-Weerthschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/detmold_weerthschule.pdf"
+     },
+     {
+      "text": "Dörentrup Ost Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_ost.pdf"
+     },
+     {
+      "text": "Dörentrup West Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/doerentrup_west.pdf"
+     },
+     {
+      "text": "Extertal-Bösingfeld Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_boesingfeld.pdf"
+     },
+     {
+      "text": "Extertal-Silixen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/extertal_silixen.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Bad Meinberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/horn_bad_meinberg_badmeinberg.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Belle Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Belle.pdf"
+     },
+     {
+      "text": "Horn-Bad Meinberg Horn Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Horn_Bad_Meinberg_Horn.pdf"
+     },
+     {
+      "text": "Kalletal-Bavenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_bavenhausen_0.pdf"
+     },
+     {
+      "text": "Kalletal-Hohenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/kalletal_hohenhausen.pdf"
+     },
+     {
+      "text": "Lage-Ehrentrup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_ehrentrup.pdf"
+     },
+     {
+      "text": "Lage-Hardissen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hardissen.pdf"
+     },
+     {
+      "text": "Lage-Heiden Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_heiden.pdf"
+     },
+     {
+      "text": "Lage-Hörste Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_hoerste_0_0.pdf"
+     },
+     {
+      "text": "Lage-Kachtenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_kachtenhausen.pdf"
+     },
+     {
+      "text": "Lage-Müssen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_muessen.pdf"
+     },
+     {
+      "text": "Lage-Sedanplatz Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_sedanplatz.pdf"
+     },
+     {
+      "text": "Lage-Waddenhausen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lage_waddenhausen.pdf"
+     },
+     {
+      "text": "Lemgo-Brake Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_brake_0.pdf"
+     },
+     {
+      "text": "Lemgo-Hörstmar Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_hoerstmar_0.pdf"
+     },
+     {
+      "text": "Lemgo Kampstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kampstrasse_0.pdf"
+     },
+     {
+      "text": "Lemgo-Kirchheide Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_kirchheide_0.pdf"
+     },
+     {
+      "text": "Lemgo-Lieme Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_lieme.pdf"
+     },
+     {
+      "text": "Lemgo Ostschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_ostschule.pdf"
+     },
+     {
+      "text": "Lemgo Südschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/lemgo_suedschule_0.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Nord Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Nord.pdf"
+     },
+     {
+      "text": "Leopoldshöhe Süd Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Leopoldshoehe_Sued.pdf"
+     },
+     {
+      "text": "Lügde-Elbrinxen Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_elbrinxen.pdf"
+     },
+     {
+      "text": "Lügde-Rischenau Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/luegde_rischenau.pdf"
+     },
+     {
+      "text": "Lügde Waldstraße Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schulwegplan_luegde_waldstrasse.pdf"
+     },
+     {
+      "text": "Oerlinghausen Grundschule Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_grundschule.pdf"
+     },
+     {
+      "text": "Oerlinghausen-Helpup Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/oerlinghausen_helpup.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schieder Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schieder.pdf"
+     },
+     {
+      "text": "Schieder-Schwalenberg Schwalenberg Externer Link öffnet im neuen Fenster.",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2024-01/schieder_schwalenberg_schwalenberg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/30997214",
+  "name": "GGS Schulstraße",
+  "lon": 6.455273,
+  "lat": 51.188098,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.ggs-schulstrasse.com/schulwegplan",
+    "titel": "Schulwegplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/313153601",
+  "name": "Grundschule Rischenau",
+  "lon": 9.2863,
+  "lat": 51.8801,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Datei in neuem Fenster öffnen: Schulwegeplan GS Rischenau",
+      "url": "https://grundschule-rischenau.luegde.de/loadDocument.phtml?FID=3943.75.1&Ext=PDF"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/32917133",
+  "name": "Grundschule Eidinghausen",
+  "lon": 8.7958,
+  "lat": 52.2219,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://stiftung.adac.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg - ADAC Stiftung",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/331103018",
+  "name": "St. Agatha-Schule - Startseite",
+  "lon": 8.0768,
+  "lat": 51.1029,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.agatha-schule-lennestadt.de/app/download/5814403906/Schulwegplan_mit_Umleitung.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.agatha-schule-lennestadt.de/app/download/5827132861/Schulwegplan_ohne_Umleitung.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/331362309",
+  "name": "Grundschule St. Marien",
+  "lon": 9.254,
+  "lat": 51.9589,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-st-marien.luegde.de/index.php?object=tx,3944.3.1&ModID=6&FID=3944.26.1",
+    "titel": "Schulwegeplan Grundschule Lügde / Grundschule St. Marien Lügde",
+    "links": [
+     {
+      "text": "PDF-Dokument (PDF, 3.7 MB) Datei in neuem Fenster öffnen",
+      "url": "https://gs-st-marien.luegde.de/loadDocument.phtml?FID=3944.26.1&Ext=PDF"
+     },
+     {
+      "text": "",
+      "url": "https://gs-st-marien.luegde.de/loadDocument.phtml?FID=3944.26.1&Ext=PDF"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/333102712",
+  "name": "Herzlich Willkommen an der GGS Windhagen - GGS Windhagen",
+  "lon": 7.5548,
+  "lat": 51.044,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-windhagen.de/unser-schulweg-ratgeber/",
+    "titel": "Unser Schulweg-Ratgeber - GGS Windhagen",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/33491341",
+  "name": "Schule Am Siedlerweg",
+  "lon": 6.8702,
+  "lat": 51.5258,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://siedlerweg.de/unsere-schule/schulwegplan/",
+    "titel": "Schulwegplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/338181246",
+  "name": "Ernst-Moritz-Arndt Schule",
+  "lon": 7.1491,
+  "lat": 51.1038,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ema-burscheid.de/service/",
+    "titel": "Service - Ernst-Moritz-Arndt Schule",
+    "links": [
+     {
+      "text": "Schulwegpläne des Rheinisch-Bergischen Kreises",
+      "url": "http://www.rbk-direkt.de/Dienstleistungdetail.aspx?dlid=246"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/342287687",
+  "name": "Grundschule Wellensiek",
+  "lon": 8.4869,
+  "lat": 52.0387,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gswhu.de/gswhu-download/schulwegplan-hoberge-uerentrup/",
+    "titel": "Schulwegplan Hoberge-Uerentrup – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://gswhu.de/downloads"
+     }
+    ]
+   },
+   {
+    "url": "https://gswhu.de/schulweg-ueben-gesundheit-foerdern-energie-sparen/",
+    "titel": "\"Schulweg üben - Gesundheit fördern - Energie sparen\" – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": []
+   },
+   {
+    "url": "https://gswhu.de/unsere-standorte/teilstandort-hoberge/informationen-zum-schulweg/",
+    "titel": "Informationen zum Schulweg – Grundschulverbund Wellensiek-Hoberge-Uerentrup",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/342397823",
+  "name": "Gemeinschaftsgrundschule Feldmark",
+  "lon": 6.6133,
+  "lat": 51.6763,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ggs-feldmark.de/schulweg-und-parken/",
+    "titel": "Schulweg und Parken – Gemeinschaftsgrundschule Feldmark",
+    "links": [
+     {
+      "text": "Schulwegplan als PDF",
+      "url": "https://ggs-feldmark.de/wp-content/uploads/2016/05/schulwegplaene.pdf"
+     },
+     {
+      "text": "hier",
+      "url": "https://ggs-feldmark.de/wp-content/uploads/2016/05/schulwegplaene.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/352851539",
+  "name": "Grundschule Deilinghofen",
+  "lon": 7.8082,
+  "lat": 51.3787,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-deilinghofen.de/unsere-schule/schulwegplan",
+    "titel": "Schulwegplan – Deilinghofener Schule",
+    "links": [
+     {
+      "text": "Schulwegplan 2024",
+      "url": "https://grundschule-deilinghofen.de/wp-content/uploads/2024/08/Schulwegplan-Deilinghofen-mit-HB-Zonen-2024.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://grundschule-deilinghofen.de/wp-content/uploads/2024/08/Schulwegplan-Deilinghofen-mit-HB-Zonen-2024.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/35860374",
+  "name": "Gymnasium Leopoldinum",
+  "lon": 8.8833,
+  "lat": 51.9313,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gymnasium-leopoldinum-detmold.de/radschulwegplan",
+    "titel": "Gymnasium Leopoldinum in Detmold",
+    "links": [
+     {
+      "text": "",
+      "url": "https://cdn.website-editor.net/s/107204c466c04294878ffe0ece3bd9e7/files/uploaded/21_06_30_Presseartikel_LZ_Erste_Fahrradfreundliche_Schule_in_Lippe.pdf?Expires=1800583385&Signature=RzLQpNW5b6Q9MgaZkkkxqzhXeNSn6EkAVIe2DhPpxBvDd12s9XqFt6Oo3Ihz6SuEMHWHSTWdAKu-trY4JPHNt2quCc~QpzwPW3ryXoIzB3EtJaOuCuH70g28EsFJ~IYDjH8kzEFyvdAV2cd0qF0yUXuqlJ0gUggs46Hn3wNY04MAxxNMqzNL~5vXce67XFrnFZ75XnEJ~WeOm609jRF8Pwmd3OuohB7qBlhBfo3VmIIluHznrqbiB4ld7Wf2yHexmhJQdHoFHkEr77K15ILpqbNdiegMlX2iaCyfDHbPbe4XkZIx4xIb6wzSCLsBo06KC1SPIg40couAOQAShLWVKA__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Radschulwegplan Gymnasium Leopoldinum",
+      "url": "https://cdn.website-editor.net/s/107204c466c04294878ffe0ece3bd9e7/files/uploaded/Radschulwegplan%2520Gymnasium%2520Leopoldinum.pdf?Expires=1800583385&Signature=lG~1MDH5Q-WvpCOS7zyYlp0W9tLGkGHFCJLMprGPhnmjOhRx85JjJVUHjxZNhWdKdQtTm~8K25wh2yxxUi-7A7nUpqgCXJFOVCBowz8q6Rv3Xu1Imqj1aAEdiKaaRR-fyMsIJHlFTs5dpuOyZfYttSOeXGmJj7i24o1g5VnF7IImaoYeWWgcLfCNhNFztlwU~ZlvWkB2GujYXo9tYaImePsYmu2g2dIStgP9C1vrhwcZCmbO7I~nY0U86RQdkXctXtKJ7G5Si3Xo6XpGaiI~qJSPL8xbdHZuem4B3oKIymVD19EvG490hmWxFXpTUXrShvfIXhlCMvCVKwRu3iFWyQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/360611636",
+  "name": "Königin-Luise-Schule",
+  "lon": 6.9434,
+  "lat": 50.9393,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.koenigin-luise-schule.de/nachrichtendetails/kvb-streik-am-dienstag.html",
+    "titel": "KVB-Streik am Dienstag - Königin-Luise-Schule | Städtisches Gymnasium für Jungen und Mädchen",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/361409847",
+  "name": "Landwehrschule",
+  "lon": 6.8449,
+  "lat": 51.4578,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://landwehrschule.de/schulwegplan/",
+    "titel": "Landwehrschule Oberhausen   » Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan PDF-Datei",
+      "url": "http://landwehrschule.de/wp-content/uploads/2014/01/Landwehrschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/362774817",
+  "name": "Bunte Schule Grundschulverbund Hörste Müssen/Teilstandort Müssen",
+  "lon": 8.778,
+  "lat": 51.9664,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://bunte-schule-lage.de/0-67-Schulwegbegehung-09-2023",
+    "titel": "Bunte Schule Lage | Detailanzeige | Grundschulverbund Hörste - Müssen",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/396454271",
+  "name": "Klosterschule Bielefeld",
+  "lon": 8.5295,
+  "lat": 52.0207,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.klosterschule-bielefeld.de/schulweg-plan/",
+    "titel": "Schulweg-Plan – Klosterschule Bielefeld",
+    "links": [
+     {
+      "text": "Schulwegplan-Klosterschule",
+      "url": "https://www.klosterschule-bielefeld.de/wp-content/uploads/2024/06/Schulwegplan-Klosterschule.pdf"
+     },
+     {
+      "text": "Downloads",
+      "url": "https://www.klosterschule-bielefeld.de/downloads/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/397432820",
+  "name": "Grundschule Nordstadt",
+  "lon": 7.2849,
+  "lat": 51.2943,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-nordstadt.info/aktuelles/2023-01/geaenderter-schulwegplan",
+    "titel": "Geänderter Schulwegplan | Grundschule Nordstadt Schwelm",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://grundschule-nordstadt.info/sites/default/files/styles/max_620x365/public/2023-01/Schulwegplan%20neu_230118_192431.jpg?itok=-7hEcSNV"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/402940317",
+  "name": "Gemeinschaftsgrundschule Mercklinghausstraße",
+  "lon": 7.2396,
+  "lat": 51.2828,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "DownloadSchulwegplan",
+      "url": "http://www.ggs-mercklinghausstrasse.de/sites/default/files/formulare/Schulwegplan_GGS%20Mercklinghausstra%C3%9Fe.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/412973908",
+  "name": "Schule an der Wupper",
+  "lon": 7.0011,
+  "lat": 51.0782,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schule-an-der-wupper.de/unsere-schule/schulwegkarten/",
+    "titel": "Schulwegkarte - Schule an der Wupper - Leverkusen",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.schule-an-der-wupper.de/app/download/10683457385/Elternanschreiben+SWK+26-27.pdf?t=1770750070"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.schule-an-der-wupper.de/app/download/10683457385/Elternanschreiben+SWK+26-27.pdf?t=1770750070"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/419244575",
+  "name": "Gemeinschaftsgrundschule Im Kirchfeld",
+  "lon": 7.0571,
+  "lat": 51.0634,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Haltezonen-Schulwegkarte",
+      "url": "http://www.ggsimkirchfeld.de/wp-content/uploads/2021/05/Haltezonen-Schulwegkarte.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/425932395",
+  "name": "Katholische Grundschule Feldstraße",
+  "lon": 6.1154,
+  "lat": 50.7918,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://kgs-feldstrasse.de/find/Schulwegplan",
+    "titel": "Suchergebnisse für „Schulwegplan“ – Katholische Grundschule Feldstraße",
+    "links": []
+   }
+  ]
+ },
+ {
+  "osm": "way/425969397",
+  "name": "Montessori-Schule Reumontstraße",
+  "lon": 6.0801,
+  "lat": 50.7667,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://montessorischule-reumontstrasse.de/elternhaltestellen/",
+    "titel": "Elternhaltestellen – Montessori Schule",
+    "links": [
+     {
+      "text": "Schulwegplan der Stadt Aachen",
+      "url": "https://www.aachen.de/DE/stadt_buerger/bildung/schulen/schulen_schulwege/42_reumontstrasse.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/42798042",
+  "name": "Von-Galen-Schule Filiale Welbergen",
+  "lon": 7.2572,
+  "lat": 52.202,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://vgs.ochtrup.de/alle-fotos/dokumente/elternbroschuere-2026-2027.pdf?cid=fb1"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/42864565",
+  "name": "Kardinal-von-Galen Grundschule",
+  "lon": 7.518,
+  "lat": 51.6268,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegkarte2026 Schulwegkarte2026",
+      "url": "https://www.kardinal-von-galen-schule-luenen.de/images/document/27787409/Schulweg_KvG_mit_Wegen-oKb9QSTo59MfrJg88x70SA.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/43571898",
+  "name": "GGS Kaldauen",
+  "lon": 7.2643,
+  "lat": 50.803,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ggskaldauen-siegburg.de/_files/ugd/e0ce20_1d332077fb37493e9ac573d602b942fa.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.ggskaldauen-siegburg.de/schulweg",
+    "titel": "Schulweg | Meinewebsite",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ggskaldauen-siegburg.de/_files/ugd/e0ce20_1d332077fb37493e9ac573d602b942fa.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/e0ce20_c3041e9f02d9474cb30cdd7c6b7424ee~mv2.jpg/v1/fill/w_532,h_376,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Schulwegplan%20aktuell.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/43992889",
+  "name": "Pfalzschule",
+  "lon": 7.6214,
+  "lat": 51.6091,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.pfalzschule.de/schulwegplan/",
+    "titel": "Pfalzschule Bergkamen - Schulwegplan",
+    "links": [
+     {
+      "text": "Förderverein",
+      "url": "https://www.pfalzschule.de/schulwegplan/förderverein/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.pfalzschule.de/schulwegplan/f%C3%B6rderverein/",
+    "titel": "Pfalzschule Bergkamen - Förderverein",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.pfalzschule.de/schulwegplan/"
+     },
+     {
+      "text": "Förderverein",
+      "url": "https://www.pfalzschule.de/schulwegplan/förderverein/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.pfalzschule.de/aktuelles/fotos/zu-fu%C3%9F-zur-schule-2016/",
+    "titel": "Zu Fuß zur Schule 2015",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.pfalzschule.de/schulwegplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/443387248",
+  "name": "Kath. Grundschule Frankenforst (ehem. Belg. Schule)",
+  "lon": 7.1297,
+  "lat": 50.9539,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.kgsfrankenforst.de/fileadmin/user_upload/Dokumente/Schulwegplan_KGS_Frankenforst.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kgsfrankenforst.de/schulanfaenger/schulweg",
+    "titel": "Schulweg  - KGS Frankenforst",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.kgsfrankenforst.de/fileadmin/user_upload/Dokumente/Schulwegplan_KGS_Frankenforst.pdf"
+     },
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.kgsfrankenforst.de/fileadmin/user_upload/Dokumente/Schulwegplan_KGS_Frankenforst.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.kgsfrankenforst.de/fileadmin/_processed_/9/c/csm_Schulwegplan_c8eeeaeee0.png"
+     }
+    ]
+   }
+  ],
+  "grund": ""
+ },
+ {
+  "osm": "way/461339839",
+  "name": "Grundschule Senne",
+  "lon": 8.7486,
+  "lat": 51.9106,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Augustdorf_Grundschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/46792013",
+  "name": "Ostwallschule",
+  "lon": 7.4488,
+  "lat": 51.7717,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Den aktuellen Schulwegplan mit Empfehlungen für sichere Wege zu unserer Schule finden sie hier. Schulwegplan",
+      "url": "https://www.luedinghausen.de/fileadmin/media/Familie_Kultur_und_Soziales/Einrichtungen/Schulen/Schulwegsicherungsplaene/Schulwegplan_Ostwallschule_Luedinghausen_06-2021_web.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/469956232",
+  "name": "Grundschule Varl",
+  "lon": 8.5608,
+  "lat": 52.4365,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/507f4706b1cca9043946590bb79647ce195687/schulwegplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-varl.de/seite/391141/schulweg",
+    "titel": "Grundschule Varl - Schulweg",
+    "links": [
+     {
+      "text": "",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/507f4706b1cca9043946590bb79647ce195687/schulwegplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-varl.de/seite/391141/schulweg.html",
+    "titel": "Grundschule Varl - Schulweg",
+    "links": [
+     {
+      "text": "",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/507f4706b1cca9043946590bb79647ce195687/schulwegplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-varl.de/seite/391141/schulweg.html",
+    "titel": "Grundschule Varl - Schulweg",
+    "links": [
+     {
+      "text": "",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/507f4706b1cca9043946590bb79647ce195687/schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/476692656",
+  "name": "St. Josef Grundschule",
+  "lon": 7.5912,
+  "lat": 52.096,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.josefschule-greven.de/seite/534134/der-weg-zur-schule",
+    "titel": "Der Weg zur Schule - Katholische Grundschule St. Josef",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/0c2e74aca23ccb44baa632c3627a0602221088/schulwegplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.josefschule-greven.de/seite/534134/der-weg-zur-schule.html",
+    "titel": "Der Weg zur Schule - Katholische Grundschule St. Josef",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/0c2e74aca23ccb44baa632c3627a0602221088/schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/477294015",
+  "name": "Liedbachschule",
+  "lon": 7.6664,
+  "lat": 51.5012,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.liedbachschule.de/schulwege-und-bussituation/",
+    "titel": "Schulwege und Bussituation - Liedbachschule Unna",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/480492037",
+  "name": "Vinhovenschule",
+  "lon": 6.4831,
+  "lat": 51.2476,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan (Stadt Willich Stand: 2012)",
+      "url": "https://www.vinhovenschule.de/download/schulwegplan/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.vinhovenschule.de/unsere-schule/schule-von-a-z/schulweg/",
+    "titel": "Schulweg - Die Vinhovenschule in der Pappellallee",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.vinhovenschule.de/download/schulwegplan/?wpdmdl=971&refresh=6b34fc87242541798634631"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/485429756",
+  "name": "Schule an der Altenau",
+  "lon": 8.7193,
+  "lat": 51.6584,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Herunterladen",
+      "url": "https://sekundarschule-borchen.de/wp-content/uploads/2025/12/Antrag-Schulwegkarte.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/49571255",
+  "name": "Karla-Raveh-Gesamtschule",
+  "lon": 8.9132,
+  "lat": 52.0354,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://karla-raveh-gesamtschule.de/schulprogramm/radschulwegplan/",
+    "titel": "Radschulwegplan – Karla-Raveh-Gesamtschule Lemgo",
+    "links": [
+     {
+      "text": "Radschulwegplan",
+      "url": "https://karla-raveh-gesamtschule.de/wp-content/uploads/2023/11/Radschulwegplan-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://karla-raveh-gesamtschule.de/wp-content/uploads/2023/11/Radschulwegplan-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/510879413",
+  "name": "Grundschule Thune",
+  "lon": 8.7115,
+  "lat": 51.7749,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.paderborn.de/microsite/gs_thune/walking-bus/Schulwegplan_GSThune2023.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.paderborn.de/microsite/gs_thune/elterninfos/materialien-zum-download.php.media/308714/Schulwegplan_GGSThune.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/511901457",
+  "name": "Johann-Hugo-von-Osbeck-Schule",
+  "lon": 6.835,
+  "lat": 50.7407,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://grundschule-vernich.de/wp-content/uploads/2025/09/schulwegplan-2025.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://grundschule-vernich.de/ogs/verein-zur-schulwegsicherung/",
+    "titel": "Verein zur Schulwegsicherung e.V. – Kath. Grundschule Vernich",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://grundschule-vernich.de/wp-content/uploads/2025/09/schulwegplan-2025.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://grundschule-vernich.de/2025/09/07/sicherer-schulweg-zum-neuen-schuljahr/",
+    "titel": "Sicherer Schulweg zum neuen Schuljahr – Kath. Grundschule Vernich",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://grundschule-vernich.de/wp-content/uploads/2025/09/schulwegplan-2025.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/51430218",
+  "name": "Elisabeth von Thüringen Realschule",
+  "lon": 6.898277,
+  "lat": 50.832166,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegratgeber/Schulwegplan",
+      "url": "http://neuewebpage.evtbruehl.de/wp-content/uploads/2021/06/2021_elisabeth-von-thueringen_12-seiter_a-5.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/54168702",
+  "name": "Mallinckrodt-Gymnasium",
+  "lon": 7.4661,
+  "lat": 51.5089,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mallinckrodt-gymnasium.de/schulwegeplan-verfuegbar/",
+    "titel": "Schulwegplan verfügbar - Mallinckrodt-Gymnasium",
+    "links": [
+     {
+      "text": "digital zum Download",
+      "url": "https://mallinckrodt-gymnasium.de/wp-content/uploads/2023/10/Schulwegeplan-Mallinckrodt-Gymnasium.pdf"
+     },
+     {
+      "text": "Schulwegeplan Mallinckrodt-Gymnasium",
+      "url": "https://mallinckrodt-gymnasium.de/wp-content/uploads/2023/10/Schulwegeplan-Mallinckrodt-Gymnasium.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://mallinckrodt-gymnasium.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg - Mallinckrodt-Gymnasium",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/547014151",
+  "name": "Davertschule",
+  "lon": 7.5404,
+  "lat": 51.8252,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Der sichere Schulweg",
+      "url": "http://www.davertschule-ottmarsbocholt.de/images/elternseite/schulwegeplan_davertschule.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/557274187",
+  "name": "Gemeinschaftsgrundschule Ulrichschule",
+  "lon": 6.6726,
+  "lat": 50.904,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ulrichschule-sindorf.de/schule/schulwegplan",
+    "titel": "Karte Schulwegplan – Ulrichschule - Sindorf",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://www.ulrichschule-sindorf.de/downloads"
+     },
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.ulrichschule-sindorf.de/downloads/16-schulwegplan"
+     },
+     {
+      "text": "Song-Text herunterladen",
+      "url": "https://www.ulrichschule-sindorf.de/images/pdfs/Ulichschule-Text.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.ulrichschule-sindorf.de/images/Aktuelles/Schulwegplan.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/571741508",
+  "name": "Grundschule am Heikenberg",
+  "lon": 7.4833,
+  "lat": 51.627,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schulwege.de/?lat=51.615316&lon=7.504229&z=16",
+    "titel": "Schulwege.de - Sicher zur Schule mit dem Schulwegplaner",
+    "links": [
+     {
+      "text": "Sicher zur Schule mit dem Schulwegplaner",
+      "url": "https://www.schulwege.de/wp-content/uploads/schulwege-logo-white.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/572920264",
+  "name": "Von-Galen-Schule Filiale Langenhorst",
+  "lon": 7.2364,
+  "lat": 52.1984,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://vgs.ochtrup.de/alle-fotos/dokumente/elternbroschuere-2026-2027.pdf?cid=fb1"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/592047873",
+  "name": "Katholische Grundschule Ostenland",
+  "lon": 8.6107,
+  "lat": 51.7962,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gs-ostenland.de/informationen/schulwegplan/",
+    "titel": "Schulwegplan für die Grundschule Ostenland - Grundschule Ostenland - Webseite!",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.gs-ostenland.de/app/download/13973166727/GSOstenland_Schulwegplan_2020.pdf?t=1725466765"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.gs-ostenland.de/app/download/13973166727/GSOstenland_Schulwegplan_2020.pdf?t=1725466765"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/599956951",
+  "name": "Grundschule Schillerschule",
+  "lon": 7.6518,
+  "lat": 51.5397,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schillerschule-unna.de/schulwegeplan/",
+    "titel": "Schulwegeplan - Schillerschule Unna",
+    "links": [
+     {
+      "text": "Schulwegeplan-Schillerschule",
+      "url": "https://schillerschule-unna.de/wp-content/uploads/2025/01/Schulwegeplan-Schillerschule-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://schillerschule-unna.de/wp-content/uploads/2025/01/Schulwegeplan-Schillerschule-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/608853059",
+  "name": "St.-Vitus-Schule",
+  "lon": 6.8667,
+  "lat": 51.9433,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://st-vitus-schule.suedlohn.de/schulleben/schulwegplan",
+    "titel": "Schulwegplan - St. Vitus Schule",
+    "links": [
+     {
+      "text": "Show larger version",
+      "url": "https://st-vitus-schule.suedlohn.de/fileadmin/_processed_/b/3/csm_entwurf_schulwegplan_st._vitus_30.07.2025_2f2cffc22b.jpg"
+     },
+     {
+      "text": "…",
+      "url": "https://st-vitus-schule.suedlohn.de/schulleben/schulwegplan"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://st-vitus-schule.suedlohn.de/fileadmin/_processed_/b/3/csm_entwurf_schulwegplan_st._vitus_30.07.2025_c27e2ed043.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/613464197",
+  "name": "Schule Willicher Heide",
+  "lon": 6.5559,
+  "lat": 51.2856,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.stadt-willich.de/service/dienstleistungen/schulwegplaene",
+    "titel": "Schulwegpläne | Stadt Willich",
+    "links": [
+     {
+      "text": "schulwegplan_neersen_-_2027.pdf (261.17 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_neersen_-_2027.pdf"
+     },
+     {
+      "text": "schulwegplan_anrath_-_albert_schweitzer_2027.pdf (483.62 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_anrath_-_albert_schweitzer_2027.pdf"
+     },
+     {
+      "text": "schulwegplan_willich_3_wekeln_-_2027.pdf (253.82 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_willich_3_wekeln_-_2027.pdf"
+     },
+     {
+      "text": "schulwegplan_willich_2_willicher_heide_-_2027.pdf (402.48 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_willich_2_willicher_heide_-_2027.pdf"
+     },
+     {
+      "text": "schulwegplan_willich_1_muhlenfeld-_2027.pdf (297 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_willich_1_muhlenfeld-_2027.pdf"
+     },
+     {
+      "text": "schulwegplan_schiefbahn_-_hubertusschule-_2027.pdf (464.64 KB pdf)",
+      "url": "https://www.stadt-willich.de/system/files/2026-11/schulwegplan_schiefbahn_-_hubertusschule-_2027.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.willicherheide.de/schulwegplan-willich-2-willicher-heide-2025/",
+    "titel": "",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/617882439",
+  "name": "Grundschule Hardissen",
+  "lon": 8.8087,
+  "lat": 52.0081,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-hardissen.de/mesmerize/",
+    "titel": "Front Page – Grundschule Hardissen",
+    "links": [
+     {
+      "text": "Hier geht es zum Schulwegplan",
+      "url": "https://lippe.polizei.nrw/sites/default/files/2016-11/Lage_Hardissen.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/638538755",
+  "name": "Grundschule Hobeuken",
+  "lon": 7.2569,
+  "lat": 51.3234,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://gshobeuken.de/unsere-schule/der-neue-schulwegplan-der-stadt-sprockhoevel",
+    "titel": "Der neue Schulwegplan der Stadt Sprockhövel – GGS Hobeuken",
+    "links": [
+     {
+      "text": "Schulwegplan_GGS-Hobeuken_2.-Auflage-Juni-2024-1",
+      "url": "http://gshobeuken.de/wp-content/uploads/2024/06/Schulwegplan_GGS-Hobeuken_2.-Auflage-Juni-2024-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://gshobeuken.de/wp-content/uploads/2024/06/Schulwegplan_GGS-Hobeuken_2.-Auflage-Juni-2024-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/639441564",
+  "name": "Goethe Gymnasium Stolberg",
+  "lon": 6.2224,
+  "lat": 50.7682,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://goethe-gymnasium-stolberg.de/eltern-mails/elterninformation-20/",
+    "titel": "Elterninformation - Goethe Gymnasium Stolberg",
+    "links": []
+   },
+   {
+    "url": "https://goethe-gymnasium-stolberg.de/beitraege/schulwegcheck-2/",
+    "titel": "Schulwegcheck - Goethe Gymnasium Stolberg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/644951087",
+  "name": "Marienschule",
+  "lon": 7.4839,
+  "lat": 51.8539,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.marienschule-senden.de/fileadmin/redaktion/downloads/Schulwegplan_Marienschule_DINA4.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.marienschule-senden.de/seite/341640/der-schulweg",
+    "titel": "Marienschule Senden - Der Schulweg",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.marienschule-senden.de/fileadmin/redaktion/downloads/Schulwegplan_Marienschule_DINA4.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.marienschule-senden.de/seite/341640/der-schulweg.html",
+    "titel": "Marienschule Senden - Der Schulweg",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.marienschule-senden.de/fileadmin/redaktion/downloads/Schulwegplan_Marienschule_DINA4.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.marienschule-senden.de/seite/341640/der-schulweg.html",
+    "titel": "Marienschule Senden - Der Schulweg",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.marienschule-senden.de/fileadmin/redaktion/downloads/Schulwegplan_Marienschule_DINA4.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/66376519",
+  "name": "Gemeinschaftsgrundschule Neustrelitzer Straße",
+  "lon": 6.8974,
+  "lat": 51.1495,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://neustrelitzer.eu/aktuell/schulwegplan/",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "Hier können Sie sich den Schulwegplan auch im Browser anschauen",
+      "url": "https://maps.duesseldorf.de/?Zoom=7&Center=352969.943,5668576.677&Marker=&Rotation=0&Background=bg_stpllight_rvr&Layers=grnsch,foesch,swpgfr,swphbz,swpvhl,swpins,swpzeb&ExtentsUTM=&PointsUTM=&CirclesUTM=&Lang=de&Nt=false&Themenkarte=ggs_neustrelitzer_strasse"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/66503082",
+  "name": "Friedrich-Leopold-Woeste-Gymnasium",
+  "lon": 7.7572,
+  "lat": 51.3849,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://woeste.org/2018_schulwegplan/",
+    "titel": "",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/672401189",
+  "name": "Grundschule Alt-Merkstein",
+  "lon": 6.1028,
+  "lat": 50.8853,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ggs-alt-merkstein.de/unsere-schule/verkehrserziehung-und-mobilit%C3%A4t/zu-fu%C3%9F-zur-schule/",
+    "titel": "Verein der Freunde und Förderer der Grundschule Alt-Merkstein e.V. - Zu Fuß zur Schule",
+    "links": []
+   },
+   {
+    "url": "https://www.ggs-alt-merkstein.de/unsere-schule/verkehrserziehung-und-mobilit%C3%A4t/zu-fu%C3%9F-zur-schule/",
+    "titel": "Verein der Freunde und Förderer der Grundschule Alt-Merkstein e.V. - Zu Fuß zur Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/69091673",
+  "name": "Käthe-Kollwitz-Schule (RS)",
+  "lon": 7.077524,
+  "lat": 50.947504,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kgs-olpener-strasse-koeln.de/UnsereSchule/Schulwegplan/",
+    "titel": "KGS Olpener Straße -",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.kgs-olpener-strasse-koeln.de/files/images/Schulwegplan/Schulweghilfe%20der%20KGS%20.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/74035605",
+  "name": "GGS Südschule",
+  "lon": 7.6946,
+  "lat": 51.3716,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://suedschuleiserlohn.com/schulwegeplan/",
+    "titel": "Schulwegeplan – Südschule Iserlohn",
+    "links": [
+     {
+      "text": "01_2020-schulwegeplan-suedschule-8.2",
+      "url": "https://suedschuleiserlohn.com/wp-content/uploads/2021/06/01_2020-schulwegeplan-suedschule-8.2.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://suedschuleiserlohn.com/wp-content/uploads/2021/06/01_2020-schulwegeplan-suedschule-8.2.pdf"
+     },
+     {
+      "text": "Melde dich jetzt an.",
+      "url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fsuedschuleiserlohn.com%252Fschulwegeplan%252F"
+     },
+     {
+      "text": "Anmelden",
+      "url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fsuedschuleiserlohn.com%252Fschulwegeplan%252F"
+     },
+     {
+      "text": "Melde diesen Inhalt",
+      "url": "https://wordpress.com/abuse/?report_url=https://suedschuleiserlohn.com/schulwegeplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/74041785",
+  "name": "Grundschule am Dorney",
+  "lon": 7.3723,
+  "lat": 51.4868,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-am-dorney.de/schulweg",
+    "titel": "Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan downloaden",
+      "url": "https://cdn.website-editor.net/s/9dc870e3b76f4fb0a3712361ad30de9f/files/uploaded/Schulwegplan%2520Grundschule%2520Am%2520Dorney%252C%2520Stand%252007_2016.pdf?Expires=1800537256&Signature=ZYt~5QeeeqPiZIVfIk6ZwY3x1mvA8tmGn5eEu6GoxMhr48n6n0c9XOLMeMefABKY~beVu6Sy-63lM1jK2uTo0lf~mlR28q50fpny5kuGS~0aUYvmOyQOi8kw2nF4EC3QaWuGHWMEgzYQzpyMQjH0lRVdJaDrPOhUggr5tb1P2Fg~OegwB9oNT8PJ2Pjz09qnB2IfNNRatCkomZFnCAChWg72TJakvEl9osNbykixezKOHRHo7CeI2je5GB9XiatbTF24GkwJK0w4XVF~iN3ob-xISj6qh0Fzi2fghfp81tOZ43bEgjvvIfKsWTr4u7JXOW8tdt71gpPJ-SO1j7XlXQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "„Schulwegplan“",
+      "url": "https://cdn.website-editor.net/s/9dc870e3b76f4fb0a3712361ad30de9f/files/uploaded/Schulwegplan%2520Grundschule%2520Am%2520Dorney%252C%2520Stand%252007_2016.pdf?Expires=1800537256&Signature=ZYt~5QeeeqPiZIVfIk6ZwY3x1mvA8tmGn5eEu6GoxMhr48n6n0c9XOLMeMefABKY~beVu6Sy-63lM1jK2uTo0lf~mlR28q50fpny5kuGS~0aUYvmOyQOi8kw2nF4EC3QaWuGHWMEgzYQzpyMQjH0lRVdJaDrPOhUggr5tb1P2Fg~OegwB9oNT8PJ2Pjz09qnB2IfNNRatCkomZFnCAChWg72TJakvEl9osNbykixezKOHRHo7CeI2je5GB9XiatbTF24GkwJK0w4XVF~iN3ob-xISj6qh0Fzi2fghfp81tOZ43bEgjvvIfKsWTr4u7JXOW8tdt71gpPJ-SO1j7XlXQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://le-cdn.website-editor.net/s/9dc870e3b76f4fb0a3712361ad30de9f/dms3rep/multi/opt/Schulwegplan+Grundschule+Am+Dorney-1-1920w.jpg?Expires=1800537256&Signature=stkIgLe28L73BIvs10Wym7fo2~bA4J7z68yZsiNQLxOLICI264mW7ML~cSG~Zp9b6x6TG5UHYoArFDFvEyu37IQK3LVo4z~JDhRTQCB6WjFTjFD1QYB5xqenYTvbVEJnKhvONmL0BGLrnxxbWYeLL0j79fw-GX~iEuRQzTLKDExHK2uyNOGYxbym24ZPDF-amNR--1aAfn8hbOQl1GBgkWzr2aXYubzR4OuflEkAM-xaXMZRBy-5IpTnZu3adxHOx3l2Q1Dbu-hiGKwXLPyvK7iHHizrhe-X-E4VKOc6PgoF07DIVYHPH3dHCBlsHbrZQb5wpMyS459r3ANHcNs~2A__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://le-cdn.website-editor.net/s/9dc870e3b76f4fb0a3712361ad30de9f/dms3rep/multi/opt/Schulwegplan+Grundschule+Am+Dorney-2-1920w.jpg?Expires=1800537256&Signature=cpn8J6y80ili5LSwncIuIDd3wiBQOD3t8FDhEwNs18qSGsVRQb2ZXnQ6~o4JVsW0luhO-NCJutBfohjY6rycVQUuvFjEbZYBAs1EY5UBwFx6JP3-SOVercUSeCXBjhqQKu4dEsoDKEVVzTqVHGEs65oszRywTvGeSIcBcvAYmjXOLEzgcA8Bd1y-O6Gzispxikcf1rx5R0n8lhqAT8lLl1Jv5EI4FnVHG8dx7ITqgjif4wGsTEZuOP2Wt3cZZL9Ep1CyuGaIwAMzN~09BcI2lijjUyQGw3Ww8g4DGSltg7zpo5oQeEPNxbpRw3kFwknBBB5zg8cnRvua2voSh96SPw__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/83277032",
+  "name": "Baumberge-Grundschule",
+  "lon": 7.4152,
+  "lat": 51.9773,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.baumbergeschule.de/grundschule/aktuelles/meldungen/mein-sicherer-Schulweg-zur-Baumberge-Schule.php?highlight=Schulwegplan",
+    "titel": "Mein sicherer Schulweg zur Baumberge-Schule - Baumberge-Schule",
+    "links": [
+     {
+      "text": "Flyer \"Mein sicherer Schulweg zur Baumberge-Schule\"",
+      "url": "https://www.baumbergeschule.de/grundschule-wAssets/docs/aktuelles/Mein-sicherer-Schulweg-digital-Flyer.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/84749907",
+  "name": "Hanna-Zürndorfer-Schule",
+  "lon": 6.8526,
+  "lat": 51.236,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://hanna-zuerndorfer-schule.de/sicher-zur-schule-unser-schulwegplan/",
+    "titel": "Sicher zur Schule – Hanna-Zürndorfer-Schule 🕊",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/850621220",
+  "name": "Grundschule Wiescheid",
+  "lon": 6.9906,
+  "lat": 51.1327,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.ggswiescheid.de/app/download/12445703398/Schulwegplan+2023+GGS+Wiescheid.pdf?t=1691575072"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ggswiescheid.de/app/download/12445703698/Schulwegplan+Brief+an+Grundschulen+24.07.2023.pdf?t=1691575081"
+     }
+    ]
+   },
+   {
+    "url": "https://www.ggswiescheid.de/schulweg/",
+    "titel": "Schulweg - Grundschule Wiescheid Langenfeld",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ggswiescheid.de/app/download/12445703398/Schulwegplan+2023+GGS+Wiescheid.pdf?t=1691575072"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ggswiescheid.de/app/download/12445703398/Schulwegplan+2023+GGS+Wiescheid.pdf?t=1691575072"
+     },
+     {
+      "text": "",
+      "url": "https://www.ggswiescheid.de/app/download/12445703698/Schulwegplan+Brief+an+Grundschulen+24.07.2023.pdf?t=1691575081"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ggswiescheid.de/app/download/12445703698/Schulwegplan+Brief+an+Grundschulen+24.07.2023.pdf?t=1691575081"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/87200339",
+  "name": "Schule an der Schwanenbuschstraße",
+  "lon": 7.042,
+  "lat": 51.4531,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schwanenbusch-schule.de/schulwegplan/",
+    "titel": "Schulwegplan – Schwanenbusch Schule – Grundschule in Essen",
+    "links": []
+   },
+   {
+    "url": "https://schwanenbusch-schule.de/schulweg/",
+    "titel": "Schulweg – Schwanenbusch Schule – Grundschule in Essen",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://schwanenbusch-schule.de/wp-content/uploads/2021/04/Schulweg-Karte-A4-quer-pdf.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/88078449",
+  "name": "Südschule",
+  "lon": 7.6552,
+  "lat": 51.5782,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://www.suedschule-kamen.de/nachricht/schulwegsbegehung-am-standort-sued/",
+    "titel": "Schulwegsbegehung am Standort Süd - Südschule",
+    "links": []
+   }
+  ],
+  "grund": ""
+ },
+ {
+  "osm": "way/887741609",
+  "name": "Waldschule",
+  "lon": 7.3026,
+  "lat": 51.568,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Flyer",
+      "url": "https://www.waldschule-rauxel.de/wp-content/uploads/go-x/u/6544f51a-c67e-403f-82f4-0d56d06a1fc4/schulwegflyer_waldschule_2025_v7.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.waldschule-rauxel.de/infos-fur-eltern/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg",
+    "links": [
+     {
+      "text": "Flyer",
+      "url": "https://www.waldschule-rauxel.de/wp-content/uploads/go-x/u/6544f51a-c67e-403f-82f4-0d56d06a1fc4/schulwegflyer_waldschule_2025_v7.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/896162201",
+  "name": "Gemeinschaftsgrundschule Bergisch Neukirchen",
+  "lon": 7.0351,
+  "lat": 51.0811,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ggs-bn.de/elternanschreiben-zu-den-schulwegkarten-fuer-das-schuljahr-2026-2027/",
+    "titel": "Elternanschreiben zu den Schulwegkarten für das Schuljahr 2026/2027",
+    "links": [
+     {
+      "text": "Link",
+      "url": "https://ggs-bn.de/wp-content/uploads/2026/02/Elternanschreiben-SWK-26-27.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/902059746",
+  "name": "Schwarze-Heide-Schule",
+  "lon": 6.834,
+  "lat": 51.5119,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://shs24.schwarze-heide-schule.de/schulwegplan",
+    "titel": "Schulwegplan – Schwarze-Heide-Schule",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://shs24.schwarze-heide-schule.de/?scrollbar=none&continousscroll=off&sidebar=off&download=off&tracking=off&newwindow=off&scrolltotop=off&search=off&download_view_counter=off&view_counter=off&download_counter=off&mobilewidth=500&license_key&pdfID=748&url=https://shs24.schwarze-heide-schule.de/wp-content/uploads/2024/08/Schulwegplan-Schwarze-Heide-Schule.pdf&index=1"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/902250818",
+  "name": "Montessori Grundschule Eilendorf",
+  "lon": 6.1351,
+  "lat": 50.778,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.montessori-grundschule-eilendorf.de/projekte/mobilit%C3%A4tsprojekt/schulwegplan/",
+    "titel": "Montessori Grundschule Eilendorf - Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.montessori-grundschule-eilendorf.de/projekte/mobilitätsprojekt/schulwegplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/91798481",
+  "name": "Gräfin-Imma-Schule",
+  "lon": 7.2317,
+  "lat": 51.4306,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://graefin-imma-schule.de/schulwegplan/",
+    "titel": "Schulwegplan und Laufbusse | Gräfin-Imma-Schule",
+    "links": [
+     {
+      "text": "Hier finden Sie den Schulwegplan zum Download als PDF-Datei.",
+      "url": "https://graefin-imma-schule.de/wp-content/uploads/2024/11/Swp_Graefin-Imma_Nov2024_gesamt_mit-Quellenangabe.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/93123403",
+  "name": "Gemeinschaftsgrundschule Uellendahl",
+  "lon": 7.1651,
+  "lat": 51.2866,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegkarte",
+      "url": "https://cdn.website-editor.net/s/11540b0852eb42038d624549cf6c0531/files/uploaded/Schulwegkarte_2024.pdf?Expires=1800945845&Signature=UQt4kk1m011VU7UZy1QT3yQTRWz4g-hss2w6sql4UUUvqdT-KPMaQ3UsifZ6IQX~NurWFthvxeKKXJZHei8AuJCRGK9dgwiVsSYYW-LS7-TKgO58W~wuYqN12nTAf~gO~PCf4X2SwAJJrzrJPopwqs6pmw2P4ugZ01t1AIVz-WCmMqC91g48qIbTtBkG5-BvvTMX0JcA10zogUTYc5k3pY6s~OQBU5Qe7U-V4sNyhm9IuuPcxOpJ~~SBG68wgqVhh~1AiJ9~PSr-z1ief8nZJEehwQXxhcT5q~Ar62fzGK3fjqEU3GsR-bQp7stqcgrB-9DVD-wVhW3g6Cz3hOHFig__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/946085964",
+  "name": "Grundschule Mittelhaan",
+  "lon": 7.0081,
+  "lat": 51.1949,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-mittelhaan.de/schulweg-elternhaltestellen",
+    "titel": "Schulweg & Elternhaltestellen | GGS Mittelhaan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/6ea95e_b7aff242f8ee492eb9fa0bca548e8195~mv2.png/v1/fill/w_856,h_458,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Schulwegplan44.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/96252807",
+  "name": "Hanna-Zürndorfer-Schule",
+  "lon": 6.8519,
+  "lat": 51.2375,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://hanna-zuerndorfer-schule.de/sicher-zur-schule-unser-schulwegplan/",
+    "titel": "Sicher zur Schule – Hanna-Zürndorfer-Schule 🕊",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/983424473",
+  "name": "Kirchhörder Grundschule",
+  "lon": 7.4564,
+  "lat": 51.4516,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://kirchhoerder-gs.de/index.php/ueber-uns/schulwegeplan",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://kirchhoerder-gs.de/images/Wegeplan/So_luft_das_Plan_HP.pdf"
+     },
+     {
+      "text": "Downloads",
+      "url": "https://kirchhoerder-gs.de/index.php/downloads"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/98495366",
+  "name": "Theodor-Heuss-Hauptschule",
+  "lon": 6.7714,
+  "lat": 50.8054,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.thh-lechenich.de/category/verwaltung/",
+    "titel": "Verwaltung | Theodor-Heuss-Schule Lechenich",
+    "links": []
+   },
+   {
+    "url": "https://www.thh-lechenich.de/category/stadt-erftstadt/",
+    "titel": "Stadt Erftstadt | Theodor-Heuss-Schule Lechenich",
+    "links": []
+   },
+   {
+    "url": "https://www.thh-lechenich.de/informationen-der-stadt-erftstadt-zu-sicheren-schulwegen/",
+    "titel": "Informationen der Stadt Erftstadt zu sicheren Schulwegen | Theodor-Heuss-Schule Lechenich",
+    "links": [
+     {
+      "text": "Sichere Schulwege in Erftstadt – Digitaler Schulwegplaner",
+      "url": "https://www.schulwege.de/orte/erftstadt/"
+     },
+     {
+      "text": "",
+      "url": "https://www.thh-lechenich.de/wp-content/uploads/2026/08/Flyer-Digitaler-Schulwegplaner-Schulzentrum-Lechenich-Befragung-scaled.jpg"
+     },
+     {
+      "text": "",
+      "url": "https://www.thh-lechenich.de/wp-content/uploads/2026/08/Flyer-Digitaler-Schulwegplaner-allgemein-scaled.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/adenauer-schule-geseke.de",
+  "name": "Adenauer-Schule-Geseke - Adenauer-Schule-Geseke - Herzlich willkommen!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.adenauer-schule-geseke.de/von-a-bis-z/schulwegeplan/",
+    "titel": "Schulwegeplan - Adenauer-Schule-Geseke - Herzlich willkommen!",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.adenauer-schule-geseke.de/von-a-bis-z/download/"
+     },
+     {
+      "text": "Dr. …",
+      "url": "https://www.adenauer-schule-geseke.de/von-a-bis-z/schulwegeplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "05974020"
+ },
+ {
+  "osm": "web/erichkästnergesamtschule-essen.de",
+  "name": "Erich Kästner-Gesamtschule Essen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://xn--erichkstnergesamtschule-essen-5pc.de/verkehrskonzept/",
+    "titel": "Sicherer Schulweg – Erich Kästner-Gesamtschule Essen",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://xn--erichkstnergesamtschule-essen-5pc.de/wp-content/uploads/2025/09/Verkehrskonzept-Stadtplan-Essen-EKG.pdf-2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/evtbruehl.de",
+  "name": "Elisabeth-von-Thüringen-Schule Brühl – Private Realschule des Erzbistum Köln",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegratgeber/Schulwegplan",
+      "url": "http://neuewebpage.evtbruehl.de/wp-content/uploads/2021/06/2021_elisabeth-von-thueringen_12-seiter_a-5.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "05362012"
+ },
+ {
+  "osm": "web/ggs-roesrath.de",
+  "name": "GGS-Rösrath, Schule der Vielfalt – Gemeinschaftsgrundschule der Stadt Rösrath",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ggs-roesrath.de/neues-schulwegkonzept/",
+    "titel": "Neues Schulwegkonzept – GGS-Rösrath, Schule der Vielfalt",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": "05378028"
+ },
+ {
+  "osm": "web/ggsruenderoth.de",
+  "name": "GGS Ründeroth | Gemeinschaftsgrundschule",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan (PDF)",
+      "url": "https://ggsruenderoth.de/wp-content/uploads/2024/07/Schulwegplan-Final.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://ggsruenderoth.de/schulweg/",
+    "titel": "Schulweg | GGS Ründeroth",
+    "links": [
+     {
+      "text": "Download Schulwegplan",
+      "url": "https://ggsruenderoth.de/wp-content/uploads/2024/07/Schulwegplan-Final.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://ggsruenderoth.de/schulweg/zu-fuss/",
+    "titel": "Zu Fuß | GGS Ründeroth",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschule-fleckenberg.de",
+  "name": "Katholische Grundschule Fleckenberg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-fleckenberg.de/schulwegplan-2/",
+    "titel": "Schulwegplan |",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.grundschule-fleckenberg.de/wp-content/uploads/2016/01/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/gs-wersen.de",
+  "name": "Grundschule Wersen | Grundschule Wersen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-wersen.de/aktuelles/schulwegplan",
+    "titel": "Schulwegplan | Grundschule Wersen",
+    "links": [
+     {
+      "text": "Downloads Downloads",
+      "url": "https://www.grundschule-wersen.de/aktuelles/downloads"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "05566048"
+ },
+ {
+  "osm": "web/gss-neuss.de",
+  "name": "Aktuelles - Geschwister-Scholl-Grundschule Neuss",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gss-neuss.de/informationen/schulweg-sicherungsplan/",
+    "titel": "Schulweg Sicherungsplan - Geschwister-Scholl-Grundschule Neuss",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/homepage.boergersbruch.de",
+  "name": "Grundschule Börgersbruch",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.sprockhoevel.de/kultur-bildung-und-freizeit/schulen-in-sprockhoevel/mein-schulwegplan-ggs-boergersbruch.pdf?cid=71j"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/kg-st-caecilia.eschool.de",
+  "name": "Unsere Schule - St. Cäcilia Schule",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/schulwegplan/",
+    "titel": "Schulwegplan - St. Cäcilia Schule",
+    "links": []
+   },
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/",
+    "titel": "Schulweg - St. Cäcilia Schule",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/schulwegplan/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.st-caecilia-schule.de/unsere-schule/schulweg/sicherer-schulweg/",
+    "titel": "Schulweg - St. Cäcilia Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": "05111000"
+ },
+ {
+  "osm": "web/kgspingsdorf.de",
+  "name": "KGS Pingsdorf",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kgspingsdorf.de/schulerlotsen/",
+    "titel": "Schulweg – KGS Pingsdorf",
+    "links": [
+     {
+      "text": "2022-23 Schulwegplan Pingsdorf (bruehl.de)",
+      "url": "https://www.bruehl.de/2022-schulwegplan-grundschule-pingsdorf.pdfx"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/ludgerusschule-wettringen.de",
+  "name": "Katholische Grundschule - Ludgerusschule Wettringen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ludgerusschule-wettringen.de/app/download/5827155258/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/nordschule-holzwickede.de",
+  "name": "Startseite - Nordschule Holzwickede (Gemeinschaftsgrundschule)",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan Nordschule aktuell Seite 1 Schulwegplan Nordschule aktuell Seite 1",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_nordschule_aktuell_seite_1.pdf"
+     },
+     {
+      "text": "Schulwegplan Nordschule aktuell Seite 2 Schulwegplan Nordschule aktuell Seite 2",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/schulwegplan_nordschule_aktuell_seite_2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/schule-kuhstrasse.de",
+  "name": "Grundschule Kuhstraße in Langenberg - die lesende Grundschule.",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan der Grundschule Kuhstraße",
+      "url": "https://grundschule-kuhstrasse.de/wp-content/uploads/einschulung_schulwege.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "05158032"
+ },
+ {
+  "osm": "web/theodor-andresen-schule.de",
+  "name": "Theodor-Andresen-Schule - Startseite",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "NW",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.theodor-andresen-schule.de/seite/766911/schulweg-infos.html",
+    "titel": "Theodor-Andresen-Schule - Schulweg",
+    "links": [
+     {
+      "text": "stadtweites System digitaler Schulwegpläne",
+      "url": "https://maps.duesseldorf.de/?Zoom=7&Center=349362.56,5677582.058&Marker=&Rotation=0&Background=bg_stpllight_rvr&Layers=grnsch,foesch,swpgfr,swphbz,swpvhl,swpins,swpzeb&ExtentsUTM=&PointsUTM=&CirclesUTM=&Lang=de&Nt=false&Themenkarte=theodor_andresen_schule"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "05111000"
+ }
+]

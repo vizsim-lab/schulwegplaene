@@ -1,0 +1,193 @@
+[
+ {
+  "osm": "relation/11822982",
+  "name": "Friedrich-Ludwig-Jahn-Gymnasium",
+  "lon": 13.380798,
+  "lat": 54.093633,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1040368709",
+  "name": "Grundschule Binz",
+  "lon": 13.5913,
+  "lat": 54.416,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-binz.de/schulweg/",
+    "titel": "Schulweg – Grundschule Ostseebad Binz",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://grundschule-binz.de/wp-content/uploads/2020/04/Schulwegeplan.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1133098784",
+  "name": "Heinrich-Heine Schule",
+  "lon": 11.4212,
+  "lat": 53.6318,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://heinrich-heine-schule-schwerin.de/die-schule/schulwegplan/",
+    "titel": "Schulwegplan - Heinrich Heine Grundschule Schwerin",
+    "links": [
+     {
+      "text": "Schulwegplan 561,24 KB Schulwegplan Heine",
+      "url": "https://heinrich-heine-schule-schwerin.de/wp-content/uploads/2021/11/Schulwegplan_Heine.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://heinrich-heine-schule-schwerin.de/wp-content/uploads/2021/11/Schulwegplan1-850x593.png"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://heinrich-heine-schule-schwerin.de/wp-content/uploads/2021/11/Schulwegplan2-850x584.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1133100481",
+  "name": "Grundschule Fritz-Reuter",
+  "lon": 11.4037,
+  "lat": 53.6276,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Hier gelangen Sie zum Schulwegplan. 2,05 MB Schulwegplanung der Grundschule FR",
+      "url": "https://www.fritzreuterschule.de/wp-content/uploads/2022/09/Schulwegplanung-der-Grundschule-FR.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.fritzreuterschule.de/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg – Fritz Reuter GS",
+    "links": [
+     {
+      "text": "Hier gelangen Sie zum Schulwegplan. 2,05 MB Schulwegplanung der Grundschule FR",
+      "url": "https://www.fritzreuterschule.de/wp-content/uploads/2022/09/Schulwegplanung-der-Grundschule-FR.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/468669272",
+  "name": "Werner-Lindemann-Grundschule",
+  "lon": 12.1089,
+  "lat": 54.0911,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.lindemann-schule.de/unsere-schule/schulwegplan/",
+    "titel": "Schulwegplan - Werner Lindemann Grundschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/683578346",
+  "name": "Sportgymnasium",
+  "lon": 11.3904,
+  "lat": 53.6255,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.sportgymnasium-schwerin.de/news/klimafreundlich-und-sicher-zur-schule/",
+    "titel": "Klimafreundlich und sicher zur Schule - Sportgymnasium Schwerin",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.sportgymnasium-schwerin.de/wp-content/uploads/2019/03/schulwegplan-300x164.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/917112350",
+  "name": "Regionale Schule „Ernst Moritz Arndt“",
+  "lon": 13.381673,
+  "lat": 54.091634,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschule-am-muesser-berg.de",
+  "name": "Startseite - Grundschule am Mueßer Berg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "MV",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-am-muesser-berg.de/schulwegeplan/",
+    "titel": "Schulwegeplan - Grundschule am Mueßer Berg",
+    "links": [
+     {
+      "text": "Schulwegplan Seite 1",
+      "url": "https://www.grundschule-am-muesser-berg.de/wp-content/uploads/2025/09/Schulwegplan-Seite-1.pdf"
+     },
+     {
+      "text": "Schulwegplan Seite 2",
+      "url": "https://grundschule-am-muesser-berg.lhs-schulen.de/wp-content/uploads/2024/09/Schulwegplan-Seite-2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

@@ -1,0 +1,6134 @@
+[
+ {
+  "osm": "node/10720714246",
+  "name": "Philipp-Schubert-Schule",
+  "lon": 8.4939,
+  "lat": 50.5806,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://philipp-schubert-schule.de/besser-zur-schule-schulwegplan",
+    "titel": "Besser zur Schule – Schulwegplan 🚶‍♀️🚶‍♂️ – Philipp-Schubert-Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://philipp-schubert-schule.de/wp-content/uploads/2022/11/Schulwegeplan_Philipp_Schubert_Schule_14.11.22.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1737213335",
+  "name": "Georg-August-Zinn-Schule",
+  "lon": 9.0287,
+  "lat": 50.2914,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gaz-grundschule.de/schulwege-pl%C3%A4ne",
+    "titel": "Georg-August-Zinn Schule Düdelsheim",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1767331408",
+  "name": "Marie-Durand-Schule",
+  "lon": 9.4542,
+  "lat": 51.6398,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://marie-durand-schule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Marie-Durand-Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1767609294",
+  "name": "Lilli-Jahn-Schule",
+  "lon": 9.4744,
+  "lat": 51.4306,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.lilli-jahn-schule.de/elterninformationen/schulwegplaene/",
+    "titel": "Schulwegpläne – Lilli-Jahn-Schule Immenhausen",
+    "links": [
+     {
+      "text": "Schulwegplan Immenhausen (PDF)",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Immenhausen.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Immenhausen.pdf"
+     },
+     {
+      "text": "Schulwegplan Holzhausen (PDF)",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Holzhausen-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Holzhausen-1.pdf"
+     },
+     {
+      "text": "Schulwegplan Mariendorf (PDF)",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Mariendorf.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.lilli-jahn-schule.de/wp-content/uploads/2026/10/Schulwegeplan_Mariendorf.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.lilli-jahn-schule.de/elterninformationen/schulwegplaene/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/1772597071",
+  "name": "Mittelpunktschule Vöhl",
+  "lon": 8.9462,
+  "lat": 51.2053,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://henkelschule.voehl.schule.hessen.de/schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/267797562",
+  "name": "Biebertalschule",
+  "lon": 9.8365,
+  "lat": 50.5852,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.biebertalschule.de/unsere-schule/informationen/schulwegeplan.html",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.biebertalschule.de/content/2024/Schulwegeplan/Plan.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/293706999",
+  "name": "Grundschule Söhrewald",
+  "lon": 9.57,
+  "lat": 51.2381,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-soehrewald.de/%C3%BCber-uns/schulwegeplan/",
+    "titel": "Schulwegeplan - Grundschule Söhrewald in Wellerode",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://www.grundschule-soehrewald.de/über-uns/schulwegeplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/7258705381",
+  "name": "Grundschule Niederbiel",
+  "lon": 8.3975,
+  "lat": 50.5547,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-niederbiel.de/schuljahr-2025/26/schulwegeplan",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "Schulwegeplan Grundschule in Niederbiel - Teil 1 Schulwegeplan Grundschule in Niederbiel - Teil 1",
+      "url": "https://www.grundschule-niederbiel.de/fileadmin/00_1_schulwegeplan_niederbiel/GSN_Schulwegeplan_Niederbiel-2025-26_PT.jpg"
+     },
+     {
+      "text": "Schulwegeplan Grundschule in Niederbiel Schulwegeplan Grundschule in Niederbiel",
+      "url": "https://www.grundschule-niederbiel.de/fileadmin/00_1_schulwegeplan_niederbiel/GSN_Schulwegeplan_Niederbiel_2.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/936753572",
+  "name": "Helfensteinschule",
+  "lon": 9.3966,
+  "lat": 51.3644,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan der Helfensteinschule",
+      "url": "https://helfenstein.ahnatal.schule.hessen.de/einschulung/schulwegplan_helfensteinschule_ahnatal_mai_2026-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "relation/18280760",
+  "name": "Wigbertschule",
+  "lon": 9.7686,
+  "lat": 50.6664,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://wigbertschule.de/service/downloads.html"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "relation/6649383",
+  "name": "Hafenschule",
+  "lon": 8.7531,
+  "lat": 50.1125,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://hfs.schulen-offenbach.de/cms/klassenprojekte/schulwegplan/",
+    "titel": "Schulwegplan – Hafenschule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://hfs.schulen-offenbach.de/cms/klassenprojekte/schulwegplan/schulwegplan-2/"
+     },
+     {
+      "text": "Schulwegplan_Hafenschule",
+      "url": "https://hfs.schulen-offenbach.de/cms/wp-content/uploads/2026/03/Schulwegplan_Hafenschule.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://hfs.schulen-offenbach.de/cms/wp-content/uploads/2026/03/Schulwegplan-300x213.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1017623492",
+  "name": "Grundschule an der Wiesenau",
+  "lon": 8.5096,
+  "lat": 50.2982,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://www.neu-anspach.de/dokumente/rathaus-politik/verwaltung/sicherheit-ordnung/strassenverkehr/schulwegeplan-fuer-neu-anspach-und-hausen.pdf?cid=njy"
+     }
+    ]
+   },
+   {
+    "url": "https://gs-wiesenau.de/schulweg/",
+    "titel": "Schulweg - Grundschule an der Wiesenau",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://www.neu-anspach.de/dokumente/rathaus-politik/verwaltung/sicherheit-ordnung/strassenverkehr/schulwegeplan-fuer-neu-anspach-und-hausen.pdf?cid=njy"
+     },
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "https://gs-wiesenau.de/wp-content/uploads/2021/06/Schulwegplan.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://gs-wiesenau.de/wp-content/uploads/2024/09/Schulwegeplan-300x131.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1018902310",
+  "name": "Grundschule Bieber-Nord",
+  "lon": 8.8113,
+  "lat": 50.0928,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://schule-bieber.de/wp-content/uploads/2021/12/Schulwegplan-Schule_Bieber_2021.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1031721748",
+  "name": "Grundschule Herborn-Seelbach",
+  "lon": 8.3442,
+  "lat": 50.7047,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.dernbach-schule.de/app/download/15391135922/Schulwegeplan+Dernbachschule.pdf?t=1773140855"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1040503531",
+  "name": "Taunusgymnasium",
+  "lon": 8.4774,
+  "lat": 50.1831,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://taunusgymnasium.de/images/Dokumente/PDF/2020-09-01_HTK_SWP_Taunusgymnasium.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/10426745",
+  "name": "Goetheschule",
+  "lon": 8.7111,
+  "lat": 50.0532,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.goetheschule-neu-isenburg.de/2_141_Schulwegeplaene.html",
+    "titel": "Goetheschule Neu-Isenburg - Schulwegepläne - Schulwegepläne",
+    "links": [
+     {
+      "text": "Schulwegpläne (neu-isenburg.de)",
+      "url": "https://www.neu-isenburg.de/de/leben_und_wohnen/menschen-und-soziales/kinder___jugend/schulen/schulwegplaene"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1046351631",
+  "name": "Kronthal-Schule",
+  "lon": 8.5105,
+  "lat": 50.1781,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan Schulwegplan",
+      "url": "http://www.kronthal-schule.de/images/Kronthal-Docs/schulwegplan-aktuell.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1050033622",
+  "name": "Taunusblickschule",
+  "lon": 8.3651,
+  "lat": 50.0643,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://taunusblickschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Taunusblick-Schule",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://taunusblickschule.de/wp-content/uploads/2021/03/schulwegplan-1-e1614601665734-1024x725.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/108091480",
+  "name": "Grundschule Kirchhain",
+  "lon": 8.9194,
+  "lat": 50.8251,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.grundschule-kirchhain.de/uploads/gk/schulwegeplan.gif",
+    "titel": "",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1084050249",
+  "name": "Grundschule an der Salz",
+  "lon": 9.365,
+  "lat": 50.2896,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-badsoden.de/index.php/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule an der Salz",
+    "links": [
+     {
+      "text": "plan2020",
+      "url": "http://grundschule-badsoden.de/wp-content/uploads/2020/08/plan2020.pdf"
+     },
+     {
+      "text": "Download",
+      "url": "http://grundschule-badsoden.de/wp-content/uploads/2020/08/plan2020.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1095760739",
+  "name": "Von-Galen-Schule",
+  "lon": 9.704,
+  "lat": 50.4929,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.vgs-eichenzell.de/schulwegeplan.html",
+    "titel": "Schulwegeplan - Von-Galen-Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.vgs-eichenzell.de/downloads.html"
+     },
+     {
+      "text": "Schulwegeplan Gesamt (3,7 MiB) Die Datei schulwegeplan--gesamt.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan--gesamt.pdf"
+     },
+     {
+      "text": "Schulwegeplan Büchenberg (541,2 KiB) Die Datei schulwegeplan-buechenberg.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-buechenberg.pdf"
+     },
+     {
+      "text": "Schulwegeplan Döllbach und Zillbach (346,2 KiB) Die Datei schulwegeplan-doellbach-zillbach.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-doellbach-zillbach.pdf"
+     },
+     {
+      "text": "Schulwegeplan Eichenzell (587,3 KiB) Die Datei schulwegeplan-eichenzell.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-eichenzell.pdf"
+     },
+     {
+      "text": "Schulwegeplan Kerzell (386,5 KiB) Die Datei schulwegeplan-kerzell.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-kerzell.pdf"
+     },
+     {
+      "text": "Schulwegeplan Löschenrod (551,3 KiB) Die Datei schulwegeplan-loeschenrod.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-loeschenrod.pdf"
+     },
+     {
+      "text": "Schulwegeplan Lütter (331,3 KiB) Die Datei schulwegeplan-luetter.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-luetter.pdf"
+     },
+     {
+      "text": "Schulwegeplan Melters (231,5 KiB) Die Datei schulwegeplan-melters.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-melters.pdf"
+     },
+     {
+      "text": "Schulwegeplan Rönshausen (339,0 KiB) Die Datei schulwegeplan-roenshausen.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-roenshausen.pdf"
+     },
+     {
+      "text": "Schulwegeplan Rothemann (346,4 KiB) Die Datei schulwegeplan-rothemann.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-rothemann.pdf"
+     },
+     {
+      "text": "Schulwegeplan Welkers (322,9 KiB) Die Datei schulwegeplan-welkers.pdf herunterladen",
+      "url": "https://www.vgs-eichenzell.de/schulwegeplan.html?file=files/downloads/schulwegeplan/schulwegeplan-welkers.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/111609491",
+  "name": "Gymnasium am Mosbacher Berg",
+  "lon": 8.2395,
+  "lat": 50.0626,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mosbacher-berg.de/news/35343-sicher-zur-schule",
+    "titel": "\"Sicher zur Schule!\" | Gymnasium am Mosbacher Berg",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://mosbacher-berg.de/sites/mosbacher-berg.de/files/2025-02/Schulwege_Gymnasium%20Mosbacher%20Berg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1116626476",
+  "name": "Grundschule Geinsheim",
+  "lon": 8.3991,
+  "lat": 49.8826,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan (Stand 2025)",
+      "url": "https://gs-geinsheim.de/wp-content/uploads/2026/02/Schulwegplan_Geinsheimer-Schule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1140379378",
+  "name": "Langenbergschule",
+  "lon": 8.7152,
+  "lat": 49.5605,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.langenbergschule-birkenau.de/schulwegplan-cat329.html",
+    "titel": "- Langenbergschule Birkenau – Haupt- und Realschule",
+    "links": [
+     {
+      "text": "Vollbildanzeige Schulwegplan",
+      "url": "https://umap.openstreetmap.de/de/map/unbenannte-karte_175854?scaleControl=false&miniMapControl=false&scrollWheelZoom=true&zoomControl=true&editMode=disabled&moreControl=true&searchControl=null&tilelayersControl=null&embedControl=null&datalayersControl=true&onLoadPanel=none&captionBar=false&captionMenus=true"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1141340570",
+  "name": "Lotteschule",
+  "lon": 8.5096,
+  "lat": 50.5543,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.lotteschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Lotteschule Wetzlar",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1142174689",
+  "name": "Astrid-Lindgren-Schule",
+  "lon": 8.7817,
+  "lat": 50.7935,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.alsmarburg.de/konzepte-pl%C3%A4ne/schulwegplan-als/",
+    "titel": "Schulwegplan ALS - Astrid-Lindgren-Schule Marburg",
+    "links": [
+     {
+      "text": "Schulwegplan ALS",
+      "url": "https://www.alsmarburg.de/konzepte-pläne/schulwegplan-als/"
+     },
+     {
+      "text": "",
+      "url": "https://www.alsmarburg.de/app/download/8475407256/final+Schulwegplan+Astrid-Lindgren-Schule+Marburg.pdf?t=1795954841"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.alsmarburg.de/app/download/8475407256/final+Schulwegplan+Astrid-Lindgren-Schule+Marburg.pdf?t=1795954841"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1142197414",
+  "name": "Degerfeldschule",
+  "lon": 8.6554,
+  "lat": 50.4442,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://degerfeldschule.de/schulwege-plan/",
+    "titel": "Schulwege-Plan – Degerfeldschule Butzbach",
+    "links": [
+     {
+      "text": "",
+      "url": "https://degerfeldschule.de//wp-content/uploads/2025/03/degerfeldschule-schulwegeplan-karte.png"
+     },
+     {
+      "text": "Schulwegeplan Degerfeldschule",
+      "url": "https://degerfeldschule.de/wp-content/uploads/2025/03/degerfeldschule-schulwege-plan-12-01-2021.pdf"
+     },
+     {
+      "text": "Degerfeldschule Butzbach - Karte von Butzbach",
+      "url": "https://degerfeldschule.de/wp-content/uploads/2025/03/degerfeldschule-schulwegeplan-karte-1024x876.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1153814192",
+  "name": "Paul-Maar-Schule",
+  "lon": 8.4234,
+  "lat": 50.021,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://paul-maar-schule-floersheim.de/schulwegeplan-2/",
+    "titel": "Schulwegeplan – Paul-Maar-Schule Flörsheim am Main",
+    "links": [
+     {
+      "text": "Downloads und Links",
+      "url": "https://paul-maar-schule-floersheim.de/downloads-und-links/"
+     },
+     {
+      "text": "Download",
+      "url": "https://paul-maar-schule-floersheim.de/wp-content/uploads/2022/10/Schulwegeplan.pdf"
+     },
+     {
+      "text": "Schulwegplan 2022",
+      "url": "https://paul-maar-schule-floersheim.de/wp-content/uploads/2022/10/2022_schulweg.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/115681174",
+  "name": "Kirchbergschule",
+  "lon": 8.6219,
+  "lat": 49.6875,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kirchbergschule-bensheim.de/unsere-schule/anfahrt/schulwegeplan/",
+    "titel": "Kirchbergschule Bensheim - Schulwegeplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/116004857",
+  "name": "Geschwister-Scholl-Schule",
+  "lon": 8.6074,
+  "lat": 49.6853,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan/Mobilitätsmanagement",
+      "url": "https://www.gss-bensheim.de/wp-content/uploads/2026/09/6053-GSS_2026-09-09_Schulwegplan-SJ-26_27.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/116915919",
+  "name": "Ulstertalschule",
+  "lon": 10.0003,
+  "lat": 50.5756,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://ulstertal.schule/wp-content/uploads/2025/07/2025-schulwegeplaene-im-ulstertal.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/121102402",
+  "name": "Astrid-Lindgren-Schule",
+  "lon": 8.6601,
+  "lat": 49.91,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.astrid-lindgren-schule-darmstadt.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Astrid-Lindgren-Schule",
+    "links": [
+     {
+      "text": "SWP Astrid-Lindgren-Schule_2-seitig_Anpassung 2026",
+      "url": "https://www.astrid-lindgren-schule-darmstadt.de/wp-content/uploads/SWP-Astrid-Lindgren-Schule_2-seitig_Anpassung-2026.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.astrid-lindgren-schule-darmstadt.de/wp-content/uploads/SWP-Astrid-Lindgren-Schule_2-seitig_Anpassung-2026.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "http://6225661496901.hostingkunde.de/wp-content/uploads/ALS-Schulwegeplan_gross.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/121543695",
+  "name": "Grundschule Elgershausen",
+  "lon": 9.3754,
+  "lat": 51.2719,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-elgershausen.jimdofree.com/circus-tausendtraum/schulweg/",
+    "titel": "Schulweg - grundschule-elgershausens Webseite!",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1219352888",
+  "name": "Insel-Kühkopf-Schule Stockstadt",
+  "lon": 8.4686,
+  "lat": 49.8093,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://gs.stockstadt.schule.hessen.de/downloads/wegeplan/index.html"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1238813100",
+  "name": "Grundschule Aßlar",
+  "lon": 8.4648,
+  "lat": 50.592,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://www.grundschuleasslar.de/images/schulwegeplan_2020.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/126610683",
+  "name": "Georg-Christoph-Lichtenberg-Schule",
+  "lon": 9.4454,
+  "lat": 51.2836,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://lg-ks.de/wp-content/uploads/2026/09/Schulwegeplan_Lichtenberg-Schule_Kassel_04.09.26.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1282840811",
+  "name": "Integrierte Gesamtschule Schlitzerland",
+  "lon": 9.551,
+  "lat": 50.675,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://www.igs-schlitzerland.de/fileadmin/user_upload/Dokumente/PDF/Downloadbereich/Schulwegeplan_-_2024.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/129537213",
+  "name": "Martin-Luther-Schule",
+  "lon": 8.7761,
+  "lat": 50.8103,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.mls-marburg.de/die_mls/schulwegeplan-sicher-zur-mls/",
+    "titel": "Schulwegplan – Sicher zur MLS – Martin-Luther-Schule Marburg",
+    "links": [
+     {
+      "text": "Schulwegplan-Martin-Luther-Schule (pdf)",
+      "url": "https://www.mls-marburg.de/wp-content/uploads/2023/02/230125_Schulwegplan-Martin-Luther-Schule.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.mls-marburg.de/wp-content/uploads/2023/02/Schulwegplan-MLS.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1295810672",
+  "name": "Comeniusschule",
+  "lon": 9.6426,
+  "lat": 50.4247,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/index.html",
+    "titel": "Comeniusschule Kalbach",
+    "links": [
+     {
+      "text": "Schulwegeplan Bucheller",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-bucheller.pdf"
+     },
+     {
+      "text": "Schulwegeplan Eichenried",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-eiche.pdf"
+     },
+     {
+      "text": "Schulwegeplan Mittelkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-mika.pdf"
+     },
+     {
+      "text": "Schulwegeplan Oberkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-oka.pdf"
+     },
+     {
+      "text": "Schulwegeplan Niederkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-nieka.pdf"
+     },
+     {
+      "text": "Schulwegeplan Veitsteinbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/karte-veitstein.pdf"
+     },
+     {
+      "text": "Information Schulwegeplan Bucheller",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/info-buch.pdf"
+     },
+     {
+      "text": "Information Schulwegeplan Eichenried",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/info-eich.pdf"
+     },
+     {
+      "text": "Information Schulwegeplan Niederkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/info-nieka.pdf"
+     },
+     {
+      "text": "Infomation Schulwegeplan Oberkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/infooka.pdf"
+     },
+     {
+      "text": "Information Schulwegeplan Mittelkalbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/infomika.pdf"
+     },
+     {
+      "text": "Information Schulwegeplan Veitsteinbach",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/info-veit.pdf"
+     },
+     {
+      "text": "Schulwegepläne",
+      "url": "https://gs-mittelkalbach.kalbach.schule.hessen.de/schulanfa/wege/index.html/show_info_for_tag/?tag=schulwegepln&info=Schulwegepläne"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/132751332",
+  "name": "Grundschule Köppern",
+  "lon": 8.6457,
+  "lat": 50.2741,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-koeppern.de/schulwegeplan",
+    "titel": "Grundschule Köppern | Grundschule mit Eingangsstufe | Schulwegeplan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_9bfb6058b1f0495caf694f95c7830de9.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/b9ee40_bd1bf900e81a4733a6466dbf1305aa54.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_65dcd6d1fd874a29865f98e9cde05ae9.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_cbd321e8ad0c4031bb09095a76ad791a.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_8f8848bfa21a43158e44b7e8bc9c76a7.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_ae008231dea54d419d553e1d61bcb64b.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_cb8951731735481d9d2f56a91a6b7e1b.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_25c70739a6694d31b25ad2aa84a9d138.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_15c6e1557d2749eaa4310d840afb18d7.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_596e013094e84dadb39b51a428b2376c.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-koeppern.de/_files/ugd/fdba55_c46d6d3dae044d85926507955f0f4b8e.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/fdba55_92a76c58c70845e19be981d58bd40e8b~mv2.png/v1/fill/w_435,h_295,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Schulwegplan%202023.png"
+     },
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/fdba55_120bf9eb5c2d4e0e89d22e48e045d73f~mv2.png/v1/fill/w_480,h_361,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/HTK_20231031_Grundschule_K%C3%B6ppern_Schulwegplan%20(002)_Seite_1.png"
+     },
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/fdba55_238e63a975aa4d7e9f144225f93576be~mv2.png/v1/fill/w_490,h_368,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/HTK_20231031_Grundschule_K%C3%B6ppern_Schulwegplan%20(002)_Seite_2.png"
+     },
+     {
+      "text": "",
+      "url": "https://static.wixstatic.com/media/fdba55_afb62dfe598d4bba9e050f5bccb88ea6~mv2.png/v1/fill/w_480,h_361,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/HTK_20231031_Grundschule_K%C3%B6ppern_Schulwegplan%20(002)_Seite_3.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1441863363",
+  "name": "Wilhelm-von-Oranien-Schule",
+  "lon": 8.2905,
+  "lat": 50.7332,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.wvo-dill.de/service/wvo-von-a-bis-z/238-sicherheit-des-schulwegs.html",
+    "titel": "Wilhelm-von-Oranien-Schule Dillenburg – Sicherheit des Schulwegs",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1465457550",
+  "name": "Weiltalschule",
+  "lon": 8.3792,
+  "lat": 50.429,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan (Bild als PDF)",
+      "url": "https://weiltalschule.de/images/downloads/Weiltalschule_Schulwegeplan_2023.pdf"
+     },
+     {
+      "text": "Schulwegplan (PDF)",
+      "url": "https://weiltalschule.de/images/downloads/Weiltalschule-Weilmuenster_Schulwegeplan_2023.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1502567987",
+  "name": "Ludwig-Emil-Grimm-Schule",
+  "lon": 9.5253,
+  "lat": 51.3516,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.leg-ihringshausen.de/unsere-schule/schule-und-gesundheit/zu-fu%C3%9F-zur-schule/",
+    "titel": "… Grimm Schule - Zu Fuß zur Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.leg-ihringshausen.de/app/download/18617999/schulwegeplan.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.leg-ihringshausen.de/app/download/18617999/schulwegeplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.leg-ihringshausen.de/unsere-schule/schule-und-gesundheit/zu-fu%C3%9F-zur-schule/",
+    "titel": "… Grimm Schule - Zu Fuß zur Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.leg-ihringshausen.de/app/download/18617999/schulwegeplan.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.leg-ihringshausen.de/app/download/18617999/schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/152072682",
+  "name": "Kirchnerschule",
+  "lon": 8.7121,
+  "lat": 50.1282,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kirchnerschule-frankfurt.de/wegweiser/",
+    "titel": "Wegweiser",
+    "links": [
+     {
+      "text": "Schulwegplan Kirchnerschule.pdf (1,2 MB)",
+      "url": "https://09d661b3e1.clvaw-cdnwnd.com/ccc63dd00dc3a3c7380d5c12eb1e4b72/200000165-e1a32e29d4/Schulwegplan Kirchnerschule.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.kirchnerschule-frankfurt.de/schulanfang/schulweg/",
+    "titel": "Schulweg :: Kirchnerschule",
+    "links": [
+     {
+      "text": "Schulwegplan Kirchnerschule.pdf (1,2 MB)",
+      "url": "https://09d661b3e1.clvaw-cdnwnd.com/ccc63dd00dc3a3c7380d5c12eb1e4b72/200000165-e1a32e29d4/Schulwegplan Kirchnerschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/152336036",
+  "name": "Gesamtschule am Gluckenstein",
+  "lon": 8.5994,
+  "lat": 50.2408,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gluckenstein.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Gesamtschule am Gluckenstein | Bad Homburg",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://gluckenstein.de/downloads/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/154319555",
+  "name": "Grundschule Dornheim",
+  "lon": 8.4808,
+  "lat": 49.8731,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan 1 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-1.pdf"
+     },
+     {
+      "text": "Schulwegplan 2 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-2.pdf"
+     },
+     {
+      "text": "Schulwegplan 3 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-3.pdf"
+     },
+     {
+      "text": "Schulwegplan 4 (\"Am schwarzen Berg\")",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegeplan_4.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-1.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-2.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-3.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegeplan_4.pdf/details/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/158580308",
+  "name": "Stadtschule Bad Vilbel",
+  "lon": 8.7392,
+  "lat": 50.1794,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://stadtschule-bad-vilbel.com/schulwegeplan-kernstadt/",
+    "titel": "Schulwegeplan Kernstadt – Stadtschule Bad Vilbel",
+    "links": [
+     {
+      "text": "Schulwegeplan Kernstadt",
+      "url": "https://stadtschule-bad-vilbel.com/wp-content/uploads/2026/08/schulwegeplan-kernstadt.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://stadtschule-bad-vilbel.com/wp-content/uploads/2026/08/schulwegeplan-kernstadt.pdf"
+     },
+     {
+      "text": "Melde dich jetzt an.",
+      "url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fstadtschule-bad-vilbel.com%252Fschulwegeplan-kernstadt%252F"
+     },
+     {
+      "text": "Anmelden",
+      "url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fstadtschule-bad-vilbel.com%252Fschulwegeplan-kernstadt%252F"
+     },
+     {
+      "text": "Melde diesen Inhalt",
+      "url": "https://wordpress.com/abuse/?report_url=https://stadtschule-bad-vilbel.com/schulwegeplan-kernstadt/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/160181166",
+  "name": "Überwald-Gymnasium",
+  "lon": 8.8288,
+  "lat": 49.5665,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ueberwald-gymnasium.de/sicheren-schulweg-digital-planen-und-wissen-teilen/",
+    "titel": "Sicheren Schulweg digital planen und Wissen teilen! - ÜWG",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/161382585",
+  "name": "Georg-August-Zinn-Schule",
+  "lon": 8.6526,
+  "lat": 49.9327,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gaz-schule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Georg-August-Zinn-Schule",
+    "links": [
+     {
+      "text": "Schulwegeplan GAZ",
+      "url": "http://testseite.gaz-schule.de/wp-content/uploads/2020/08/Schulwegplan_GAZ.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://testseite.gaz-schule.de/wp-content/uploads/2020/08/Schulwegplan_GAZ.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "http://testseite.gaz-schule.de/wp-content/uploads/2020/08/Schulwegeplan-GAZ-1024x725.jpeg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/163716203",
+  "name": "Wiesbachschule",
+  "lon": 8.4628,
+  "lat": 50.3894,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://wiesbachschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan - Wiesbachschule",
+    "links": [
+     {
+      "text": "Schulwegeplan Schulwegeplan",
+      "url": "https://wiesbachschule.de/?ddownload=3176"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/164327654",
+  "name": "Albert-Schweitzer-Schule",
+  "lon": 8.8615,
+  "lat": 50.2389,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.as-schule.de/einschulung/schulwegeplan/",
+    "titel": "Schulwegeplan - Albert-Schweitzer-Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.as-schule.de/app/download/12817038412/Schulwegeplan_ASS_Teil1.pdf?t=1742920595"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.as-schule.de/app/download/12817038412/Schulwegeplan_ASS_Teil1.pdf?t=1742920595"
+     },
+     {
+      "text": "",
+      "url": "https://www.as-schule.de/app/download/12817038512/Schulwegeplan_ASS_Teil2.pdf?t=1742920626"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.as-schule.de/app/download/12817038512/Schulwegeplan_ASS_Teil2.pdf?t=1742920626"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/165015524",
+  "name": "Schule Am Lindenberg",
+  "lon": 9.5404,
+  "lat": 51.2928,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://geoportal.kassel.de/Dokumente/pdf/schulwege/Am_Lindenberg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/165312325",
+  "name": "Grundschule Guxhagen",
+  "lon": 9.4795,
+  "lat": 51.2082,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-guxhagen.de/service/schulwegplan/",
+    "titel": "Schulwegplan - tzunders Webseite!",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.grundschule-guxhagen.de/service/download/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/165380660",
+  "name": "Losseschule",
+  "lon": 9.532,
+  "lat": 51.3064,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.losseschule.de/schulweg/",
+    "titel": "Schulweg – Losseschule",
+    "links": [
+     {
+      "text": "https://www.kassel.de/daten-und-karten/schulwegplaene.php",
+      "url": "https://www.kassel.de/daten-und-karten/schulwegplaene.php"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.losseschule.de/wp-content/uploads/2023/01/Losseschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/167294341",
+  "name": "Grundschule Königstädten",
+  "lon": 8.4521,
+  "lat": 49.9644,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.xn--grundschule-knigstdten-i5b04b.com/nav_two/schulwegeplan/",
+    "titel": "Schulwegeplan und Mobilitätserziehung - Grundschule Königstädten",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://www.xn--grundschule-knigstdten-i5b04b.com/wp-content/uploads/2020/03/2020_Schulwegeplan_kleiner.pdf"
+     },
+     {
+      "text": "Wichtige Tipps und Handlungsempfehlungen der Polizei",
+      "url": "https://www.xn--grundschule-knigstdten-i5b04b.com/wp-content/uploads/2023/08/FIyer_Handlungsempfehlung_Kinderansprecher.pdf"
+     },
+     {
+      "text": "Projekt Busschule",
+      "url": "https://www.xn--grundschule-knigstdten-i5b04b.com/wp-content/uploads/2023/08/Busschule-PPP.pdf"
+     },
+     {
+      "text": "Projekt Schulwegechallenge",
+      "url": "https://www.xn--grundschule-knigstdten-i5b04b.com/wp-content/uploads/2023/08/Schulwegechallenge-PPP.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/167444457",
+  "name": "Burgwaldschule",
+  "lon": 8.7199,
+  "lat": 50.9047,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.burgwaldschule-wetter.de/eltern/schulwegeplan/",
+    "titel": "Schulwegeplan - burgwaldschulewetters Webseite!",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/190779439",
+  "name": "Beethovenschule",
+  "lon": 8.7573,
+  "lat": 50.0922,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.beethovenschule-offenbach.de/app/download/15698232324/Schulwegplan-Beethovenschule.pdf?t=1592832199"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/191288886",
+  "name": "Emil-von-Behring-Schule",
+  "lon": 8.7633,
+  "lat": 50.8076,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://evb-marburg.de/images/PDF/Eltern/Schulwegeplan%20EvB%202018.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/192640433",
+  "name": "Taunusschule",
+  "lon": 8.2674,
+  "lat": 50.3002,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.taunusschule-badcamberg.de/schulwegplan/",
+    "titel": "Schulwegplan - Taunusschule Bad Camberg",
+    "links": [
+     {
+      "text": "2023.06.26 Taunusschule Schulwegplan 1.0",
+      "url": "https://www.taunusschule-badcamberg.de/wp-content/uploads/2023/06/2023.06.26-Taunusschule-Schulwegplan-1.0.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.taunusschule-badcamberg.de/wp-content/uploads/2023/06/Schulwegplan-1.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.taunusschule-badcamberg.de/wp-content/uploads/2023/06/Schulwegplan-2.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.taunusschule-badcamberg.de/wp-content/uploads/2023/06/Schulwegplan-3.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/193022240",
+  "name": "Fritz-Schubert-Schule",
+  "lon": 8.8396,
+  "lat": 50.1583,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Hochstadt",
+      "url": "https://www.fritz-schubert-schule.de/wp-content/uploads/2023/09/schulwegplan_hochstadt.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.fritz-schubert-schule.de/eltern/der-schulweg/",
+    "titel": "Der Schulweg • Fritz-Schubert-Schule Maintal",
+    "links": [
+     {
+      "text": "Schulwegeplan Hochstadt",
+      "url": "https://www.fritz-schubert-schule.de/wp-content/uploads/2023/09/schulwegplan_hochstadt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/193798935",
+  "name": "Emma-Schule",
+  "lon": 8.97,
+  "lat": 50.0409,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.emma-schule.de/neuer-schulwegplan-der-emma-schule/",
+    "titel": "Neuer Schulwegplan der Emma-Schule – Emma-Schule Seligenstadt",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.emma-schule.de/wp-content/uploads/2025/01/Schulwegplan-Newsletter-5-2024-25.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.emma-schule.de/wp-content/uploads/2025/01/Schulwegplan-Newsletter-5-2024-25-1024x786.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://www.emma-schule.de/parkplaetze-vor-der-schule-und-schulwegsituation/",
+    "titel": "Parkplätze vor der Schule und Schulwegsituation – Emma-Schule Seligenstadt",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.emma-schule.de/wp-content/uploads/2025/01/Schulwegplan-Newsletter-5-2024-25.jpg"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.emma-schule.de/wp-content/uploads/2025/01/Schulwegplan-Newsletter-5-2024-25-1024x786.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/195579161",
+  "name": "Tausendfüßler-Schule",
+  "lon": 8.8232,
+  "lat": 50.8208,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegepläne",
+      "url": "https://cdn.website-editor.net/s/96c1abba52b14926824c17d82603a33c/files/uploaded/Schulwegepl%25C3%25A4ne.pdf?Expires=1800559411&Signature=jnS6t97jP~Gcn7MSIIsnE1EK~Xwo1vEN3i5DrHSS8M2Ati3Gm~JNPQTg~kucXWElh4iy7dVPN6Ix8YIjSiwLnb3gjclrTM3X0mtywa6EhE7mKypOnOhFQ6y-zaDUb82uFkWa3TewE47lN~BRuho7dPuPZHr1GBxfcs904caLCaBv1nbh-iw9q-e9SD3Kj9eAX8FR2InMscBDvnREkC4J2jy41sI~66JewrcOQ75YbwJ7Ma4Bw3gY~qT1p~-AwdVfjZvv2funKveD4nxlFZ6U7YJ0hsAZZPpWTBm71fYef~misj-cW6XCqWsSGOBw0BY6hJ7w1EUnWUBpy8MTPiJbNQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   },
+   {
+    "url": "https://www.xn--tausendfssler-schule-wec.de/sichere-schulwege",
+    "titel": "Sichere Schulwege",
+    "links": [
+     {
+      "text": "Schulwegepläne",
+      "url": "https://cdn.website-editor.net/s/96c1abba52b14926824c17d82603a33c/files/uploaded/Schulwegepl%25C3%25A4ne.pdf?Expires=1800559411&Signature=jnS6t97jP~Gcn7MSIIsnE1EK~Xwo1vEN3i5DrHSS8M2Ati3Gm~JNPQTg~kucXWElh4iy7dVPN6Ix8YIjSiwLnb3gjclrTM3X0mtywa6EhE7mKypOnOhFQ6y-zaDUb82uFkWa3TewE47lN~BRuho7dPuPZHr1GBxfcs904caLCaBv1nbh-iw9q-e9SD3Kj9eAX8FR2InMscBDvnREkC4J2jy41sI~66JewrcOQ75YbwJ7Ma4Bw3gY~qT1p~-AwdVfjZvv2funKveD4nxlFZ6U7YJ0hsAZZPpWTBm71fYef~misj-cW6XCqWsSGOBw0BY6hJ7w1EUnWUBpy8MTPiJbNQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/196319115",
+  "name": "Johannes-Gutenberg-Schule",
+  "lon": 8.9415,
+  "lat": 50.0798,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.jgs-hainburg.de/schulwegeplan",
+    "titel": "Johannes-Gutenberg-Schule Hainburg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/20322669",
+  "name": "Limesschule",
+  "lon": 8.274,
+  "lat": 50.2134,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.limesschule-idstein.de/service/schnee-glaette-schulwegeplan",
+    "titel": "Schnee & Glätte / Schulwegeplan / Service | Limesschule",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://docs.google.com/viewer?url=https%3A%2F%2Fprimary.jwwb.nl%2Fplugin-documents%2F624de42ac40f5723f8a8369ee69278c040241717.pdf&embedded=true"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/204267379",
+  "name": "Berglandschule Bad Endbach",
+  "lon": 8.4907,
+  "lat": 50.7524,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.berglandschule.de/Unsere-Schule/Schulwegeplan/",
+    "titel": "Berglandschule Bad Endbach - Schulwegeplan",
+    "links": [
+     {
+      "text": "",
+      "url": "http://www.berglandschule.de/.cm4all/uproc.php/0/Schulwegeplan.pdf?cdp=a&_=16a972fdae8"
+     },
+     {
+      "text": "",
+      "url": "http://www.berglandschule.de/.cm4all/uproc.php/0/Schulwegeplan.pdf?cdp=a&_=16a972fdae8"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "http://www.berglandschule.de/.cm4all/uproc.php/0/.Schulwegeplan.png/picture-200?_=16a97362830"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://strato-editor.com/.cm4all/_pixel.img?site=1881158-USeztNuR&page=pid_3175247&path=%2FUnsere-Schule%2FSchulwegeplan%2Findex.php%2F&nt=Schulwegeplan"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/204273992",
+  "name": "Grundschule Mornshausen",
+  "lon": 8.5989,
+  "lat": 50.7526,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-mornshausen.gladenbach.schule.hessen.de/schwpl/index.html",
+    "titel": "Grundschule Mornshausen",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://gs-mornshausen.gladenbach.schule.hessen.de/schwpl/schulwegeplan-2020_mhs.pdf"
+     },
+     {
+      "text": "Schulwegeplan",
+      "url": "https://gs-mornshausen.gladenbach.schule.hessen.de/schwpl/index.html/show_info_for_tag/?tag=schulwegeplan&info=Schulwegeplan"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/207073621",
+  "name": "Otto-Ubbelohde-Schule",
+  "lon": 8.770264,
+  "lat": 50.806553,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulbezirk",
+      "url": "https://cdn.website-editor.net/s/05864809cb144adebd1b411a07727d72/files/uploaded/Schulwegeplan.pdf?Expires=1801094715&Signature=BqayLwWSwUykU6D5sYl61QbtPqRIR~13DaTeDWATEz9VhKaqG97OVO9nocUBcTuBJlbSsrJiTFpp4lmPXztku0SO73G82yI9DE6HUUJsWsKFOKW4K-IFhp5vKxIy7SrG9T1M2bee9SXh7XbIfRaN8MN3y49DQdKcnDdM1MBeY4wqze915RWm9jKEFe32ECr3crXM3UxhGEaiviDFO1TaoIAemor9xcSGDvIm-233~AF-VpLi4913q3JM-UWbcJ2JtUldRXLbjQ5Jgf5HR9UZKuEgAp7o4aLViv0R3MHGl7UW8X-kjqWhi-672JTM6yfH6gEp5fIL4eb6i0sjqMSfKA__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/207220352",
+  "name": "Grundschule Lohra",
+  "lon": 8.6355,
+  "lat": 50.738,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "http://www.grundschule-lohra.de/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/208967431",
+  "name": "Paul-Gerhardt-Schule",
+  "lon": 9.7698,
+  "lat": 50.6685,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://paul-gerhardt.huenfeld.schule.hessen.de/dokumente/schulwegplan-pgs.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://paul-gerhardt.huenfeld.schule.hessen.de/schulleben/schulweg.html",
+    "titel": "Paul-Gerhardt-Schule Hünfeld",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://paul-gerhardt.huenfeld.schule.hessen.de/dokumente/schulwegplan-pgs.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/211626044",
+  "name": "Bachwiesenschule",
+  "lon": 8.9132,
+  "lat": 49.9409,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.bachwiesenschule.de/schulalltag/schulwegeplan/",
+    "titel": "Schulwegeplan - bachwiesenschules Webseite!",
+    "links": [
+     {
+      "text": "Downloads und Elterninfos",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/"
+     },
+     {
+      "text": "Unser Schulsong",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/unser-schulsong/"
+     },
+     {
+      "text": "Formulare",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/formulare/"
+     },
+     {
+      "text": "Organisatorisches und Pädagogisches für Eltern",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/organisatorisches-und-pädagogisches-für-eltern/"
+     },
+     {
+      "text": "Kindgerechte Web-Suchmaschinen",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/kindgerechte-web-suchmaschinen/"
+     },
+     {
+      "text": "Linktipps für Eltern",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/linktipps-für-eltern/"
+     },
+     {
+      "text": "",
+      "url": "https://www.bachwiesenschule.de/app/download/9152431420/Schulwegeplan.pdf?t=1788254277"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.bachwiesenschule.de/app/download/9152431420/Schulwegeplan.pdf?t=1788254277"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/21262598",
+  "name": "Adolf-Reichwein-Schule",
+  "lon": 8.668,
+  "lat": 49.9847,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ars-langen.de/schulalltag/sicherer-schulweg",
+    "titel": "Sicherer Schulweg – Internetseite der Adolf-Reichwein-Schule Langen (Hessen)",
+    "links": [
+     {
+      "text": "Schulwegkarte der Adolf-Reichwein-Schule",
+      "url": "https://www.ars-langen.de/images/schulalltag/sicherer-schulweg/schulwegkarte.webp"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/222049374",
+  "name": "Fürst-Johann-Ludwig-Schule",
+  "lon": 8.0338,
+  "lat": 50.4438,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.fjls.de/images/Schulinformationen/LMWL_20230717_Furst-Johann-Ludwig-Schule_Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/222086937",
+  "name": "Waldschule",
+  "lon": 8.8585,
+  "lat": 50.0854,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://waldschule-obertshausen.de/sicherer-schulweg-zur-waldschule/",
+    "titel": "Sicherer Schulweg zur Waldschule – Waldschule in Obertshausen – Offene Ganztagsschule",
+    "links": [
+     {
+      "text": "Schulwegplan Waldschule",
+      "url": "https://waldschule-obertshausen.de/wp-content/uploads/Schulwegplan-Waldschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/222192415",
+  "name": "Mittelpunktgrundschule",
+  "lon": 8.1965,
+  "lat": 50.7407,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.mittelpunktgrundschule-haiger.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Mittelpunktgrundschule Haiger",
+    "links": [
+     {
+      "text": "Schulwegeplan 2025",
+      "url": "https://www.mittelpunktgrundschule-haiger.de/wp-content/uploads/2026/09/Schulwegeplan-2025.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.mittelpunktgrundschule-haiger.de/wp-content/uploads/2026/09/Schulwegeplan-2025.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/228985417",
+  "name": "Georg-Büchner-Schule",
+  "lon": 8.887417,
+  "lat": 50.030469,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://cos-rodgau.de/schulwegplan/",
+    "titel": "Schulwegplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/23228262",
+  "name": "Gymnasium Oberursel",
+  "lon": 8.5874,
+  "lat": 50.2019,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://gymnasium-oberursel.de/downloads/allgemeine-informationen/schulwegplan.html"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/24400720",
+  "name": "Humboldtschule",
+  "lon": 8.6096,
+  "lat": 50.2223,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://humboldt.schule/neuigkeiten/allgemein/2020-21/der-schulwegeplan-ist-da.html",
+    "titel": "Der Schulwegeplan ist da! - 2020-21 - Allgemein - Neuigkeiten - Humboldtschule Bad Homburg",
+    "links": [
+     {
+      "text": "steht hier zum Download bereit",
+      "url": "https://humboldt.schule/_Resources/Persistent/d/3/9/0/d390522b8c43b2395c75105080e213bdc5cb8af3/Schulwegeplan%20Humboldtschule%2008_23.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://humboldt.schule/_Resources/Persistent/d/8/3/c/d83c91e0b5b20d31f3526ab52c3eb28d811f9628/Schulwegeplan.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://humboldt.schule/schule/schulorganisation.html",
+    "titel": "Schulorganisation - Schule - Humboldtschule Bad Homburg",
+    "links": [
+     {
+      "text": "Schulwegeplan der Humboldtschule",
+      "url": "https://humboldt.schule/_Resources/Persistent/d/3/9/0/d390522b8c43b2395c75105080e213bdc5cb8af3/Schulwegeplan%20Humboldtschule%2008_23.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/3/9/f/8/39f8c1bdda36a58228e4770d3223a3f9a1058ec7/Schulweg_Flyer_arabisch.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/6/b/7/3/6b73b8368b307fa7c741c02d7534a37f0b2c8240/Schulweg_Flyer_deutsch.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/2/2/a/c/22ac0678d179eb27efbecbb4d83978be4804f386/Schulweg_Flyer_englisch.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/8/9/a/b/89ab7f11d9b88fe7f1f587aaca9e7cf6a0d10c66/Schulweg_Flyer_russisch.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/d/b/5/a/db5a93df898efb81551856e2f83bb372e4c62673/Schulweg_Flyer_t%C3%BCrkisch.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://humboldt.schule/_Resources/Persistent/e/3/c/e/e3ce5dfaff02c09f98dccf8c623b6bec2b8a8330/Schulweg_Flyer_ukrainisch.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/24636290",
+  "name": "Ludwig-Schwamb-Schule",
+  "lon": 8.6426,
+  "lat": 49.8103,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.lss-eberstadt.de/app/download/15158123722/Schulwegeplan_Ludwig-Schwamb-Schule_09-13.pdf?t=1539758578"
+     }
+    ]
+   },
+   {
+    "url": "https://www.lss-eberstadt.de/aktuelles/schulwegsicherung/",
+    "titel": "Schulwegsicherung - ein wichtiger Beitrag von Schule und Eltern - Grundschule in Darmstadt-Eberstadt",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.lss-eberstadt.de/app/download/15158123722/Schulwegeplan_Ludwig-Schwamb-Schule_09-13.pdf?t=1539758578"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.lss-eberstadt.de/app/download/15158123722/Schulwegeplan_Ludwig-Schwamb-Schule_09-13.pdf?t=1539758578"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/24722965",
+  "name": "Grundschule Süd-West",
+  "lon": 8.5621,
+  "lat": 50.1409,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-sued-west.de/service",
+    "titel": "Unser Service für Sie",
+    "links": [
+     {
+      "text": "Schulwegeplan downloaden",
+      "url": "https://content.app-sources.com/s/35435525560770825/uploads/Dateien/schulwegeplan-eschborn-5174702.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/25529955",
+  "name": "Heinrich-Heine-Schule",
+  "lon": 8.6412,
+  "lat": 49.8564,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://hhs-darmstadt.de/eltern/schulwegeplan/",
+    "titel": "Schulwegeplan – Heinrich-Heine-Schule",
+    "links": [
+     {
+      "text": "Mitarbeiter*innen",
+      "url": "https://hhs-darmstadt.de/eltern/schulwegeplan/"
+     },
+     {
+      "text": "Schulwegeplan",
+      "url": "http://hhs-darmstadt.de/wp-content/uploads/2020/05/Schulwegeplan-1.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://hhs-darmstadt.de/wp-content/uploads/2020/05/Schulwegeplan-724x1024.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/26426290",
+  "name": "Elbetalschule",
+  "lon": 9.172,
+  "lat": 51.2448,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.elbetalschule-naumburg.de/schulwegplan/",
+    "titel": "Schulwegplan - Elbetalschule Naumburg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/26491540",
+  "name": "Geschwister-Scholl-Schule",
+  "lon": 8.7983,
+  "lat": 50.0875,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gss-offenbach.de/mauerfeldschule",
+    "titel": "Mauerfeldschule | GSS OF on",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.gss-offenbach.de/_files/ugd/92b4c9_1eb5e34f222644e685c56c60ccc167dd.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/26655766",
+  "name": "Mauerfeldschule",
+  "lon": 8.8044,
+  "lat": 50.0882,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.gss-offenbach.de/_files/ugd/92b4c9_1eb5e34f222644e685c56c60ccc167dd.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27031223",
+  "name": "Schule auf der Aue",
+  "lon": 8.8624,
+  "lat": 49.93,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://aueschule.de/files/schule-auf-der-aue/assets/img/uploads/content_fix/Schwerpunkte/Verkehrserziehung/Schulwegplan%20Schule%20auf%20der%20Aue%202022.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://aueschule.de/sicherer-schulweg.html",
+    "titel": "Sicherer Schulweg - Schule auf der Aue",
+    "links": [
+     {
+      "text": "",
+      "url": "https://aueschule.de/files/schule-auf-der-aue/assets/img/uploads/content_fix/Schwerpunkte/Verkehrserziehung/Schulwegplan%20Schule%20auf%20der%20Aue%202022.pdf"
+     },
+     {
+      "text": "Schulwegplan Schule auf der Aue 2022.pdf (23,0 MiB) Die Datei Schulwegplan Schule auf der Aue 2022.pdf herunterladen",
+      "url": "https://aueschule.de/sicherer-schulweg.html?file=files/schule-auf-der-aue/assets/img/uploads/content_fix/Schwerpunkte/Verkehrserziehung/Schulwegplan%20Schule%20auf%20der%20Aue%202022.pdf&cid=2699"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://aueschule.de/assets/images/p/Schulwegplan%20Icon-bjtxq9x5c5t2493.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27031383",
+  "name": "John-F.-Kennedy-Schule",
+  "lon": 8.857,
+  "lat": 49.9172,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-jfk.edupage.org/a/sicherheitschulwegplan",
+    "titel": "Sicherheit/Schulwegplan | John-F.-Kennedy-Schule",
+    "links": [
+     {
+      "text": "Schulwegplan John-F.-Kennedy-Schule",
+      "url": "https://cloud-b.edupage.org/cloud/Schulwegplan_John-F-Kennedy-Schule_aktualisiert___Ruckseite.pdf?z%3A%2FG14kQ9zYOL8P7wZwHHHVmZ9Qk4UcFNWcBBSNnNRBRDzmw%2FaX5iCl0568oQoMLf66F1jibHJnH9epW%2BGnVG0Fg%3D%3D"
+     },
+     {
+      "text": "Info Masern Gesundheitsamt",
+      "url": "https://cloud-9.edupage.org/cloud/Elterninformation_Masern_Gesundheitsamt.pdf?z%3AKxGngukXcHVfuOgd3Yafb%2BNpmywCBhHyhpLS4hGmLPYmCL%2BF2PqtrLJ%2BctIZ24X%2F7wU6zf0CSDC%2FYHGsXe1Qzg%3D%3D"
+     },
+     {
+      "text": "FAQs Masernschutzgesetz",
+      "url": "https://cloud-d.edupage.org/cloud/FAQs_Masernschutzgesetz.pdf?z%3AfCereqIsgts%2BYbcVfHtRwxhoDHNe0qx1nCLowsnV%2B1gCZ0RleWXhL0FQTjP%2FOXiYpzt4SaioSAjv%2Bl%2FcAjAXxg%3D%3D"
+     },
+     {
+      "text": "Stellungsnahme",
+      "url": "https://cloud-6.edupage.org/cloud/Stellungnahme_Smartwatches.pdf?z%3Aq9L67DVDx1t8Jp0VDjfXm3G6QRMYEsFJ744bf%2BkJ5kkyisFYyV3bL18KKAHiH0gtVk4F%2B1TIU4vakw%2F0KWEccQ%3D%3D"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27265232",
+  "name": "Grundschule am Eichwäldchen",
+  "lon": 8.5551,
+  "lat": 50.2165,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://grundschule-am-eichwaeldchen.de/wp-content/uploads/Schulwegplan-GaE-1030x717.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://grundschule-am-eichwaeldchen.de/service/schulweg/",
+    "titel": "Schulweg - Grundschule am Eichwäldchen",
+    "links": [
+     {
+      "text": "",
+      "url": "https://grundschule-am-eichwaeldchen.de/wp-content/uploads/Schulwegplan-GaE-1030x717.jpg"
+     },
+     {
+      "text": "https://www.oberursel.de/de/leben-wohnen/verkehr-mobilitaet/mobilitaetsverhalten/schulwegplanung/",
+      "url": "https://www.oberursel.de/de/leben-wohnen/verkehr-mobilitaet/mobilitaetsverhalten/schulwegplanung/"
+     },
+     {
+      "text": "Schulwegplan GaE",
+      "url": "https://grundschule-am-eichwaeldchen.de/wp-content/uploads/Schulwegplan-GaE-300x209.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/27626773",
+  "name": "Schwarzbachschule",
+  "lon": 8.457,
+  "lat": 49.946,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schwarzbachschule-nauheim.de/schulwegplan/",
+    "titel": "Schulweg – Schwarzbachschule Nauheim",
+    "links": [
+     {
+      "text": "",
+      "url": "https://schwarzbachschule-nauheim.de/wp-content/uploads/2022/04/Schulwegeplan3329.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/276703260",
+  "name": "Panorama Schule",
+  "lon": 8.2061,
+  "lat": 50.2266,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.panorama-schule.de/index.php/schulwegplaene",
+    "titel": "Schulwegpläne – Panorama Schule",
+    "links": [
+     {
+      "text": "Görsroth",
+      "url": "https://www.panorama-schule.de/images/Görsroth_2022_Schulwegplan.pdf"
+     },
+     {
+      "text": "Kesselbach",
+      "url": "https://www.panorama-schule.de/images/Kesselbach_2022_Schulwegplan.pdf"
+     },
+     {
+      "text": "Oberlibbach",
+      "url": "https://www.panorama-schule.de/images/Oberlibbach_2022_Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/277928830",
+  "name": "Friedrich-Ebert-Schule",
+  "lon": 8.6273,
+  "lat": 49.8512,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.fes-darmstadt.de/verkehrssicherheit-schulwegplan/",
+    "titel": "Friedrich-Ebert Schule - Verkehrssicherheit + Schulwegplan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.fes-darmstadt.de/app/download/13703840/Schulwegplan_FES.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.fes-darmstadt.de/app/download/13703840/Schulwegplan_FES.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.fes-darmstadt.de/aktuelles/zu-fu%C3%9F-zur-schule/",
+    "titel": "Friedrich-Ebert Schule - Zu Fuß zur Schule",
+    "links": [
+     {
+      "text": "Verkehrssicherheit + Schulwegplan",
+      "url": "https://www.fes-darmstadt.de/verkehrssicherheit-schulwegplan/"
+     }
+    ]
+   },
+   {
+    "url": "https://www.fes-darmstadt.de/aktuelles/zu-fu%C3%9F-zur-schule-2/",
+    "titel": "Friedrich-Ebert Schule - Zu Fuß zur Schule",
+    "links": [
+     {
+      "text": "Verkehrssicherheit + Schulwegplan",
+      "url": "https://www.fes-darmstadt.de/verkehrssicherheit-schulwegplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/280403032",
+  "name": "Sonnentauschule",
+  "lon": 8.8471,
+  "lat": 50.0666,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://sonnentauschule.de/wp-content/uploads/2023/08/Schulwegplan-2009-scaled.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/28879987",
+  "name": "Grundschule Mossautal",
+  "lon": 8.937,
+  "lat": 49.6207,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-mossautal.de/schulwegeplan",
+    "titel": "Schulwegeplan",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/29176421",
+  "name": "Käthe-Kollwitz-Schule",
+  "lon": 8.6157,
+  "lat": 49.879,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.kaethe-kollwitz-schule-darmstadt.de/schulwegplan",
+    "titel": "Käthe-Kollwitz-Schule Darmstadt: Schulwegplan",
+    "links": [
+     {
+      "text": "PDF-Download",
+      "url": "https://www.kaethe-kollwitz-schule-darmstadt.de/fileadmin/user_upload/Schulwegeplan_Kaethe-Kollwitz-Schule.pdf"
+     },
+     {
+      "text": "PDF-Download",
+      "url": "https://www.kaethe-kollwitz-schule-darmstadt.de/fileadmin/_processed_/f/5/csm_schulwegeplan_0ca9f5f494.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/295312617",
+  "name": "Eichendorffschule",
+  "lon": 8.9498,
+  "lat": 50.0981,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.hanau-eichendorffschule.de/app/download/5819297685/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/300548108",
+  "name": "Albert-Einstein-Gymnasium",
+  "lon": 8.8185,
+  "lat": 50.1499,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.aes-maintal.de/kontakt-service/service/schulwegeplan/",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.aes-maintal.de/fileadmin/PDF/schulwegeplan.pdf"
+     },
+     {
+      "text": "Download als pdf",
+      "url": "https://www.aes-maintal.de/fileadmin/PDF/schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/300548111",
+  "name": "Grundschule Villa Kunterbunt",
+  "lon": 8.8174,
+  "lat": 50.1502,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Der Schulwegeplan für Maintal Bischofsheim",
+      "url": "https://www.villakunterbunt-maintal.de/_files/ugd/6c6af1_190359f7cfa540db81337946f2038136.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/30478993",
+  "name": "Rosendorfschule Steinfurth",
+  "lon": 8.7497,
+  "lat": 50.3985,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-steinfurth.bad-nauheim.schule.hessen.de/schulorganisation/schulweg.html",
+    "titel": "Rosendorfschule Steinfurth",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "http://www.gs-steinfurth.bad-nauheim.schule.hessen.de/schulorganisation/schulwegplan-kl.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/307496965",
+  "name": "Graf-Stauffenberg-Gymnasium",
+  "lon": 8.4222,
+  "lat": 50.0132,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan (Stand 2023)",
+      "url": "https://graf-stauffenberg-gymnasium.de/wp-content/uploads/2023/08/Schulwegeplan-SSS-GSG-Floersheim_2023_07.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/30774734",
+  "name": "Friedrich-Ebert-Schule",
+  "lon": 8.5933,
+  "lat": 49.8078,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.fes-pfungstadt.de/files/school/downloads/Allgemein/Schulwegplan - FES Pfungstadt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/308963896",
+  "name": "Saalburgschule",
+  "lon": 8.7347,
+  "lat": 50.1847,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.saalburgschule.de/schule/schulwegeplan/",
+    "titel": "Schulwegeplan – Saalburgschule Bad Vilbel",
+    "links": [
+     {
+      "text": "Schulwegeplan-Oktober-2019-1",
+      "url": "https://www.saalburgschule.de/wp-content/uploads/2019/10/Schulwegeplan-Oktober-2019-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.saalburgschule.de/wp-content/uploads/2019/10/Schulwegeplan-Oktober-2019-1.pdf"
+     },
+     {
+      "text": "Umleitung Fuß-und Radwege-Nidda-III",
+      "url": "https://www.saalburgschule.de/wp-content/uploads/2021/11/Umleitung-Fuss-und-Radwege-Nidda-III.pdf"
+     },
+     {
+      "text": "Umleitung Fuß-und Radwege-Nidda-24.09.21",
+      "url": "https://www.saalburgschule.de/wp-content/uploads/2021/09/Umleitung-Fuss-und-Radwege-Nidda-24.09.21.pdf"
+     },
+     {
+      "text": "Umleitung Fuß,- Radweg Massenheim wg. Bau Therme ab 14-06-2021",
+      "url": "https://www.saalburgschule.de/wp-content/uploads/2021/08/Umleitung-Fuss-Radweg-Massenheim-wg.-Bau-Therme-ab14-06-2021.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/309526298",
+  "name": "Friedensschule",
+  "lon": 8.8296,
+  "lat": 49.874,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.friedensschule-online.de/archiv/schulwegplan/",
+    "titel": "Schulwegplan - friedensschule-onlines Webseite!",
+    "links": [
+     {
+      "text": "2017 Deutscher Vorlesetag mit …",
+      "url": "https://www.friedensschule-online.de/archiv/schulwegplan/"
+     },
+     {
+      "text": "",
+      "url": "https://www.friedensschule-online.de/app/download/12256462794/Schulwegplan-Druckdatei-leichte-Sprache_Friedensschule_Gro%C3%9F-Zimmern_Stand-05-2025.pdf?t=1748281091"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.friedensschule-online.de/app/download/12256462794/Schulwegplan-Druckdatei-leichte-Sprache_Friedensschule_Gro%C3%9F-Zimmern_Stand-05-2025.pdf?t=1748281091"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/309740401",
+  "name": "Friedrich-Ebert-Schule",
+  "lon": 8.8055,
+  "lat": 50.1143,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.fes-offenbach.de/schulwegplan/",
+    "titel": "Schulwegplan – Friedrich-Ebert-Schule Offenbach",
+    "links": [
+     {
+      "text": "Schulwegplan als PDF",
+      "url": "https://www.fes-offenbach.de/wp-content/uploads/2026/09/Schulwegplan-F-E-S.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.fes-offenbach.de/wp-content/uploads/2026/09/Schulwegplaner.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/31722713",
+  "name": "Schulzentrum an der Warte",
+  "lon": 8.9981,
+  "lat": 51.2446,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schulzentrum-an-der-warte.de/unsere-schule/standort-anfahrt/",
+    "titel": "Standort, Busverkehr & Schulwegeplan – Schulzentrum An der Warte",
+    "links": [
+     {
+      "text": "Liniennetz Landkreis Waldeck-Frankenberg",
+      "url": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_Landkreis-Waldeck-Frankenberg.pdf"
+     },
+     {
+      "text": "Abfahrten von der Haltestelle “Mittelpunktschule”",
+      "url": "https://auskunft.nvv.de/mct/views/monitor/?cfgFile=zY3dFQ94lrozxUbamGNv_1561622679541&station=2205694&productOrder=[1,2,4,1024,32,192]&monitorHeadline=Schulzentrum%20An%20der%20Warte"
+     },
+     {
+      "text": "",
+      "url": "https://auskunft.nvv.de/mct/views/monitor/?cfgFile=zY3dFQ94lrozxUbamGNv_1561622679541&station=2205694&productOrder=[1,2,4,1024,32,192]&monitorHeadline=Schulzentrum%20An%20der%20Warte"
+     },
+     {
+      "text": "Schulwegeplan-Schreiben",
+      "url": "https://schulzentrum-an-der-warte.de/files/download/dokumente/Schulwegeplan-Schreiben.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://schulzentrum-an-der-warte.de/files/download/dokumente/Schulwegeplan-Schreiben.pdf"
+     },
+     {
+      "text": "Schulwegeplan",
+      "url": "https://schulzentrum-an-der-warte.de/files/download/dokumente/Schulwegeplan.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://schulzentrum-an-der-warte.de/files/download/dokumente/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/33072658",
+  "name": "Hölderlin-Schule",
+  "lon": 8.6079,
+  "lat": 50.2251,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://hoelderlin-schule.de/schulwegplan/",
+    "titel": "Schulwegplan - Hölderlin Schule",
+    "links": [
+     {
+      "text": "Schulwegplan Hölderlin Schule schulwegplan_hoelderlin_schule-1000x700",
+      "url": "https://hoelderlin-schule.de//wp-content/uploads/2020/10/schulwegplan_hoelderlin_schule-1000x700-1.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/33790696",
+  "name": "Gymnasium Taunusstein",
+  "lon": 8.151,
+  "lat": 50.1349,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gymnasium-taunusstein.de/treffen-der-ag-schulwegplanung-mobilitaetsmanagement/",
+    "titel": "Treffen der AG Schulwegplanung/Mobilitätsmanagement - Gymnasium Taunusstein",
+    "links": [
+     {
+      "text": "AGEDNA und TERMINE",
+      "url": "https://www.gymnasium-taunusstein.de/wp-content/uploads/2022/01/Agenda-und-Termine.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gymnasium-taunusstein.de/service_kontakt/downloads/"
+     },
+     {
+      "text": "Online Sekretariat",
+      "url": "https://www.gymnasium-taunusstein.de/service_kontakt/downloads/"
+     },
+     {
+      "text": "",
+      "url": "https://www.gymnasium-taunusstein.de/wp-content/uploads/2026/11/2026-11-Info-Schnee-und-Eis.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gymnasium-taunusstein.de/wp-content/uploads/2026/09/Organigramm_Eltern_Stand_26_09.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gymnasium-taunusstein.de/wp-content/uploads/2026/08/Foerderkurse-26_27.1-2.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gymnasium-taunusstein.de/wp-content/uploads/2026/03/04-WPU-2025-26-Infos-und-Wahlen-fuer-die-Homepage.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.aktion-tagwerk.de/download/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/350572432",
+  "name": "Albert-Schweitzer-Schule",
+  "lon": 8.8207,
+  "lat": 49.8763,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan der ASS 2025",
+      "url": "http://ass-gross-zimmern.de/wp-content/uploads/2025/08/Schulwegplan-Druckdatei_Albert-Schweitzer-Schule_Gross-Zimmern_Stand_06-2025_144dpi_75_.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/350572483",
+  "name": "Schule im Angelgarten",
+  "lon": 8.8199,
+  "lat": 49.8765,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schule-im-angelgarten.de/eltern/sicherer-schulweg/",
+    "titel": "Sicherer Schulweg – Schule im Angelgarten",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/35152527",
+  "name": "Astrid-Lindgren-Schule",
+  "lon": 8.5255,
+  "lat": 50.3378,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://als-usingen.de/schulwegeplaene/",
+    "titel": "Schulwegepläne – Astrid-Lindgren-Schule Usingen",
+    "links": [
+     {
+      "text": "https://www.usingen.de/pdfs/informationen/schulwegeplan-usingen.pdf?cid=2g3",
+      "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-usingen.pdf?cid=2g3"
+     },
+     {
+      "text": "https://www.usingen.de/pdfs/informationen/schulwegeplan-wilhelmsdorf-merzhausen.pdf?cid=dc",
+      "url": "https://www.usingen.de/leben-wohnen/familie/schulen/schulwegeplan-wilhelmsdorf-merzhausen.pdf?cid=dc"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/35204654",
+  "name": "Grundschule im Weiltal",
+  "lon": 8.3834,
+  "lat": 50.3464,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene",
+    "titel": "Schulwegepläne",
+    "links": [
+     {
+      "text": "Schulwegeplan Rod a.d. Weil",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-rod-a-d-weil"
+     },
+     {
+      "text": "Schulwegeplan Emmershausen",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-emmershausen"
+     },
+     {
+      "text": "Schulwegeplan Erbismühle",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-erbismuehle"
+     },
+     {
+      "text": "Schulwegeplan Gemünden",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-gemuenden"
+     },
+     {
+      "text": "Schulwegeplan Hasselbach",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-hasselbach"
+     },
+     {
+      "text": "Schulwegeplan Niederlauken",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-niederlauken"
+     },
+     {
+      "text": "Schulwegeplan Oberlauken",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-oberlauken"
+     },
+     {
+      "text": "Schulwegeplan Cratzenbach",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-cratzenbach"
+     },
+     {
+      "text": "Schulwegeplan Winden",
+      "url": "https://www.grundschule-im-weiltal.de/index.php/schulwegeplaene/schulwegeplan-winden"
+     },
+     {
+      "text": "Erläuterungen Schulwegplan",
+      "url": "https://www.grundschule-im-weiltal.de/images/Schulwegepläne/Erläuterungen_Schulwegplan.JPG"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/35765913",
+  "name": "Grundschule Stierstadt",
+  "lon": 8.5802,
+  "lat": 50.1798,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-stierstadt.de/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule Stierstadt",
+    "links": [
+     {
+      "text": "2018_Schulweg_GS-Stierstadt",
+      "url": "https://www.grundschule-stierstadt.de/wp-content/uploads/2019/05/2018_Schulweg_GS-Stierstadt.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://www.grundschule-stierstadt.de/wp-content/uploads/2019/05/2018_Schulweg_GS-Stierstadt.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/361295128",
+  "name": "Internationaler Schulzweig SISS Primary",
+  "lon": 8.6347,
+  "lat": 49.7639,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://schuldorf.de/attachments/article/1669/Schulwegplan_Schuldorf_Bergstraße.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/361303598",
+  "name": "Schuldorf Bergstraße",
+  "lon": 8.6339,
+  "lat": 49.7623,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.schuldorf.de/attachments/article/1669/Schulwegplan_Schuldorf_Bergstraße.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/362441080",
+  "name": "Schule Am Bürgerhaus",
+  "lon": 8.875,
+  "lat": 49.9941,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schule-am-buergerhaus.de/2022/09/28/schulwegplan-im-downloadbereich/",
+    "titel": "Schulwegplan im Downloadbereich | SamB – Schule am Bürgerhaus",
+    "links": [
+     {
+      "text": "Downloadbereich",
+      "url": "https://www.schule-am-buergerhaus.de/download-center/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/368487146",
+  "name": "Sterntalerschule",
+  "lon": 8.8363,
+  "lat": 50.216,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://sterntalerschule.de/schulwegplan-2/",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "http://2160.mkk.schule/wp-content/uploads/2019/08/schulwegplan-1024x717.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/386668650",
+  "name": "Am Hasenberg",
+  "lon": 8.4983,
+  "lat": 50.3076,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.gshasenberg.de/Kontakt-Impressum-Datenschutz/Anfahrt-Schulweg/",
+    "titel": "Grundschule \"Am Hasenberg\" - Anfahrt / Schulweg",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "http://www.neu-anspach.de/sv_neu_anspach/Rathaus%20&%20Politik/Stadtverwaltung/Sicherheit%20und%20Ordnung/sicherer%20Schulweg/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/389105448",
+  "name": "Nordschule",
+  "lon": 8.4905,
+  "lat": 49.9283,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.nordschule-gross-gerau.de/unterst%C3%BCtzung-f%C3%BCr-eltern-formulare/unterrichtszeiten/schulwegplan/",
+    "titel": "Nordschule - Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.nordschule-gross-gerau.de/unterstützung-für-eltern-formulare/unterrichtszeiten/schulwegplan/"
+     },
+     {
+      "text": "",
+      "url": "https://www.nordschule-gross-gerau.de/app/download/10589866/Schulwegplan.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.nordschule-gross-gerau.de/app/download/10589866/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/389851771",
+  "name": "Erich-Kästner-Schule",
+  "lon": 8.6901,
+  "lat": 50.0202,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Aktueller Schulwegplan der EKS (pdf)",
+      "url": "https://www.eks-dreieich.de/wp-content/uploads/2022/09/doc01844220220921140751.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/40135518",
+  "name": "Walluftalschule",
+  "lon": 8.1544,
+  "lat": 50.041,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://gs.walluf.schule.hessen.de/aktuell/plan/a3_schulwegplan_walluftalschule_walluf-04.11.22.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/416388429",
+  "name": "Goetheschule",
+  "lon": 8.4305,
+  "lat": 49.9997,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan zur Goetheschule",
+      "url": "http://www.goetheschuleruesselsheim.de/.cm4all/uproc.php/0/Schulwegplan_Goetheschule.pdf?cdp=a&_=190b74b5188"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/429187295",
+  "name": "Eichgrundschule",
+  "lon": 8.4369,
+  "lat": 49.9946,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.eichgrundschule.de/unsere-schule/allgemeines-zur-schule/schulwegplan/",
+    "titel": "Eichgrundschule - Schulwegplan",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.eichgrundschule.de/app/download/5826679356/Flyer+Schulwegplan_Eichgrundschule.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.eichgrundschule.de/app/download/5826679356/Flyer+Schulwegplan_Eichgrundschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/430425856",
+  "name": "St. Martin Schule",
+  "lon": 8.9163,
+  "lat": 50.7667,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://sanktmartinschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan | Sankt Martin-Schule Mardorf",
+    "links": [
+     {
+      "text": "Schulwegeplan_Madorf",
+      "url": "https://sanktmartinschule.de/wp-content/uploads/2023/03/Schulwegeplan_Madorf.pdf"
+     },
+     {
+      "text": "Schulwegeplan_Roßdorf",
+      "url": "https://sanktmartinschule.de/wp-content/uploads/2023/03/Schulwegeplan_Rossdorf.pdf"
+     },
+     {
+      "text": "Presse OP",
+      "url": "https://sanktmartinschule.de/wp-content/uploads/2023/03/Presse-OP.pdf"
+     },
+     {
+      "text": "2023_11_27_Mobilitätskonzept",
+      "url": "https://sanktmartinschule.de/wp-content/uploads/2023/11/2023_11_27_Mobilitaetskonzept.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/438638201",
+  "name": "Limesschule",
+  "lon": 8.7243,
+  "lat": 50.5395,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://limesschule-pohlheim.de/schulwegeplan/",
+    "titel": "Schulwegplan - Limesschule Pohlheim",
+    "links": [
+     {
+      "text": "Kartenansicht des Schulwegplans",
+      "url": "http://limesschule-pohlheim.de/wp-content/uploads/2022/11/Schulwegplan-Limesschule_Kartenansicht_11.2022.pdf"
+     },
+     {
+      "text": "dazugehörigen Erläuterungen",
+      "url": "http://limesschule-pohlheim.de/wp-content/uploads/2022/11/Schulwegplan-Limesschule_11.2022.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/441618023",
+  "name": "Comenius-Schule",
+  "lon": 8.354,
+  "lat": 50.1455,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://comenius-schule-eppstein.de/unsere-schule/einschulung/aktuelle-informationen/",
+    "titel": "Aktuelle Informationen | Comenius-Schule",
+    "links": [
+     {
+      "text": "Schulwegplan-Bremthal",
+      "url": "https://comenius-schule-eppstein.de/wp-content/uploads/2019/03/bremthal-rz.pdf"
+     },
+     {
+      "text": "Schulwegplan-Niederjosbach",
+      "url": "https://comenius-schule-eppstein.de/wp-content/uploads/2019/03/Niederjosbach.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/44333361",
+  "name": "Grundschule am Urselbach",
+  "lon": 8.5724,
+  "lat": 50.2069,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://grundschule-am-urselbach.de/wp-content/uploads/2022/11/Schulwegplan-der-Grundschule-am-Urselbach.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/447861856",
+  "name": "Freiherr-vom-Stein-Schule",
+  "lon": 8.1149,
+  "lat": 50.0291,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.fvss-eltville.de/index.php/schulwegeplan.html",
+    "titel": "Schulwegeplan - Freiherr-vom-Stein-Schule",
+    "links": [
+     {
+      "text": "FvSS_Schulwegeplan_2025.pdf (3,1 MiB) Die Datei FvSS_Schulwegeplan_2025.pdf herunterladen",
+      "url": "https://www.fvss-eltville.de/index.php/schulwegeplan.html?file=files/cto_layout/01-Freiherr-vom-Stein-Schule/Downloads/FvSS_Schulwegeplan_2025.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/45677740",
+  "name": "Mittelpunktschule Braunsberg",
+  "lon": 9.1866,
+  "lat": 51.4196,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.braunsbergschule.de/%C3%BCber-uns/schulwegeplan/",
+    "titel": "Schulwegeplan - braunsbergschule",
+    "links": [
+     {
+      "text": "Mitarbeiterinnen und Mitarbeiter",
+      "url": "https://www.braunsbergschule.de/%C3%BCber-uns/schulwegeplan/"
+     },
+     {
+      "text": "Schulwegeplan",
+      "url": "https://www.braunsbergschule.de/über-uns/schulwegeplan/"
+     },
+     {
+      "text": "Downloads",
+      "url": "https://www.braunsbergschule.de/downloads/"
+     },
+     {
+      "text": "",
+      "url": "https://www.braunsbergschule.de/app/download/7598787759/Breuna_Rh%C3%B6da.pdf?t=1765367024"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.braunsbergschule.de/app/download/7598787759/Breuna_Rh%C3%B6da.pdf?t=1765367024"
+     },
+     {
+      "text": "",
+      "url": "https://www.braunsbergschule.de/app/download/7598787959/Niederelsungen.pdf?t=1765367024"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.braunsbergschule.de/app/download/7598787959/Niederelsungen.pdf?t=1765367024"
+     },
+     {
+      "text": "",
+      "url": "https://www.braunsbergschule.de/app/download/7598788259/Ober-+und+Niederlistingen.pdf?t=1765367024"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.braunsbergschule.de/app/download/7598788259/Ober-+und+Niederlistingen.pdf?t=1765367024"
+     },
+     {
+      "text": "",
+      "url": "https://www.braunsbergschule.de/app/download/7598788559/Wettesingen.pdf?t=1765367039"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.braunsbergschule.de/app/download/7598788559/Wettesingen.pdf?t=1765367039"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/459889645",
+  "name": "Wolfgang-Ernst-Gymnasium",
+  "lon": 9.1158,
+  "lat": 50.2823,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan 📎",
+      "url": "http://wolfgang-ernst-gymnasium.de/wp-content/uploads/2018/10/WEGschulwegeplanC.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/4642973",
+  "name": "Werner-von-Siemens-Schule",
+  "lon": 8.5636,
+  "lat": 49.6423,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schulwege.de/orte/lorsch/werner_von_siemens_marie_curie_schule/",
+    "titel": "Sichere Schulwege Werner-von-Siemens-Schule / Marie-Curie Grundschule - Digitaler Schulwegplaner",
+    "links": [
+     {
+      "text": "Sicher zur Schule mit dem Schulwegplaner",
+      "url": "https://www.schulwege.de/wp-content/uploads/schulwege-logo-white.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/46987707",
+  "name": "Dornbachschule",
+  "lon": 8.5691,
+  "lat": 50.2276,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://dornbachschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Dornbachschule Oberursel / Oberstedten",
+    "links": [
+     {
+      "text": "http://www.oberursel.de/de/leben-wohnen/verkehr-mobilitaet/fussverkehr/schulwegplanung/",
+      "url": "http://www.oberursel.de/de/leben-wohnen/verkehr-mobilitaet/fussverkehr/schulwegplanung/"
+     },
+     {
+      "text": "Download Schulwegplan – Dornbachschule",
+      "url": "https://dornbachschule.de/wp-content/uploads/2025/08/Schulwegplan-Dornbachschule.pdf"
+     },
+     {
+      "text": "Download mit Fahrrad zur Schule",
+      "url": "https://dornbachschule.de/wp-content/uploads/2017/12/Mit-dem-Fahrrad-zur-Schule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/475948447",
+  "name": "Wingertschule",
+  "lon": 8.7463,
+  "lat": 49.9822,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://wingertschule-dreieich.de/schulwegplan/",
+    "titel": "Schulwegplan - Wingertschule Dreieich",
+    "links": [
+     {
+      "text": "",
+      "url": "https://wingertschule-dreieich.de/wp-content/uploads/2022/09/Schulwegplan.pdf"
+     },
+     {
+      "text": "Schulwegplan",
+      "url": "https://wingertschule-dreieich.de/wp-content/uploads/2022/09/Schulwegplan.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/4833203",
+  "name": "Zentgrafenschule",
+  "lon": 8.7271,
+  "lat": 50.1429,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.zentgrafenschule.de/downloads/schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/48444156",
+  "name": "Pestalozzi-Schule",
+  "lon": 8.4486,
+  "lat": 50.14,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://kelkheim-pestalozzischule.de/wp-content/uploads/2023/11/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/51974714",
+  "name": "PHORMS Taunus Campus",
+  "lon": 8.5609,
+  "lat": 50.1787,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "► Hier finden Sie unseren Schulwegplan zum downloaden.",
+      "url": "https://frankfurt.phorms.de/fileadmin/Content/Frankfurt/08-Meta/Schulweg_Phorms_Campus_Taunus_DE.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/52006209",
+  "name": "Carl-Ulrich-Schule",
+  "lon": 8.5841,
+  "lat": 49.9069,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.cus-weiterstadt.eu/carl-ulrich-schule/schulwegeplan/",
+    "titel": "Carl-Ulrich-Schule - Schulwegeplan",
+    "links": [
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809662699/2015-07-06_Schulwegplan-CUS_gesamt.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809662699/2015-07-06_Schulwegplan-CUS_gesamt.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5821276060/2015-07-06_Schulwegplan-CUS_gesamt.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5821276060/2015-07-06_Schulwegplan-CUS_gesamt.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809662709/2015-07-06_Schulwegplan-CUS_Kernstadt.pdf"
+     },
+     {
+      "text": "2015-07-06_Schulwegplan-CUS_Kernstadt.pd[...]",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809662709/2015-07-06_Schulwegplan-CUS_Kernstadt.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809556411/der_sichere_Schulweg.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.cus-weiterstadt.eu/app/download/5809556411/der_sichere_Schulweg.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/52068186",
+  "name": "Geschwister-Scholl-Schule",
+  "lon": 8.5775,
+  "lat": 50.165,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/schulwegeplan-2026-mit-ergaenzung-laufbus.pdf?cid=m3z",
+      "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/schulwegeplan-2026-mit-ergaenzung-laufbus.pdf?cid=m3z"
+     }
+    ]
+   },
+   {
+    "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/",
+    "titel": "Schulwegeplan | Startseite",
+    "links": [
+     {
+      "text": "Flyer Springe zu PDF-Datei „Laufbus Flyer“ (öffnet sich in einem neuen Browserfenster)",
+      "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/laufbus-flyer.pdf?cid=m4x"
+     },
+     {
+      "text": "Schulwegeplan 2026 Springe zu PDF-Datei „Schulwegeplan 2026, mit Änderungen Laufbus.pdf“",
+      "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/schulwegeplan-2026-mit-aenderungen-laufbus.pdf?cid=m4b"
+     },
+     {
+      "text": "Flyer Laufbus Springe zu PDF-Datei „Laufbus Flyer“",
+      "url": "https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/laufbus-flyer.pdf?cid=m4x"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/5233363",
+  "name": "Georg-Büchner-Gymnasium",
+  "lon": 8.7329,
+  "lat": 50.1833,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gbg-bv.de/informationen/schulwegeplan.html",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "GBG-Schulwegeplan GBG-Schulwegeplan",
+      "url": "https://www.gbg-bv.de/images/information/A3_Entwurf_V2.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gbg-bv.de/images/information/A3_Entwurf_V2.pdf"
+     },
+     {
+      "text": "Organigramm",
+      "url": "https://www.gbg-bv.de/images/pdf/Organigramm_GBG_2026_08_25.pdf"
+     },
+     {
+      "text": "Beschwerdenreihenfolge",
+      "url": "https://www.gbg-bv.de/images/beschwerden/Beschwerdereihenfolge_GBG_V1.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.gbg-bv.de/images/Schulwegeplan_20_21.JPG"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/57840801",
+  "name": "Astrid-Lindgren Schule",
+  "lon": 9.6462,
+  "lat": 50.5415,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "aktueller Schulwegeplan Schuljahr 26-27",
+      "url": "https://www.alsfulda.de/wp-content/uploads/2023/10/Schulwegeplan-2023.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/593152177",
+  "name": "Diesterwegschule Herborn",
+  "lon": 8.3062,
+  "lat": 50.6827,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://diesterweg-herborn.de/wp-content/uploads/2023/08/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/604430154",
+  "name": "Grundschule Schloßborn",
+  "lon": 8.386,
+  "lat": 50.1971,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.grundschule-schlossborn.de/app/download/15030507527/260303_Schulwegplan_Sweco.pdf?t=1796144757"
+     }
+    ]
+   },
+   {
+    "url": "https://www.grundschule-schlossborn.de/schulwegplan/",
+    "titel": "Schulwegplan - grundschule-schlossborns Webseite!",
+    "links": [
+     {
+      "text": "Mitarbeiter der Schule",
+      "url": "https://www.grundschule-schlossborn.de/schulwegplan/"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-schlossborn.de/app/download/15049840027/260303_Schulwegplan_Sweco.pdf?t=1781623009"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.grundschule-schlossborn.de/app/download/15049840027/260303_Schulwegplan_Sweco.pdf?t=1781623009"
+     },
+     {
+      "text": "",
+      "url": "https://www.grundschule-schlossborn.de/app/download/15054051127/Schulwegeflyer_Deutsch.PDF?t=1781623035"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.grundschule-schlossborn.de/app/download/15054051127/Schulwegeflyer_Deutsch.PDF?t=1781623035"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/651399484",
+  "name": "Drei-Linden-Schule",
+  "lon": 8.4959,
+  "lat": 50.1571,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.dls-neuenhain.de/.cm4all/uproc.php/0/2025/Schulwegplan%20Drei-Linden-Schule.pdf?cdp=a&_=1999a3aae28"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/653250126",
+  "name": "Georg-Büchner-Schule",
+  "lon": 8.4981,
+  "lat": 49.834,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gbs-riedstadt.de/seite/786778/schulwegeplan.html",
+    "titel": "Georg-Büchner-Schule - Schulwegeplan",
+    "links": [
+     {
+      "text": "Download: Schulwegeplan Schulwegeplan GBS Riedstadt",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/e211b898252982f8cdd23217b04e33b652186/A2_A3_200326_SWP_Georg-Buechner-Schule_Riedstadt.pdf"
+     },
+     {
+      "text": "Schulwegeplan Schulwegeplan GBS Riedstadt",
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/e211b898252982f8cdd23217b04e33b652186/A2_A3_200326_SWP_Georg-Buechner-Schule_Riedstadt.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://daten.verwaltungsportal.de/dateien//mypage/3/1/9/5/6/1/4/Schulwegeplan_kleinesBild.png?v=1750227018"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/659284196",
+  "name": "Geschwister-Scholl-Schule",
+  "lon": 8.9792,
+  "lat": 50.0837,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.gssgrosskrotzenburg.de/app/download/8163821085/Schulwegeplan.pdf?t=1779877632"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/660446809",
+  "name": "Grundschule Langgöns",
+  "lon": 8.6614,
+  "lat": 50.5026,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": ",",
+      "url": "https://www.grundschule-langgoens.de/fileadmin/documents/Infodateien/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/660745628",
+  "name": "Theodor-Heuss-Schule",
+  "lon": 8.9877,
+  "lat": 50.5395,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Elterninfo zum Schulwegeplan und Radroutennetz",
+      "url": "https://theodor-heuss.laubach.schule.hessen.de/aktuell/info/schulwegeplan-und-radroutennetz-2026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/66267240",
+  "name": "Philipp-Reis-Schule",
+  "lon": 8.6517,
+  "lat": 50.2581,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.philipp-reis-schule.de/unterrichtszeiten/",
+    "titel": "Unterrichtszeiten – Philipp-Reis-Schule",
+    "links": [
+     {
+      "text": "Download des Schulwegeplans der PRS in Friedrichsdorf für Schüler und Schülerinnen (PDF) Schulwegplan PRS (PDF)",
+      "url": "https://www.philipp-reis-schule.de/videos/Schulwegplan_PRS_Webfassung%202026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/677006542",
+  "name": "Grundschule Biebertal",
+  "lon": 9.3308,
+  "lat": 50.1624,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://gs-biebertal.de/wordpress/schulwegeplan/",
+    "titel": "Schulwegeplan – Grundschule Biebertal",
+    "links": [
+     {
+      "text": "Downloadbereich",
+      "url": "http://gs-biebertal.de/wordpress/downloadbereich/"
+     }
+    ]
+   },
+   {
+    "url": "http://gs-biebertal.de/wordpress/schulweg/",
+    "titel": "Schulweg – Grundschule Biebertal",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/677649836",
+  "name": "Anton-Calaminus-Schule",
+  "lon": 9.1075,
+  "lat": 50.2043,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan zum Download",
+      "url": "https://anton-calaminus-schule.de/wp-content/uploads/2023/10/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/70495103",
+  "name": "Schule am Diebsturm",
+  "lon": 8.9578,
+  "lat": 50.5906,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-am-diebsturm.de/schulwegplaner/",
+    "titel": "Schulwegplaner – Grundschule am Diebsturm",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://grundschule-am-diebsturm.de/wp-content/uploads/Schulwegplaner-Baumgartenfeld-scaled.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/722733768",
+  "name": "Ernst-Abbe-Schule",
+  "lon": 9.6317,
+  "lat": 51.2811,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-oberkaufungen.de/eas-von-a-bis-z/schulweg/",
+    "titel": "Ernst-Abbe-Schule Oberkaufungen - Schulweg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/747405767",
+  "name": "Grundschule Simmershausen",
+  "lon": 9.5134,
+  "lat": 51.3707,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-simmershausen.de/elterninfos/schulwegeplan/",
+    "titel": "Schulwegeplan für alle Kinder - Internetauftritt der Grundschule Fuldatal-Simmershausen",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.grundschule-simmershausen.de/app/download/10081204197/Schulwegeplanaktuell.pdf?t=1584693919"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.grundschule-simmershausen.de/app/download/10081204197/Schulwegeplanaktuell.pdf?t=1584693919"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/828810773",
+  "name": "Grundschule Haimbach",
+  "lon": 9.625,
+  "lat": 50.5466,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://grundschule-haimbach.de/wp-content/uploads/2025/06/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/835845478",
+  "name": "Maria-Scholz-Schule",
+  "lon": 8.6078,
+  "lat": 50.2334,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mariascholzschule.de/schulwegplan/",
+    "titel": "Schulwegplan - Maria-Scholz-Schule",
+    "links": [
+     {
+      "text": ">>H I",
+      "url": "https://mariascholzschule.de/wp-content/uploads/2022/06/Schulwegeplan_MSS_2022.pdf"
+     },
+     {
+      "text": "E R<<",
+      "url": "https://mariascholzschule.de/wp-content/uploads/2022/06/Schulwegeplan_MSS_2022.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://mariascholzschule.de/wp-content/uploads/2022/06/Schulwegeplan_MSS_2022-1024x724.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/844518368",
+  "name": "Grundschule Balhorn",
+  "lon": 9.2435,
+  "lat": 51.2755,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan mit Überwegen",
+      "url": "https://www.grundschule-balhorn.de/wp-content/uploads/SchulwegeplanMitÜberwegen.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/912712543",
+  "name": "Schule Bieber Außenstelle Waldhof",
+  "lon": 8.8247,
+  "lat": 50.0862,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "hier",
+      "url": "https://schule-bieber.de/wp-content/uploads/2021/12/Schulwegplan-Schule_Bieber_2021.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/914147962",
+  "name": "Grundschule Langsdorf",
+  "lon": 8.8524,
+  "lat": 50.4929,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegepläne",
+      "url": "https://www.grundschule-langsdorf.de/images/PDF/Einschulungsmappe 25.26 - Schulwegeplaene.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/914286175",
+  "name": "Dietrich-Bonhoeffer-Schule",
+  "lon": 8.8201,
+  "lat": 50.5229,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://dietrich-bonhoeffer-schule-lich.de/images/pdf/22-23/Schulwegeplan_DBS.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/916203374",
+  "name": "Ysenburgschule",
+  "lon": 9.1487,
+  "lat": 50.1851,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ysenburgschule.de/schulwegeplan/",
+    "titel": "Schulwegeplan - ysenburgschules jimdo page!",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.ysenburgschule.de/app/download/13110828626/Schulwegeplan-Ysenburgschule_2025.pdf?t=1786280006"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ysenburgschule.de/app/download/13110828626/Schulwegeplan-Ysenburgschule_2025.pdf?t=1786280006"
+     },
+     {
+      "text": "",
+      "url": "https://www.ysenburgschule.de/app/download/13316882726/YBS_Hol-Bringzonen_2026_de-ru-tr.pdf?t=1786280006"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ysenburgschule.de/app/download/13316882726/YBS_Hol-Bringzonen_2026_de-ru-tr.pdf?t=1786280006"
+     },
+     {
+      "text": "",
+      "url": "https://www.ysenburgschule.de/app/download/13316888026/YBS_map_drop-off-zones_2026_en-ar-bs.pdf?t=1786280006"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.ysenburgschule.de/app/download/13316888026/YBS_map_drop-off-zones_2026_en-ar-bs.pdf?t=1786280006"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/92034414",
+  "name": "Elisabeth-Strupp-Schule",
+  "lon": 9.1835,
+  "lat": 50.2002,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://elisabeth-strupp.schule/wp-content/uploads/2024/09/Schulwegeplan_23_24.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/931276966",
+  "name": "Grundschule Auf dem Falkenflug",
+  "lon": 8.2663,
+  "lat": 50.5077,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schule-auf-dem-falkenflug.de/die-schule/stundenverteilungs-schulwegeplan/",
+    "titel": "Stundenverteilungsplan - Schule auf dem Falkenflug",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/93448665",
+  "name": "Linnéschule",
+  "lon": 8.7065,
+  "lat": 50.1219,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "http://www.linneschule-frankfurt.de/.cm4all/uproc.php/0/6%20Schulwegplan.pdf?cdp=a&_=195a38e2a30"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/968419981",
+  "name": "Albert-Schweitzer-Schule Wetzlar",
+  "lon": 8.5353,
+  "lat": 50.5467,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schulwege.de/orte/wetzlar/albert-schweitzer-schule/",
+    "titel": "Sichere Schulwege Albert-Schweitzer Schule - Digitaler Schulwegplaner",
+    "links": [
+     {
+      "text": "Weg von Am Hasenpfad",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Am-Hasenpfad.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Am-Hasenpfad.pdf"
+     },
+     {
+      "text": "Weg von Franzenburg_und_Am_Geißler",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Franzenburg_und_Am_Geissler.pdf"
+     },
+     {
+      "text": "Weg von Mozartstrasse",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Mozartstrasse.pdf"
+     },
+     {
+      "text": "Weg von Stoppelberger Hohl",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Stoppelberger-Hohl.pdf"
+     },
+     {
+      "text": "Weg von Sturzkopf",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Sturzkopf.pdf"
+     },
+     {
+      "text": "Weg von Taunusstrasse",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Taunusstrasse.pdf"
+     },
+     {
+      "text": "Weg von Uhlandstrasse",
+      "url": "https://www.schulwege.de/wp-content/uploads/Weg-von-Uhlandstrasse.pdf"
+     },
+     {
+      "text": "Sicher zur Schule mit dem Schulwegplaner",
+      "url": "https://www.schulwege.de/wp-content/uploads/schulwege-logo-white.png"
+     }
+    ]
+   },
+   {
+    "url": "https://albertschweitzerschule-wetzlar.de/index.php/unsere-schule/aktuelles/sicherer-schulweg",
+    "titel": "Sicherer Schulweg",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://albertschweitzerschule-wetzlar.de/images/Empfohlene%20Schulwege%20Albert-Schweitzer-Schule.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/bachwiesenschule.de",
+  "name": "Herzlich Willkommen an der Bachwiesenschule - bachwiesenschules Webseite!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.bachwiesenschule.de/schulalltag/schulwegeplan/",
+    "titel": "Schulwegeplan - bachwiesenschules Webseite!",
+    "links": [
+     {
+      "text": "Downloads und Elterninfos",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/"
+     },
+     {
+      "text": "Unser Schulsong",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/unser-schulsong/"
+     },
+     {
+      "text": "Formulare",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/formulare/"
+     },
+     {
+      "text": "Organisatorisches und Pädagogisches für Eltern",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/organisatorisches-und-pädagogisches-für-eltern/"
+     },
+     {
+      "text": "Kindgerechte Web-Suchmaschinen",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/kindgerechte-web-suchmaschinen/"
+     },
+     {
+      "text": "Linktipps für Eltern",
+      "url": "https://www.bachwiesenschule.de/downloads-und-elterninfos/linktipps-für-eltern/"
+     },
+     {
+      "text": "",
+      "url": "https://www.bachwiesenschule.de/app/download/9152431420/Schulwegeplan.pdf?t=1788254277"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.bachwiesenschule.de/app/download/9152431420/Schulwegeplan.pdf?t=1788254277"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06432002"
+ },
+ {
+  "osm": "web/eichwaldschule.de",
+  "name": "Eichwaldschule Schaafheim",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan_Eichwaldschule_Sekundarstufe»",
+      "url": "https://www.eichwaldschule.de/_media/media/Downloads/schulwegplan-druckdatei_eichwaldschule_schaafheim_sekundarstufe_stand-12-2024.pdf"
+     },
+     {
+      "text": "Schulwegplan_Eichwaldschule_Grundschule»",
+      "url": "https://www.eichwaldschule.de/_media/media/Downloads/schulwegplan-druckdatei_eichwaldschule_schaafheim_grundschulzweig_stand-12-2024.pdf"
+     },
+     {
+      "text": "Schulwegplan_Eichwaldschule_Grundschule_leichte Sprache»",
+      "url": "https://www.eichwaldschule.de/_media/media/Downloads/schulwegplan-druckdatei_eichwaldschule_schaafheim_grundschulzweig_leichte-sprache_stand-12-2024.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06432021"
+ },
+ {
+  "osm": "web/erich-simdorn-schule.de",
+  "name": "Über uns - Erich-Simdorn-Schule in Neuberg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.erich-simdorn-schule.de/app/download/9526312575/Schulwegeplan190429.pdf?t=1793273175"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06435020"
+ },
+ {
+  "osm": "web/eugen-bachmann-schule.de",
+  "name": "eugen-bachmann-schule.de",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.schulwege.de/orte/wald_michelbach/eugen-bachmann-schule/",
+    "titel": "Sichere Schulwge in Eugen-Bachmann-Schule - Digitaler Schulwegplaner",
+    "links": [
+     {
+      "text": "Sicher zur Schule mit dem Schulwegplaner",
+      "url": "https://www.schulwege.de/wp-content/uploads/schulwege-logo-white.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06431021"
+ },
+ {
+  "osm": "web/europaschule-gladenbach.de",
+  "name": "Home",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://europaschule-gladenbach.de/index.php/component/phocadownload/category/27-informationen/30-schulweg?download=126:schulwegplan&Itemid=101"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06534010"
+ },
+ {
+  "osm": "web/europaschule-huenfelden.de",
+  "name": "Homepage Europaschule Freiherr-vom-Stein-Schule Dauborn",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.europaschule-huenfelden.de/schulwegsicherungspl%C3%A4ne",
+    "titel": "Homepage Europaschule Freiherr-vom-Stein-Schule Dauborn",
+    "links": [
+     {
+      "text": "Beschreibung",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Beschreibung_Kirberg_1.pdf?Expires=1800543095&Signature=R6ZzPrwHpGQu69BrHWzVmAoOyUJ5whzl3CSimKV0kaa1ICm41NawwAXseMWIrwcGuxVJ4r-Y3U~OmcitfcCUeDemkhlDFuYqY-O45fEnm50VhnPGdrCK8HIAclvbBJEm7x2-~YetBsT01ZCZqui~~zitDc-txtlkr1xj095T~BiW53ksqb0UnjnbYYQVfxe5zJIncCohgyL2ttnicHxxIL~xCsJsKEGSj1tuRG1xAPFb8n~gHkst9QknvGhIzado3x1y2PpKrcb-aE4KY2qF4TTpiBetdxDmMeQUCGIzS7ytWYJqQN-OJD7V6~qy8RRGdnRj6CoRit~MnQayCf9rwQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Kirberg.JPG?Expires=1800543095&Signature=OoTWwT3awT-JFIOEh9b6EkyRDQShJOnHgcS1w02ZW94oH6Fci0t5CrEWZjAm60sWVcse1gB4Qj-ME771BS18-llXt8aA3rcLax2JHHNbhfh-hvBJR8fccwrtBphUWKVR6xby-EVGDbuRFW3ENEa31xPXvzvpJfavmWDzwlcquddtzQ8kDrtBwJPXFhfggGe~Z~5asYFblJITOIkBwpaqxNSe05vFaIoRC98khk4zmHmFJF2vUEWlaTZIMPytb2fHlVXe36ukXvZcQTUDFprZh3bmFFM6ZeqIM8BuqEa-kGq2yZecgTALADHHhUKVmdOhVFr6BD45Bu7JkYhKy83MGw__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Dauborn",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Dauborn.jpg?Expires=1800543095&Signature=sUBU7IM5Fj9JoxV-eGUCTdnOWSEFVXfqmhlmfXoYGnPT~rm50Ws7hZ5ScwGRDxQec~wTXVboZRFicR1IzIgz38pZDv~~U2RBbA8m39NvH5i6Nhhx~r1fZoO8mz5ExXYL5LiJaRFaGuj0vYdYd285oldMbMEVocX89f2GEeYXBbNH-VAyVN9VMY90KqlWdhL96slbHNJ4at1naVkJhWsNZIcub9UEfyf8jYes-rb1zRF0hbx55PVkX-Gz939ppNmZPg9EvNDusqGEwZquciuU0m1KX9zLCE9GVStZpZ2coKkhODKa7tvjEe2UNpoDmwGhVnlD2zVnMhpPfllo1RNqgg__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan%2520Dauborn%2520Stand%25202011.pdf?Expires=1800543095&Signature=fI5jsQWRzAPGKPp7lzyV9EDs5qLM925I7ptl1uFm~RDHT3KX75XewXwVx4nQ0mCWuneDqCbWE8jEVOL-Rp7n0QVXMNgQ5GkoM5C53FDRgsKC9dAVkKNErkbcD5E1SGCf6JTPlUXUDgQdn4WdKdIrEsO2-wlJQV14OFBuIn~BV-mevP5oJYVyXC2B1-WK~FwN-NkeUICD3G9pk8tayu~BYFRrL1Td51RtBwUxjMqZXZyP56mniWU1rXOHLI14Kkgq5mknUGv2EZBHS-2WRhEVwycZmTMh9GAxwkkTg4XMfWwkzt1H2DIAPSQc0ezECKZpNPdnabYn4upGTJ~h5ntTsw__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Neesbach",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Neesbach_JAJLobNAQyakrqpZyJpx.JPG?Expires=1800543095&Signature=UTZcMMTlZHEffa7lJmMeM2Oxf~OD90cGHgHQNpzgD3t9E5WSeWRVxRJKQP3cs560L0XV23391WY9RNRf0A1v4lqCjfaEVRRxXEsjBYDl874Fn-pf1PXnlxS0kt3SGOiqYLqynbhULDW~0RYmuGExNHtSeQg-2PMmYst-VnPmr4SD-AIX~M~DbZlTwAM4X96L97AK8bGRKNTP5PxWhZjPQ-zajqb~UpXhFPzcScMzpIihskEi5ZOR3G~75HbRSsXamvoVacPBermOrGfnF-c5RRtKoHM54~leZikjcL-PFJo-wc5Nde7ZWuzi~~QNdbHWgzB7C5P2EUNOtNVV3UeFHg__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Neesbach.JPG?Expires=1800543095&Signature=deBNBxkrFyoVL1Pvg8gK82HOiJgKiRO8MzHPIGoxXIMnfWbXrkwNfiy2w4Wm~YFeN9wFVYFwqD0cETYtq0Szfz40oyIEcB0~EJ3JxPNjVyMItRWpSWEdKqQPxccrq43ttLy5bIbtHhe712OeYp5k4JKSXmMEj1AFQl~6ycuX8oQ20hgQ~0e0IXQVyetkzXwGBylszzTzI1GQEeVWqW-bALV6yioY6PFI5OFGFoIe-8Hudv-VkjWXMtPCikWp4drx0pd-1Z3XnFnRn70er42Ikb0JM7b3buIHQhiwldIUZo4V~NOxs-9Y29yqdIR5MtoSmyk8JVLFyfI-2rhF48x33A__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan%2520Nauheim%2520Stand%25202013.pdf?Expires=1800543095&Signature=pjaPjrPf74Aoyj0UlMXJUUkkW6F0HD0PAsS5n2XURxsR4Jz7~w7qgvCeZvf1i8xLHxjSmiSxs7GRhUVbBS55R8qa-oLauU1INaq5693GTmq2QHaivW7vKXLZwwDoHvNvR15Ysn9cYz01~wVOQigrpHrFegIfvmaaHEEkwbnZQOol9wck6QrgAtrNJLRYY3n~E901Rq55d2Z3Htb0RFJzWdyTG5p-Kj8z-0fPW2kAIwNTXhPtMZHXcXwxYxxMTwI-qYvPUqX7yVoFUEUBE6bX-MSWcyhBiFkkgdVrs~hguR1VgtLXFV9~79aMmPq4yZ5q5YJRQzaMdGbunNZZLwfl~w__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Mensfelden",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Mensfelden.JPG?Expires=1800543095&Signature=UeSuOOYZowVuh1c36nLNzMdWgQo2bOkSvyS1xMjGFZ8C-rwwe~Zb1CpAluGAHjlmkNmNA1HgZWTheCrGdbDMLVO7QjwZPejpPSfaeahfp80VWdFB5FpPFcy-a-k1YFLity-o2RzGhC-1f98ZeVDY5bb2wvEDq97QphPeoKXhHPDfDPZxqfQKOHCBOef1JphEQb~bNgK~5I5BDK1y9zCaO-xsw-6waOItpqnyXqUtaXn2nttf7kZ3LmW3VV5mei1ULHW1t-4UKt0iHgMguDK9Tmpdim6WfSaFNISL7LnwN0rovX6LsijdixDlTZYyC~lfQad1oYd8tB5QeFhcY3On3Q__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Mensfelden.JPG?Expires=1800543095&Signature=UeSuOOYZowVuh1c36nLNzMdWgQo2bOkSvyS1xMjGFZ8C-rwwe~Zb1CpAluGAHjlmkNmNA1HgZWTheCrGdbDMLVO7QjwZPejpPSfaeahfp80VWdFB5FpPFcy-a-k1YFLity-o2RzGhC-1f98ZeVDY5bb2wvEDq97QphPeoKXhHPDfDPZxqfQKOHCBOef1JphEQb~bNgK~5I5BDK1y9zCaO-xsw-6waOItpqnyXqUtaXn2nttf7kZ3LmW3VV5mei1ULHW1t-4UKt0iHgMguDK9Tmpdim6WfSaFNISL7LnwN0rovX6LsijdixDlTZYyC~lfQad1oYd8tB5QeFhcY3On3Q__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Heringen.jpg?Expires=1800543095&Signature=Rfvk8ZQp~6fDpmSltMZ5XUlS-mf~mpxefa3vhqIrGc~fgAImTqU4F0RN~OYRDvPG8VQ3z77oKaWJvHWCV3PFRL034wqjvl4Q-qQyNeO1VUmZ4iVnfV6F-8gerUJpE1jP61MT1KhEjk-eQTfoBxUA1poevLvJWOuHoAi--s~E3uaz2uK3vz3SkxqjkDHJ1EKRrFc1MBeBYC~t0EFT2~W3C8GoHg27KlQ8MKTqWkwtj8u0EeS7YrzeBbdH1~MSFdJIMZ6BJ3xsOo-jPhgacR5a~RRDWin1yBa~ZILq8QJrLXh~UbM17G~r~znJmiUv5QGEf~SgLJhuzpPufb5fkGuLiQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Karte",
+      "url": "https://cdn.website-editor.net/s/1018ed7de5134db080f3c42f4f61487c/files/uploaded/Schulwegsicherungsplan_Karte_Ohren.JPG?Expires=1800543095&Signature=MUQ51KuE4BFozS~DsfgGPjSDfcsynxxYZ7L2xL2c2Enpezt6bn~kLb9HEbAzm070bRpc6KDUvUtO-RxvixZAeLRHa-TVPIa-pRHL~zrkRcGCVdB3KGMkWfZ60l1GqmwSClvETmSE3LsOO8RgtOXn4hYT7yMeRImakWhcn5t0EE82iWVgech3E9FNuvj73nF2n1sZZ4sPlXNRjWpWkmociIvKLjXANjDOSHQr~NkEysioHvndXPj0gxzEfOS0nE8ejxvxGHrSuzE280q51z4DHzcnQWN75KewlpAEnmeZQ7FuF1yj56jgytC0A~a3kdAFvr~Gh4kfovIl3NpHQTJMrg__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06533008"
+ },
+ {
+  "osm": "web/fuldatal-schule.de",
+  "name": "Auftritt der Fuldatal-Schule in Friedlos – die Fuldatal-Schule stellt sich vor",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://fuldatal-schule.de/schulleben/schulwegeplan/",
+    "titel": "Schulwegeplan – Auftritt der Fuldatal-Schule in Friedlos",
+    "links": [
+     {
+      "text": "Beenhausen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Beenhausen.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Beenhausen.pdf"
+     },
+     {
+      "text": "Biedebach",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Biedebach.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Biedebach.pdf"
+     },
+     {
+      "text": "Friedlos 1",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-1.pdf"
+     },
+     {
+      "text": "Friedlos 2",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-2.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-2.pdf"
+     },
+     {
+      "text": "Friedlos 3",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-3.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Friedlos-3.pdf"
+     },
+     {
+      "text": "Gerterode",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Gerterode.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Gerterode.pdf"
+     },
+     {
+      "text": "Hof-Trunsbach",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Hof-Trunsbach.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Hof-Trunsbach.pdf"
+     },
+     {
+      "text": "Meckbach 1",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Meckbach-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Meckbach-1.pdf"
+     },
+     {
+      "text": "Meckbach 2",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Meckbach-2.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Meckbach-2.pdf"
+     },
+     {
+      "text": "Mecklar 1",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Mecklar1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Mecklar1.pdf"
+     },
+     {
+      "text": "Mecklar 2",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Mecklar-2.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Mecklar-2.pdf"
+     },
+     {
+      "text": "Niederthalhausen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Niederthalhausen.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Niederthalhausen.pdf"
+     },
+     {
+      "text": "Reilos",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Reilos.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Reilos.pdf"
+     },
+     {
+      "text": "Rohrbach 1",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Rohrbach-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Rohrbach-1.pdf"
+     },
+     {
+      "text": "Rohrbach 2",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Rohrbach-2.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "http://fuldatal-schule.de/wp-content/uploads/2026/06/Rohrbach-2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06632012"
+ },
+ {
+  "osm": "web/grundschule-diemelaue.de",
+  "name": "Grundschule Diemelaue – Ganztägig arbeitende Grundschule im Profil 1",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-diemelaue.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Grundschule Diemelaue",
+    "links": [
+     {
+      "text": "Schulwegeleitplan von 2019",
+      "url": "https://grundschule-diemelaue.de/wp-content/uploads/2024/10/Schulwegeleitplan-von-2019.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://grundschule-diemelaue.de/wp-content/uploads/2024/10/Schulwegeleitplan-von-2019.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06633025"
+ },
+ {
+  "osm": "web/grundschule-dornheim.de",
+  "name": "Grundschule Dornheim",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan 1 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-1.pdf"
+     },
+     {
+      "text": "Schulwegplan 2 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-2.pdf"
+     },
+     {
+      "text": "Schulwegplan 3 Neues Fenster ...",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-3.pdf"
+     },
+     {
+      "text": "Schulwegplan 4 (\"Am schwarzen Berg\")",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegeplan_4.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-1.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-2.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegplan-3.pdf/details/"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dornheim.gross-gerau.schule.hessen.de/downloads/schulwegeplan_4.pdf/details/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06433006"
+ },
+ {
+  "osm": "web/grundschule-muenchhausen.de",
+  "name": "Grundschule am Christenberg - Herzlich willkommen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "http://grundschule-muenchhausen.de/media/downloads/Der_Schulwegeplan_aktuelle_Version_2025_mit_Briefe.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06534015"
+ },
+ {
+  "osm": "web/grundschule-nauheim.de",
+  "name": "Schwarzbachschule Nauheim",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schwarzbachschule-nauheim.de/schulwegplan/",
+    "titel": "Schulweg – Schwarzbachschule Nauheim",
+    "links": [
+     {
+      "text": "",
+      "url": "https://schwarzbachschule-nauheim.de/wp-content/uploads/2022/04/Schulwegeplan3329.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschule-sonnenberg.de",
+  "name": "Grundschule Sonnenberg - Grundschule des Landkreises Gießen / Schulischer Ganztag/ ZusammenSpiel Musik/ Schülerparlament",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschule-sonnenberg.de/schulwegplan/",
+    "titel": "Schulwegplan - Grundschule Sonnenberg",
+    "links": [
+     {
+      "text": "Lehnheim",
+      "url": "http://grundschule-sonnenberg.de/wp-content/uploads/2023/02/scan_20230217101128103510.pdf"
+     },
+     {
+      "text": "Lumda",
+      "url": "http://grundschule-sonnenberg.de/wp-content/uploads/2023/02/scan_20230203130938102889.pdf"
+     },
+     {
+      "text": "Reinhardshain",
+      "url": "http://grundschule-sonnenberg.de/wp-content/uploads/2023/02/scan_20230203130930102888.pdf"
+     },
+     {
+      "text": "Beltershain",
+      "url": "http://grundschule-sonnenberg.de/wp-content/uploads/2023/02/scan_20230203130959102892.pdf"
+     },
+     {
+      "text": "Stangenrod",
+      "url": "http://grundschule-sonnenberg.de/wp-content/uploads/2023/02/scan_20230203130953102891.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06531006"
+ },
+ {
+  "osm": "web/grundschuleanderlahnaue.de",
+  "name": "Grundschule an der Lahnaue",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Dorlar",
+      "url": "https://grundschuleanderlahnaue.de/wp-content/uploads/2022/07/Schulwegeplan-Dorlar.pdf"
+     },
+     {
+      "text": "Schulwegeplan Atzbach",
+      "url": "https://grundschuleanderlahnaue.de/wp-content/uploads/2022/07/Schulwegeplan-Atzbach.pdf"
+     },
+     {
+      "text": "Schulwegeplan Waldgirmes",
+      "url": "https://grundschuleanderlahnaue.de/wp-content/uploads/2022/07/Schulwegeplan-Waldgirmes.pdf"
+     },
+     {
+      "text": "Erläuterungen Schulwegeplan",
+      "url": "https://grundschuleanderlahnaue.de/wp-content/uploads/2022/07/Erlaeuterungen-Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06532015"
+ },
+ {
+  "osm": "web/grundschulebadkoenig.de",
+  "name": "Grundschule Bad König",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://grundschulebadkoenig.de/schulwegeplan/",
+    "titel": "Grundschule Bad König",
+    "links": [
+     {
+      "text": "Etzen–Gesäß",
+      "url": "https://grundschulebadkoenig.de/wp-content/uploads/2022/06/Schulweg-Etzen-Gesaess.pdf"
+     },
+     {
+      "text": "Kimbach",
+      "url": "https://grundschulebadkoenig.de/wp-content/uploads/2022/06/Schulweg-Kimbach.pdf"
+     },
+     {
+      "text": "Momart",
+      "url": "https://grundschulebadkoenig.de/wp-content/uploads/2022/06/Schulweg-Momart.pdf"
+     },
+     {
+      "text": "Nieder–Kinzig",
+      "url": "https://grundschulebadkoenig.de/wp-content/uploads/2022/06/Schulweg-Nieder-Kinzig.pdf"
+     },
+     {
+      "text": "Zell",
+      "url": "https://grundschulebadkoenig.de/wp-content/uploads/2022/06/Schulweg-Zell.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06437001"
+ },
+ {
+  "osm": "web/grundschulefauerbach.de",
+  "name": "Grundschule Fauerbach - Grundschule Fauerbach",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschulefauerbach.de/schulwegeplan-2/",
+    "titel": "Schulwegeplan - Grundschule Fauerbach",
+    "links": [
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.grundschulefauerbach.de/wp-content/uploads/Schulwegeplan-komplett-1-3.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/grundschulefronhausen.jimdofree.com",
+  "name": "Startseite - grundschulefronhausens Jimdo-Page!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Buspläne / Schulwegeplan",
+      "url": "https://grundschulefronhausen.jimdofree.com/downloads/buspläne-schulwegeplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06534020"
+ },
+ {
+  "osm": "web/grundschulekunterbunt.de",
+  "name": "Home",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Stand: 02.07.2023",
+      "url": "https://cdn.website-editor.net/s/d24ee835ed7d4034bb217c487bb6e450/files/uploaded/Schulwegplan%252C%2520alle%2520Zonen.pdf?Expires=1801088234&Signature=N6ozqxN5qhGqrnulzTNve3cKmxY6R0Jd1skIaU1c3cNtvmq0sxHlgmAXBmSZhrCcJEQ0ax-~mDe18~JX2WWxcOnrDGxyZTtE3wBps5C5LLE0sh-Tp2G0IWM827YUnSHJ~VCTScjXh4-Pd3gUVILDmm7wl8O4QFUniA6EYJmf8nLDmQ6JYgng7LJds-W5NsWRJhPQ-Kzc2pyNt1rXkn~SDiAiq-cB-SreJVY13PP3rxyU1pLnSzEpIW1SnzLbCL~zgH3ZkVuEAXJHBlzsewrqjBZOItO0TdKyOV5qFVDQag0bXfyqCWJ~oQrCbiwCALhmm03pQMKY3jcfjEGhS~f1pg__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Stand: 02.07.2023",
+      "url": "https://cdn.website-editor.net/s/d24ee835ed7d4034bb217c487bb6e450/files/uploaded/Schulwegpl%25C3%25A4ne%252C%2520Zonen%25201-6.pdf?Expires=1801088234&Signature=e9pnlRPm-uN0hVr53lEqHhZtb2OvwvcrFc0f3BvGwMyACkleLSydRnPbyZ0Zh8H227TQzj-V87yQ3o-hAjyslLVYs6zgEBlk-AtqWpsjquILJ3hqY5sHLNhw6Y9lzqKF6wl7H2yHqAqJARwzSzqfyWZa1~gIazFuDcFn3HlFJlQY6nhQjikO6LuWbaHjaOfN9lMIa5BA~EooHSZpslVA8mAiE77dqJM28hPg70nvxORvfMyzkvLtiqPkl4DlRs1arpJlZqXHPdks1etOfeaKEMTEsrihc3xNgN-z3Xs8S12PdOuy8gksLvbvFc0WQIpzRLI7P21atS4WHaUwkZJgqg__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06535013"
+ },
+ {
+  "osm": "web/gs-burgholzhausen.friedrichsdorf.schule.hessen.de",
+  "name": "Grundschule Burgholzhausen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan (pdf)",
+      "url": "https://gs-burgholzhausen.friedrichsdorf.schule.hessen.de/elterninformation/schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06434002"
+ },
+ {
+  "osm": "web/gs-dehrn.runkel.schule.hessen.de",
+  "name": "Grundschule Dehrn",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-dehrn.runkel.schule.hessen.de/schulwegeplan.html",
+    "titel": "Grundschule Dehrn",
+    "links": [
+     {
+      "text": "Formulare",
+      "url": "https://gs-dehrn.runkel.schule.hessen.de/Downloads/index.html"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dehrn.runkel.schule.hessen.de/schulwegabfrage_elternbrief.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dehrn.runkel.schule.hessen.de/auswertung.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://gs-dehrn.runkel.schule.hessen.de/vorlaeufiger-schulwegplan-rabennest.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://id.bildung.hessen.de/login/?next=https://gs-dehrn.runkel.schule.hessen.de/schulwegeplan.html&org_id=3878"
+     },
+     {
+      "text": "Schulwegeplan",
+      "url": "https://gs-dehrn.runkel.schule.hessen.de/schulwegeplan.html/show_info_for_tag/?tag=schulwegeplan&info=Schulwegeplan"
+     },
+     {
+      "text": "Einloggen",
+      "url": "https://id.bildung.hessen.de/login/?next=https://gs-dehrn.runkel.schule.hessen.de/schulwegeplan.html&org_id=3878"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06533013"
+ },
+ {
+  "osm": "web/gs-okarben.de",
+  "name": "Grundschule am Römerbad in Okarben",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://gs-okarben.de/schulwegplan/",
+    "titel": "Schulwegplan - Grundschule am Römerbad in Okarben",
+    "links": [
+     {
+      "text": "Download Schulwegplan",
+      "url": "https://gs-okarben.de/wp-content/uploads/2025/11/Schulwegplan-2022-2.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/gs-seulberg.friedrichsdorf.schule.hessen.de",
+  "name": "Hardtwaldschule Seulberg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://gs-seulberg.friedrichsdorf.schule.hessen.de/220711_schulwegplan_hardtwaldschule_farbig_mittelfalz-1.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06434002"
+ },
+ {
+  "osm": "web/keltenbergschule.de",
+  "name": "Betreuungsverein Idefix - Keltenberg-Schule Glauburg",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.keltenbergschule.de/unsere-schule/schulwegeplan/",
+    "titel": "Unser Schulwegeplan - Keltenberg-Schule Glauburg",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/9139537599/SchulwegPlan-KeltenbergschuleGlauburg-Schulwegplan-BleichenbachStand2011-DIN+A4+-+Querformat.pdf?t=1679995421"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/9139537599/SchulwegPlan-KeltenbergschuleGlauburg-Schulwegplan-BleichenbachStand2011-DIN+A4+-+Querformat.pdf?t=1679995421"
+     },
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/9139541399/SchulwegPlan-KeltenbergschuleGlauburg-Schulwegplan-EffolderbachStand2011-DIN+A4+-+Querformat.pdf?t=1679995421"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/9139541399/SchulwegPlan-KeltenbergschuleGlauburg-Schulwegplan-EffolderbachStand2011-DIN+A4+-+Querformat.pdf?t=1679995421"
+     },
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/9139541699/Schulwegeplan+Glauberg+11-2025.pdf?t=1763974883"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/9139541699/Schulwegeplan+Glauberg+11-2025.pdf?t=1763974883"
+     },
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/9139542199/Schulwegeplan+Stockheim+11-2025.pdf?t=1763974871"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/9139542199/Schulwegeplan+Stockheim+11-2025.pdf?t=1763974871"
+     },
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/13385465299/Entschuldigung.pdf?t=1739439768"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/13385465299/Entschuldigung.pdf?t=1739439768"
+     },
+     {
+      "text": "",
+      "url": "https://www.keltenbergschule.de/app/download/13385465799/Entschuldigungsinfo+Schulkonferenz.pdf?t=1739783822"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.keltenbergschule.de/app/download/13385465799/Entschuldigungsinfo+Schulkonferenz.pdf?t=1739783822"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06440010"
+ },
+ {
+  "osm": "web/laisbachschule.de",
+  "name": "START - laisbachschules Webseite!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.laisbachschule.de/start/unsere-schule/schulwegplan/",
+    "titel": "SCHULWEGPLAN - laisbachschules Webseite!",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.laisbachschule.de/app/download/14375073024/Schulwegplan+Ranstadt.pdf?t=1496691853"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.laisbachschule.de/app/download/14375073024/Schulwegplan+Ranstadt.pdf?t=1496691853"
+     },
+     {
+      "text": "",
+      "url": "https://www.laisbachschule.de/app/download/14375074024/Schulwegplan+Ober-Mockstadt.pdf?t=1496691853"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.laisbachschule.de/app/download/14375074024/Schulwegplan+Ober-Mockstadt.pdf?t=1496691853"
+     },
+     {
+      "text": "",
+      "url": "https://www.laisbachschule.de/app/download/14375085724/Schulwegplan+Bobenhausen.pdf?t=1496691863"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.laisbachschule.de/app/download/14375085724/Schulwegplan+Bobenhausen.pdf?t=1496691863"
+     },
+     {
+      "text": "",
+      "url": "https://www.laisbachschule.de/app/download/14375073324/Schulwegplan+Dauernheim.pdf?t=1496691837"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.laisbachschule.de/app/download/14375073324/Schulwegplan+Dauernheim.pdf?t=1496691837"
+     },
+     {
+      "text": "",
+      "url": "https://www.laisbachschule.de/app/download/14375074824/Schulwegplan+Bellmuth.pdf?t=1496691845"
+     },
+     {
+      "text": "Download",
+      "url": "https://www.laisbachschule.de/app/download/14375074824/Schulwegplan+Bellmuth.pdf?t=1496691845"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06440020"
+ },
+ {
+  "osm": "web/lessingschule-erzhausen.de",
+  "name": "Home - Lessingschule Erzhausen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Download",
+      "url": "https://www.lessingschule-erzhausen.de/app/download/7573162111/Schulwegplan-Lessingschule__07-2014_Plan-u-Text_farbig.pdf?t=1787742178"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06432006"
+ },
+ {
+  "osm": "web/lingg-schule.de",
+  "name": "Lingg-Schule - Grundschule mit Vorklasse",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Herunterladen",
+      "url": "https://www.lingg-schule.de/wp-content/uploads/2024/07/20230923_schulwegeplan_linggschule.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.lingg-schule.de/schulweg-parkmoeglichkeiten",
+    "titel": "Schulweg & Parkmöglichkeiten￼ - Lingg-Schule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.lingg-schule.de/wp-content/uploads/2024/07/20230923_schulwegeplan_linggschule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.lingg-schule.de/wp-content/uploads/2024/07/20230923_schulwegeplan_linggschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06632002"
+ },
+ {
+  "osm": "web/mgsfuerth.de",
+  "name": "Home - Müller Guttenbrunn Schule",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mgsfuerth.de/allgemeine-informationen/",
+    "titel": "Allgemeine Informationen - Müller Guttenbrunn Schule",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://mgsfuerth.de/wp-content/uploads/2025/11/Schulwegplan-mit-P-Moeglichkeiten.docx"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/mittelpunktschule-wilhelmsthal.de",
+  "name": "Mittelpunktschule Wilhelmsthal – Ein idealer Ort für Sport!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mittelpunktschule-wilhelmsthal.de/schulwegeplan/",
+    "titel": "Schulwegepläne – Mittelpunktschule Wilhelmsthal",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": "06633005"
+ },
+ {
+  "osm": "web/mittelstufenschule-nidda.de",
+  "name": "ALTEBURGSCHULE NIDDA",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Herunterladen",
+      "url": "https://mittelstufenschule-nidda.de/wp-content/uploads/2026/08/Schulwegsicherungsplan-Stand-2011.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06440016"
+ },
+ {
+  "osm": "web/nao-schule.de",
+  "name": "Nikolaus-August-Otto-Schule Bad Schwalbach – Kooperative Gesamtschule des Rheingau-Taunus-Kreises",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://nao-schule.de/wp-content/uploads/2026/08/Schulwegeplan-NAOS.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06439002"
+ },
+ {
+  "osm": "web/oranienschule-elz.de",
+  "name": "Oranienschule Elz | Gemeinsam leben, lernen und wachsen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan-Oranienschule",
+      "url": "https://website.oranienschule-elz.de/wp-content/uploads/2026/05/Schulwegeplan-Oranienschule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06533006"
+ },
+ {
+  "osm": "web/ous-marburg.de",
+  "name": "Start",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulbezirk",
+      "url": "https://cdn.website-editor.net/s/05864809cb144adebd1b411a07727d72/files/uploaded/Schulwegeplan.pdf?Expires=1801094715&Signature=BqayLwWSwUykU6D5sYl61QbtPqRIR~13DaTeDWATEz9VhKaqG97OVO9nocUBcTuBJlbSsrJiTFpp4lmPXztku0SO73G82yI9DE6HUUJsWsKFOKW4K-IFhp5vKxIy7SrG9T1M2bee9SXh7XbIfRaN8MN3y49DQdKcnDdM1MBeY4wqze915RWm9jKEFe32ECr3crXM3UxhGEaiviDFO1TaoIAemor9xcSGDvIm-233~AF-VpLi4913q3JM-UWbcJ2JtUldRXLbjQ5Jgf5HR9UZKuEgAp7o4aLViv0R3MHGl7UW8X-kjqWhi-672JTM6yfH6gEp5fIL4eb6i0sjqMSfKA__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/pfingstbachschule.de",
+  "name": "Pfingstbachschule - Start",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan 2023",
+      "url": "https://www.pfingstbachschule.de/media/Organisatorisches/Schulweg/20230627-Schulwegplan_2023.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.pfingstbachschule.de/pages/organisatorisches/schulweg.php",
+    "titel": "Pfingstbachschule - Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan 2023",
+      "url": "https://www.pfingstbachschule.de/media/Organisatorisches/Schulweg/20230627-Schulwegplan_2023.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06439012"
+ },
+ {
+  "osm": "web/regenbogenschule-hattersheim.de",
+  "name": "Regenbogenschule Hattersheim - Startseite",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.regenbogenschule-hattersheim.de/.cm4all/uproc.php/0/Schulweg/Schulwegeplan%20Regenbogenschule.pdf?cdp=a&_=1880f915218"
+     }
+    ]
+   },
+   {
+    "url": "https://www.regenbogenschule-hattersheim.de/Wichtiges-fuer-Eltern/Schulweg/",
+    "titel": "Regenbogenschule Hattersheim - Schulweg",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.regenbogenschule-hattersheim.de/.cm4all/uproc.php/0/Schulweg/Schulwegeplan%20Regenbogenschule.pdf?cdp=a&_=1880f915218"
+     },
+     {
+      "text": "",
+      "url": "https://www.regenbogenschule-hattersheim.de/.cm4all/uproc.php/0/Schulweg/Schulwegeplan%20Regenbogenschule.pdf?cdp=a&_=1880f915218"
+     },
+     {
+      "text": "Schulwegeplan der Regenbogenschule Schulwegeplan der Regenbogenschule",
+      "url": "https://www.regenbogenschule-hattersheim.de/.cm4all/uproc.php/0/Schulweg/.Schulwegeplan%20Regenbogenschule.jpg/picture-200?_=1880f941841"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06436005"
+ },
+ {
+  "osm": "web/ritter-von-haune-schule.de",
+  "name": "Ritter-von-Haune Grundschule Burghaun -",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ritter-von-haune-schule.de/schulwegplaene/",
+    "titel": "Schulwegpläne - Ritter-von-Haune Grundschule Burghaun",
+    "links": [
+     {
+      "text": "EB-Schulwegeplan-1",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/EB-Schulwegeplan-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/EB-Schulwegeplan-1.pdf"
+     },
+     {
+      "text": "1_Marktplatz-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/1_Marktplatz-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/1_Marktplatz-Schule.pdf"
+     },
+     {
+      "text": "2_Ostbahnhof-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/2_Ostbahnhof-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/2_Ostbahnhof-Schule.pdf"
+     },
+     {
+      "text": "3_Königsberger Str.-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/3_Koenigsberger-Str.-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/3_Koenigsberger-Str.-Schule.pdf"
+     },
+     {
+      "text": "4_Landwehrstraße-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/4_Landwehrstrasse-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/4_Landwehrstrasse-Schule.pdf"
+     },
+     {
+      "text": "5_Eckardsberg-Schule-1",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/5_Eckardsberg-Schule-1.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/5_Eckardsberg-Schule-1.pdf"
+     },
+     {
+      "text": "6_Oberste Straße-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/6_Oberste-Strasse-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/6_Oberste-Strasse-Schule.pdf"
+     },
+     {
+      "text": "7_Danziger Straße-Schule",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/7_Danziger-Strasse-Schule.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://ritter-von-haune-schule.de/wp-content/uploads/2022/10/7_Danziger-Strasse-Schule.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06631002"
+ },
+ {
+  "osm": "web/robinsonschule-hattersheim.de",
+  "name": "Robinson-Schule Hattersheim",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://robinsonschule-hattersheim.de/schulwegeplan/",
+    "titel": "Schulwegeplan – Robinson-Schule Hattersheim",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://robinsonschule-hattersheim.de/wp-content/uploads/2024/07/Schulwegeplan_Robinson-Schule.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://robinsonschule-hattersheim.de/wp-content/uploads/2024/07/Schulwegeplan2.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06436005"
+ },
+ {
+  "osm": "web/schule-im-kirchgarten.de",
+  "name": "Schule im Kirchgarten – Babenhausen",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schule-im-kirchgarten.de/fuer-eltern/",
+    "titel": "Für Eltern – Schule im Kirchgarten",
+    "links": [
+     {
+      "text": "",
+      "url": "https://schule-im-kirchgarten.de/wp-content/uploads/2026/08/Schulwegplan_Schule-im-Kirchgarten-1.pdf"
+     },
+     {
+      "text": "Als PDF zum Drucken",
+      "url": "https://schule-im-kirchgarten.de/wp-content/uploads/2026/08/Schulwegplan_Schule-im-Kirchgarten-1.pdf"
+     },
+     {
+      "text": "Sicher zur Schule",
+      "url": "https://schule-im-kirchgarten.de/wp-content/uploads/2026/08/A4_Schulwegplan-Rueckseite_Schule_im_Kirchgarten_Babenhausen-1.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://schule-im-kirchgarten.de/wp-content/uploads/2026/08/Schulwegplan_Schule-im-Kirchgarten-1024x724.jpg"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06432002"
+ },
+ {
+  "osm": "web/selzerbachschule.net",
+  "name": "Selzerbachschule - Start",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "http://www.selzerbachschule.net/.cm4all/uproc.php/0/2026%20Schulwegplan.pdf?cdp=a&_=19d1aea25bd"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06440012"
+ },
+ {
+  "osm": "web/senckenberg-schule.de",
+  "name": "Home",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.senckenberg-schule.de/schulwegplan",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan Johann-Christian-Senckenberg Schule",
+      "url": "https://cdn.website-editor.net/s/45ba722708834475b6ba8681e288e459/files/uploaded/Schulwegplan_Johann-Christian-Senckenberg-Schule.pdf?Expires=1800658580&Signature=sMN7xBZDoUB0MgHYqDvlNlURdqzxlPK3WBoPqQGjpbDDjIvjIi7t6R56Cb0TBLJcZKJlmCXrgzTo716P5~TuD1PqDuW7m7r0aREBnKsaFsgOqf5~51hVbTBqnsnoWWrfjqAA7tv6bsDRJBWUN1fuRSySLM2Jikrzq6ZNwZWfFaXFdGhNTSdUHET0ZTwuep5si87DyylFljZR358JOnERRSpiksbYNmW7ud1MKvFVendT2hr1SzBlPaY-PmQAwNTFdZax~gnAyyNag69XYWXrv44fCI1gl~OU0-uJwVTDoO~mDvdXWDd3a9QnLA2JEqxLkLHQIz-NJNLxueRcKebT6g__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06533013"
+ },
+ {
+  "osm": "web/sieburgschule.de",
+  "name": "Willkommen - sieburgschules Webseite!",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.sieburgschule.de/elterninfos/schulwegplan/",
+    "titel": "Schulwegplan - sieburgschules Webseite!",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": "06633002"
+ },
+ {
+  "osm": "web/suedringgauschule.de",
+  "name": "Startseite",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.suedringgauschule.de/schulwegeplan",
+    "titel": "Schulwegeplan",
+    "links": [
+     {
+      "text": "Herleshausen",
+      "url": "https://cdn.website-editor.net/s/4995144aab344230b825c4028e52dc8a/files/uploaded/Herleshausen.pdf?Expires=1800549469&Signature=lorlmM7MJlvr~6qvmJ2BX6WbRrxur5nxDDuCVld~~BcShorz6QYQ2U16TsuMg8GE8EyN-9~DfK5AaHVfscTVhU1wnmuykjOxYMljwKfTi3YCsdHSyHiiSSLJukC8LAx3tRB~jvLbxnOMsM0Qs8opP2aEXEOwwGezHpmDzf1FlR0qRbovJn4XvD4XBbpwRJ6YLwfoqgaXbiknS56kq3vmbaQbYqJO1U2opgG2e3xeKOJ12gqi76Amrx44nXego5xCjW1BTGmksn1C6W8m9rkc0A0Go3XsyUAUszgD0rh5MHH2ANouHwKBZzdvKI~KqQSAFgWe~bAYWOJ9qU3vV~5Dqg__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Nesselröden",
+      "url": "https://cdn.website-editor.net/s/4995144aab344230b825c4028e52dc8a/files/uploaded/Nesselro-den-22a95da6.pdf?Expires=1800549469&Signature=P-OsveLo4OxAz60M30~UKJHkoavMLo3dzJte9Bf552L9UxCCMLnx~nx7WYfxXJ4hG0Gca6mOpcxAUuBoXKJLfjugwmr4q26CQRCpX9ERnNZ2HoULfY6j8g~KckqBQeGpjrmGwz~mhWyAUk66aMGFnICPhOEbWh2uY5yJKC3nvKAXJeZf5ZmRfZt30nOjJYnQGw6IBRQ7HxhtIcdqmV476NOYvovS0jRBzSxeqf3QUGfY-5-hy8WnVbz87aAkhLBuzjKoLAEgMcORcJ~ioX72E59Dn96Z97eyC~nI7JT~~3eGG-9Oy48Cvi-798vKifcsc9VOj838Zh3euimO0-nYuQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     },
+     {
+      "text": "Wommen",
+      "url": "https://cdn.website-editor.net/s/4995144aab344230b825c4028e52dc8a/files/uploaded/Wommen.pdf?Expires=1800549469&Signature=oXgLWMGkYHgktXkmj-n58cTxP1n2vU48VXwxMb~hsCZiADfOqh-EXPbCqno9YApi1YpX7HL-gg4T0C-kSYZ2hXoST~ULvbH1LiE1F1qlNTQ-c3nfCuP-xVkGaMDhu-3mt1fPCjF21HOEvsBoZdsRk8yiya9kv7fJskNXmYGut~9ZvCHUdMligNKWvgl6uxPIH30dh-OWDhS3h9ELOfZG9ed4l3--gVIyBNZYnfPPP7l8-mFv~ZFYfqEuYkwh2nLF2uT~J0qGREvp-Dn~kMmd83i2Wdxwi-4pfqwdl9SjEBLPjhabtJDX58BAX3L6QYL41VrT6P6bSEefdtFkxHyZmQ__&Key-Pair-Id=K2NXBXLF010TJW"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06636005"
+ },
+ {
+  "osm": "web/waldbachschule-zell.de",
+  "name": "Waldbachschule",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.waldbachschule-zell.de/schulwegeplan",
+    "titel": "Waldbachschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": "06437001"
+ },
+ {
+  "osm": "web/westwallschule.de",
+  "name": "Westwallschule Korbach – Die Grundschule im Herzen Korbachs stellt sich vor: Pädagogische Konzepte, Betreuungsangebote, ",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.westwallschule.de/eltern-info/schulwegeplan/",
+    "titel": "Schulweg – Westwallschule Korbach",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/winfriedschule-fulda.de",
+  "name": "Winfriedschule Fulda – Gymnasium des Landkreises",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan Winfriedschule (2024)",
+      "url": "https://winfriedschule-fulda.de/wp-content/uploads/2024/03/Schulwegeplan-Winfriedschule-2024.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06631008"
+ },
+ {
+  "osm": "web/wolfgang-ernst-schule.de",
+  "name": "",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan 📎",
+      "url": "http://wolfgang-ernst-gymnasium.de/wp-content/uploads/2018/10/WEGschulwegeplanC.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06440011"
+ },
+ {
+  "osm": "web/xn--schule-an-der-mmling-3ec.de",
+  "name": "Startseite",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "HE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.xn--schule-an-der-mmling-3ec.de/index.php/de/schulleben/1-schulwegplan.html",
+    "titel": "Schulwegplan",
+    "links": [
+     {
+      "text": "Downloads",
+      "url": "https://www.xn--schule-an-der-mmling-3ec.de/index.php/de/downloads.html"
+     },
+     {
+      "text": "Infobrief im Downloadbereich",
+      "url": "http://www.schule-an-der-mümling.de/dokumente/Brief_Schulwegplan.pdf"
+     },
+     {
+      "text": "",
+      "url": "http://www.schule-an-der-mümling.de/dokumente/Schulwegplan.pdf"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://www.xn--schule-an-der-mmling-3ec.de/images/mix/schulwegplan.jpg"
+     }
+    ]
+   },
+   {
+    "url": "https://www.xn--schule-an-der-mmling-3ec.de/index.php/de/schulleben/63-neuigkeiten-zum-schulweg.html",
+    "titel": "Neuigkeiten zum Schulweg",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "http://www.schule-an-der-mümling.de/dokumente/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": "06437009"
+ }
+]

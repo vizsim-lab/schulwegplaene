@@ -1,0 +1,29 @@
+[
+ {
+  "osm": "way/514149227",
+  "name": "Sankt-Barbara-Grundschule",
+  "lon": 6.914,
+  "lat": 49.2607,
+  "land": "SL",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://typo3.lpm-saarland.de/grundschule_altenkessel/fileadmin/user_upload/Schulwegeplan_GS_Altenkessel__%C3%9Cbersicht.pdf"
+     },
+     {
+      "text": "",
+      "url": "https://typo3.lpm-saarland.de/grundschule_altenkessel/fileadmin/user_upload/Schulwegeplan_GS_Altenkessel__Detailpl%C3%A4ne_1-4.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

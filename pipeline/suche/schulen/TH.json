@@ -1,0 +1,43 @@
+[
+ {
+  "osm": "way/136202781",
+  "name": "Ringbergschule",
+  "lon": 10.7074,
+  "lat": 50.6292,
+  "land": "TH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.ringbergschule.de/unsere-schule.php",
+    "titel": "Unsere Schule",
+    "links": [
+     {
+      "text": "Schulwegeplan herunterladen",
+      "url": "https://www.ringbergschule.de/Formulare/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/136449398",
+  "name": "Erste Staatliche Regelschule Bad Salzungen",
+  "lon": 10.2322,
+  "lat": 50.8131,
+  "land": "TH",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]

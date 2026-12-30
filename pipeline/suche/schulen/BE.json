@@ -1,0 +1,933 @@
+[
+ {
+  "osm": "node/5477749794",
+  "name": "Samuel-Hahnemann-Schule",
+  "lon": 13.3946,
+  "lat": 52.4544,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Datenschutz",
+      "url": "https://kenntnisreich-kindertagesstaetten.de/wp-content/uploads/2024/02/Kenntnisreich_Datenschutz.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "node/9215908289",
+  "name": "Grundschule am Berg",
+  "lon": 13.53786,
+  "lat": 52.418628,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://schuleamberg.de/schulwegplaene-fuer-die-schule-am-berg/",
+    "titel": "Schulwegpläne für die Schule am Berg - Schule am Berg Bildungslandschaft Berlin",
+    "links": [
+     {
+      "text": "… Beiträge von …",
+      "url": "https://schuleamberg.de/schulwegplaene-fuer-die-schule-am-berg/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/1075962279",
+  "name": "Schule an der Wuhlheide",
+  "lon": 13.5239,
+  "lat": 52.4623,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://sadw.berlin/wp-content/uploads/2023/10/Schulwegeplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/113373757",
+  "name": "Gustav-Dreyer-Schule",
+  "lon": 13.3042,
+  "lat": 52.6131,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gustav-dreyer-schule.com/elterninfos/schulweg/",
+    "titel": "schulweg - Gustav-Dreyer-Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/121105167",
+  "name": "Katholische Herz-Jesu Schule",
+  "lon": 13.2529,
+  "lat": 52.511,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://herz-jesu-schule.de/service/schulweg",
+    "titel": "Katholische Schule Herz Jesu - Berlin – Schulweg",
+    "links": []
+   },
+   {
+    "url": "https://herz-jesu-schule.de/unsere-schule/schulweg",
+    "titel": "Katholische Schule Herz Jesu - Berlin – Schulweg",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/124292576",
+  "name": "Lindenhof-Grundschule",
+  "lon": 13.3633,
+  "lat": 52.4583,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan>>",
+      "url": "https://www.lindenhof-grundschule.de/wp-content/uploads/TS-07G07-lindehof-Grundschule_2020.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.lindenhof-grundschule.de/infos/mein-schulweg/",
+    "titel": "Mein Schulweg | Lindenhof Grundschule",
+    "links": [
+     {
+      "text": "Schulwegplan>>",
+      "url": "https://www.lindenhof-grundschule.de/wp-content/uploads/TS-07G07-lindehof-Grundschule_2020.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/124680553",
+  "name": "Schliemann Grundschule",
+  "lon": 13.4852,
+  "lat": 52.4111,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schliemann-grundschule.de/infos/mein-schulweg/",
+    "titel": "Mein Schulweg | Schliemann Grundschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/129030668",
+  "name": "Grundschule am Traveplatz",
+  "lon": 13.4715,
+  "lat": 52.5116,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.grundschule-am-traveplatz.de/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule am Traveplatz",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/129119647",
+  "name": "Friedrich-Schiller-Grundschule",
+  "lon": 13.6153,
+  "lat": 52.5113,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://friedrich-schiller-grundschule.de/schulwegportal/",
+    "titel": "Schulwegportal – Friedrich-Schiller-Grundschule Berlin Mahlsdorf",
+    "links": [
+     {
+      "text": "Digitaler Schulwegplaner MH_Info_2026(1)",
+      "url": "https://friedrich-schiller-grundschule.de/wp-content/uploads/2026/08/Digitaler-Schulwegplaner-MH_Info_20261.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/129119650",
+  "name": "Ulmen-Grundschule",
+  "lon": 13.5809,
+  "lat": 52.4859,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://ulmen-grundschule.de/digitaler-schulwegplaner-mh/",
+    "titel": "Digitaler Schulwegplaner MH - Ulmen-Grundschule",
+    "links": [
+     {
+      "text": "Digitaler Schulwegplaner MH_Info_2026",
+      "url": "https://ulmen-grundschule.de/wp-content/uploads/2026/08/Digitaler-Schulwegplaner-MH_Info_2026.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/129119654",
+  "name": "Kiekemal Grundschule",
+  "lon": 13.6082,
+  "lat": 52.494,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-29",
+  "seiten": [
+   {
+    "url": "https://kiekemal-grundschule.de/schulwegportal/",
+    "titel": "Sicherer Schulweg für Schulanfänger – Kiekemal",
+    "links": [
+     {
+      "text": "Bild des Briefs zum Digitalen Schulwegplaner",
+      "url": "https://kiekemal-grundschule.de/wp-content/uploads/2026/08/Digitaler-Schulwegplaner-MH_Info_2026-728x1024.png"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "osm": "way/1425958852",
+  "name": "Franz-Marc-Grundschule",
+  "lon": 13.2828,
+  "lat": 52.5886,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.fmg-tegel.de/sites/default/files/downloads/fmg_schulwegplan.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.fmg-tegel.de/schulweg/",
+    "titel": "Schulweg | Franz-Marc-Grundschule",
+    "links": [
+     {
+      "text": "",
+      "url": "https://www.fmg-tegel.de/sites/default/files/downloads/fmg_schulwegplan.pdf"
+     },
+     {
+      "text": "Schulwegplan für die FMG (Grafik © CÖGA) Schulwegplan für die FMG (Grafik © CÖGA)",
+      "url": "https://www.fmg-tegel.de/sites/default/files/styles/large/public/field/image/fmg_schulwegplan.jpg?itok=_93MOm4t"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/210109717",
+  "name": "Grundschule im Hofgarten",
+  "lon": 13.4193,
+  "lat": 52.5391,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "",
+      "url": "https://grundschuleimhofgarten.de/wp-content/uploads/2019/02/03g45_schulwegplan-2014.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://grundschuleimhofgarten.de/schulweg/",
+    "titel": "Schulweg – Grundschule im Hofgarten",
+    "links": [
+     {
+      "text": "⇒ Schulwegpläne des Landes Berlin",
+      "url": "http://www.schulwegplaene-berlin.de/index.html"
+     },
+     {
+      "text": "hier (PDF)",
+      "url": "https://grundschuleimhofgarten.de/wp-content/uploads/2019/02/03g45_schulwegplan-2014.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/24608193",
+  "name": "Borsigwalder Grundschule",
+  "lon": 13.3057,
+  "lat": 52.5881,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.borsigwalder-grundschule.de/category/elterninfos/",
+    "titel": "Elterninfos Archive - Borsigwalder Grundschule",
+    "links": []
+   },
+   {
+    "url": "https://www.borsigwalder-grundschule.de/2026/07/09/schulweg/",
+    "titel": "Schulweg - Borsigwalder Grundschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/304841288",
+  "name": "Schule auf dem lichten Berg",
+  "lon": 13.4954,
+  "lat": 52.5167,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gs-lichtenberg-berlin.de/schulwegplan/",
+    "titel": "Schulwegplan – Schule auf dem lichten Berg (11G05)",
+    "links": [
+     {
+      "text": "11g05_schule_auf_dem_lichten_berg_text_2024-kl",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2024/09/11g05_schule_auf_dem_lichten_berg_text_2024-kl.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2024/09/11g05_schule_auf_dem_lichten_berg_text_2024-kl.pdf"
+     },
+     {
+      "text": "11g05-schule-auf-dem-lichten-berg-_stand-2026_-web",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2026/11/11g05-schule-auf-dem-lichten-berg-_stand-2026_-web.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2026/11/11g05-schule-auf-dem-lichten-berg-_stand-2026_-web.pdf"
+     },
+     {
+      "text": "https://www.schulwegplan-berlin.de/",
+      "url": "https://www.schulwegplan-berlin.de/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/334117806",
+  "name": "Hermann-Sander-Grundschule",
+  "lon": 13.43,
+  "lat": 52.4641,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.hermann-sander-schule.de/familien",
+    "titel": "Familien | Hermann Sander Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/35574500",
+  "name": "Phönix-Grundschule",
+  "lon": 13.5296,
+  "lat": 52.5691,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.phoenix-grundschule.de/zugang-zu-unserer-schule/",
+    "titel": "Zugang zu unserer Schule – Phönix-Grundschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/39529597",
+  "name": "Grundschule am Roederplatz",
+  "lon": 13.4822,
+  "lat": 52.5293,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan",
+      "url": "https://schule-am-roederplatz.de/files/school/Uploads_by_11G02/Dokumente/11g02-schule-am-roederplatz-_stand-2026_-web.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/416461637",
+  "name": "Karl-Friedrich-Friesen-Grundschule",
+  "lon": 13.5633,
+  "lat": 52.5533,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://kff.schule/schulwegplan/",
+    "titel": "Schulwegplan – Karl-Friedrich-Friesen-Grundschule",
+    "links": [
+     {
+      "text": "CÖGA GmbH",
+      "url": "http://www.schulwegplaene-berlin.de"
+     },
+     {
+      "text": "",
+      "url": "http://kff.schule/wp-content/uploads/Marzahn-10G07-Karl-Friedrich-Friesen-GS.pdf"
+     },
+     {
+      "text": "Schulwegplan der Karl-Friedrich-Friesen-Grundschule (Stand Juli 2008)",
+      "url": "http://kff.schule/wp-content/uploads/schulwegplan-kff-gs-Juli-2008-1024x703.png"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/44205020",
+  "name": "Brodowin-Grundschule",
+  "lon": 13.5011,
+  "lat": 52.5371,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://brodowinschule.de/kontakt/schulwegplan/",
+    "titel": "Schulwegplan - Brodowin-Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/451785323",
+  "name": "Schule am Hamburger Platz",
+  "lon": 13.4369,
+  "lat": 52.5539,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan (PDF, 9 MB)",
+      "url": "https://www.schule-am-hamburger-platz.de/wp-content/uploads/go-x/u/d3cdcbe6-b533-41ba-b2bf-93b166c22fcd/Schulwegplan.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/457462502",
+  "name": "Grundschule am Planetarium",
+  "lon": 13.4304,
+  "lat": 52.5418,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gsap.de/schulwegplan/",
+    "titel": "Schulwegplan – Grundschule am Planetarium",
+    "links": [
+     {
+      "text": "Download Schulwegplan (PDF 6,7MB)",
+      "url": "https://www.gsap.de/wp-content/uploads/2025/04/schulwegplan_GSaP.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/47149217",
+  "name": "Löwenzahn-Schule",
+  "lon": 13.4489,
+  "lat": 52.4723,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.loewenzahn-schule.de/attachment-schulwegplan_08g36_2013/",
+    "titel": "",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/47441917",
+  "name": "Obersee-Schule",
+  "lon": 13.4873,
+  "lat": 52.5438,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.obersee-schule.de/schulwegplan/",
+    "titel": "Schulwegplan – Obersee Schule",
+    "links": []
+   },
+   {
+    "url": "https://www.obersee-schule.de/unsere-schule/schulwegplan/",
+    "titel": "Schulwegplan – Obersee Schule",
+    "links": [
+     {
+      "text": "11g19_obersee-schule_2018",
+      "url": "https://www.obersee-schule.de/wp-content/uploads/2023/06/11g19_obersee-schule_2018.pdf"
+     },
+     {
+      "text": "Schulwegplan",
+      "url": "https://www.obersee-schule.de/schulwegplan/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/50286997",
+  "name": "Campus Hannah-Höch - Gemeinschaftsschule Reinickendorf",
+  "lon": 13.3429,
+  "lat": 52.6003,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://testinstanz3730.live-website.com/wp-content/uploads/2012/01/20151021142903165.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/513007663",
+  "name": "Astrid-Lindgren-Grundschule",
+  "lon": 13.1571,
+  "lat": 52.5309,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://lindgrenschule.de/wegeplan/",
+    "titel": "Wegeplan - Astrid-Lindgren-Grundschule",
+    "links": []
+   },
+   {
+    "url": "https://lindgrenschule.de/schulweg/",
+    "titel": "Schulweg - Astrid-Lindgren-Grundschule",
+    "links": [
+     {
+      "text": "Schulwegplan für die Astrid-Lindgren-Grundschule",
+      "url": "http://www.schulwegplaene-berlin.de/download/swp/berlin/spandau/Sp_05G17_2015.pdf"
+     },
+     {
+      "text": "PDF-Datei",
+      "url": "http://www.schulwegplaene-berlin.de/download/swp/berlin/spandau/Sp_05G17_2015.pdf"
+     },
+     {
+      "text": "http://www.schulwegplaene-berlin.de/",
+      "url": "http://www.schulwegplaene-berlin.de/sites/swp_start.html"
+     }
+    ]
+   },
+   {
+    "url": "https://lindgrenschule.de/Kategorie/infos/schulweg/",
+    "titel": "Schulweg Archive - Astrid-Lindgren-Grundschule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/515634908",
+  "name": "Grundschule am Berg",
+  "lon": 13.538911,
+  "lat": 52.418603,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://schuleamberg.de/schulwegplaene-fuer-die-schule-am-berg/",
+    "titel": "Schulwegpläne für die Schule am Berg - Schule am Berg Bildungslandschaft Berlin",
+    "links": [
+     {
+      "text": "… Beiträge von …",
+      "url": "https://schuleamberg.de/schulwegplaene-fuer-die-schule-am-berg/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/53261956",
+  "name": "Karlshorster Schule",
+  "lon": 13.5201,
+  "lat": 52.4895,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegkarte",
+      "url": "https://www.karlshorster-schule.de/modules/download_gallery/dlc.php?file=81&id=1714368712"
+     },
+     {
+      "text": "Erklärungen Schulwegkarte",
+      "url": "https://www.karlshorster-schule.de/modules/download_gallery/dlc.php?file=82&id=1714368912"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/583306357",
+  "name": "Grundschule Neues Tor",
+  "lon": 13.3808,
+  "lat": 52.5273,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.neues-tor.de/news/1/1164727",
+    "titel": "Grundschule Neues Tor - Sicher zur Schule: Schulwegplan",
+    "links": [
+     {
+      "text": "Schulwegplan Grundschule Neues Tor Herunterladen von: Schulwegplan Grundschule Neues Tor",
+      "url": "https://daten.verwaltungsportal.de/dateien/news/1/1/6/4/7/2/7/esb13-mi-01g05-grundschule-neues-tor_hw_ms_2022.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.neues-tor.de/news/1/1164727/nachrichten/sicher-zur-schule-schulwegplan.html",
+    "titel": "Grundschule Neues Tor - Sicher zur Schule: Schulwegplan",
+    "links": [
+     {
+      "text": "Sicher zur Schule: Schulwegplan Link zu: Sicher zur Schule: Schulwegplan",
+      "url": "https://www.neues-tor.de/news/1/1164727"
+     },
+     {
+      "text": "Schulwegplan Grundschule Neues Tor Herunterladen von: Schulwegplan Grundschule Neues Tor",
+      "url": "https://daten.verwaltungsportal.de/dateien/news/1/1/6/4/7/2/7/esb13-mi-01g05-grundschule-neues-tor_hw_ms_2022.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/657017263",
+  "name": "Schule an der Victoriastadt",
+  "lon": 13.4802,
+  "lat": 52.5013,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegplan öffnen (PDF, Stand September 2026)",
+      "url": "https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/beauftragte/klimaschutz/mobilitaetsprojekte/11g16-schule-an-der-victoriastadt-_stand-2026_web.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.gs-victoriastadt.de/schulweg/",
+    "titel": "Schulweg – Schule an der Victoriastadt",
+    "links": [
+     {
+      "text": "Schulwegplan öffnen (PDF, Stand September 2026)",
+      "url": "https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/beauftragte/klimaschutz/mobilitaetsprojekte/11g16-schule-an-der-victoriastadt-_stand-2026_web.pdf"
+     }
+    ]
+   },
+   {
+    "url": "https://www.gs-victoriastadt.de/schulweg/",
+    "titel": "Schulweg – Schule an der Victoriastadt",
+    "links": [
+     {
+      "text": "Schulwegplan öffnen (PDF, Stand September 2026)",
+      "url": "https://www.berlin.de/ba-lichtenberg/politik-und-verwaltung/beauftragte/klimaschutz/mobilitaetsprojekte/11g16-schule-an-der-victoriastadt-_stand-2026_web.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/676850070",
+  "name": "Schule auf dem lichten Berg (Filiale)",
+  "lon": 13.4975,
+  "lat": 52.5133,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gs-lichtenberg-berlin.de/schulwegplan/",
+    "titel": "Schulwegplan – Schule auf dem lichten Berg (11G05)",
+    "links": [
+     {
+      "text": "11g05_schule_auf_dem_lichten_berg_text_2024-kl",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2024/09/11g05_schule_auf_dem_lichten_berg_text_2024-kl.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2024/09/11g05_schule_auf_dem_lichten_berg_text_2024-kl.pdf"
+     },
+     {
+      "text": "11g05-schule-auf-dem-lichten-berg-_stand-2026_-web",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2026/11/11g05-schule-auf-dem-lichten-berg-_stand-2026_-web.pdf"
+     },
+     {
+      "text": "Herunterladen",
+      "url": "https://www.gs-lichtenberg-berlin.de/wp-content/uploads/2026/11/11g05-schule-auf-dem-lichten-berg-_stand-2026_-web.pdf"
+     },
+     {
+      "text": "https://www.schulwegplan-berlin.de/",
+      "url": "https://www.schulwegplan-berlin.de/"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/80279966",
+  "name": "Renée-Sintenis-Grundschule",
+  "lon": 13.2724,
+  "lat": 52.6372,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.renee-sintenis-grundschule.de/seite/863461/schulweg.html",
+    "titel": "Schulweg - Renée-Sintenis-Grundschule Frohnau (12G24)",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/877477265",
+  "name": "Bildungscampus Schöneberger Linse",
+  "lon": 13.3574,
+  "lat": 52.4788,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "http://www.07g40.de/SCHULWEGEPLAN/",
+    "titel": "- SCHULWEGEPLAN",
+    "links": [
+     {
+      "text": "",
+      "url": "http://www.07g40.de/.cm4all/uproc.php/0/Flyer_Schulwegplan_Ansicht.pdf?cdp=a&_=1a21bb5980a"
+     },
+     {
+      "text": "",
+      "url": "http://www.07g40.de/.cm4all/uproc.php/0/Flyer_Schulwegplan_Ansicht.pdf?cdp=a&_=1a21bb5980a"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "http://www.07g40.de/.cm4all/uproc.php/0/.Schulwegplan_website.jpg/picture-200?_=1a21bb42c96"
+     },
+     {
+      "text": "(eingebettet)",
+      "url": "https://strato-editor.com/.cm4all/_pixel.img?site=2057083-4t5xn4bp&page=pid_8931871&path=%2FSCHULWEGEPLAN%2Findex.php%2F&nt=SCHULWEGEPLAN"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "way/947435733",
+  "name": "36. Grundschule Hellersdorf",
+  "lon": 13.6135,
+  "lat": 52.5398,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://mh.schulwegportal.de/",
+    "titel": "Schulwegportal - Berlin Marzahn-Hellersdorf",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/campus-hannah-hoech.de",
+  "name": "Gemeinschaftsschule Campus Hannah Höch",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "",
+    "titel": "(Dateien)",
+    "links": [
+     {
+      "text": "Schulwegeplan",
+      "url": "https://testinstanz3730.live-website.com/wp-content/uploads/2012/01/20151021142903165.pdf"
+     }
+    ]
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ },
+ {
+  "osm": "web/gustav-dreyer-schule.com",
+  "name": "Gustav-Dreyer-Grundschule - Gustav-Dreyer-Schule",
+  "lon": 0.0,
+  "lat": 0.0,
+  "land": "BE",
+  "ergebnis": "treffer",
+  "gesucht": "2026-12-30",
+  "seiten": [
+   {
+    "url": "https://www.gustav-dreyer-schule.com/elterninfos/schulweg/",
+    "titel": "schulweg - Gustav-Dreyer-Schule",
+    "links": []
+   }
+  ],
+  "grund": "",
+  "ags": ""
+ }
+]
