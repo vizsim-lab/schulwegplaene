@@ -9,8 +9,8 @@
 # Ländern, dann stehen die Pläne für das neue Schuljahr im Netz, und von Hand.
 #
 # Im öffentlichen Repo kosten Läufe keine Minuten, darum geht es von Hand auch dort. Was gefunden
-# wurde, hat aber noch niemand auf Namen durchgesehen: Statt auf einen Branch kommt es verschlüsselt
-# in ein Artefakt (Zertifikat werkzeuge/funde.pem). Wie es weitergeht, steht in docs/ENTWICKLUNG.md.
+# wurde, hat aber noch niemand auf Namen durchgesehen: Statt auf daten/schulen kommt es verschlüsselt
+# auf daten/verschluesselt (Zertifikat werkzeuge/funde.pem). Weiter geht es laut docs/ENTWICKLUNG.md.
 name: Schulseiten durchsuchen
 
 on:
@@ -78,7 +78,7 @@ jobs:
             && git archive FETCH_HEAD pipeline/suche/schulwebseiten.csv | tar x || echo "Keine Links."
           git fetch -q origin daten/spuren \
             && git archive FETCH_HEAD pipeline/suche/spuren | tar x || echo "Keine Spuren."
-          # Ins Artefakt gehört nur, was dieser Lauf findet; das Protokoll bleibt, es wird gebraucht
+          # Auf den Branch gehört nur, was dieser Lauf findet; das Protokoll bleibt, es wird gebraucht
           if [ "$INTERN" != "true" ]; then rm -f pipeline/suche/schulen/*.json pipeline/suche/schulen/.json; fi
       - name: Durchsuchen
         working-directory: pipeline
@@ -106,18 +106,17 @@ jobs:
       - name: Gemeinden zuordnen
         working-directory: pipeline
         run: uv run schulwegplaene gemeinden || echo "::warning::Nicht alle Schulen zugeordnet"
-      - name: Verschlüsseln
+      - name: Verschlüsselt auf einen Branch legen
         if: ${{ env.INTERN != 'true' }}
         run: |
           tar cz pipeline/suche/schulen | openssl cms -encrypt -stream -binary -aes-256-cbc \
-            -outform DER -out "$RUNNER_TEMP/funde.cms" -recip werkzeuge/funde.pem
-      - uses: actions/upload-artifact@v7
-        if: ${{ env.INTERN != 'true' }}
-        with:
-          name: funde
-          path: ${{ runner.temp }}/funde.cms
-          retention-days: 14
-          if-no-files-found: error
+            -outform DER -out funde.cms -recip werkzeuge/funde.pem
+          git checkout -q --orphan ergebnis && git reset -q
+          git add -f funde.cms
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Funde, verschlüsselt ($(date -u +%F))"
+          git push --force origin HEAD:refs/heads/daten/verschluesselt
       - name: Auf den Branch legen
         if: ${{ env.INTERN == 'true' }}
         env:

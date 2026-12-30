@@ -160,7 +160,7 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
 
 @app.command()
 def schulen_ergaenzen(lauf: Annotated[Path, typer.Argument(
-        help="Ordner `schulen` aus dem Artefakt")]) -> None:
+        help="Ordner `schulen` aus dem Lauf")]) -> None:
     """Was ein Lauf im öffentlichen Repo gefunden hat, zu pipeline/suche/schulen/ dazunehmen."""
     from schulwegplaene import schulseiten
 

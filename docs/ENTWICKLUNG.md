@@ -78,15 +78,16 @@ Repos schaltet GitHub Zeitpläne ab, wenn sich dort 60 Tage nichts tut.
 
 **Ohne Minuten zu verbrauchen:** „Schulseiten durchsuchen“ lässt sich von Hand auch im öffentlichen Repo
 starten, dort sind Läufe kostenlos. Die Funde hat dann noch niemand auf Namen durchgesehen, darum landen sie
-nicht auf einem Branch, sondern verschlüsselt im Artefakt `funde` des Laufs. Lesen kann sie nur, wer den
+nicht auf `daten/schulen`, sondern verschlüsselt auf `daten/verschluesselt`. Lesen kann sie nur, wer den
 Schlüssel zu `werkzeuge/funde.pem` hat. Wer ihn nicht hat, macht ein neues Paar und veröffentlicht das neue
 Zertifikat vor dem Lauf:
 
 ```bash
 openssl req -x509 -newkey rsa:3072 -nodes -days 3650 -subj "/CN=schulwegplaene Funde" \
   -keyout ~/funde.key -out werkzeuge/funde.pem      # der Schlüssel gehört nicht ins Repo
-gh run download <Lauf> -R vizsim-lab/schulwegplaene -n funde -D /tmp/lauf
-openssl cms -decrypt -inform DER -in /tmp/lauf/funde.cms -inkey ~/funde.key | tar xz -C /tmp/lauf
+git fetch https://github.com/vizsim-lab/schulwegplaene daten/verschluesselt
+mkdir /tmp/lauf
+git show FETCH_HEAD:funde.cms | openssl cms -decrypt -inform DER -inkey ~/funde.key | tar xz -C /tmp/lauf
 uv run schulwegplaene schulen-ergaenzen /tmp/lauf/pipeline/suche/schulen    # aus pipeline/
 ```
 
