@@ -1,3 +1,5 @@
 schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Grundschule Maisach;;11.256788;48.216869;name;1.00;way/77182676;Grundschule Maisach
 Grundschule Gernlinden;;11.294589;48.210375;name;1.00;way/419868465;Grundschule Gernlinden
+Grundschule Gernlinden;Nord;11.294589;48.210375;name;1.00;way/419868465;Grundschule Gernlinden
+Grundschule Gernlinden;Süd;11.294589;48.210375;name;1.00;way/419868465;Grundschule Gernlinden

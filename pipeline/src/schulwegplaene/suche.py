@@ -62,14 +62,18 @@ HOECHSTDAUER = 240.0  # Sekunden je Kommune, sonst halten langsame Webseiten den
 BILD = re.compile(r"\.(?:jpe?g|png|gif|webp|svg)(?:$|[?#&])", re.I)
 MAX_BYTES = 25_000_000
 
+# „Schulradweg“, „Schul- und Radwegeplan“: So heißt er oft in Baden-Württemberg
+_UND = r"[-_ /]*(?:(?:und|u\.?|&|\+)[-_ ]*)?"
 # nicht: Schulwegweiser (Verzeichnis der Schulen), Schulwegkosten (Fahrkarte), Baumschulweg (Straße)
-SCHULWEG = re.compile(r"(?<!baum)schul-?_?weg(?!weis|-?kost)|(?:zu-?fu(?:ss|ß)|weg)-zur-schule",
+SCHULWEG = re.compile(rf"(?<!baum)schul-?_?weg(?!weis|-?kost)|(?:zu-?fu(?:ss|ß)|weg)-zur-schule|"
+                      rf"schul{_UND}rad[-_ ]?weg|(?:geh|fu(?:ss|ß))[-_]?wegepl(?:a|ä|ae)n(?!ung)",
                       re.I)
 # „Schulweg 4“ ist eine Adresse, „Schulweg 1.pdf“ nicht
 HAUSNUMMER = re.compile(r"schulweg,?\s+(?:nr\.?\s*)?\d{1,3}(?!\d|\S*\.(?:pdf|jpe?g|png))", re.I)
 # Schulweg(e)plan, je nach Kommune auch Schulwegsicherungsplan (Limburg), Schulwegempfehlung
 # (Waldshut-Tiengen), Schulwegflyer (Germering) oder Schulwegbeschreibung (Freital)
-PLAN = re.compile(r"schul-?_?wege?-?_?(?:sicherungs-?_?)?pl(?:[aäe]|%C3%A4)|"
+PLAN = re.compile(rf"schul(?:-?_?|{_UND}(?:rad|fu(?:ss|ß))[-_ ]?)wege?-?_?(?:sicherungs-?_?)?"
+                  r"pl(?:[aäe]|%C3%A4)|(?:geh|fu(?:ss|ß))[-_]?wegepl(?:a|ä|ae)n(?!ung)|"
                   r"schul-?_?weg-?_?(?:karte|empfehlung|flyer|beschreibung)", re.I)
 DATEI = re.compile(r"\.(?:pdf|jpe?g|png)(?:$|[?#])|/download|download=|/blob|getfile|getmedia|"
                    r"file=|loaddocument|show_?pdf|dokument\.", re.I)
@@ -787,12 +791,18 @@ def _ohne_personen(adressen: Iterable[str]) -> list[str]:
             and not (BILD.search(a) and not wichtig(a))]
 
 
+DATEINAME = re.compile(r"^.*\.(?:pdf|jpe?g|png|docx?)\s*$", re.I | re.S)
+GEHEIM = re.compile(r"/\.(?:env|git|ht\w+)\b", re.I)  # versehentlich verlinkt, nicht weitertragen
+
+
 def _oeffentlich(fund: dict) -> dict:
-    """Ein Fund, wie er veröffentlicht wird: Seiten mit Titel und Links. Textauszüge bleiben intern,
-    dort stehen am ehesten noch Namen, die kein Filter kennt. Auch die Suche einer Webseite liefert
-    welche, sie stehen im Linktext hinter „ | “."""
+    """Ein Fund, wie er veröffentlicht wird: Seiten mit Titel und Links. Textauszüge bleiben
+    intern, dort stehen am ehesten noch Namen, die kein Filter kennt. Auch die Suche einer Webseite
+    liefert welche, sie stehen im Linktext hinter „ | “. Ist der Linktext ein Dateiname, bleibt er
+    weg: Darin stehen manchmal Kürzel von Leuten, die an der Datei gearbeitet haben."""
     kurz = [{"url": s["url"], "titel": s["titel"],
-             "links": [x | {"text": x["text"].split(" | ")[0]} for x in s["links"]]}
+             "links": [x | {"text": DATEINAME.sub("", x["text"].split(" | ")[0])}
+                       for x in s["links"] if not GEHEIM.search(x["url"])]}
             for s in fund["seiten"]]
     seiten = [s | {"links": [{"text": x["text"], "url": x["url"]} for x in s["links"]]}
               for s in ohne_namen(kurz)]

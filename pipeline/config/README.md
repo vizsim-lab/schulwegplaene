@@ -9,6 +9,7 @@ Zeile.
 | `kommunen/<LAND>.yaml` | je Kommune, Kreis oder Gemeindeverband ein Eintrag |
 | `plaene/<code>.csv` | die Pläne einer Kommune, eine Zeile je Plan |
 | `verworfen.csv` | Links, die beim Durchsehen herausgefallen sind, mit Grund; `uebernehmen` lässt sie aus |
+| `webseiten.csv` | Webseiten, bei denen der Rechner nicht erkennt, in welcher Gemeinde und zu welcher Schule sie gehören; ohne Gemeinde: Von dort kommt nichts für die Karte |
 | `robots.yaml` | Ausnahmen von robots.txt |
 
 ## Kommunen

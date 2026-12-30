@@ -86,19 +86,23 @@ def stellen(text: str) -> list[str]:
     return [s for s in gefunden if not any(s != x and s in x for x in gefunden)][:MAX_STELLEN]
 
 
-def lies_pdf(inhalt: bytes, b: Blick) -> Blick:
+def oeffne_pdf(inhalt: bytes) -> tuple[str, str, int]:
+    """(Text der ersten Seiten, wann die Datei erzeugt wurde, Zahl der Seiten)"""
     with _PDFIUM:
         doc = pypdfium2.PdfDocument(inhalt)
         try:
             text = "\n".join(doc[i].get_textpage().get_text_range()
                              for i in range(min(SEITEN, len(doc))))
-            erzeugt = doc.get_metadata_value("CreationDate")
+            erzeugt, zahl = doc.get_metadata_value("CreationDate"), len(doc)
         finally:
             doc.close()
-    text = text.replace("\r\n", "\n")
+    return text.replace("\r\n", "\n"), _pdf_datum(erzeugt), zahl
+
+
+def lies_pdf(inhalt: bytes, b: Blick) -> Blick:
+    text, b.erzeugt, _ = oeffne_pdf(inhalt)
     b.textlaenge = len(text.strip())
     b.stellen = stellen(text)
-    b.erzeugt = _pdf_datum(erzeugt)
     return b
 
 

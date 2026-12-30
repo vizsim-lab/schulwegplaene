@@ -1,5 +1,6 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Friedensschule;;;2025;dateiname;schulwegplan-friedensschule-gross-zimmern-2025.pdf?cid=fz2
-Geißbergschule;;;2025;dateiname;schulwegplan-geissbergschule-gross-zimmern-2025.pdf?cid=fz3
-Schule im Angelgarten;;;2025;dateiname;schulwegplan-schule-im-angelgarten-gross-zimmern-2025.pdf?cid=fzb
-Albert-Schweitzer-Schule;mit Radrouten;;2025;dateiname;schulwegplan-mit-radrouten-albert-schweitzer-schule-gross-zimmern-2025.pdf?cid=fz7
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Friedensschule;;;2025;dateiname;schulwegplan-friedensschule-gross-zimmern-2025.pdf?cid=fz2;
+Geißbergschule;;;2025;dateiname;schulwegplan-geissbergschule-gross-zimmern-2025.pdf?cid=fz3;
+Schule im Angelgarten;;;2025;dateiname;schulwegplan-schule-im-angelgarten-gross-zimmern-2025.pdf?cid=fzb;
+Albert-Schweitzer-Schule;mit Radrouten;;2025;dateiname;schulwegplan-mit-radrouten-albert-schweitzer-schule-gross-zimmern-2025.pdf?cid=fz7;
+Albert-Schweitzer-Schule;;;2025-06;dateiname;https://ass-gross-zimmern.de/wp-content/uploads/2025/08/Schulwegplan-Druckdatei_Albert-Schweitzer-Schule_Gross-Zimmern_Stand_06-2025_144dpi_75_.pdf;way/350572432

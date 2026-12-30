@@ -249,6 +249,14 @@ def test_jede_webseite_nur_einmal():
         ("07131003", "mitgesucht", "Webseite wie 07131002")]
 
 
+@pytest.mark.parametrize(("text", "ja"), [
+    ("Schul- und Radwegeplan", True), ("schul-und-radwegeplan", True), ("Schulradwegeplan", True),
+    ("Gehwegeplan", True), ("Gehwegplatten", False), ("Schulen und Radwege", False),
+    ("Fußwegeplanung", False), ("Schulstraße, Radwegeplan", False)])
+def test_andere_namen(text, ja):
+    assert bool(suche.PLAN.search(text)) == bool(suche.SCHULWEG.search(text)) == ja
+
+
 def test_im_kreis():
     """Verband -> Gemeinde -> Verband: keiner von beiden ist durchsucht."""
     def z(ergebnis, wie=""):
@@ -392,7 +400,10 @@ def test_ohne_schule_bleibt_intern(tmp_path):
     ordner.mkdir(parents=True)
     fund = {"osm": "web/a.de", "name": "A", "ort": "72135 Musterstadt", "seiten": [
         {"url": STADT, "titel": "", "text": [], "links": [
-            {"text": "Vortrag.pdf | Beispiel (Büro) Plan", "url": STADT + "/vortrag.pdf"}]}]}
+            {"text": "Plan | Beispiel (Büro) Plan", "url": STADT + "/vortrag.pdf"},
+            {"text": "Plan - KUERZEL - 2024.pdf", "url": STADT + "/plan.pdf"},
+            {"text": "Schulwegplan", "url": STADT + "/kuerzel-2024-schulwegplan-in-bearbe.pdf"},
+            {"text": "Downloads", "url": STADT + "/downloads/.env"}]}]}
     for name in (".json", "BW.json"):
         (ordner / name).write_text(json.dumps([fund]), "utf-8")
     (ordner / "protokoll.csv").write_text(
@@ -402,7 +413,10 @@ def test_ohne_schule_bleibt_intern(tmp_path):
     assert not (ziel / "schulen" / ".json").exists()
     assert "partei" not in (ziel / "schulen" / "protokoll.csv").read_text("utf-8")
     fund = json.loads((ziel / "schulen" / "BW.json").read_text("utf-8"))[0]
-    assert "ort" not in fund and fund["seiten"][0]["links"][0]["text"] == "Vortrag.pdf"
+    assert "ort" not in fund
+    assert fund["seiten"][0]["links"] == [{"text": "Plan", "url": STADT + "/vortrag.pdf"},
+                                          {"text": "", "url": STADT + "/plan.pdf"},
+                                          {"text": "Schulwegplan", "url": STADT}]
 
 
 def test_protokoll_im_repo_nennt_keine_personen(tmp_path):

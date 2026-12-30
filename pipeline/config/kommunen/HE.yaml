@@ -160,7 +160,7 @@
   name: Maintal
   lage: [8.8371, 50.1439]
   zugang: plaene_online
-  umfang: 6
+  umfang: 7
   recherche: 2026-12-29
   robots: pdf_gesperrt
   basis: https://daten2.verwaltungsportal.de/dateien/seitengenerator/
@@ -256,7 +256,7 @@
   name: Groß-Zimmern
   lage: [8.8343, 49.8726]
   zugang: plaene_online
-  umfang: 4
+  umfang: 5
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.gross-zimmern.de/rathaus-politik/aktuelles/pressemitteilungen/2025-q3-4/schulwegplaene/
@@ -294,7 +294,7 @@
   name: Eppstein
   lage: [8.392, 50.1401]
   zugang: plaene_online
-  umfang: 5
+  umfang: 7
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.eppstein.de/dokumente/schulen/
@@ -306,7 +306,7 @@
   name: Steinbach (Taunus)
   lage: [8.5719, 50.1678]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.stadt-steinbach.de/leben-wohnen/steinbach-fuer/familien/schulwegeplan/
@@ -1772,6 +1772,76 @@
   ags: "06632012"
   name: Ludwigsau
   lage: [9.7450, 50.9018]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: alsbach_haehnlein
+  ags: "06432001"
+  name: Alsbach-Hähnlein
+  lage: [8.6225, 49.7413]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: gross_umstadt
+  ags: "06432010"
+  name: Groß-Umstadt
+  lage: [8.9290, 49.8684]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: bad_camberg
+  ags: "06533003"
+  name: Bad Camberg
+  lage: [8.2667, 50.3000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: hadamar
+  ags: "06533007"
+  name: Hadamar
+  lage: [8.0500, 50.4500]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: weilburg
+  ags: "06533017"
+  name: Weilburg
+  lage: [8.2500, 50.4833]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: kirchheim
+  ags: "06632011"
+  name: Kirchheim
+  lage: [9.5744, 50.8408]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: korbach
+  ags: "06635015"
+  name: Korbach
+  lage: [8.8731, 51.2719]
   zugang: einzeln
   recherche: 2026-12-30
   robots: erlaubt

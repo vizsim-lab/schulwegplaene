@@ -74,7 +74,7 @@
   name: Sindelfingen
   lage: [9.0028, 48.7133]
   zugang: plaene_online
-  umfang: 10
+  umfang: 12
   recherche: 2026-12-29
   robots: pdf_gesperrt
   liste: https://www.sindelfingen.de/bildung-betreuung/schulen/schulwegplaene
@@ -125,7 +125,7 @@
   name: Böblingen
   lage: [9.0, 48.6833]
   zugang: plaene_online
-  umfang: 9
+  umfang: 19
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.boeblingen.de/leben--lernen/bildung--betreuung/schulen/grundschulen
@@ -166,7 +166,7 @@
   name: Bietigheim-Bissingen
   lage: [9.1361, 48.9494]
   zugang: plaene_online
-  umfang: 16
+  umfang: 17
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.bietigheim-bissingen.de/familie-soziales-bildung/schulen/schulwegplaene/
@@ -192,7 +192,7 @@
   name: Ettlingen
   lage: [8.4, 48.9333]
   zugang: plaene_online
-  umfang: 9
+  umfang: 12
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.ettlingen.de/informieren/bildung/schulen/Schulen
@@ -295,7 +295,7 @@
   name: Achern
   lage: [8.0739, 48.6314]
   zugang: plaene_online
-  umfang: 12
+  umfang: 13
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.achern.de/de/Leben-Lernen/Schulen/Schulweg-und-Radwegplaene
@@ -308,7 +308,7 @@
   name: Neckarsulm
   lage: [9.2244, 49.1917]
   zugang: plaene_online
-  umfang: 10
+  umfang: 11
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.neckarsulm.de/startseite/willkommen/schuelerbefoerderung+i+schulwegeplaene.html
@@ -396,7 +396,7 @@
   name: Bad Rappenau
   lage: [9.1028, 49.2389]
   zugang: plaene_online
-  umfang: 10
+  umfang: 14
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.badrappenau.de/stadtleben/aktuelles/sicherer-in-der-schule-ankommen-mit-dem-schulwegeplan2
@@ -422,7 +422,7 @@
   name: Filderstadt
   lage: [9.2167, 48.6667]
   zugang: plaene_online
-  umfang: 8
+  umfang: 9
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.filderstadt.de/start/bildung/schulwegplaene.html
@@ -447,7 +447,7 @@
   name: Eislingen/Fils
   lage: [9.7067, 48.6933]
   zugang: plaene_online
-  umfang: 6
+  umfang: 7
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.eislingen.de/ceasy/resource/
@@ -485,7 +485,7 @@
   name: Ditzingen
   lage: [9.0667, 48.8264]
   zugang: plaene_online
-  umfang: 4
+  umfang: 5
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.ditzingen.de/leben-wohnen/familien/sicherer-schulweg-1
@@ -537,7 +537,7 @@
   name: Bad Waldsee
   lage: [9.7519, 47.9211]
   zugang: plaene_online
-  umfang: 2
+  umfang: 3
   recherche: 2026-12-29
   robots: pdf_gesperrt
   basis: https://www.bad-waldsee.de/fileadmin/Dateien/Website/Dateien/Buerger/Bildung___Betreuung/Schulen/
@@ -549,7 +549,7 @@
   name: Ellwangen (Jagst)
   lage: [10.1305, 48.9611]
   zugang: plaene_online
-  umfang: 3
+  umfang: 4
   recherche: 2026-12-29
   robots: pdf_gesperrt
   liste: https://www.ellwangen.de/buerger/bildung-betreuung/schulen-bildung/schulen/schulwege-ellwangen
@@ -699,7 +699,7 @@
   name: Herbrechtingen
   lage: [10.1739, 48.6253]
   zugang: plaene_online
-  umfang: 7
+  umfang: 8
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.herbrechtingen.de/site/Herbrechtingen/get/
@@ -763,7 +763,7 @@
   name: Östringen
   lage: [8.7108, 49.2194]
   zugang: plaene_online
-  umfang: 9
+  umfang: 11
   recherche: 2026-12-29
   robots: pdf_gesperrt
   liste: https://www.oestringen.de/leben-wohnen/schulen/schulwegeplaene
@@ -889,7 +889,7 @@
   name: Besigheim
   lage: [9.1414, 48.9989]
   zugang: plaene_online
-  umfang: 6
+  umfang: 7
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.besigheim.de/24420393
@@ -902,7 +902,7 @@
   name: Renningen
   lage: [8.9347, 48.7661]
   zugang: plaene_online
-  umfang: 5
+  umfang: 6
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.renningen.de/renninger-in/bildungsportal/schulen/schulwege/
@@ -915,7 +915,7 @@
   name: Donzdorf
   lage: [9.8167, 48.6833]
   zugang: plaene_online
-  umfang: 3
+  umfang: 10
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.donzdorf.de/fileadmin/Medienpool/Leben_Wohnen/Jugend___Familie/Schulen/Radwegeplan/
@@ -951,7 +951,7 @@
   name: Möglingen
   lage: [9.1292, 48.8883]
   zugang: plaene_online
-  umfang: 1
+  umfang: 3
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.moeglingen.de/de/Leben-in-Moeglingen/Bildung,-Kinder,-Jugend/Schulen/Schulwegeplan
@@ -990,7 +990,7 @@
   name: Walldorf (Baden)
   lage: [8.65, 49.3]
   zugang: plaene_online
-  umfang: 2
+  umfang: 3
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.walldorf.de/fileadmin/Lebenswert/Kinder_und_Jugendliche/
@@ -1027,7 +1027,7 @@
   name: Denkendorf
   lage: [9.3175, 48.6958]
   zugang: plaene_online
-  umfang: 2
+  umfang: 3
   recherche: 2026-12-29
   robots: pdf_gesperrt
   basis: https://www.denkendorf.de/fileadmin/Dateien/Newsartikel/2017/News_3-2017/
@@ -1195,7 +1195,7 @@
   name: Blaustein
   lage: [9.9189, 48.4164]
   zugang: plaene_online
-  umfang: 3
+  umfang: 4
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.blaustein.de/fileadmin/Dateien/Cross7/Startseite/Leben_in_Blaustein/Jugend_%26_Bildung/Schulen/
@@ -1339,7 +1339,7 @@
   name: Neckartenzlingen
   lage: [9.2461, 48.5892]
   zugang: plaene_online
-  umfang: 2
+  umfang: 5
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.neckartenzlingen.de/fileadmin/Dateien/Neckartenzlingen/Dateien/Schulzentrum/
@@ -1363,7 +1363,7 @@
   name: Wolfschlugen
   lage: [9.2889, 48.6531]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.wolfschlugen.de/fileadmin/Dateien/Dateien_Gemeinde/Dateien/Schulen/
@@ -1738,7 +1738,7 @@
   name: Reichenau
   lage: [9.0617, 47.6989]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.reichenau.de/ceasy/resource/
@@ -4276,7 +4276,7 @@
   name: Gemmrigheim
   lage: [9.1575, 49.0267]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.gemmrigheim.de/start/gemmrigheim%20im%20ueberblick/Schule.html
@@ -6120,6 +6120,126 @@
   ags: "08336079"
   name: Schönau im Schwarzwald
   lage: [7.8942, 47.7867]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: neresheim
+  ags: "08136045"
+  name: Neresheim
+  lage: [10.3345, 48.7542]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: oberkochen
+  ags: "08136050"
+  name: Oberkochen
+  lage: [10.1053, 48.7839]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: schwaebisch_gmuend
+  ags: "08136065"
+  name: Schwäbisch Gmünd
+  lage: [9.8000, 48.8000]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: sandhausen
+  ags: "08226076"
+  name: Sandhausen
+  lage: [8.6581, 49.3439]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: lobbach
+  ags: "08226104"
+  name: Lobbach
+  lage: [8.8925, 49.3758]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: steinach
+  ags: "08317129"
+  name: Steinach
+  lage: [8.0561, 48.3044]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: buesingen_am_hochrhein
+  ags: "08335015"
+  name: Büsingen am Hochrhein
+  lage: [8.6903, 47.6969]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: kirchberg_an_der_murr
+  ags: "08119038"
+  name: Kirchberg an der Murr
+  lage: [9.3406, 48.9428]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: kuernbach
+  ags: "08215040"
+  name: Kürnbach
+  lage: [8.8442, 49.0769]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: eriskirch
+  ags: "08435013"
+  name: Eriskirch
+  lage: [9.5292, 47.6292]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: dielheim
+  ags: "08226010"
+  name: Dielheim
+  lage: [8.7347, 49.2825]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: bad_boll
+  ags: "08117012"
+  name: Bad Boll
+  lage: [9.6156, 48.6394]
   zugang: einzeln
   recherche: 2026-12-30
   robots: erlaubt

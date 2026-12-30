@@ -13,6 +13,7 @@ pipeline/suche/spuren/
 pipeline/suche/schulwebseiten.csv
 pipeline/suche/seiten.json
 pipeline/suche/daten.json
+pipeline/suche/pruefung.json
 pipeline/.venv/
 __pycache__/
 *.pyc

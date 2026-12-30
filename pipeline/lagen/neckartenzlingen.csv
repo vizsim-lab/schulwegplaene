@@ -1,3 +1,6 @@
 schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Schulzentrum Neckartenzlingen;;;;;0.00;;
 Schulzentrum Neckartenzlingen;Radschulwegplan;;;;0.00;;
+Auwiesenschule;;9.242706;48.586734;fest;1.00;node/347427158;Auwiesenschule
+Gymnasium Neckartenzlingen;;9.244369;48.585009;fest;1.00;node/8851347227;Gymnasium Neckartenzlingen
+Gymnasium Neckartenzlingen;Radschulwegplan;9.244369;48.585009;fest;1.00;node/8851347227;Gymnasium Neckartenzlingen

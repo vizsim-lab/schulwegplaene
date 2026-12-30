@@ -8,3 +8,13 @@ Friedrich-Silcher-Grundschule;;9.026341;48.679910;name;1.00;node/7149829184;Frie
 Justinus-Kerner-Schule;;9.007456;48.681154;name;1.00;way/32706553;Justinus-Kerner-Schule
 Wilhelm-Hauff-Schule;;9.015583;48.684216;name;1.00;way/48145643;Paul-Lechler-Schule (Grundschule)
 Freie Evangelische Schule;;9.011785;48.676343;fest;1.00;way/770474381;Freie Evangelische Schule
+Albert-Einstein-Gymnasium;Radschulwegplan;9.019637;48.688471;name;1.00;relation/396105;Albert-Einstein-Gymnasium
+Goldberg-Gymnasium;Radschulwegplan;;;;0.45;;unsicher: Otto-Hahn-Gymnasium (way/1502770177)
+Friedrich-Schiller-Realschule;Radschulwegplan;8.993874;48.678737;fest;1.00;node/13379281400;Friedrich-Schiller-Realschule Böblingen
+Theodor-Heuss-Schule;Radschulwegplan;;;;0.50;;unsicher: Theodor-Heuss-Werkrealschule (node/13379493101)
+Weiterführende Schulen;Radschulwegplan;;;;0.00;;
+Otto-Hahn-Gymnasium;Radschulwegplan;8.997060;48.680080;fest;1.00;way/1502770177;Otto-Hahn-Gymnasium
+Lise-Meitner-Gymnasium;Radschulwegplan;9.007096;48.670747;name;1.00;way/25456758;Lise-Meitner-Gymnasium
+Max-Planck-Gymnasium;Radschulwegplan;9.025171;48.679639;fest;1.00;way/26560894;Max-Planck-Gymnasium
+Albert-Schweitzer-Realschule;Radschulwegplan;9.025995;48.679819;fest;1.00;node/7149829183;Albert-Schweitzer-Realschule
+Eichendorff-Schule;Radschulwegplan;9.032005;48.683978;name;1.00;way/206687369;Eichendorff-Schule

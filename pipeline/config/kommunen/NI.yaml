@@ -21,7 +21,7 @@
   name: Braunschweig
   lage: [10.5211, 52.2692]
   zugang: plaene_online
-  umfang: 52
+  umfang: 53
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.braunschweig.de/leben/schule_bildung/schulweg/zu-fuss-zur-schule.php
@@ -99,7 +99,7 @@
   name: Landkreis Hildesheim
   lage: [9.92, 52.08]
   zugang: plaene_online
-  umfang: 10
+  umfang: 11
   mindestens: true
   recherche: 2026-12-29
   robots: erlaubt
@@ -454,6 +454,26 @@
   lage: [10.5522, 51.5969]
   zugang: einzeln
   recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: salzgitter
+  ags: "03102000"
+  name: Salzgitter
+  lage: [10.3593, 52.1503]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: meppen
+  ags: "03454035"
+  name: Meppen
+  lage: [7.2910, 52.6906]
+  zugang: einzeln
+  recherche: 2026-12-29
   robots: erlaubt
   hinweis: >-
     Gefunden auf der Webseite der Schule.

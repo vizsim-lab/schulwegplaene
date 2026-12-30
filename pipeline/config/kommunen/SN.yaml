@@ -21,7 +21,7 @@
   name: Dresden
   lage: [13.7381, 51.0493]
   zugang: plaene_online
-  umfang: 72
+  umfang: 73
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://verkehrswacht-dresden.de/schulwege
@@ -94,7 +94,7 @@
   name: Pegau
   lage: [12.25, 51.1667]
   zugang: plaene_online
-  umfang: 1
+  umfang: 2
   recherche: 2026-12-29
   robots: erlaubt
   liste: https://www.stadt-pegau.de/verzeichnis/schulwegplan-schulzentrum-pegau/

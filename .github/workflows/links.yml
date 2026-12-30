@@ -3,10 +3,13 @@
 # Zusammenfassung des Laufs und ändert nichts: Was tot ist, sieht jemand an und trägt den neuen Link
 # in pipeline/config/ ein oder nimmt den Plan heraus.
 #
-# Je Webseite nacheinander mit Pause, nur was robots.txt erlaubt. Läuft nur von Hand.
+# Je Webseite nacheinander mit Pause, nur was robots.txt erlaubt. Läuft am Sechsten jedes Monats, und
+# zwar im öffentlichen Repo, wo Actions nichts kostet; sonst von Hand.
 name: Links prüfen
 
 on:
+  schedule:
+    - cron: "41 2 6 * *"
   workflow_dispatch:
     inputs:
       kommunen:
@@ -26,6 +29,7 @@ defaults:
 
 jobs:
   links:
+    if: ${{ github.event_name != 'schedule' || !endsWith(github.repository, '-intern') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:

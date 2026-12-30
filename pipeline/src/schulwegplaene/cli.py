@@ -1,5 +1,4 @@
-"""Kommandozeile: `uv run schulwegplaene site | verorten | schulabgleich | suchen | offen` (aus
-pipeline/)."""
+"""Kommandozeile: `uv run schulwegplaene <Befehl>` (aus pipeline/), Überblick mit `--help`."""
 
 from __future__ import annotations
 
@@ -119,6 +118,8 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
                 help="nur Schulen, die noch nicht dran waren")] = False,
             weitere: Annotated[bool, typer.Option(
                 help="nur Webseiten, die im Schulabgleich fehlen")] = False,
+            alle: Annotated[bool, typer.Option(
+                help="die aus dem Schulabgleich und die weiteren")] = False,
             spuren: Annotated[bool, typer.Option(
                 help="nur Webseiten mit Spuren aus suche/spuren/, alle Länder")] = False,
             ) -> None:
@@ -129,13 +130,13 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
     pfade = Pfade()
     kommunal = {suche._pfad(z.webseite)[0] for z in suche.lies_liste(pfade) if z.webseite}
     liste = schulseiten.schulen(abgleich.hole(), kommunal)
-    if weitere:
+    if weitere or alle:
         protokoll = schulseiten.lies_protokoll(pfade)
-        liste = [s for s in schulseiten.weitere(
+        andere = list(schulseiten.weitere(
             schulseiten.hole_amtlich(), suche.lies_schulwebseiten(pfade), liste,
             verorten_.alle_schulen(pfade), kommunal,
-            (osm for osm, z in protokoll.items() if z["ergebnis"] == "treffer"))
-            if s.osm not in protokoll or not s.osm.startswith("web/")]
+            (osm for osm, z in protokoll.items() if z["ergebnis"] == "treffer")))
+        liste = liste + andere if alle else andere
     if spuren:
         with (pfade.suche / "spuren" / "adressen.csv").open(encoding="utf-8", newline="") as f:
             liste = schulseiten.aus_spuren(csv.DictReader(f, delimiter=";"), liste)
@@ -150,7 +151,7 @@ def schulen(land: Annotated[list[str], typer.Option(help="Kürzel wie BW, mehrfa
     funde = schulseiten.durchsuche_alle(
         liste, 60 if nochmal else 80, lambda t: print(t, flush=True),
         schulseiten.durchsuche_geduldig if nochmal else schulseiten.durchsuche)
-    schulseiten.schreibe(pfade, funde, ergaenze=nochmal or neu or weitere or spuren)
+    schulseiten.schreibe(pfade, funde, ergaenze=True)
     for grund, n in Counter(f.grund for f in funde if f.grund).most_common(25):
         typer.echo(f"  {n} {grund}")
     n = Counter(f.ergebnis for f in funde)
@@ -167,20 +168,30 @@ def gemeinden() -> None:
 
 
 @app.command()
-def uebernehmen(woher: Annotated[str, typer.Argument(help="schulen | kommunen")]) -> None:
-    """Funde von suche/schulen/ oder suche/funde/ in config/ übernehmen. Den Bericht sieht jemand
-    durch."""
-    from schulwegplaene import uebernahme
+def uebernehmen(woher: Annotated[str, typer.Argument(help="schulen | kommunen | dateien")]) -> None:
+    """Funde von suche/schulen/ oder suche/funde/ oder geprüfte Dateien aus suche/pruefung.json in
+    config/ übernehmen. Den Bericht sieht jemand durch."""
+    from schulwegplaene import einordnen, uebernahme
 
-    b = {"schulen": uebernahme.uebernimm, "kommunen": uebernahme.uebernimm_kommunen}[woher](Pfade())
-    for titel, zeilen in (("Neue Kommunen", b.neu), ("Ergänzt", b.ergaenzt)):
+    if woher == "dateien":
+        e = einordnen.ordne_ein(Pfade())
+        gruppen = [("Neue Kommunen", e.neu), ("Ergänzt", e.ergaenzt),
+                   ("Durch neuere Fassung ersetzt", e.ersetzt),
+                   ("Weitere Blätter", e.blaetter), ("Ansehen", e.ansehen)]
+        weg = Counter(e.verworfen.values())
+    else:
+        b = {"schulen": uebernahme.uebernimm,
+             "kommunen": uebernahme.uebernimm_kommunen}[woher](Pfade())
+        gruppen = [("Neue Kommunen", b.neu), ("Ergänzt", b.ergaenzt)]
+        weg = {grund: len(namen) for grund, namen in b.ausgelassen.items()}
+    for titel, zeilen in gruppen:
         typer.echo(f"\n## {titel}: {len(zeilen)}")
         for z in zeilen:
             typer.echo(z)
     typer.echo("\n## Ausgelassen")
-    for grund, namen in b.ausgelassen.items():
-        typer.echo(f"{grund}: {len(namen)}")
-    typer.echo(f"\n{b.plaene} Pläne übernommen")
+    for grund, n in weg.items():
+        typer.echo(f"{grund}: {n}")
+    typer.echo(f"\n{(e if woher == 'dateien' else b).plaene} Pläne übernommen")
 
 
 @app.command()
@@ -290,6 +301,19 @@ def spuren(letzte: Annotated[int, typer.Option(help="so viele Läufe von Common 
 
 
 @app.command()
+def pruefen() -> None:
+    """Plandateien aus suche/spuren/ und suche/schulen/ öffnen: Gibt es sie noch, sind sie doppelt,
+    für welche Schule gelten sie? -> pipeline/suche/pruefung.json"""
+    from schulwegplaene import vorpruefung
+
+    pfade = Pfade()
+    dateien = vorpruefung.laufe(pfade, lambda t: print(t, flush=True))
+    vorpruefung.schreibe(pfade, dateien)
+    n = Counter(d.ergebnis for d in dateien if not d.karte)
+    typer.echo("Fertig: " + ", ".join(f"{v} {k}" for k, v in n.most_common()))
+
+
+@app.command()
 def daten(kommune: Annotated[list[str] | None, typer.Option(help="nur diese (Code)")] = None,
           alle: Annotated[bool, typer.Option(help="auch Pläne, die schon eins haben")] = False,
           ) -> None:
@@ -355,3 +379,38 @@ def offen() -> None:
             teile += [f"{n} {was}" for n, was in ((ohne_datum, "ohne Datum"),
                                                   (ohne_lage, "ohne Lage")) if n]
         typer.echo(f"{k.land} {k.name}: " + ", ".join(teile))
+
+
+@app.command()
+def durchsehen(
+        gegen: Annotated[str, typer.Option(help="Stand in Git, mit dem verglichen wird")] = "HEAD",
+        umfang: Annotated[bool, typer.Option(help="`umfang` an die Listen anpassen")] = False,
+        ) -> None:
+    """Nach dem Übernehmen: neue Pläne, gleiche Namen, falscher `umfang`."""
+    from schulwegplaene import durchsicht
+    from schulwegplaene.uebernahme import setze
+
+    pfade, neu = Pfade(), 0
+    for code, neue_kommune, z in durchsicht.neue_zeilen(pfade, gegen):
+        neu += 1
+        typer.echo(" | ".join((code + ("*" if neue_kommune else ""), z["schule"], z["zusatz"],
+                               z["stand"], z.get("osm") or "", durchsicht.kurz(z["datei"]))))
+    typer.echo(f"{neu} neue Pläne, * = neue Kommune")
+    if gleiche := durchsicht.gleiche_namen(pfade):
+        for code, schule, links in gleiche:
+            typer.echo(f"Gleicher Name: {code}, {schule or 'ohne Schule'}: "
+                       + " / ".join(map(durchsicht.kurz, links)))
+        raise typer.Exit(1)
+    falsch = durchsicht.falscher_umfang(kommunen(pfade), plaene(pfade))
+    for code, (soll, ist) in falsch.items():
+        typer.echo(f"Umfang: {code} {soll}, in der Liste {ist}")
+        if umfang:
+            setze(pfade, code, umfang=ist)
+
+
+@app.command()
+def zahlen() -> None:
+    """Die Zahlen in README.md und docs/QUELLEN.md nachziehen."""
+    from schulwegplaene import durchsicht
+
+    durchsicht.schreibe_zahlen(Pfade())

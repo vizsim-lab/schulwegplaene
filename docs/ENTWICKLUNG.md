@@ -12,10 +12,13 @@ pipeline/                    uv-Paket `schulwegplaene`: Sammlung -> Kartendaten
   lagen/                       Lage der Schulen mit Plan (erzeugt)
   src/schulwegplaene/          config (lesen und prüfen), stammdaten (Gemeinden, Kreise, Schulen),
                                suche (Kommunen), schulseiten (Schulen), suchfeld (Suche einer Webseite),
-                               spuren (Common Crawl), dokument (HTML), uebernahme (Funde -> config),
-                               planliste, daten (Datum im PDF), verorten, schulabgleich (Vorschläge
-                               für offene Schulen), personen (keine Namen), site (Bau),
-                               links (gehen sie noch?), abruf (robots.txt), cli
+                               spuren (Common Crawl), dokument (HTML), zuordnung (Webseite ->
+                               Gemeinde und Schule), vorpruefung (Dateien öffnen und vergleichen),
+                               uebernahme und einordnen (Funde und Dateien -> config), durchsicht
+                               (was ist neu, Zahlen der Doku), planliste, daten (Datum im PDF),
+                               verorten, schulabgleich (Vorschläge für offene Schulen), personen
+                               (keine Namen), site (Bau), links (gehen sie noch?),
+                               abruf (robots.txt), cli
   tests/                       ohne Netz
 public/data/index.json       die Kartendaten (erzeugt, im Git)
 index.html, main.js          die Karte (Vite, MapLibre, Positron von OpenFreeMap)
@@ -47,26 +50,31 @@ uv sync
 uv run schulwegplaene offen        # was noch fehlt: Pläne, Daten, Lagen
 uv run schulwegplaene verorten     # Schulen zuordnen, ohne Netz mit den Listen aus osm/
 uv run schulwegplaene site         # Kartendaten nach public/data/
+uv run schulwegplaene durchsehen   # was in config/ neu ist, gleiche Namen, falscher umfang
+uv run schulwegplaene zahlen       # Zahlen in README und QUELLEN nachziehen
 uv run pytest && uv run ruff check
 ```
 
 ## Workflows
 
-| Workflow | Was er tut | Ergebnis |
-|---|---|---|
-| CI | Pipeline und Karte prüfen, auf `main` ausliefern | GitHub Pages, nur im öffentlichen Repo |
-| Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten und Lage aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` |
-| Kommunen durchsuchen | die Webseiten auf dieser Liste der Größe nach auf Schulwegpläne absuchen | Branch `daten/suche` |
-| Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich, mit `weitere` auch aus JedeSchule und von den Kommunen, mit `spuren` nur die aus „Spuren suchen“ | Branch `daten/schulen` |
-| Spuren suchen | im Verzeichnis von Common Crawl deutsche Adressen mit „Schulweg“ finden | Branch `daten/spuren`, bleibt intern |
-| Seiten lesen | bekannte Seiten mit Planlisten (auch in Rahmen) oder Sitemaps öffnen und ihre Links festhalten | Branch `daten/seiten` |
-| Datum nachsehen | Pläne ohne sicheres Datum öffnen: Textstellen und Datum der PDF-Datei | Branch `daten/datum` |
-| Links prüfen | jeden Link der Karte einmal öffnen: tot, Webseite statt Datei, keine Antwort | Zusammenfassung des Laufs |
+| Workflow | Was er tut | Ergebnis | von allein |
+|---|---|---|---|
+| CI | Pipeline und Karte prüfen, auf `main` ausliefern | GitHub Pages, nur im öffentlichen Repo | bei jedem Push |
+| Stammdaten holen | alle Gemeinden, Kreise und Gemeindeverbände (BKG, Webseiten und Lage aus Wikidata) und alle Schulen (OpenStreetMap) | Branch `daten/stamm` | – |
+| Kommunen durchsuchen | die Webseiten auf dieser Liste der Größe nach auf Schulwegpläne absuchen | Branch `daten/suche` | – |
+| Schulseiten durchsuchen | Webseiten der Schulen absuchen, je Land; Adressen aus dem Schulabgleich, mit `weitere` die übrigen aus JedeSchule und von den Kommunen, mit `alle` beide, mit `spuren` nur die aus „Spuren suchen“ | Branch `daten/schulen` | am 28. September |
+| Spuren suchen | im Verzeichnis von Common Crawl deutsche Adressen mit „Schulweg“ und Ähnlichem finden | Branch `daten/spuren`, bleibt intern | am 2. jedes Monats |
+| Dateien vorprüfen | die Plandateien darunter, die noch fehlen, öffnen: tot, doppelt, für welche Schule, Datum | Branch `daten/pruefung`, bleibt intern | nach „Spuren suchen“ |
+| Seiten lesen | bekannte Seiten mit Planlisten (auch in Rahmen) oder Sitemaps öffnen und ihre Links festhalten | Branch `daten/seiten` | – |
+| Datum nachsehen | Pläne ohne sicheres Datum öffnen: Textstellen und Datum der PDF-Datei | Branch `daten/datum` | – |
+| Links prüfen | jeden Link der Karte einmal öffnen: tot, Webseite statt Datei, keine Antwort | Zusammenfassung des Laufs | am 6. jedes Monats, nur im öffentlichen Repo |
 
-Die Datenläufe starten nur von Hand und laufen auf GitHub, weil manche Entwicklungsumgebungen weder die
-Seiten der Städte noch die Downloads erreichen. Wer etwas auf einen Branch legt, läuft nur im internen Repo. Die
-beiden Suchen heben frühere Funde auf, die übrigen Läufe ersetzen ihren Branch: erst übernehmen, dann den
-nächsten starten.
+Die Datenläufe laufen auf GitHub, weil manche Entwicklungsumgebungen weder die Seiten der Städte noch die
+Downloads erreichen. Von Hand starten lassen sich alle. Wer etwas auf einen Branch legt, läuft nur im internen
+Repo; „Links prüfen“ legt nichts ab und läuft darum im öffentlichen, wo die Minuten nichts kosten. Die beiden
+Suchen heben frühere Funde auf, die übrigen Läufe ersetzen ihren Branch: erst übernehmen, dann den nächsten
+starten. In die Karte kommt nichts von allein, übernehmen und durchsehen muss ein Mensch. In öffentlichen
+Repos schaltet GitHub Zeitpläne ab, wenn sich dort 60 Tage nichts tut.
 
 Viele Webseiten antworten beim ersten Mal nicht. Dafür gibt es einen zweiten Versuch, der auch andere
 Schreibweisen der Adresse probiert: `unfertig` bei den Kommunen, `nochmal` bei den Schulen. `nochmal` bei
@@ -96,27 +104,35 @@ intern: Dort stehen am ehesten noch Namen, die der Filter nicht kennt.
 
 ## Sammeln
 
-1. **Suchen:** „Kommunen durchsuchen“ mit einer Größenklasse starten (`ab`, `bis`), schon durchsuchte
-   Kommunen überspringt der Lauf. Oder „Schulseiten durchsuchen“ mit den Kürzeln der Länder.
+1. **Suchen:** Einmal im Monat fragt „Spuren suchen“ nach neuen Adressen, „Dateien vorprüfen“ öffnet sie.
+   Das bringt am meisten für wenig Aufwand. Gründlicher, aber langsam: „Kommunen durchsuchen“ mit einer
+   Größenklasse (`ab`, `bis`), schon durchsuchte Kommunen überspringt der Lauf, oder „Schulseiten
+   durchsuchen“ mit den Kürzeln der Länder.
 2. **Übernehmen:** Funde ins Arbeitsverzeichnis holen, dann einen Entwurf für `config/` schreiben lassen:
 
    ```bash
    git archive origin/daten/suche pipeline/suche/funde | tar x
    git archive origin/daten/schulen pipeline/suche/schulen | tar x
+   git archive origin/daten/pruefung pipeline/suche/pruefung.json | tar x
    cd pipeline
+   uv run schulwegplaene uebernehmen dateien     # zuerst: vorgeprüfte Dateien aus Common Crawl
+   uv run schulwegplaene gemeinden               # Schulen ohne Eintrag in OpenStreetMap zuordnen
    uv run schulwegplaene uebernehmen kommunen    # Kommunen, die noch fehlen oder nur Schulfunde haben
    uv run schulwegplaene uebernehmen schulen     # Schulen, die noch keinen Plan haben
+   uv run schulwegplaene durchsehen              # alles Neue in einer Liste
    ```
 
-   Der Bericht nennt jede Zeile. **Durchsehen gehört dazu:** Namen aus Dateinamen glätten, Verwechslungen
-   herausnehmen ([config/README.md](../pipeline/config/README.md)). Was herausfällt, kommt mit Grund nach
-   `config/verworfen.csv`, sonst bringt es das nächste Übernehmen wieder.
+   `uebernehmen dateien` trägt ein, was neu ist, ersetzt eine ältere Fassung nur mit sicherem Datum und nennt
+   unter „Ansehen“, was ein Mensch entscheiden muss. **Durchsehen gehört immer dazu:** Namen aus Dateinamen
+   glätten, Verwechslungen herausnehmen ([config/README.md](../pipeline/config/README.md)). Was herausfällt,
+   kommt mit Grund nach `config/verworfen.csv`, sonst bringt es das nächste Übernehmen wieder. Lässt sich eine
+   Webseite keiner Gemeinde zuordnen, hilft eine Zeile in `config/webseiten.csv`.
 3. **Verorten:** `uv run schulwegplaene verorten`, Zeilen mit `guete` unter 1 ansehen. Für offene Schulen
    nennt „Stammdaten holen“ im Bericht Vorschläge aus dem Schulabgleich, oder man sucht sie in
    `osm/<LAND>.csv`; was passt, kommt in die Spalte `osm`.
 4. **Datum:** „Datum nachsehen“ mit den neuen Codes starten. Was im Plan gedruckt steht, von Hand mit
    `stand_aus: plan` eintragen, den Rest mit `uv run schulwegplaene daten-eintragen`.
-5. `uv run schulwegplaene site`, Tests, Push.
+5. `uv run schulwegplaene site` und `zahlen`, Tests, Push.
 
 ## Veröffentlichen
 

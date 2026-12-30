@@ -37,6 +37,7 @@ from schulwegplaene.verorten import (
     gemeindeschluessel,
     woerter,
 )
+from schulwegplaene.zuordnung import benenne, ist_schule
 
 KEIN_PLAN = re.compile(
     r"elternbrief|infobrief|(?<!mit.)anschreiben|(?<!an)schreiben|\bbrief|hinweis|begleittext|"
@@ -48,6 +49,8 @@ KEIN_PLAN = re.compile(
     r"einladung|konzept(?!ion)|flyer.?elterntaxi|gefahrenmeld|broschu?ü?re.?bg|versicherung|"
     r"schulwegtipps|verd(?:ä|ae)chtig|der.sichere.schulweg|srm-(?:flyer|stadtplan)|getpreview|"
     r"__prev__|kinderanspr|organigramm|f(?:ö|oe)rderkurs|agenda|schnee|flugblatt|treffzeiten|"
+    r"medien.?sicher|hygiene|corona|pausen|berufsweg|laufbus|(?:abschluss|[_-])bericht|"
+    r"stellenaus|(?:ü|ue)bergabe|elternratgeber|alt-?bau|\bpm[-_]\d|"
     r"screenshot-|gefahrenpunkt|befragung|einschulungsflyer|arabisch|englisch|russisch|"
     r"t(?:ü|ue)rkisch|ukrainisch|polnisch|rum(?:ä|ae)nisch", re.I)
 # Ratgeber und Werkzeuge für alle, keine Pläne einer Schule
@@ -131,8 +134,8 @@ def _ist_pdf(url: str) -> bool:
 
 
 def gleich(url: str) -> str:
-    """Dieselbe Adresse, ob mit http, https, www. oder ohne."""
-    return re.sub(r"^https?://(?:www\.)?", "", url)
+    """Dieselbe Adresse, ob mit http, https, www. oder ohne, „ä“ oder „%C3%A4“."""
+    return urllib.parse.unquote(re.sub(r"^https?://(?:www\.)?", "", url))
 
 
 def plaene_der_schule(fund: dict, hoechstens: int = 40) -> list[Fundplan]:
@@ -304,7 +307,7 @@ def _hinweis(text: str) -> str:
                                               subsequent_indent="    ") + "\n"
 
 
-def _setze(pfade: Pfade, code: str, **felder: object) -> None:
+def setze(pfade: Pfade, code: str, **felder: object) -> None:
     """Felder eines Eintrags setzen: vorhandene ersetzen, neue vor `recherche` einfügen."""
     for pfad in (pfade.config / "kommunen").glob("*.yaml"):
         alt = pfad.read_text("utf-8")
@@ -365,12 +368,17 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
                              for o in (z.get("osm") or "").split("|")}
 
     je: dict[str, dict[str, list[tuple[dict, Fundplan]]]] = defaultdict(lambda: defaultdict(list))
-    for f in lies_funde(pfade):
+    funde = lies_funde(pfade)
+    benannt = benenne(funde, gemeinde, alle_schulen(pfade))
+    gemeinde |= {neu["osm"]: gemeinde[f["osm"]] for f, neu in zip(funde, benannt, strict=True)
+                 if f["osm"] in gemeinde}
+    fremde = {f["osm"] for f in funde if not ist_schule(f)}
+    for f in benannt:
         if f["osm"] in hat_plan:
             b.ausgelassen["Schule hat schon einen Plan"].append(f["name"])
         elif f["osm"] not in gemeinde:
             b.ausgelassen["Gemeinde unbekannt"].append(f["name"])
-        elif KEINE_SCHULE.search(f["name"]):
+        elif KEINE_SCHULE.search(f["name"]) or f["osm"] in fremde:
             b.ausgelassen["Objekt ist keine Schule"].append(f["name"])
         elif not (gefunden := plaene_der_schule(f)):
             b.ausgelassen["nur erwähnt"].append(f["name"])
@@ -430,7 +438,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
         schreibe(pfad, bisher + zeilen)
         if ags in je_ags and bisher and je_ags[ags].umfang == len(bisher):
             # die Zahl der bekannten Pläne: Kommen welche der Schulen dazu, wächst sie mit
-            _setze(pfade, code, umfang=len(bisher) + len(zeilen))
+            setze(pfade, code, umfang=len(bisher) + len(zeilen))
         b.plaene += len(zeilen)
         kurz = _kurz(zeilen)
         if ags in je_ags:
@@ -444,7 +452,7 @@ def uebernimm(pfade: Pfade, heute: date | None = None) -> Bericht:
                    + " einen Plan der Kommune." if von_der_stadt else
                    "Gefunden auf " + ("den Webseiten der Schulen." if mehrere else
                                       "der Webseite der Schule."))
-        land = next(iter(je_url.values()))[0][0]["land"]
+        land = next(k for k, nummer in LAENDER.items() if nummer == ags[:2])
         texte[land] = texte.get(land, "") + "\n" + _eintrag(code, ags, ort, lage, heute, hinweis)
         codes.add(code)
         namen.add(ort)
@@ -591,6 +599,6 @@ def _ergaenze(pfade: Pfade, b: Bericht, k: Kommune, f: dict, gefunden: list[Fund
     felder = {"zugang": "plaene_online", "umfang": len(bisher) + len(zeilen)}
     if seite := _planliste(f):
         felder["liste"] = seite
-    _setze(pfade, k.code, **felder, hinweis="Von der Webseite der Gemeinde und denen der Schulen.")
+    setze(pfade, k.code, **felder, hinweis="Von der Webseite der Gemeinde und denen der Schulen.")
     b.plaene += len(zeilen)
     b.ergaenzt.append(f"{k.name} [{k.code}]: {_kurz(zeilen)}")

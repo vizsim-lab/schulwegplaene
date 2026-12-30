@@ -1,6 +1,8 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Schulwege in Ehlhalten;;;2006-08-21;datei;ehlhalten.pdf?cid=2ng
-Schulwege in Bremthal;;;2024-01-19;datei;bremthal-23-4.pdf?cid=9c6
-Schulwege in Eppstein;;;2023-09-28;datei;eppstein-23-2.pdf?cid=9c8
-Schulwege in Vockenhausen;;;2023-10-04;datei;vockenhausen-23-3.pdf?cid=9cb
-Schulwege in Niederjosbach;;;2023-09-25;datei;niederjosbach-23-1.pdf?cid=9c9
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Schulwege in Ehlhalten;;;2006-08-21;datei;ehlhalten.pdf?cid=2ng;
+Schulwege in Bremthal;;;2024-01-19;datei;bremthal-23-4.pdf?cid=9c6;
+Schulwege in Eppstein;;;2023-09-28;datei;eppstein-23-2.pdf?cid=9c8;
+Schulwege in Vockenhausen;;;2023-10-04;datei;vockenhausen-23-3.pdf?cid=9cb;
+Schulwege in Niederjosbach;;;2023-09-25;datei;niederjosbach-23-1.pdf?cid=9c9;
+Comenius-Schule;Niederjosbach;;2006-08-20;datei;https://comenius-schule-eppstein.de/wp-content/uploads/2019/03/Niederjosbach.pdf;way/441618023
+Comenius-Schule;Bremthal;;2006-08-20;datei;https://comenius-schule-eppstein.de/wp-content/uploads/2019/03/bremthal-rz.pdf;way/441618023

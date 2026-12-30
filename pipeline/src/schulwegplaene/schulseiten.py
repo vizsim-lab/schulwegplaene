@@ -33,7 +33,7 @@ from datetime import date
 
 import lxml.etree
 
-from schulwegplaene import abruf, personen, suchfeld
+from schulwegplaene import abruf, personen, suchfeld, zuordnung
 from schulwegplaene.config import LAENDER, Pfade
 from schulwegplaene.dokument import _dokument, _links, _pfad, _text
 from schulwegplaene.suche import (
@@ -123,7 +123,8 @@ def schulen(text: str, ohne: Iterable[str] = ()) -> list[Schule]:
 KEINE_SCHULSEITE = re.compile(
     r"gruene|\b(?:cdu|spd|fdp|afd|csu|fwg?|linke)\b|adfc|vcd|verkehrswacht|zeitung|news|presse|"
     r"blatt|radio|polizei|landtag|ministerium|baden-wuerttemberg|shop|verlag|architekt|planer\w*\.|"
-    r"schulwegplaene\.de|schulwegcheck|schulwegplaner|uni-|buergerverein|stadtteil", re.I)
+    r"schulwegplaene\.de|schulwegcheck|schulwegplaner|uni-|buergerverein|stadtteil|\bkvv\b|"
+    r"verkehrsverb", re.I)
 ORT = re.compile(r"\b(\d{5})\s+([A-ZÄÖÜ][a-zäöüß]+(?:[- ](?:[A-ZÄÖÜ][a-zäöüß]+|am|an|der|im|bei|in|"
                  r"ob|unter|auf|a\.|d\.)){0,4})")
 AMTLICH = "https://jedeschule.codefor.de/csv-data/"
@@ -497,12 +498,26 @@ def lies_gemeinden(pfade: Pfade) -> dict[str, tuple[str, str]]:
 
 
 def gemeinden(pfade: Pfade) -> tuple[int, int]:
-    """In welcher Gemeinde liegen die Schulen mit Fund? (zugeordnet, offen)"""
+    """In welcher Gemeinde liegen die Schulen mit Fund? (zugeordnet, offen)
+
+    Zuerst zählt config/webseiten.csv, dann der Standort, dann Impressum und Titel."""
     da, funde = lies_gemeinden(pfade), lies_funde(pfade)
     namen = {z.ags: z.name for z in lies_liste(pfade)}
-    ags = {s.osm: gemeindeschluessel(s.ars) for s in alle_schulen(pfade)}
-    da |= {f["osm"]: (a, namen.get(a, "")) for f in funde
-           if (a := ags.get(f["osm"]) or f.get("ags"))}
+    osm = list(alle_schulen(pfade))
+    ags = {s.osm: gemeindeschluessel(s.ars) for s in osm}
+    orte = zuordnung.Orte(namen.items(), osm)
+    with (pfade.config / "webseiten.csv").open(encoding="utf-8", newline="") as ein:
+        hand = {f"web/{z['host']}": z["ags"] for z in csv.DictReader(ein, delimiter=";")}
+    for f in funde:
+        kennung = f["osm"]
+        if kennung in hand:
+            a = hand[kennung]
+            da.pop(kennung, None)
+        else:
+            a = (ags.get(kennung) or f.get("ags")
+                 or (zuordnung.gemeinde(f, orte) if kennung not in da else ""))
+        if a:
+            da[kennung] = (a, namen.get(a, ""))
     pfad = pfade.suche / "schulen" / "gemeinden.csv"
     with pfad.open("w", encoding="utf-8", newline="") as aus:
         w = csv.writer(aus, delimiter=";", lineterminator="\n")

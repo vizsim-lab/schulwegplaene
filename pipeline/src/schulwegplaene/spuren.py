@@ -5,7 +5,8 @@ Seiten. Common Crawl (https://commoncrawl.org) besucht alle paar Wochen Milliard
 offen, welche das waren. Das Verzeichnis ist nach Adressen sortiert, darum reicht der Teil mit den
 Endungen in `ENDUNGEN`, und davon die Spalten mit Adresse und Host: rund 3 GB je Lauf statt 250.
 
-- `adressen.csv`: Adressen mit „schulweg“ und die Kommune oder Schule, der die Webseite gehört
+- `adressen.csv`: Adressen mit „schulweg“ oder Verwandtem (`SCHULWEG`: Gehwegeplan, „Sicher zur
+  Schule“) und die Kommune oder Schule, der die Webseite gehört
 - `schulen.csv`: Webseiten, die wie Schulen heißen und auf keiner Liste stehen
 
 Das sind Spuren, noch keine Funde: Ob dort ein Plan ist, sieht `lesen` nach, und das öffnet eine
@@ -34,7 +35,15 @@ WURZEL = "https://data.commoncrawl.org/"
 ENDUNGEN = ("bayern", "berlin", "cologne", "de", "hamburg", "koeln", "nrw", "ruhr", "saarland",
             "schule")
 VERSUCHE = 8  # Common Crawl bittet bei 403, 429 und 503 um einen neuen Versuch nach einer Pause
-SCHULWEG = r"schul(?:-|_|%20|\+)?(?:rad)?wege?|gehwegplan|zu-?_?fu(?:ss|%C3%9F)-?_?zur-?_?schule"
+_L = r"(?:-|_|%20|\+|%2B)?"  # was zwischen zwei Wörtern stehen kann
+_FUSS = r"fu(?:ss|%C3%9F|%C3%9f)"
+SCHULWEG = (
+    rf"schul{_L}(?:rad{_L})?weg|"
+    # Pläne, die anders heißen: Gehwegeplan, Radwegeplan, Fußwegkarte, Wegeplan
+    rf"(?:geh|rad|{_FUSS}){_L}wege?{_L}(?:pl(?:a|ae|%C3%A4)n|karte)|[-_/]wegeplan|"
+    rf"schul{_L}(?:stadtplan|route)|"
+    # „Sicher zur Schule“, „Mit dem Rad zur Schule“, „Sicherer Weg in die Schule“
+    rf"(?:sicher\w*|wege?|{_FUSS}|rad|roller){_L}(?:zur|in{_L}die|nach){_L}schule")
 
 
 class Fern(io.RawIOBase):
@@ -144,8 +153,10 @@ def wem(host: str, kommunen: dict[str, str], schulen: dict[str, str]) -> str:
     """Schlüssel der Kommune oder Kennung der Schule, der die Webseite gehört, sonst leer. Bei
     Kommunen zählt auch „service.stadt.example“ zu „stadt.example“."""
     teile = host.split(".")
-    return schulen.get(host) or next((k for i in range(len(teile) - 1)
-                                      if (k := kommunen.get(".".join(teile[i:])))), "")
+    # Manche Schule nennt als Webseite die ihrer Kommune
+    return kommunen.get(host) or schulen.get(host) or next((k for i in range(len(teile) - 1)
+                                                            if (k := kommunen.get(
+                                                                ".".join(teile[i:])))), "")
 
 
 def laeufe(wie_viele: int) -> list[str]:

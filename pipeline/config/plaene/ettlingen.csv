@@ -1,10 +1,13 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Geschwister-Scholl-Schule;;;2015;dateiname;documents_E-2132657409/ettlingen/Dokumente/BA/Schulen/Geh-Schulwegplan%20Geschwister-Scholl-Schule_2015.pdf
-Thiebauthschule;;;2022-06;dateiname;documents_E1124627329/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Thiebauthschule_06-2022.pdf
-Schillerschule;;;2022-06;dateiname;documents_E2083415956/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Schiller-Schule_06-2022.pdf
-Pestalozzischule;;;2022-06;dateiname;documents_E1948148039/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Pestalozzischule_06-2022.pdf
-Carl-Orff-Schule;;;2022-06;dateiname;documents_E1136256626/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Carl-Orff-Schule_06-2022.pdf
-Hans-Thoma-Schule;;;2022-06;dateiname;documents_E-2127199958/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Hans-Thoma-Schule_06-2022.pdf
-Grundschule Oberweier;;;2022-06;dateiname;documents_E-953445855/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Grundschule%20Oberweier_06-2022.pdf
-Johann-Peter-Hebel-Schule;;Schöllbronn;2022-06;dateiname;documents_E693149092/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Johann-Peter-Hebel-Schule_06-2022.pdf
-Johann-Peter-Hebel-Schule;Bus ab Schluttenbach;Schöllbronn;2022-06;dateiname;documents_E166006367/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Johann-Peter-Hebel-Schule_Schluttenbach%20Bustransfer_06-2022.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Geschwister-Scholl-Schule;;;2015;dateiname;documents_E-2132657409/ettlingen/Dokumente/BA/Schulen/Geh-Schulwegplan%20Geschwister-Scholl-Schule_2015.pdf;
+Thiebauthschule;;;2022-06;dateiname;documents_E1124627329/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Thiebauthschule_06-2022.pdf;
+Schillerschule;;;2022-06;dateiname;documents_E2083415956/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Schiller-Schule_06-2022.pdf;
+Pestalozzischule;;;2025-09-02;datei;https://www.ettlingen.de/site/Ettlingen-2021/get/documents_E810146670/ettlingen/ettlingen/BJFS%20-%20Bildung,%20Betreuung/Schulwegplan%20Pestalozzischule.pdf;
+Carl-Orff-Schule;;;2022-06;dateiname;documents_E1136256626/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Carl-Orff-Schule_06-2022.pdf;
+Hans-Thoma-Schule;;;2022-06;dateiname;documents_E-2127199958/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Hans-Thoma-Schule_06-2022.pdf;
+Grundschule Oberweier;;;2022-06;dateiname;documents_E-953445855/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Grundschule%20Oberweier_06-2022.pdf;
+Johann-Peter-Hebel-Schule;;Schöllbronn;2022-06;dateiname;documents_E693149092/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Johann-Peter-Hebel-Schule_06-2022.pdf;
+Johann-Peter-Hebel-Schule;Bus ab Schluttenbach;Schöllbronn;2022-06;dateiname;documents_E166006367/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan%20Johann-Peter-Hebel-Schule_Schluttenbach%20Bustransfer_06-2022.pdf;
+Schillerschule;Radschulwegplan;;2022-06;dateiname;https://www.ettlingen.de/site/Ettlingen-2021/get/documents_E-178350452/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Rad-Schulwegplan_Schillerschule_06-2022.pdf;way/1035094613
+Erich-Kästner-Schule;;;2022-06;dateiname;https://www.ettlingen.de/site/Ettlingen-2021/get/documents_E1540315725/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Geh-Schulwegplan_Erich-Ka%CC%88stner-Schule_06-2022.pdf;way/65439519
+Schulzentrum Ettlingen;Radschulwegplan;;2022-06;dateiname;https://www.ettlingen.de/site/Ettlingen-2021/get/documents_E1777007003/ettlingen/Dokumente/JFS/Schulen%20Interimsl%C3%B6sung%283%29/Rad-Schulwegplan_Schulzentrum_06-2022.pdf;

@@ -16,7 +16,7 @@
   name: Stralsund
   lage: [13.0819, 54.3092]
   zugang: plaene_online
-  umfang: 7
+  umfang: 11
   recherche: 2026-12-29
   robots: erlaubt
   basis: https://www.stralsund.de/export/sites/hst/buerger/leben_in_stralsund/bildung/Schulen/Oeffentliche_Schulen/Schulwegplaene_PDFs/
@@ -37,6 +37,16 @@
   ags: "13073011"
   name: Binz
   lage: [13.6100, 54.3998]
+  zugang: einzeln
+  recherche: 2026-12-29
+  robots: erlaubt
+  hinweis: >-
+    Gefunden auf der Webseite der Schule.
+
+- code: ludwigslust
+  ags: "13076090"
+  name: Ludwigslust
+  lage: [11.5023, 53.3332]
   zugang: einzeln
   recherche: 2026-12-29
   robots: erlaubt

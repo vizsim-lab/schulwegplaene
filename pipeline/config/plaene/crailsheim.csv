@@ -1,5 +1,5 @@
 schule;zusatz;adresse;stand;stand_aus;datei;osm
-Leonhard-Sachs-Schule;;;2025-10;dateiname;https://leonhard-sachs-schule.de/leonard-sachs-schule_fuss-schulwegplan_a3_stand-10-2025/;node/372778200
+Leonhard-Sachs-Schule;;;2025-10;dateiname;https://leonhard-sachs-schule.de/wp-content/uploads/2026/01/Leonard-Sachs-Schule_Fuss-Schulwegplan_A3_Stand-10-2025.pdf;node/372778200
 Geschwister-Scholl-Schule;Jagstheim;;;;https://www.gss-crailsheim.de/fileadmin/Dateien/Website/Dateien/Schulwege/Schulwegeplan_Jagstheim.pdf;way/225870669
 Geschwister-Scholl-Schule;Ingersheim;;;;https://www.gss-crailsheim.de/fileadmin/Dateien/Website/Dateien/Schulwege/Schulwegeplan_Ingersheim.pdf;way/225870669
 Geschwister-Scholl-Schule;Westgartshausen;;;;https://www.gss-crailsheim.de/fileadmin/Dateien/Website/Dateien/Schulwege/Schulwegeplan_Westgartshausen.pdf;way/225870669
@@ -9,3 +9,6 @@ Albert-Schweitzer-Gymnasium;Radschulwegplan;;2025-10;dateiname;https://www.asg-c
 Albert-Schweitzer-Gymnasium;Radschulwegplan Rückseite;;2025-10;dateiname;https://www.asg-crailsheim.de/fileadmin/Website/Dateien/Sonstiges/Kernstadt_Rad-Schulwegplan_R%C3%BCckseite_A4_Stand-10-2025.pdf;way/233577347
 Albert-Schweitzer-Gymnasium;;;2025-10;dateiname;https://www.asg-crailsheim.de/fileadmin/Website/Dateien/Sonstiges/Albert-Schweitzer-Gymnasium_Fu%C3%9F-Schulwegplan_A3_Stand-10-2025.pdf;way/233577347
 Albert-Schweitzer-Gymnasium;Rückseite;;2025-10;dateiname;https://www.asg-crailsheim.de/fileadmin/Website/Dateien/Sonstiges/Albert-Schweitzer-Gymnasium_Fu%C3%9F-Schulwegplan_R%C3%BCckseite_A4_Stand-10-2025.pdf;way/233577347
+Leonhard-Sachs-Schule;Rückseite;;2025-07;plan;https://leonhard-sachs-schule.de/wp-content/uploads/2026/01/Leonard-Sachs-Schule_Fuss-Schulwegplan_Rueckseite_A4_Stand-10-2025.pdf;node/372778200
+Realschule am Karlsberg;;;2025-08-18;dateiname;https://www.realschuleamkarlsberg.de/fileadmin/Dateien/Webseite/Bilder/2027/Wegeplan/0118_2026_Realschule-am-Karlsberg_Schulwegplan_Entwurfsstand_18-08-2025.pdf;
+Realschule am Karlsberg;Radrouten Kernstadt;;2025-08-18;dateiname;https://www.realschuleamkarlsberg.de/fileadmin/Dateien/Webseite/Bilder/2027/Wegeplan/0119_2026_Sch%C3%BCler-Rad-Routen_Kernstadt_Entwurfsstand_18-08-2025.pdf;

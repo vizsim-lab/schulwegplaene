@@ -114,7 +114,8 @@ RAND = re.compile(
     rf"Vertreter\w*){_BIS}){_NACH}(?=,? (?:von der|vom|aus der|aus dem) (?:\w+(?:en|er) )?"
     rf"(?:Stadt|Gemeinde|Markt|(?:Land)?[Kk]reis|Polizei|Verkehrs|Ordnungs|Bau|Straßen|Tiefbau|"
     rf"Landrats|Schul|Planungs|Ingenieur|Büro|Amt|Fach|Eltern|ADAC))")
-SEITE = re.compile(r"staff\d|/mitarbeiter|/personen?/|ansprechpartner|benutzerordner|"
+SEITE = re.compile(r"in[-_ +]bearbe|"  # Arbeitsstand, im Namen der Datei oft auch, wer daran sitzt
+                   r"staff\d|/mitarbeiter|/personen?/|ansprechpartner|benutzerordner|"
                    # Fotoportale schreiben den Namen in die Datei: „erika-muster-x7-unsplash.jpg“
                    r"unsplash|pexels|pixabay|shutterstock|adobe-?stock|istock|"
                    r"\bfoto[ _:]+[a-zäöüß]{3,}[ _][a-zäöüß]{3,}(?=[ _]|\.jpe?g)|"

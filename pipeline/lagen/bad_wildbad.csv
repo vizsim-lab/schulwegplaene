@@ -1,3 +1,5 @@
 schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Enztal-Gymnasium;;8.549306;48.756557;name;1.00;way/87787001;Enztal-Gymnasium
 Fünf-Täler-Schule;;8.580912;48.776037;fest;1.00;way/88001454;Fünf-Täler-Schule
+Enztal-Gymnasium;Radschulwegplan;8.549306;48.756557;fest;1.00;way/87787001;Enztal-Gymnasium
+Fünf-Täler-Schule;Radschulwegplan;8.580912;48.776037;fest;1.00;way/88001454;Fünf-Täler-Schule

@@ -1,2 +1,3 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Auberlen-Realschule Fellbach;;;2025;dateiname;https://www.auberlen-realschule.de/rc_images/auberlenrealschule_schulwege_2025.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Auberlen-Realschule Fellbach;;;2025;dateiname;https://www.auberlen-realschule.de/rc_images/auberlenrealschule_schulwege_2025.pdf;
+Gustav-Stresemann-Gymnasium;Radschulwegplan;;2013-11-04;plan;https://www.gsg-fellbach.de/fileadmin/GSG_Fellbach/Dokumente/Schueler/Schultag/radschulwegeplan_281218.pdf;way/561588045

@@ -1,2 +1,4 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Albrecht-Dürer-Schule;;;2021-12;plan;https://www.duerer.schule/wp-content/uploads/2025/08/Schulwegplan-ADS.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Albrecht-Dürer-Schule;;;2021-12;plan;https://www.duerer.schule/wp-content/uploads/2025/08/Schulwegplan-ADS.pdf;
+Carl-Ulrich-Schule;;;2015-07-06;dateiname;http://www.cus-weiterstadt.eu/app/download/5809662699/2015-07-06_Schulwegplan-CUS_gesamt.pdf;way/52006209
+Carl-Ulrich-Schule;Kernstadt;;2015-07-06;dateiname;http://www.cus-weiterstadt.eu/app/download/5809662709/2015-07-06_Schulwegplan-CUS_Kernstadt.pdf;way/52006209

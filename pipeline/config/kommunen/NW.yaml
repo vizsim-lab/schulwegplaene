@@ -1283,3 +1283,33 @@
   liste: https://www.stadt-werther.de/leben/klimaschutz-energie/werther-laeuft
   hinweis: >-
     Auf der Seite der Stadt zur Aktion „Werther läuft“.
+
+- code: augustdorf
+  ags: "05766004"
+  name: Augustdorf
+  lage: [8.7317, 51.9094]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: extertal
+  ags: "05766028"
+  name: Extertal
+  lage: [9.1167, 52.0667]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.
+
+- code: luegde
+  ags: "05766052"
+  name: Lügde
+  lage: [9.2480, 51.9576]
+  zugang: einzeln
+  recherche: 2026-12-30
+  robots: erlaubt
+  hinweis: >-
+    Einzelne Dateien im Netz, gefunden über das Verzeichnis von Common Crawl.

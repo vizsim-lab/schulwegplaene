@@ -1,4 +1,11 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Schulen in Donzdorf;;;2026;schuljahr;Schulwegeplan_Donzdorf_26-27.pdf
-Schulen in Winzingen;;Winzingen;2026;schuljahr;Schulwegeplan_Winzingen_26-27.pdf
-Schulen in Reichenbach;;Reichenbach;2026;schuljahr;Schulwegeplan_Reichenbach_26-27.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Schulen in Donzdorf;;;2026;schuljahr;Schulwegeplan_Donzdorf_26-27.pdf;
+Schulen in Winzingen;;Winzingen;2026;schuljahr;Schulwegeplan_Winzingen_26-27.pdf;
+Schulen in Reichenbach;;Reichenbach;2026;schuljahr;Schulwegeplan_Reichenbach_26-27.pdf;
+Rechberg-Gymnasium;Radschulwegplan;;2026;dateiname;https://www.steingarten-grundschule.de/data/files/1/1614/2026_radwegeplan_donzdorf.pdf;
+Messelbergschule (Gemeinschaftsschule);;;2024-08-27;datei;https://messelberg.schule/wp-content/uploads/2026/06/Schulwegeplan-Donzdorf.pdf;node/513598822
+Messelbergschule (Gemeinschaftsschule);Reichenbach;;2024-08-27;datei;https://messelberg.schule/wp-content/uploads/2026/06/Schulwegeplan-Reichenbach.pdf;node/513598822
+Messelbergschule (Gemeinschaftsschule);Winzingen;;2024-08-27;datei;https://messelberg.schule/wp-content/uploads/2026/06/Schulwegeplan-Winzingen.pdf;node/513598822
+Rechberg-Gymnasium;Donzdorf;;2026;dateiname;https://www.rechberg-gymnasium-donzdorf.de/wp-content/uploads/2026/09/2026Schulwegeplan-Donzdorf.pdf;
+Rechberg-Gymnasium;Reichenbach;;2026;dateiname;https://www.rechberg-gymnasium-donzdorf.de/wp-content/uploads/2026/09/2026Schulwegeplan-Reichenbach.pdf;
+Rechberg-Gymnasium;Winzingen;;2026;dateiname;https://www.rechberg-gymnasium-donzdorf.de/wp-content/uploads/2026/09/2026Schulwegeplan-Winzingen.pdf;

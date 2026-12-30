@@ -2,3 +2,10 @@ schule;zusatz;lon;lat;aus;guete;osm;name_osm
 Schulen in Donzdorf;;;;;0.00;;
 Schulen in Winzingen;;;;;0.00;;
 Schulen in Reichenbach;;;;;0.00;;
+Rechberg-Gymnasium;Radschulwegplan;9.819299;48.686050;name;1.00;node/513598826;Rechberg-Gymnasium Donzdorf
+Messelbergschule (Gemeinschaftsschule);;9.819570;48.685248;fest;1.00;node/513598822;Messelbergschule (Gemeinschaftsschule)
+Messelbergschule (Gemeinschaftsschule);Reichenbach;9.819570;48.685248;fest;1.00;node/513598822;Messelbergschule (Gemeinschaftsschule)
+Messelbergschule (Gemeinschaftsschule);Winzingen;9.819570;48.685248;fest;1.00;node/513598822;Messelbergschule (Gemeinschaftsschule)
+Rechberg-Gymnasium;Donzdorf;9.819299;48.686050;name;1.00;node/513598826;Rechberg-Gymnasium Donzdorf
+Rechberg-Gymnasium;Reichenbach;9.819299;48.686050;name;1.00;node/513598826;Rechberg-Gymnasium Donzdorf
+Rechberg-Gymnasium;Winzingen;9.819299;48.686050;name;1.00;node/513598826;Rechberg-Gymnasium Donzdorf

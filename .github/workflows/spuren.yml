@@ -1,12 +1,15 @@
 # Spuren suchen: Webadressen mit „Schulweg“ aus dem Verzeichnis von Common Crawl, einem öffentlichen
 # Archiv des Netzes (pipeline/src/schulwegplaene/spuren.py). So tauchen auch Webseiten auf, die auf
 # keiner Liste stehen. Das Ergebnis liegt danach auf dem Branch daten/spuren: pipeline/suche/spuren/.
-# Jeder Lauf ersetzt den Branch. Ob an einer Adresse ein Plan ist, sieht danach „Seiten lesen“ nach.
+# Jeder Lauf ersetzt den Branch. Ob es die Dateien noch gibt, sieht danach „Dateien vorprüfen“ nach.
 #
-# Ein Lauf von Common Crawl sind rund 3 GB, nacheinander geholt. Läuft nur von Hand.
+# Ein Lauf von Common Crawl sind rund 3 GB, nacheinander geholt. Läuft am Zweiten jedes Monats mit den
+# zwei jüngsten Läufen und von Hand.
 name: Spuren suchen
 
 on:
+  schedule:
+    - cron: "23 3 2 * *"
   workflow_dispatch:
     inputs:
       letzte:
@@ -42,7 +45,7 @@ jobs:
       - name: Suchen
         working-directory: pipeline
         env:
-          LETZTE: ${{ inputs.letzte }}
+          LETZTE: ${{ inputs.letzte || '2' }}
           LAUF: ${{ inputs.lauf }}
         run: |
           uv sync --locked

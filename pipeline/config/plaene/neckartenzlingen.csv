@@ -1,3 +1,6 @@
-schule;zusatz;adresse;stand;stand_aus;datei
-Schulzentrum Neckartenzlingen;;;2018-06-14;dateiname;Schulwegeplan_Neckartenzlingen_2018_06_14.pdf
-Schulzentrum Neckartenzlingen;Radschulwegplan;;2018;dateiname;Schulradwegeplan_Schulzentrum_Neckartenzlingen_2018.pdf
+schule;zusatz;adresse;stand;stand_aus;datei;osm
+Schulzentrum Neckartenzlingen;;;2018-06-14;dateiname;Schulwegeplan_Neckartenzlingen_2018_06_14.pdf;
+Schulzentrum Neckartenzlingen;Radschulwegplan;;2018;dateiname;Schulradwegeplan_Schulzentrum_Neckartenzlingen_2018.pdf;
+Auwiesenschule;;;2018-06-14;datei;https://www.aws-neckartenzlingen.de/w/wp-content/uploads/2025/09/Schulwegeplan_Neckartenzlingen.pdf;node/347427158
+Gymnasium Neckartenzlingen;;;2018-06-14;dateiname;https://www.gymnasiumneckartenzlingen.de//wp-content/uploads/2025/10/Schulwegeplan_Neckartenzlingen_2018_06_14.pdf;node/8851347227
+Gymnasium Neckartenzlingen;Radschulwegplan;;2018;dateiname;https://www.gymnasiumneckartenzlingen.de//wp-content/uploads/2025/10/Schulradwegeplan_Schulzentrum_Neckartenzlingen_2018.pdf;node/8851347227
