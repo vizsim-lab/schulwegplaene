@@ -5,7 +5,7 @@ Warum. Was gerade fehlt, sagt `uv run schulwegplaene offen`.
 
 ## Wie weit die Sammlung ist
 
-3.903 Pläne aus 1.080 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
+3.899 Pläne aus 1.080 Kommunen und Kreisen. Durchsucht sind zwei Arten von Webseiten:
 
 - **Kommunen:** alle 10.747 Gemeinden, 294 Landkreise und die 843 Gemeindeverbände mit eigener Webseite.
   2.800 Gemeinden haben keine eigene, sondern stehen bei ihrem Verband, bei 25 ist keine bekannt. 674
@@ -17,8 +17,8 @@ Warum. Was gerade fehlt, sagt `uv run schulwegplaene offen`.
 |---|---|---|---|---|---|---|
 | Baden-Württemberg | 571 | 1.948 | 1.150 | 28 | 3.762 | 496 |
 | Hessen | 174 | 514 | 442 | 31 | 2.216 | 1.045 |
-| Nordrhein-Westfalen | 117 | 471 | 427 | 87 | 5.566 | 737 |
-| Bayern | 70 | 307 | 2.398 | 208 | 4.368 | 859 |
+| Nordrhein-Westfalen | 117 | 470 | 427 | 87 | 5.566 | 737 |
+| Bayern | 70 | 304 | 2.398 | 208 | 4.368 | 859 |
 | Niedersachsen | 44 | 234 | 1.088 | 43 | 3.163 | 394 |
 | Sachsen | 15 | 134 | 479 | 42 | 1.557 | 109 |
 | Schleswig-Holstein | 46 | 98 | 1.198 | 28 | 937 | 139 |
@@ -119,7 +119,7 @@ Gesucht wird in Adressen, Links und Titeln nach „Schulweg“ und Verwandtem: G
 Schulradweg, „sicher zur Schule“. Erst seit Ende Dezember 2026 gehört „Schul- und Radwegeplan“ dazu. So
 nennen viele Schulen in Baden-Württemberg ihren Plan, die Suche hatte das bis dahin übersehen. Mit den neuen
 Wörtern sind seitdem alle Schulen noch einmal durchsucht. In den 14 Ländern außer Baden-Württemberg und
-Hessen kamen dabei unter gut 23.000 Webseiten nur elf Pläne dazu. Die Lücke liegt dort also kaum noch an der
+Hessen kamen dabei unter gut 23.000 Webseiten nur sieben Pläne dazu. Die Lücke liegt dort also kaum noch an der
 Suche. Für die Kommunen hält [`protokoll.csv`](../pipeline/suche/protokoll.csv) fest, was dabei herauskam,
 auch wo nichts gefunden wurde. Die Funde selbst liegen auf den Branches `daten/suche` und `daten/schulen`.
 
